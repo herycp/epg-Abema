@@ -4,12 +4,16 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from urllib.parse import quote
 import argparse
+import base64
 import datetime
+import hashlib
+import hmac
 import html
 import json
 import os
 import threading
 import time
+import uuid
 
 import requests
 
@@ -17,6 +21,12 @@ DEFAULT_TIMETABLE_URLS = [
     "https://api.abema.io/v1/timetable/dataSet",
     "https://api.abema.io/v1/media/timetable",
 ]
+USER_AUTH_URL = "https://api.abema.io/v1/users"
+
+ABEMA_SECRETKEY = (
+    b"v+Gjs=25Aw5erR!J8ZuvRrCx*rGswhB&qdHd_SYerEWdU&a?3DzN9BRbp5KwY4hEmcj5#fykMjJ="
+    b"AuWz5GSMY-d@H7DMEh3M@9n2G552Us$$k9cD=3TxwWe86!x#Zyhe"
+)
 
 README_START_MARKER = "<!-- ABEMA_EPG_REPORT:START -->"
 README_END_MARKER = "<!-- ABEMA_EPG_REPORT:END -->"
@@ -53,11 +63,18 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--workers", type=int, default=6)
     parser.add_argument("--out-dir", default="dist/epg")
     parser.add_argument("--cache-file", default="cache/abema_translate_cache.json")
+    parser.add_argument("--token-file", default="cache/abema_token.json")
     parser.add_argument("--fallback-timetable", default="cache/timetable.json")
     parser.add_argument("--readme-file", default="README.md")
     parser.add_argument("--repo-slug", default="", help="owner/repo (fallback GITHUB_REPOSITORY)")
     parser.add_argument("--branch", default="", help="branch (fallback GITHUB_REF_NAME)")
     parser.add_argument("--input-json", default="", help="Optional local timetable JSON override")
+    parser.add_argument(
+        "--auto-auth",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="Minta user token baru ke /v1/users dengan AKS jika token kosong/401 (default: aktif)",
+    )
     return parser.parse_args()
 
 
@@ -178,10 +195,153 @@ def _normalize_timetable(data: object) -> dict | None:
     return None
 
 
+def _normalize_bearer(raw_token: str) -> str:
+    tok = (raw_token or "").strip()
+    if not tok:
+        return ""
+    if tok.lower().startswith("bearer "):
+        return "bearer " + tok.split(" ", 1)[1].strip()
+    return f"bearer {tok}"
+
+
+def _jwt_exp(token_value: str) -> float:
+    raw = token_value.split(" ", 1)[-1].strip()
+    parts = raw.split(".")
+    if len(parts) != 3:
+        return 0.0
+    payload_b64 = parts[1] + "=" * (-len(parts[1]) % 4)
+    try:
+        payload = json.loads(base64.urlsafe_b64decode(payload_b64.encode("ascii")).decode("utf-8"))
+        return float(payload.get("exp", 0) or 0)
+    except Exception:
+        return 0.0
+
+
+def _load_cached_token(token_file: Path) -> str:
+    if not token_file.exists():
+        return ""
+    try:
+        data = json.loads(token_file.read_text(encoding="utf-8"))
+        tok = _normalize_bearer(str((data or {}).get("token") or ""))
+        if not tok:
+            return ""
+        exp = _jwt_exp(tok)
+        if exp > 0 and time.time() >= (exp - 120):
+            return ""
+        return tok
+    except Exception:
+        return ""
+
+
+def _save_cached_token(token_file: Path, bearer_token: str) -> None:
+    token_file.parent.mkdir(parents=True, exist_ok=True)
+    tmp = token_file.with_suffix(".tmp")
+    tmp.write_text(
+        json.dumps({"token": bearer_token, "saved_at": int(time.time())}, ensure_ascii=False),
+        encoding="utf-8",
+    )
+    tmp.replace(token_file)
+
+
+def _generate_aks(device_id: str) -> str:
+    dev_bytes = device_id.encode("utf-8")
+    now_ts = int(time.time())
+    ts_1hour = int((now_ts // 3600 + 1) * 3600)
+    time_struct = time.gmtime(ts_1hour)
+    ts_1hour_bytes = str(ts_1hour).encode("utf-8")
+
+    tmp = b""
+
+    def mix_once(nonce: bytes) -> None:
+        nonlocal tmp
+        h = hmac.new(ABEMA_SECRETKEY, digestmod=hashlib.sha256)
+        h.update(nonce)
+        tmp = h.digest()
+
+    def mix_tmp(count: int) -> None:
+        for _ in range(max(0, count)):
+            mix_once(tmp)
+
+    def mix_twist(nonce: bytes) -> None:
+        encoded = base64.urlsafe_b64encode(tmp).rstrip(b"=")
+        mix_once(encoded + nonce)
+
+    mix_once(ABEMA_SECRETKEY)
+    mix_tmp(time_struct.tm_mon)
+    mix_twist(dev_bytes)
+    mix_tmp(time_struct.tm_mday % 5)
+    mix_twist(ts_1hour_bytes)
+    mix_tmp(time_struct.tm_hour % 5)
+
+    return base64.urlsafe_b64encode(tmp).rstrip(b"=").decode("utf-8")
+
+
+def _request_guest_token(session: requests.Session, token_file: Path) -> tuple[str, str]:
+    device_id = str(uuid.uuid4())
+    aks = _generate_aks(device_id)
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+        ),
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "Origin": "https://abema.tv",
+        "Referer": "https://abema.tv/",
+    }
+    try:
+        resp = session.post(
+            USER_AUTH_URL,
+            headers=headers,
+            json={"deviceId": device_id, "applicationKeySecret": aks},
+            timeout=(8, 20),
+        )
+        if resp.status_code == 200:
+            data = resp.json() if resp.text else {}
+            tok = _normalize_bearer(
+                str(data.get("token") or data.get("accessToken") or "")
+            )
+            if tok:
+                _save_cached_token(token_file, tok)
+                return tok, ""
+            return "", f"POST /v1/users -> 200 tanpa token ({list(data.keys())})"
+        snippet = (resp.text or "")[:160].replace("\n", " ")
+        return "", f"POST /v1/users -> HTTP {resp.status_code}: {snippet}"
+    except Exception as exc:
+        return "", f"POST /v1/users -> {type(exc).__name__}: {exc}"
+
+
+def resolve_auth_header(
+    session: requests.Session,
+    token_file: Path,
+    auto_auth: bool,
+) -> tuple[str, list[str]]:
+    notes: list[str] = []
+    for env_key in ("ABEMA_BEARER_TOKEN", "ABEMA_TOKEN", "ABEMA_AUTH_TOKEN"):
+        tok = _normalize_bearer(os.getenv(env_key, ""))
+        if tok:
+            return tok, notes
+
+    cached = _load_cached_token(token_file)
+    if cached:
+        return cached, notes
+
+    if auto_auth:
+        tok, err = _request_guest_token(session, token_file)
+        if tok:
+            return tok, notes
+        if err:
+            notes.append(err)
+
+    return "", notes
+
+
 def fetch_timetable(
     session: requests.Session,
     input_json: str,
     fallback_path: Path,
+    token_file: Path,
+    auto_auth: bool,
 ) -> dict:
     if input_json:
         loaded = _normalize_timetable(json.loads(Path(input_json).read_text(encoding="utf-8")))
@@ -189,26 +349,38 @@ def fetch_timetable(
             return loaded
         raise RuntimeError(f"Invalid timetable JSON in --input-json: {input_json}")
 
+    auth_header, auth_notes = resolve_auth_header(session, token_file, auto_auth=auto_auth)
     headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+        ),
         "Accept": "application/json, text/plain, */*",
         "Origin": "https://abema.tv",
         "Referer": "https://abema.tv/",
     }
-    token = os.getenv("ABEMA_BEARER_TOKEN", "").strip()
-    if token:
-        headers["Authorization"] = (
-            token if token.lower().startswith("bearer ") else f"Bearer {token}"
-        )
+    if auth_header:
+        headers["Authorization"] = auth_header
 
     custom_url = os.getenv("ABEMA_TIMETABLE_URL", "").strip()
     urls = [custom_url] if custom_url else DEFAULT_TIMETABLE_URLS
 
-    errors: list[str] = []
+    errors: list[str] = list(auth_notes)
+    refreshed_on_401 = False
+
     for base_url in urls:
         params = {"debug": "false"} if "timetable/dataSet" in base_url else {}
         try:
             resp = session.get(base_url, headers=headers, params=params, timeout=(8, 25))
+            if resp.status_code == 401 and auto_auth and not refreshed_on_401:
+                refreshed_on_401 = True
+                fresh_auth, fresh_err = _request_guest_token(session, token_file)
+                if fresh_auth:
+                    headers["Authorization"] = fresh_auth
+                    resp = session.get(base_url, headers=headers, params=params, timeout=(8, 25))
+                elif fresh_err:
+                    errors.append(fresh_err)
+
             if resp.status_code == 200:
                 try:
                     payload = resp.json()
@@ -513,11 +685,18 @@ def main() -> None:
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     cache_path = Path(args.cache_file)
+    token_path = Path(args.token_file)
     fallback_path = Path(args.fallback_timetable)
     cache = load_cache(cache_path)
 
     with requests.Session() as session:
-        timetable = fetch_timetable(session, args.input_json, fallback_path)
+        timetable = fetch_timetable(
+            session,
+            args.input_json,
+            fallback_path,
+            token_file=token_path,
+            auto_auth=args.auto_auth,
+        )
 
     channels = sorted(timetable.get("channels", []), key=lambda c: str(c.get("id", "")))
     filtered = filter_slots_by_keep_days(timetable.get("slots", []), keep_days=args.keep_days)
