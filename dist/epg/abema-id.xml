@@ -196,10 +196,6 @@
   <display-name>麻雀チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong/logo.png" />
 </channel>
-<channel id="mahjong-2">
-  <display-name>麻雀チャンネル2</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong-2/logo.png" />
-</channel>
 <channel id="news-plus">
   <display-name>ABEMA NEWS会見チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/news-plus/logo.png" />
@@ -293,14 +289,6 @@
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p607/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261215100000 +0000" stop="20261215170000 +0000" catchup-id="9rHsf1haEtsa5M">
-  <title>Didorong Liga M Daiwa Securities x Sakura Knights x ABEMAS x Raiden</title>
-  <desc>「この熱狂を外へ」
-数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
-優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
-Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p608/thumb001.png" />
-</programme>
 <programme channel="anime-live2" start="20261215110000 +0000" stop="20261215170000 +0000" catchup-id="ABqrqgwkDXdNwH">
   <title>Anda terbunuh lagi, Tuan Detektif #1-12 [video gratis 1 minggu]</title>
   <desc>高校生探偵・追月朔也は、助手のリリテアと共に豪華客船クイーン・アイリィ号に乗船する。
@@ -328,7 +316,7 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/675-11_s1_p1/thumb001.png" />
 </programme>
 <programme channel="chibimaruko" start="20261215113000 +0000" stop="20261215160000 +0000" catchup-id="B2fqitaa6J6N6s">
-  <title>ちびまる子ちゃん 2期 #1〜9【無料ビデオ1週間】</title>
+  <title>Chibi Maruko-chan Musim 2 #1-9 [1 minggu video gratis]</title>
   <desc>まる子のクラスメイトにケンタという男の子がいる。ケンタはサッカーが得意。サッカーは静岡でとてもポピュラーなスポーツで男子のほとんどはサッカーをするがケンタは他の子とは群を抜いて練習熱心だ。ケンタの夢はプロのサッカー選手になること。まる子はケンタの夢が叶うよう密かに応援している。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-109_s2_p1/thumb001.png" />
 </programme>
@@ -355,7 +343,7 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-24_s0_p13/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20261215130000 +0000" stop="20261215150500 +0000" catchup-id="8cZkoo2er7pDFD">
-  <title>じれったいロマンス 第4〜5話【ソンフン主演】</title>
+  <title>Romansa yang Menjengkelkan Episode 4-5 [Dibintangi Sung Hoon]</title>
   <desc>ある日、いつものようにジヌクの執務室へ昼食を届けたユミは、ジヌクと親しげに接するアナウンサーのヘリと出くわす。ユミがジヌクの食事を作っていることが気に入らないヘリは、自分に食事内容を毎回チェックさせるようにユミに申し出るのだった。しかし、その場を目撃したジヌクは「彼女に指図するな」とユミを連れて出て行ってしまう。嫉妬に震えるヘリだったが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-9_s1_p4/thumb001.png" />
 </programme>
@@ -1154,7 +1142,7 @@ AGFCからは会長・井阪が参加。強いうねりと強風に耐えつつ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/726-3_s18_p15/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261215203000 +0000" stop="20261215220000 +0000" catchup-id="8cZkpiADSeLP7d">
-  <title>白竜 その女、亜利沙【無料1週間】</title>
+  <title>Hakuryuu Wanita Itu, Arisa [gratis 1 minggu]</title>
   <desc>金原組をバックに持つ鷲中に輪姦された元レディースでホステスの亜利沙(仁科仁美)は、代わってオトシマエをつけた白川(白竜)に惚れ込み、黒須組の盃をもらうため通いつめる。しかし、根性を認めながらも首を縦に振らない白川。そんな中、面子を潰された金原組に組員の中野が襲われ、報復をすべく動いた黒須組に単身乗り込んだ亜利沙が捕まったとの連絡が入る。その時白竜は・・・大ヒット任侠シリーズ第9弾!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-66_s1_p9/thumb001.png" />
 </programme>
@@ -1330,7 +1318,7 @@ LINEヤフー前会長宅やSKY-HI設立の事務所へ
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-154_s2_p1/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261215220000 +0000" stop="20261216022200 +0000" catchup-id="A5XfneGQBr3wj5">
-  <title>財閥家の末息子（吹替）第8〜10話【韓流アワー】</title>
+  <title>Putra bungsu dari keluarga chaebol (dijuluki) episode 8-10 [Jam Korea]</title>
   <desc>スニャンの跡取りであるソンジュンの結婚式当日。ヤンチョルからソンジュンにスニャン物産の株式が相続され、ついに承継事業が始まると思われていた。しかし、ヤンチョルが渡した書類は物流倉庫への異動を命じる辞令だった。不正な投機と事業の受注失敗の責任を取らされたのだ。そしてヤンチョルは家族全員の前で、長男がスニャンを継いでいく長子承継の原則をなくすと宣言。それによりスニャン家の相続権争いが動き始める。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-419_s1_p8/thumb001.png" />
 </programme>
@@ -1624,7 +1612,7 @@ https://www.winticket.jp/keirin/hofu/racecard/2026121563/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47619/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261216010000 +0000" stop="20261216023000 +0000" catchup-id="8cZkqKKuNKZ3Zy">
-  <title>極道の紋章 レジェンド 第十四章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 14 [gratis 1 minggu]</title>
   <desc>警察に事情聴取を受けていた前崎(松田一三)が無事、拘留期限切れで釈放された。橋本(仁科貴)と島谷(木村圭作)の出迎えを受けた前崎は橋本から横浜に事務所を構えた事を告げられた。道場組や会長の芝村(國本鍾建)も知らない報告に困惑する前崎。そんな中、同時期に事情聴取を受けていた啓仁会の鷹森(武蔵拳)が釈放され、橋本組に奇襲を仕掛けてきた。また鷹森の計画を邪魔した津浪(白竜)らも襲われ大きな騒動へと発展した。怒り狂う橋本だったが、新垣ら義真会の幹部らは橋本の無断で事務所開設した事を追及する。それを庇う前崎だったが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p14/thumb001.png" />
 </programme>
@@ -1645,7 +1633,7 @@ https://www.winticket.jp/keirin/hofu/racecard/2026121563/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-121_s5_p4/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261216010000 +0000" stop="20261216030500 +0000" catchup-id="9HhvsBfK1BQAJj">
-  <title>【再】Rd.4 クロアチア・ラリー SS14｜WRC世界ラリー選手権</title>
+  <title>[Ulangi] Rd.4 Reli Kroasia SS14 | Kejuaraan Reli Dunia WRC</title>
   <desc>WRC世界ラリー選手権 2026 ABEMAモータースポーツで全14戦&quot;無料&quot;生中継決定! Rd.4 クロアチア・ラリー厳選SSを4月11日(土)〜12日(日)で放送!  &lt;生中継予定ステージ&gt; 4/11(土) 22:05頃〜(日本時間) SS14 開始予定 4/12(日) 20:15頃〜(日本時間) パワーステージ 開始予定  番組ではラリー初心者の方にも楽しんでいただくべく、WRCとは何か、注目ポイントを分かりやすくお伝え! 注目チームは日本メーカーのTOYOTA GAZOO Racing ! さらには、初優勝を狙う日本人唯一出場の勝田貴元(かつたたかもと)にも期待が高まる! 最高時速200キロ オーバー! 神技テクニックや衝撃のクラッシュにも注目!  ▼WRC 世界ラリー選手権とは▼ 1973年に創設され40年以上の歴史を誇るスプリントラリーの世界最高峰。 交通が遮断された一般道を市販車ベースのマシンで走り、 スペシャルステージの区間タイムを競うタイムアタック競技です。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-98_s40_p100/thumb001.png" />
 </programme>
@@ -1953,18 +1941,13 @@ https://www.winticket.jp/autorace/sanyo/racecard/2026121606?index=1</desc>
 タチバナ家には“おかずの法則”があったのだっ!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-34_s1_p107/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261216030000 +0000" stop="20261216145000 +0000" catchup-id="Ah7rcm6UG68WDm">
-  <title>Pertandingan peringkat tertinggi ke-51 Putaran 3 [ABEMA Select]</title>
-  <desc>麻雀界で最も歴史あるプロ団体「最高位戦日本プロ麻雀協会」の頂点最高位を決める戦い</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/630-11_s10004_p3/thumb001.png" />
-</programme>
 <programme channel="mahjong" start="20261216030400 +0000" stop="20261216050000 +0000" catchup-id="ABqrBBybMW7c6s">
   <title>麻雀最強戦2022 著名人最強決戦 決勝戦</title>
   <desc>日本で一番麻雀が強い奴は、誰だ!?それを決めるのが麻雀最強戦です。プロ、著名人、アマチュア、それぞれの部門で大会を行いその優勝者が12月のファイナルで集合、真の麻雀日本一が決まります。今回は著名人対決。持っているスターが麻雀でも豪運を見せます。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/68-34_s1_p30/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261216030500 +0000" stop="20261216052000 +0000" catchup-id="9HhwXzMNETNbNo">
-  <title>【再】FIBAアジアカップ2025 グループステージ 日本vsイラン</title>
+  <title>[Pengulangan] Babak Grup Piala Asia FIBA ​​2025 Jepang vs Iran</title>
   <desc>バスケ男子日本代表がアジアNo.1を懸けて争う「FIBAアジアカップ2025」
 目指すは、54年ぶりのアジア制覇。
 大注目の熱戦をアベマ・テレビ朝日系列で無料生中継!</desc>
@@ -2190,7 +2173,7 @@ AGFCからは会長・井阪が参加。強いうねりと強風に耐えつつ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-59_s1_p117/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261216053000 +0000" stop="20261216070000 +0000" catchup-id="8cZkqvVbHzmi2K">
-  <title>極道の紋章 レジェンド 第十四章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 14 [gratis 1 minggu]</title>
   <desc>警察に事情聴取を受けていた前崎(松田一三)が無事、拘留期限切れで釈放された。橋本(仁科貴)と島谷(木村圭作)の出迎えを受けた前崎は橋本から横浜に事務所を構えた事を告げられた。道場組や会長の芝村(國本鍾建)も知らない報告に困惑する前崎。そんな中、同時期に事情聴取を受けていた啓仁会の鷹森(武蔵拳)が釈放され、橋本組に奇襲を仕掛けてきた。また鷹森の計画を邪魔した津浪(白竜)らも襲われ大きな騒動へと発展した。怒り狂う橋本だったが、新垣ら義真会の幹部らは橋本の無断で事務所開設した事を追及する。それを庇う前崎だったが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p14/thumb001.png" />
 </programme>
@@ -2538,7 +2521,7 @@ ISH-ONE「NEW MONEY」</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-46_s0_p20/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261216083000 +0000" stop="20261216100000 +0000" catchup-id="8cZkrE5SFqP3FV">
-  <title>白竜 その女、亜利沙【無料1週間】</title>
+  <title>Hakuryuu Wanita Itu, Arisa [gratis 1 minggu]</title>
   <desc>金原組をバックに持つ鷲中に輪姦された元レディースでホステスの亜利沙(仁科仁美)は、代わってオトシマエをつけた白川(白竜)に惚れ込み、黒須組の盃をもらうため通いつめる。しかし、根性を認めながらも首を縦に振らない白川。そんな中、面子を潰された金原組に組員の中野が襲われ、報復をすべく動いた黒須組に単身乗り込んだ亜利沙が捕まったとの連絡が入る。その時白竜は・・・大ヒット任侠シリーズ第9弾!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-66_s1_p9/thumb001.png" />
 </programme>
@@ -2727,7 +2710,7 @@ ISH-ONE「NEW MONEY」</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-97_s0_p1833/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261216100000 +0000" stop="20261216141000 +0000" catchup-id="8xENhN4LUhdFfm">
-  <title>RISE WORLD SERIES 2024 FINAL 12.21 後半</title>
+  <title>FINAL RISE WORLD SERIES 2024 12.21 Babak kedua</title>
   <desc>2024年12月21日に幕張メッセイベントホールにて開催された「RISE WORLD SERIES 2024 FINAL2」の模様をお届け!
 
 メインイベント(第16試合)
@@ -3168,7 +3151,7 @@ https://www.winticket.jp/keirin/yokkaichi/racecard/2026121548/races?index=2</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-896_s10014_p26/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261216130000 +0000" stop="20261216143000 +0000" catchup-id="8cZmXLMLSwxoYj">
-  <title>極道の紋章 レジェンド 第十四章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 14 [gratis 1 minggu]</title>
   <desc>警察に事情聴取を受けていた前崎(松田一三)が無事、拘留期限切れで釈放された。橋本(仁科貴)と島谷(木村圭作)の出迎えを受けた前崎は橋本から横浜に事務所を構えた事を告げられた。道場組や会長の芝村(國本鍾建)も知らない報告に困惑する前崎。そんな中、同時期に事情聴取を受けていた啓仁会の鷹森(武蔵拳)が釈放され、橋本組に奇襲を仕掛けてきた。また鷹森の計画を邪魔した津浪(白竜)らも襲われ大きな騒動へと発展した。怒り狂う橋本だったが、新垣ら義真会の幹部らは橋本の無断で事務所開設した事を追及する。それを庇う前崎だったが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p14/thumb001.png" />
 </programme>
@@ -3253,7 +3236,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2075_s1_p3/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261216140000 +0000" stop="20261216145200 +0000" catchup-id="8tqzikf1qzNVKd">
-  <title>さらばの合法オークション#6：武尊の初体験を売る＆千賀滉大が緊急出演…その訳は？</title>
+  <title>Lelang Hukum Perpisahan #6: Menjual pengalaman pertama Takeru &amp; Kodai Senga muncul secara darurat... Apa alasannya?</title>
   <desc>森脇梨々夏に朝起こしてもらえる体験はいくらで売れるのか!?
 
 村重・田中はK-1史上初の3階級制覇王者 武尊のもとへ！
@@ -3774,7 +3757,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-3_s1_p129/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261216173000 +0000" stop="20261216190000 +0000" catchup-id="8cZmT6C1rPWetw">
-  <title>白竜 その女、亜利沙【無料1週間】</title>
+  <title>Hakuryuu Wanita Itu, Arisa [gratis 1 minggu]</title>
   <desc>金原組をバックに持つ鷲中に輪姦された元レディースでホステスの亜利沙(仁科仁美)は、代わってオトシマエをつけた白川(白竜)に惚れ込み、黒須組の盃をもらうため通いつめる。しかし、根性を認めながらも首を縦に振らない白川。そんな中、面子を潰された金原組に組員の中野が襲われ、報復をすべく動いた黒須組に単身乗り込んだ亜利沙が捕まったとの連絡が入る。その時白竜は・・・大ヒット任侠シリーズ第9弾!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-66_s1_p9/thumb001.png" />
 </programme>
@@ -3878,7 +3861,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/789-3_s1_p1/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20261216184500 +0000" stop="20261216230000 +0000" catchup-id="8fry2ZiQkDq8Ru">
-  <title>プランダン 不汗党 第1〜3話【日替わり一挙】</title>
+  <title>Purandan Fukanto Episode 1-3 [Perubahan Harian]</title>
   <desc>オジュンは、巧みな話術で女性を騙してはお金を取って生きる詐欺師。3000万ウォンの借金返済を迫られている。その頃、若くしてシングルマザーとなったダルレは姑のスンソムに強制的に見合いをさせられていた。相手が老人だったことにむしゃくしゃしたダルレは、停車していたオジュンの車に自身の車をぶつけてしまう。翌日、ダルレの働く書店に老人とその息子のジングが現れる。ダルレの本当の見合いの相手はジングだった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-91_s1_p1/thumb001.png" />
 </programme>
@@ -3925,7 +3908,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-3_s1_p132/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261216190000 +0000" stop="20261216211400 +0000" catchup-id="AFJf11QHeuyQKH">
-  <title>ハルチカ【~12/20無料！青春・恋愛映画が毎月入荷＆毎週無料】</title>
+  <title>Haruchika [~20/12 Gratis! Film Remaja/Romantis Hadir Setiap Bulan &amp; Gratis Setiap Minggu]</title>
   <desc>ちょっぴり頼りないけど気の優しい美男子のハルタ(佐藤勝利)と、真っ直ぐな性格で負けん気の強いチカ(橋本環奈)。小学校3年生の時にハルタが引っ越してしまうまで幼なじみだった二人は、高校入学式の日に運命的な再会を果たす。
 入学したら、ずっと憧れていた吹奏楽部に入ろうと心に決めていたチカ。しかし、吹奏楽部はなんと廃部寸前の危機だった!大好きなフルートを諦めきれず、チカはホルン経験者のハルタを巻き込んで部員集めに走り回る。音楽一家に育った芦澤(恒松祐里)、部員をまとめようと奔走する部長の片桐(前田航基)とその彼女・わかば(二階堂姫瑠)、野球部で肩を痛めた宮本(平岡拓真)、チューバソロコンサート入賞の実力を持つ妙子(上白石萌歌)、登校拒否中のカイユ(清水尋也)などワケありのメンバーたち。それでもなんとか部の復活に漕ぎ着けたチカたちは、かつては将来を嘱望される指揮者だった顧問の草壁(小出恵介)による指導のもと、コンクール出場という一つの目標に向かってひたむきに突き進む。そんな一心なチカの姿を見て、ただの幼なじみだったハルタのチカを想う気持ちに、少しずつ変化が生まれ始める。それに合わせて二人の関係も動き始め......?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/162-135_s1_p1/thumb001.png" />
@@ -4271,7 +4254,7 @@ MC 永野&amp;井桁弘恵
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-154_s2_p2/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261216220000 +0000" stop="20261217000500 +0000" catchup-id="9HnMBjYBvEPqJ7">
-  <title>世界の果てに、くるま置いてきた #7~8</title>
+  <title>Saya meninggalkan mobil saya di ujung dunia #7~8</title>
   <desc>高級ホテル「モモイン」を後にし、インド国境を目指し大移動を開始するくるま。
 途中北西部の街・ランプルに立ち寄り、名産の噛みタバコに挑戦！
 初体験のくるまの身体に異変が…!?
@@ -4303,7 +4286,7 @@ MC 永野&amp;井桁弘恵
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p35/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261216220600 +0000" stop="20261216233100 +0000" catchup-id="8cZmThMhn4jKMH">
-  <title>CONNECT 覇者への道 13【無料1週間】</title>
+  <title>CONNECT Road to Conqueror 13 [gratis 1 minggu]</title>
   <desc>一命を取り留めた相馬が復帰する。須藤のアジトに乗り込んだ宗像と沢村は、待ち伏せされたように銃撃を受け、手がかりは白紙に戻ってしまう。名和会が手を回した神崎のスキャンダルが週刊誌で報じられるも、神崎と利権で繋がる八王会、与党とのパイプを持つ越後連合に協力する東洋会、両組織の圧力によって続報の掲載は取り止めに。しかし、さらなるスキャンダルがネット上で拡散されてしまい...。そんな中、金本と木村を見つけた上杉組のサポートに向かう沢村と相馬。ところが、まるで監視されていたことを知っているかのように対処され、須藤へと繋がる2人を逃してしまう。内通者の存在を疑う宗像は、全てに決着をつけるため、最後の大勝負に出る!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/85-222_s1_p13/thumb001.png" />
 </programme>
@@ -4333,7 +4316,7 @@ MC 永野&amp;井桁弘恵
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-48_s1_p11/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261216224500 +0000" stop="20261217030000 +0000" catchup-id="AFJf3ime36BoYb">
-  <title>財閥家の末息子（吹替）第11〜13話【韓流アワー】</title>
+  <title>Putra bungsu dari keluarga chaebol (dijuluki) episode 11-13 [Jam Korea]</title>
   <desc>スニャン百貨店に続き、スニャン証券も買収したドジュンをある場所へ連れ出したヤンチョル。金融持ち株会社を設立し、その社長をドジュンに任せるというのだ。それはドジュンがスニャングループの後継者になることを意味していた。しかし、それを発表する記者会見に向かう途中、交通事故に遭ってスニャン病院に搬送された2人。病院に駆けつけたスニャン家一同に、ヤンチョルはこん睡状態だと伝えられるのだが...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-419_s1_p11/thumb001.png" />
 </programme>
@@ -4502,7 +4485,7 @@ https://www.winticket.jp/keirin/hofu/racecard/2026121563/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/464-5_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261216233100 +0000" stop="20261217010000 +0000" catchup-id="8cZkoCFVWdNDWP">
-  <title>日本統一50【無料1週間】</title>
+  <title>Unifikasi Jepang 50 [Gratis 1 minggu]</title>
   <desc>横浜に地盤を確立し、東京進出を目論む侠和会の前に立ちはだかる丸神会、東友会をはじめとする七人会。
 東友会は、日本の中枢を牛耳る笹島財団の息が多くかかっている。
 東友会の理事長・風見(冨家規政)は支配の強化を目論み、内政干渉ともとれる強硬な路線を打ち出して、七人会には不穏な空気が流れ始めていた。
@@ -4517,7 +4500,7 @@ https://www.winticket.jp/keirin/hofu/racecard/2026121563/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-347_s1_p6/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261216235500 +0000" stop="20261217010000 +0000" catchup-id="B9BpcK3Wemj8wR">
-  <title>DOCTORS2 最強の名医 第1話【無料2日間】</title>
+  <title>DOCTORS2 Dokter Terkuat Episode 1 [Gratis 2 hari]</title>
   <desc>堂上総合病院に赴任して2年。オペの腕はもちろんだが、緩急を織り交ぜて人の心を動かすことに長けたスーパードクター・相良浩介(沢村一樹)のおかげで、病院は以前とは見違えるほど患者の笑顔に満ち、ナースの佐知(比嘉愛未)をはじめスタッフは活気にあふれていた。
 
 しかし、ある日、院長のたまき(野際陽子)は引退を表明し、甥である外科医・森山卓(高嶋政伸)を新院長に指名する。森山の人格に不信感を抱く内科医・和枝(伊藤蘭)や看護師たちは動揺を隠せない。
@@ -4660,7 +4643,7 @@ YUMEKI実演でのダンス解説はここでしか見られない!
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47643/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261217010000 +0000" stop="20261217023000 +0000" catchup-id="8cZkoVqLUTyYjZ">
-  <title>極道の紋章 レジェンド 第十五章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 15 [1 minggu gratis]</title>
   <desc>啓仁会・岡島殺害の一報は、犯人不明とされながらも大阪まで届いていた。啓仁会はトミタ自動車の横浜用地買収に暗躍し、義真会はトミタ自動車を守るべく戦いを挑む。
 一方、道場組親筋の老舗博徒、寿一家会長・川田は病で倒れてしまう。中華街のマフィアと手を組みにやりたい放題の田辺の抑止力にと、跡目に考えたのが道場組・東堂(本宮泰風)だった。
 啓仁会と田辺の関係に危惧した弘和会・黒岩(小沢和義)は田辺を探し殺害するよう命じる。その最中、道場組幹部を狙った失踪事件が相次ぎ、殺人の証拠も啓仁会の関与を示す証拠も見つからず...。</desc>
@@ -4711,7 +4694,7 @@ YUMEKI実演でのダンス解説はここでしか見られない!
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-50_s1_p1251/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261217012000 +0000" stop="20261217033500 +0000" catchup-id="9HhvtPzgrXqVDR">
-  <title>【再】帝京長岡 vs 東山 | U18日清食品トップリーグ2026</title>
+  <title>[Ulangi] Teikyo Nagaoka vs Higashiyama | Liga Teratas Nissin Foods U18 2026</title>
   <desc>バスケットボールU18世代最高峰のリーグ戦として三冠大会に定着した「U18日清食品トップリーグ」。U18世代のトップチーム(男女各8チーム)が、“日本一”のタイトルをかけて、数ヶ月にわたる戦いをABEMAでは厳選試合を無料生中継!
 ハイライトは全試合無料生配信!バスケットボールの未来を背負う若き才能の活躍を見逃すな!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-95_s1_p1/thumb001.png" />
@@ -4825,7 +4808,7 @@ https://www.winticket.jp/autorace/sanyo/racecard/2026121606?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-8_s1_p19/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261217023000 +0000" stop="20261217040000 +0000" catchup-id="8cZmUJXPhjwyod">
-  <title>日本統一28【無料1週間】</title>
+  <title>Unifikasi Jepang 28 [Gratis 1 minggu]</title>
   <desc>侠和会執行部。渋谷を殺害し、工藤会長を擁立せよとする侠尽会が発端の名古屋の抗争劇は一段落し、その功績を評価し丈治(北代高士)・稜一(小柳心)が直参に昇格、川谷(小沢仁志)との親子の盃の儀が執り行われた。そして氷室(本宮泰風)、田村(山口祥行)は、殺された渋谷の仇討ちとして、木島と馬場の処分を思案していた。報復を恐れた侠尽会は、まだ侠和会、そして丸神会が手をつけていない北陸に助けを求め、喜多越組組長・喜多(藤原喜明)を引き込み、侠和会に対抗する策を試みる。そのことから、侠和会は手付かずであった北陸にいよいよ本格的に侵攻を始める―!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p28/thumb001.png" />
 </programme>
@@ -4985,7 +4968,7 @@ https://www.winticket.jp/autorace/sanyo/racecard/2026121606?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-66_s1_p37/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261217040000 +0000" stop="20261217053000 +0000" catchup-id="8cZkooRBSJasxj">
-  <title>日本統一50【無料1週間】</title>
+  <title>Unifikasi Jepang 50 [Gratis 1 minggu]</title>
   <desc>横浜に地盤を確立し、東京進出を目論む侠和会の前に立ちはだかる丸神会、東友会をはじめとする七人会。
 東友会は、日本の中枢を牛耳る笹島財団の息が多くかかっている。
 東友会の理事長・風見(冨家規政)は支配の強化を目論み、内政干渉ともとれる強硬な路線を打ち出して、七人会には不穏な空気が流れ始めていた。
@@ -5140,7 +5123,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-140_s1_p9/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261217053000 +0000" stop="20261217070000 +0000" catchup-id="8cZmUc7EfaZK2o">
-  <title>極道の紋章 レジェンド 第十五章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 15 [1 minggu gratis]</title>
   <desc>啓仁会・岡島殺害の一報は、犯人不明とされながらも大阪まで届いていた。啓仁会はトミタ自動車の横浜用地買収に暗躍し、義真会はトミタ自動車を守るべく戦いを挑む。
 一方、道場組親筋の老舗博徒、寿一家会長・川田は病で倒れてしまう。中華街のマフィアと手を組みにやりたい放題の田辺の抑止力にと、跡目に考えたのが道場組・東堂(本宮泰風)だった。
 啓仁会と田辺の関係に危惧した弘和会・黒岩(小沢和義)は田辺を探し殺害するよう命じる。その最中、道場組幹部を狙った失踪事件が相次ぎ、殺人の証拠も啓仁会の関与を示す証拠も見つからず...。</desc>
@@ -5276,7 +5259,7 @@ YUMEKI実演でのダンス解説はここでしか見られない!
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47649/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261217070000 +0000" stop="20261217083000 +0000" catchup-id="8cZkp712Q9CDBu">
-  <title>日本統一28【無料1週間】</title>
+  <title>Unifikasi Jepang 28 [Gratis 1 minggu]</title>
   <desc>侠和会執行部。渋谷を殺害し、工藤会長を擁立せよとする侠尽会が発端の名古屋の抗争劇は一段落し、その功績を評価し丈治(北代高士)・稜一(小柳心)が直参に昇格、川谷(小沢仁志)との親子の盃の儀が執り行われた。そして氷室(本宮泰風)、田村(山口祥行)は、殺された渋谷の仇討ちとして、木島と馬場の処分を思案していた。報復を恐れた侠尽会は、まだ侠和会、そして丸神会が手をつけていない北陸に助けを求め、喜多越組組長・喜多(藤原喜明)を引き込み、侠和会に対抗する策を試みる。そのことから、侠和会は手付かずであった北陸にいよいよ本格的に侵攻を始める―!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p28/thumb001.png" />
 </programme>
@@ -5436,7 +5419,7 @@ https://www.winticket.jp/keirin/kurume/racecard/2026121683/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-71_s1_p9/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261217075500 +0000" stop="20261217090000 +0000" catchup-id="B9Bpb7GpKGPQbq">
-  <title>DOCTORS2 最強の名医 第1話【無料2日間】</title>
+  <title>DOCTORS2 Dokter Terkuat Episode 1 [Gratis 2 hari]</title>
   <desc>堂上総合病院に赴任して2年。オペの腕はもちろんだが、緩急を織り交ぜて人の心を動かすことに長けたスーパードクター・相良浩介(沢村一樹)のおかげで、病院は以前とは見違えるほど患者の笑顔に満ち、ナースの佐知(比嘉愛未)をはじめスタッフは活気にあふれていた。
 
 しかし、ある日、院長のたまき(野際陽子)は引退を表明し、甥である外科医・森山卓(高嶋政伸)を新院長に指名する。森山の人格に不信感を抱く内科医・和枝(伊藤蘭)や看護師たちは動揺を隠せない。
@@ -5552,7 +5535,7 @@ RINO LATINA II「証言」</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-98_s50_p100/thumb001.png" />
 </programme>
 <programme channel="njpw" start="20261217084000 +0000" stop="20261217130000 +0000" catchup-id="AabsnNTpWhF59H">
-  <title>WRESTLE KINGDOM 8 (2014)</title>
+  <title>KERAJAAN PENULISAN 8 (2014)</title>
   <desc>第0試合 BUSHI＆キャプテン・ニュージャパン＆本間朋晃＆天山広吉 vs 小松洋平＆獣神サンダー・ライガー＆スーパー・ストロング・マシン＆中西学 | 2014/1/4 WRESTLE KINGDOM 8 東京・東京ドーム</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1778929001650117008/thumb001.png" />
 </programme>
@@ -5689,7 +5672,7 @@ RINO LATINA II「証言」</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47652/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261217100000 +0000" stop="20261217110500 +0000" catchup-id="B9BpdDsrD7yLLf">
-  <title>DOCTORS2 最強の名医 第1話【無料2日間】</title>
+  <title>DOCTORS2 Dokter Terkuat Episode 1 [Gratis 2 hari]</title>
   <desc>堂上総合病院に赴任して2年。オペの腕はもちろんだが、緩急を織り交ぜて人の心を動かすことに長けたスーパードクター・相良浩介(沢村一樹)のおかげで、病院は以前とは見違えるほど患者の笑顔に満ち、ナースの佐知(比嘉愛未)をはじめスタッフは活気にあふれていた。
 
 しかし、ある日、院長のたまき(野際陽子)は引退を表明し、甥である外科医・森山卓(高嶋政伸)を新院長に指名する。森山の人格に不信感を抱く内科医・和枝(伊藤蘭)や看護師たちは動揺を隠せない。
@@ -5773,16 +5756,8 @@ RINO LATINA II「証言」</desc>
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p609/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261217100000 +0000" stop="20261217170000 +0000" catchup-id="Ah7radiBMButaT">
-  <title>Liga M Daiwa Securities Furin Kazan x Klub Pertarungan Mahjong x Phoenix x Raiden</title>
-  <desc>「この熱狂を外へ」
-数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
-優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
-Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p610/thumb001.png" />
-</programme>
 <programme channel="special-plus" start="20261217100100 +0000" stop="20261217120500 +0000" catchup-id="9QBhFKHgNAYizB">
-  <title>世界の果てに、くるま置いてきた #7~8</title>
+  <title>Saya meninggalkan mobil saya di ujung dunia #7~8</title>
   <desc>高級ホテル「モモイン」を後にし、インド国境を目指し大移動を開始するくるま。
 途中北西部の街・ランプルに立ち寄り、名産の噛みタバコに挑戦！
 初体験のくるまの身体に異変が…!?
@@ -5792,7 +5767,7 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1845_s3_p207/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261217100600 +0000" stop="20261217113100 +0000" catchup-id="8cZmVDGvbFmyV9">
-  <title>CONNECT 覇者への道 13【無料1週間】</title>
+  <title>CONNECT Road to Conqueror 13 [gratis 1 minggu]</title>
   <desc>一命を取り留めた相馬が復帰する。須藤のアジトに乗り込んだ宗像と沢村は、待ち伏せされたように銃撃を受け、手がかりは白紙に戻ってしまう。名和会が手を回した神崎のスキャンダルが週刊誌で報じられるも、神崎と利権で繋がる八王会、与党とのパイプを持つ越後連合に協力する東洋会、両組織の圧力によって続報の掲載は取り止めに。しかし、さらなるスキャンダルがネット上で拡散されてしまい...。そんな中、金本と木村を見つけた上杉組のサポートに向かう沢村と相馬。ところが、まるで監視されていたことを知っているかのように対処され、須藤へと繋がる2人を逃してしまう。内通者の存在を疑う宗像は、全てに決着をつけるため、最後の大勝負に出る!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/85-222_s1_p13/thumb001.png" />
 </programme>
@@ -5868,7 +5843,7 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p73/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20261217110000 +0000" stop="20261217151500 +0000" catchup-id="8cZ2hCo8aASasq">
-  <title>私の期限は49日 第17〜19話</title>
+  <title>Batas waktu saya adalah 49 hari Episode 17-19</title>
   <desc>ジヒョンの姿が見えるようになったイギョンは、ガンとジヒョンに懇願され、ジヒョンへの罪滅ぼしとして2人に協力することに。ガンとイギョン(ジヒョン)はイルシクの会社の危機を、ジヒョンの印鑑で乗り越える。計画を邪魔され憤るミノと、ジヒョンの霊におびえるインジョン。ガンはイギョンをミノから守るため、自分の家に避難させる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-179_s1_p17/thumb001.png" />
 </programme>
@@ -5967,7 +5942,7 @@ https://www.winticket.jp/keirin/yokkaichi/racecard/2026121548/races?index=3</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-283_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261217113100 +0000" stop="20261217130000 +0000" catchup-id="8cZkpiAiKpQseF">
-  <title>日本統一50【無料1週間】</title>
+  <title>Unifikasi Jepang 50 [Gratis 1 minggu]</title>
   <desc>横浜に地盤を確立し、東京進出を目論む侠和会の前に立ちはだかる丸神会、東友会をはじめとする七人会。
 東友会は、日本の中枢を牛耳る笹島財団の息が多くかかっている。
 東友会の理事長・風見(冨家規政)は支配の強化を目論み、内政干渉ともとれる強硬な路線を打ち出して、七人会には不穏な空気が流れ始めていた。
@@ -6191,7 +6166,7 @@ YUMEKI実演でのダンス解説はここでしか見られない!
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-896_s10015_p26/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261217130000 +0000" stop="20261217143000 +0000" catchup-id="8cZmVWrmZ6PJiK">
-  <title>極道の紋章 レジェンド 第十五章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 15 [1 minggu gratis]</title>
   <desc>啓仁会・岡島殺害の一報は、犯人不明とされながらも大阪まで届いていた。啓仁会はトミタ自動車の横浜用地買収に暗躍し、義真会はトミタ自動車を守るべく戦いを挑む。
 一方、道場組親筋の老舗博徒、寿一家会長・川田は病で倒れてしまう。中華街のマフィアと手を組みにやりたい放題の田辺の抑止力にと、跡目に考えたのが道場組・東堂(本宮泰風)だった。
 啓仁会と田辺の関係に危惧した弘和会・黒岩(小沢和義)は田辺を探し殺害するよう命じる。その最中、道場組幹部を狙った失踪事件が相次ぎ、殺人の証拠も啓仁会の関与を示す証拠も見つからず...。</desc>
@@ -6318,7 +6293,7 @@ YUMEKI実演でのダンス解説はここでしか見られない!
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47656/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261217140000 +0000" stop="20261217150500 +0000" catchup-id="9bT4PEQPnTxeBq">
-  <title>DOCTORS2 最強の名医 第1話【無料2日間】</title>
+  <title>DOCTORS2 Dokter Terkuat Episode 1 [Gratis 2 hari]</title>
   <desc>堂上総合病院に赴任して2年。オペの腕はもちろんだが、緩急を織り交ぜて人の心を動かすことに長けたスーパードクター・相良浩介(沢村一樹)のおかげで、病院は以前とは見違えるほど患者の笑顔に満ち、ナースの佐知(比嘉愛未)をはじめスタッフは活気にあふれていた。
 
 しかし、ある日、院長のたまき(野際陽子)は引退を表明し、甥である外科医・森山卓(高嶋政伸)を新院長に指名する。森山の人格に不信感を抱く内科医・和枝(伊藤蘭)や看護師たちは動揺を隠せない。
@@ -6329,7 +6304,7 @@ YUMEKI実演でのダンス解説はここでしか見られない!
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-57_s2_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261217140000 +0000" stop="20261217153000 +0000" catchup-id="AFJezPSmmdHbGK">
-  <title>鶴瓶＆ナイナイの英語禁止ボウリング2026【鶴ナイ2027放送決定】</title>
+  <title>Bowling Terlarang Bahasa Inggris Tsurube &amp; Nainai 2026 [Siaran Tsurunai 2027 diputuskan]</title>
   <desc>伝説の「英語禁止ボウリング」が今年も復活！
 
 中田 翔が始球式に登場し、
@@ -6418,7 +6393,7 @@ MC 永野&amp;井桁弘恵
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-46_s2_p12/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261217143000 +0000" stop="20261217155900 +0000" catchup-id="8cZkq1kZHf2CsR">
-  <title>日本統一28【無料1週間】</title>
+  <title>Unifikasi Jepang 28 [Gratis 1 minggu]</title>
   <desc>侠和会執行部。渋谷を殺害し、工藤会長を擁立せよとする侠尽会が発端の名古屋の抗争劇は一段落し、その功績を評価し丈治(北代高士)・稜一(小柳心)が直参に昇格、川谷(小沢仁志)との親子の盃の儀が執り行われた。そして氷室(本宮泰風)、田村(山口祥行)は、殺された渋谷の仇討ちとして、木島と馬場の処分を思案していた。報復を恐れた侠尽会は、まだ侠和会、そして丸神会が手をつけていない北陸に助けを求め、喜多越組組長・喜多(藤原喜明)を引き込み、侠和会に対抗する策を試みる。そのことから、侠和会は手付かずであった北陸にいよいよ本格的に侵攻を始める―!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p28/thumb001.png" />
 </programme>
@@ -6595,7 +6570,7 @@ M-1ファイナリストの元ダイヤモンド・野澤輸出が新たな相�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s2026_p19/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261217155900 +0000" stop="20261217172400 +0000" catchup-id="8cZkqKLQFVdY6b">
-  <title>CONNECT 覇者への道 13【無料1週間】</title>
+  <title>CONNECT Road to Conqueror 13 [gratis 1 minggu]</title>
   <desc>一命を取り留めた相馬が復帰する。須藤のアジトに乗り込んだ宗像と沢村は、待ち伏せされたように銃撃を受け、手がかりは白紙に戻ってしまう。名和会が手を回した神崎のスキャンダルが週刊誌で報じられるも、神崎と利権で繋がる八王会、与党とのパイプを持つ越後連合に協力する東洋会、両組織の圧力によって続報の掲載は取り止めに。しかし、さらなるスキャンダルがネット上で拡散されてしまい...。そんな中、金本と木村を見つけた上杉組のサポートに向かう沢村と相馬。ところが、まるで監視されていたことを知っているかのように対処され、須藤へと繋がる2人を逃してしまう。内通者の存在を疑う宗像は、全てに決着をつけるため、最後の大勝負に出る!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/85-222_s1_p13/thumb001.png" />
 </programme>
@@ -6746,7 +6721,7 @@ M-1ファイナリストの元ダイヤモンド・野澤輸出が新たな相�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-121_s5_p6/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261217170000 +0000" stop="20261217191500 +0000" catchup-id="9HnMBSo7Gxrzgo">
-  <title>ハルチカ【~12/20無料！青春・恋愛映画が毎月入荷＆毎週無料】</title>
+  <title>Haruchika [~20/12 Gratis! Film Remaja/Romantis Hadir Setiap Bulan &amp; Gratis Setiap Minggu]</title>
   <desc>ちょっぴり頼りないけど気の優しい美男子のハルタ(佐藤勝利)と、真っ直ぐな性格で負けん気の強いチカ(橋本環奈)。小学校3年生の時にハルタが引っ越してしまうまで幼なじみだった二人は、高校入学式の日に運命的な再会を果たす。
 入学したら、ずっと憧れていた吹奏楽部に入ろうと心に決めていたチカ。しかし、吹奏楽部はなんと廃部寸前の危機だった!大好きなフルートを諦めきれず、チカはホルン経験者のハルタを巻き込んで部員集めに走り回る。音楽一家に育った芦澤(恒松祐里)、部員をまとめようと奔走する部長の片桐(前田航基)とその彼女・わかば(二階堂姫瑠)、野球部で肩を痛めた宮本(平岡拓真)、チューバソロコンサート入賞の実力を持つ妙子(上白石萌歌)、登校拒否中のカイユ(清水尋也)などワケありのメンバーたち。それでもなんとか部の復活に漕ぎ着けたチカたちは、かつては将来を嘱望される指揮者だった顧問の草壁(小出恵介)による指導のもと、コンクール出場という一つの目標に向かってひたむきに突き進む。そんな一心なチカの姿を見て、ただの幼なじみだったハルタのチカを想う気持ちに、少しずつ変化が生まれ始める。それに合わせて二人の関係も動き始め......?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/162-135_s1_p1/thumb001.png" />
@@ -6844,7 +6819,7 @@ M-1ファイナリストの元ダイヤモンド・野澤輸出が新たな相�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/571-3_s1_p1/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20261217181000 +0000" stop="20261217223500 +0000" catchup-id="8frzNnGD8Szf2P">
-  <title>恋の香り 第1〜5話【日替わり一挙】</title>
+  <title>The Scent of Love Episode 1 hingga 5 [Perubahan harian]</title>
   <desc>不動産会社に勤めるミョンヒは夫と死別後、女手ひとつで子供たちを育ててきた。長女ヨンジンは大学を卒業しアニメの作画会社へ就職。恋人のギチョルからプロポーズも受けている。次女へジンは優雅に大学生活を送っている...。一方、大学を休学して病気の祖母の治療費を稼ぐため高層ビルの清掃を始めたジュノ。だが、ある日ジュノは過って転落し病院へ。そこへ腹痛で苦しむミョンヒの末っ子トンジンが担ぎ込まれてきた。その夜、公衆電話でジュノとヨンジンは小銭の貸し借りで言葉を交わす。それは、運命の恋の始まりだった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-172_s1_p1/thumb001.png" />
 </programme>
@@ -7079,7 +7054,7 @@ M-1ファイナリストの元ダイヤモンド・野澤輸出が新たな相�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-2_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261217203000 +0000" stop="20261217220000 +0000" catchup-id="8cZkqvW6BArCYw">
-  <title>白竜 ヒットラーの息子【無料1週間】</title>
+  <title>Putra Hakuryu Hitler [gratis 1 minggu]</title>
   <desc>クスリ漬けの生活から逃げ出した女を偶然助け出した、黒須組組長代行の白川達也(白竜)。グラビアアイドルでありながら、政財界の大物を相手にしたデリヘル嬢でもあるいわく付きの女。裏切り者への制裁の為、追っ手を送り込む組織のバックには、民自党、さらに国政を影で牛耳り、“独裁者”との異名をもつ成沢がいることが判明。圧倒的不利な状況のなか、手を引くどころか、成沢の息子ヒデヨシを拉致するなど、自ら仕掛けていく白竜。その真意とは一体?!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-66_s1_p11/thumb001.png" />
 </programme>
@@ -7247,7 +7222,7 @@ M-1ファイナリストの元ダイヤモンド・野澤輸出が新たな相�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47664/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261217220000 +0000" stop="20261217233000 +0000" catchup-id="8cZmWjC9QSpdd1">
-  <title>CONNECT 覇者への道 14【無料1週間】</title>
+  <title>CONNECT Road to Conqueror 14 [gratis 1 minggu]</title>
   <desc>福島・会津連合の内部で若松組と城島組の対立が激化し、病を患う若松組組長・大竹平吾は東洋会に助けを求める。東北への足掛かりを狙う東洋会は、重要な情報を持つ大竹の実子・大竹修平の護衛を宗像組に託す。沢村竜一と相馬邦人は、敵対する城島組に襲撃されて逃げ出した修平を発見し、何とか身柄の確保に成功する。修平は父親の元へ帰ることになり、沢村と相馬は会津までの長い道のりを無事に送り届ける重要な仕事を任される。
 負けん気が強く、組のことを本気で考える修平とぶつかりながら、亡くなった元ヤクザの父親に思いを馳せ、自らの進む道と向き合う沢村。しかし、八王会と裏で繋がる城島組の魔の手は迫っており...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/85-222_s1_p14/thumb001.png" />
@@ -7264,7 +7239,7 @@ M-1ファイナリストの元ダイヤモンド・野澤輸出が新たな相�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-154_s2_p4/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261217220000 +0000" stop="20261218001000 +0000" catchup-id="9HnMBkFxRTNaMm">
-  <title>世界の果てに、くるま置いてきた #9~10</title>
+  <title>Saya meninggalkan mobil saya di ujung dunia #9~10</title>
   <desc>インドのダージリンで、くるまはひろゆきと合流し、二人旅がスタート。
 前日友情を深めたアモーレの家に訪問しようと電話をかけてみるが…
 
@@ -7314,7 +7289,7 @@ M-1ファイナリストの元ダイヤモンド・野澤輸出が新たな相�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-10ypugrpf-he_s3_p9/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261217224000 +0000" stop="20261218030000 +0000" catchup-id="9QBhGDivPcHsHh">
-  <title>財閥家の末息子（吹替）第14〜最終話【韓流アワー】</title>
+  <title>Putra bungsu dari keluarga chaebol (dijuluki) Episode 14-Final [Jam Korea]</title>
   <desc>ヤンチョルの死によってスニャンの経営権を巡る争いが動きだす。イ室長を使ってドジュンを出し抜き、スニャン金融持ち株会社の実権を握ることになったヨンギとドンギ。しかし金産分離緩和法案が否決され、金融持ち株会社の設立は幻に。自分はスニャンの次期総裁になれないと悟ったドンギは、スニャンの金融関連会社を分離させ、金融グループを作る策に出る。その足掛かりとして、ミラクル社が持っていたスニャンカードの買収に乗り出すのだが...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-419_s1_p14/thumb001.png" />
 </programme>
@@ -7481,7 +7456,7 @@ https://www.winticket.jp/keirin/matsuyama/racecard/2026121875/races?index=1</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/268-11_s68_p29/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261217233000 +0000" stop="20261218010000 +0000" catchup-id="8cZkrE5w91TXn7">
-  <title>日本統一51【無料1週間】</title>
+  <title>Unifikasi Jepang 51 [Gratis 1 minggu]</title>
   <desc>東京進出を果たした氷室蓮司(本宮泰風)や田村悠人(山口祥行)をはじめとする侠和会。
 日本のタブーに踏み込もうとする氷室と田村は、政治家御用達のクラブの女ネネ(川崎珠莉)を保護し、ある突破口を見出していた。
 そして二人は大日本礎會の堀井(工藤俊作)から笹島財団に関するとある事実を聞く。
@@ -7640,7 +7615,7 @@ https://www.winticket.jp/keirin/matsuyama/racecard/2026121875/races?index=1</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47667/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261218010000 +0000" stop="20261218023000 +0000" catchup-id="8cZkrXfn6r4s1H">
-  <title>極道の紋章 レジェンド 第十六章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 16 [1 minggu gratis]</title>
   <desc>横浜・寿一家の跡目は道場組・東堂(本宮泰風)が立つことになり、横浜は事実上道場組と義真会で落ち着きを取り戻した。関東睦会にも咎められ、この結果に怒りに震える啓仁会・鷹森(武蔵拳)だったが...。
 そのころ、啓仁会・岡島の兄弟分である、東北奥羽連合の相馬組・溝口(宮本大誠)が仮出所する。岡島の仇をとるため、鷹森に接触を図る。しかし、弘和会・黒岩(小沢和義)の策略によって
 以前より相馬と弘和会・嶺井との縁組の話があった為、相馬と溝口が決裂。その隙に、東北進出へと思索を巡らせる津波(白竜)だが...。</desc>
@@ -8022,7 +7997,7 @@ https://abema.tv/video/title/444-15?s=444-15_s40
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2068_s1_p10/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261218040300 +0000" stop="20261218053000 +0000" catchup-id="8cZmSncfmiypCP">
-  <title>日本統一51【無料1週間】</title>
+  <title>Unifikasi Jepang 51 [Gratis 1 minggu]</title>
   <desc>東京進出を果たした氷室蓮司(本宮泰風)や田村悠人(山口祥行)をはじめとする侠和会。
 日本のタブーに踏み込もうとする氷室と田村は、政治家御用達のクラブの女ネネ(川崎珠莉)を保護し、ある突破口を見出していた。
 そして二人は大日本礎會の堀井(工藤俊作)から笹島財団に関するとある事実を聞く。
@@ -8155,7 +8130,7 @@ FIBAアジアカップ2025 メンバーの生き残りを懸けたアピール�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-59_s1_p121/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261218053000 +0000" stop="20261218070000 +0000" catchup-id="8cZknHWTWHciMV">
-  <title>極道の紋章 レジェンド 第十六章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 16 [1 minggu gratis]</title>
   <desc>横浜・寿一家の跡目は道場組・東堂(本宮泰風)が立つことになり、横浜は事実上道場組と義真会で落ち着きを取り戻した。関東睦会にも咎められ、この結果に怒りに震える啓仁会・鷹森(武蔵拳)だったが...。
 そのころ、啓仁会・岡島の兄弟分である、東北奥羽連合の相馬組・溝口(宮本大誠)が仮出所する。岡島の仇をとるため、鷹森に接触を図る。しかし、弘和会・黒岩(小沢和義)の策略によって
 以前より相馬と弘和会・嶺井との縁組の話があった為、相馬と溝口が決裂。その隙に、東北進出へと思索を巡らせる津波(白竜)だが...。</desc>
@@ -8313,7 +8288,7 @@ Rd.10 ラリー・フィンランド厳選SSを8月01日(土)〜02日(日)で放
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-268_s1_p3/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261218065000 +0000" stop="20261218110000 +0000" catchup-id="8frxyqmibxHipf">
-  <title>最高の一発~時空を超えて~ 第1〜3話【今日のイチオシ！】</title>
+  <title>Tembakan terbaik ~ Melampaui ruang dan waktu ~ Episode 1 hingga 3 [Pilihan teratas hari ini! ]</title>
   <desc>1993年 新人デュオJ2として注目を浴びていたユ・ヒョンジェが突然失踪した。時は2017年。ソウル大に通う公務員予備校生イ・ジフンはアイドルを夢みているが、父として育ててくれているワールド企画の社長イ・グァンジェには内緒だ。3人暮らしを始めるジフンと幼なじみチェ・ウスン、アイドル練習生のドリル。3人が車で走っていると目の前に飛び出した男性がいた。それは1993年から来たユ・ヒョンジェだった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-107_s1_p1/thumb001.png" />
 </programme>
@@ -8349,7 +8324,7 @@ Rd.10 ラリー・フィンランド厳選SSを8月01日(土)〜02日(日)で放
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47673/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20261218070000 +0000" stop="20261218082500 +0000" catchup-id="9HhvFiGYmy1u7M">
-  <title>クレヨンしんちゃん #1191〜1199【無料ビデオ1週間】</title>
+  <title>Crayon Shin-chan #1191-1199 [Video gratis selama 1 minggu]</title>
   <desc>カフェで見かけたおしゃれなラテアートに憧れたみさえ。自宅でミルクを泡立てて挑戦してみるものの、なかなか上手くいかない。そこにしんのすけが独自のセンスで参入する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-50_s1_p1191/thumb001.png" />
 </programme>
@@ -8556,7 +8531,7 @@ HIYADAM「I want it all」</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-24_s0_p13/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261218083300 +0000" stop="20261218100000 +0000" catchup-id="8cZmTPnMhQCUej">
-  <title>白竜 ヒットラーの息子【無料1週間】</title>
+  <title>Putra Hakuryu Hitler [gratis 1 minggu]</title>
   <desc>クスリ漬けの生活から逃げ出した女を偶然助け出した、黒須組組長代行の白川達也(白竜)。グラビアアイドルでありながら、政財界の大物を相手にしたデリヘル嬢でもあるいわく付きの女。裏切り者への制裁の為、追っ手を送り込む組織のバックには、民自党、さらに国政を影で牛耳り、“独裁者”との異名をもつ成沢がいることが判明。圧倒的不利な状況のなか、手を引くどころか、成沢の息子ヒデヨシを拉致するなど、自ら仕掛けていく白竜。その真意とは一体?!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-66_s1_p11/thumb001.png" />
 </programme>
@@ -8697,7 +8672,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47676/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261218100000 +0000" stop="20261218113000 +0000" catchup-id="8cZkntg9RxqNoq">
-  <title>CONNECT 覇者への道 14【無料1週間】</title>
+  <title>CONNECT Road to Conqueror 14 [gratis 1 minggu]</title>
   <desc>福島・会津連合の内部で若松組と城島組の対立が激化し、病を患う若松組組長・大竹平吾は東洋会に助けを求める。東北への足掛かりを狙う東洋会は、重要な情報を持つ大竹の実子・大竹修平の護衛を宗像組に託す。沢村竜一と相馬邦人は、敵対する城島組に襲撃されて逃げ出した修平を発見し、何とか身柄の確保に成功する。修平は父親の元へ帰ることになり、沢村と相馬は会津までの長い道のりを無事に送り届ける重要な仕事を任される。
 負けん気が強く、組のことを本気で考える修平とぶつかりながら、亡くなった元ヤクザの父親に思いを馳せ、自らの進む道と向き合う沢村。しかし、八王会と裏で繋がる城島組の魔の手は迫っており...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/85-222_s1_p14/thumb001.png" />
@@ -8727,7 +8702,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/319-57_s1_p1/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261218100000 +0000" stop="20261218141500 +0000" catchup-id="8xENfr888FVGmD">
-  <title>RISE WORLD SERIES 2025 FINAL 11.2 後半</title>
+  <title>FINAL RISE WORLD SERIES 2025 11.2 Babak kedua</title>
   <desc>2025年11月2日に開催された「 RISE WORLD SERIES 2025 FINAL 」の模様をお届け!
 
 メインイベント[第13試合] RISE WORLD SERIES 2025 -61.5kg Tournament 決勝
@@ -8763,21 +8738,13 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p611/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261218100000 +0000" stop="20261218170000 +0000" catchup-id="Ah7rdMUUM7msNw">
-  <title>Liga M Daiwa Securities Furin Kazan x ABEMAS x Raiden x Bajak Laut</title>
-  <desc>「この熱狂を外へ」
-数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
-優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
-Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p612/thumb001.png" />
-</programme>
 <programme channel="asia-drama" start="20261218100500 +0000" stop="20261218120000 +0000" catchup-id="8cZmWRHEZbZGoR">
   <title>コネクション 第15〜17話【チソン主演】</title>
   <desc>ジェギョンはサンウィからジュンソが亡くなった日の話を聞く。サンウィはテジン、ジョンス、チヒョンらとエレベーターにいる時、転落するジュンソを見たと話す。ジェギョンはサンウィがアリバイ工作をしていると考える。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-225_s1_p15/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261218100500 +0000" stop="20261218121400 +0000" catchup-id="AFJezPzm1N8scb">
-  <title>世界の果てに、くるま置いてきた #9~10</title>
+  <title>Saya meninggalkan mobil saya di ujung dunia #9~10</title>
   <desc>インドのダージリンで、くるまはひろゆきと合流し、二人旅がスタート。
 前日友情を深めたアモーレの家に訪問しようと電話をかけてみるが…
 
@@ -8834,7 +8801,7 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/553-11_s1_p10020/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20261218105000 +0000" stop="20261218121500 +0000" catchup-id="9HhvGJurzb3PW7">
-  <title>クレヨンしんちゃん #1191〜1199【無料ビデオ1週間】</title>
+  <title>Crayon Shin-chan #1191-1199 [Video gratis selama 1 minggu]</title>
   <desc>カフェで見かけたおしゃれなラテアートに憧れたみさえ。自宅でミルクを泡立てて挑戦してみるものの、なかなか上手くいかない。そこにしんのすけが独自のセンスで参入する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-50_s1_p1191/thumb001.png" />
 </programme>
@@ -8940,7 +8907,7 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-370_s1_p18/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261218113000 +0000" stop="20261218130000 +0000" catchup-id="8cZkoCFzPoSi31">
-  <title>日本統一51【無料1週間】</title>
+  <title>Unifikasi Jepang 51 [Gratis 1 minggu]</title>
   <desc>東京進出を果たした氷室蓮司(本宮泰風)や田村悠人(山口祥行)をはじめとする侠和会。
 日本のタブーに踏み込もうとする氷室と田村は、政治家御用達のクラブの女ネネ(川崎珠莉)を保護し、ある突破口を見出していた。
 そして二人は大日本礎會の堀井(工藤俊作)から笹島財団に関するとある事実を聞く。
@@ -9185,7 +9152,7 @@ ABEMA公式SNSでの事前投票でコンセプトを決定するスペシャル
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-896_s10016_p26/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261218130000 +0000" stop="20261218143000 +0000" catchup-id="8cZmTzx3d5R975">
-  <title>極道の紋章 レジェンド 第十六章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 16 [1 minggu gratis]</title>
   <desc>横浜・寿一家の跡目は道場組・東堂(本宮泰風)が立つことになり、横浜は事実上道場組と義真会で落ち着きを取り戻した。関東睦会にも咎められ、この結果に怒りに震える啓仁会・鷹森(武蔵拳)だったが...。
 そのころ、啓仁会・岡島の兄弟分である、東北奥羽連合の相馬組・溝口(宮本大誠)が仮出所する。岡島の仇をとるため、鷹森に接触を図る。しかし、弘和会・黒岩(小沢和義)の策略によって
 以前より相馬と弘和会・嶺井との縁組の話があった為、相馬と溝口が決裂。その隙に、東北進出へと思索を巡らせる津波(白竜)だが...。</desc>
@@ -9621,7 +9588,7 @@ MASAKING vs 田丸辰
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-533_s1_p1247/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261218160000 +0000" stop="20261218170000 +0000" catchup-id="AFJezPovPfo8Bq">
-  <title>さらばの合法オークション#6：武尊の初体験を売る＆千賀滉大が緊急出演…その訳は？</title>
+  <title>Lelang Hukum Perpisahan #6: Menjual pengalaman pertama Takeru &amp; Kodai Senga muncul secara darurat... Apa alasannya?</title>
   <desc>森脇梨々夏に朝起こしてもらえる体験はいくらで売れるのか!?
 
 村重・田中はK-1史上初の3階級制覇王者 武尊のもとへ！
@@ -9672,7 +9639,7 @@ MASAKING vs 田丸辰
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-139_s4_p67/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261218160300 +0000" stop="20261218173000 +0000" catchup-id="8cZkooRgKUfNVM">
-  <title>CONNECT 覇者への道 14【無料1週間】</title>
+  <title>CONNECT Road to Conqueror 14 [gratis 1 minggu]</title>
   <desc>福島・会津連合の内部で若松組と城島組の対立が激化し、病を患う若松組組長・大竹平吾は東洋会に助けを求める。東北への足掛かりを狙う東洋会は、重要な情報を持つ大竹の実子・大竹修平の護衛を宗像組に託す。沢村竜一と相馬邦人は、敵対する城島組に襲撃されて逃げ出した修平を発見し、何とか身柄の確保に成功する。修平は父親の元へ帰ることになり、沢村と相馬は会津までの長い道のりを無事に送り届ける重要な仕事を任される。
 負けん気が強く、組のことを本気で考える修平とぶつかりながら、亡くなった元ヤクザの父親に思いを馳せ、自らの進む道と向き合う沢村。しかし、八王会と裏で繋がる城島組の魔の手は迫っており...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/85-222_s1_p14/thumb001.png" />
@@ -9711,7 +9678,7 @@ party peopleのみなさんも、そうじゃないみなさんも一緒に盛�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1078_s1_p4/thumb001.png" />
 </programme>
 <programme channel="abema-anime-2" start="20261218163000 +0000" stop="20261218210000 +0000" catchup-id="AJMqerxjtMVrf1">
-  <title>SKET DANCE #41〜49【無料ビデオ1週間】</title>
+  <title>SKET DANCE #41-49 [1 minggu video gratis]</title>
   <desc>エニグマン・クエッチョンから、突然クイズの挑戦を受けた生徒会。安形が会議で不在の所を狙われたらしい。相手にしない椿たちであったが、挑戦を受けなければ秘蔵写真を学校中に公開すると宣言され。どこかで見たことのある、クイズ王ボッシュートンも現れて。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-37_s1_p41/thumb001.png" />
 </programme>
@@ -9721,7 +9688,7 @@ party peopleのみなさんも、そうじゃないみなさんも一緒に盛�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/144-2bhztumsijw_s0_p1/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20261218163500 +0000" stop="20261218180000 +0000" catchup-id="9HhvDtnUsq3iwq">
-  <title>クレヨンしんちゃん #1191〜1199【無料ビデオ1週間】</title>
+  <title>Crayon Shin-chan #1191-1199 [Video gratis selama 1 minggu]</title>
   <desc>カフェで見かけたおしゃれなラテアートに憧れたみさえ。自宅でミルクを泡立てて挑戦してみるものの、なかなか上手くいかない。そこにしんのすけが独自のセンスで参入する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-50_s1_p1191/thumb001.png" />
 </programme>
@@ -9853,7 +9820,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-90_s1_p11/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261218173000 +0000" stop="20261218190000 +0000" catchup-id="8cZmUc7jYkdoZR">
-  <title>白竜 ヒットラーの息子【無料1週間】</title>
+  <title>Putra Hakuryu Hitler [gratis 1 minggu]</title>
   <desc>クスリ漬けの生活から逃げ出した女を偶然助け出した、黒須組組長代行の白川達也(白竜)。グラビアアイドルでありながら、政財界の大物を相手にしたデリヘル嬢でもあるいわく付きの女。裏切り者への制裁の為、追っ手を送り込む組織のバックには、民自党、さらに国政を影で牛耳り、“独裁者”との異名をもつ成沢がいることが判明。圧倒的不利な状況のなか、手を引くどころか、成沢の息子ヒデヨシを拉致するなど、自ら仕掛けていく白竜。その真意とは一体?!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-66_s1_p11/thumb001.png" />
 </programme>
@@ -9885,7 +9852,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20070/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261218175500 +0000" stop="20261218222500 +0000" catchup-id="8frzPP9TVDXmV9">
-  <title>唐朝詭事録&lt;とうちょうきじろく&gt; 第1〜5話【今日のイチオシ！】</title>
+  <title>Penyesatan Dinasti Tang Episode 1 hingga 5 [Rekomendasi Hari Ini!] ]</title>
   <desc>時は唐代。長安県尉が不可解な死を遂げ、新しく県尉となった蘇無名(そむめい)は、金吾衛中郎将・盧凌風(ろりょうふう)から捜査を命じられる。ちょうどその頃、婚家に向かっていた花嫁が失踪し、変死体で発見される。現場に駆けつけた蘇無名は、盧凌風から同様の事件がこの1年で頻発していることを聞かされるが、それらの記録は全て何者かに持ち去られていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-227_s1_p1/thumb001.png" />
 </programme>
@@ -10064,7 +10031,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-183_s2_p15/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261218190500 +0000" stop="20261218211000 +0000" catchup-id="91MzFmETMgNUqV">
-  <title>人間失格 太宰治と3人の女たち[R15+]</title>
+  <title>Bukan Manusia Lagi: Osamu Dazai dan Tiga Wanita [R15+]</title>
   <desc>天才作家・太宰治。
 
 
@@ -10082,7 +10049,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-106_s2_p1/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261218192600 +0000" stop="20261218213500 +0000" catchup-id="9HnMBk27F5MYsq">
-  <title>ちょっと思い出しただけ【~12/20無料！青春・恋愛映画が毎月入荷＆毎週無料】</title>
+  <title>Sekadar pengingat kecil [~20/12 Gratis! Film Remaja/Romantis Hadir Setiap Bulan &amp; Gratis Setiap Minggu]</title>
   <desc>2021年7月26日、この日34回目の誕生日を迎えた佐伯照生(池松壮亮)は、朝起きていつものようにサボテンに水をあげ、ラジオから流れる音楽に合わせて体を動かす。ステージ照明の仕事をしている彼は、誕生日の今日もダンサーに照明を当てている。一方、タクシー運転手の葉(伊藤沙莉)は、ミュージシャンの男を乗せてコロナ禍の東京の夜の街を走っていた。目的地へ向かう途中でトイレに行きたいという男を降ろし、自身もタクシーを降りると、どこからか聴こえてくる足音に吸い込まれるように歩いて行く葉。すると彼女の視線の先にはステージで踊る照生の姿があった。
 
  時は遡り、2020年7月26日。照生は部屋でリモート会議をし、葉は飛沫シートを付けたタクシーをマスク姿で運転している。照生は誕生日の夜に誰もいない部屋で静かに眠りにつく。また一年遡り、誕生日を迎えた照生は、昼間は散髪屋で伸びた髪を切り、夜はライブハウスでの仕事を終えたあとに行きつけのバーで常連のフミオ(成田凌)とダンス仲間の泉美(河合優実)と飲んでいた。同じ頃、居酒屋で合コンをしていた葉は、煙草を吸いに店の外に出たところで見知らぬ男から声をかけられ、話の流れでLINEを交換することに。葉のアイコンを見た男が「あれ、猫飼ってるんですか?」と尋ねると、葉は「いや...今は飼ってないけど」と返し、続けて「向こうが引き取ったから」と切ない表情でポツリと呟く。彼女がLINEのアイコンにしていた猫は、いまも照生が飼っているモンジャだった...。</desc>
@@ -10157,7 +10124,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-45_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261218203000 +0000" stop="20261218220000 +0000" catchup-id="8cZmUuhaWbF8nb">
-  <title>覇者の掟 第一章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 1 [gratis 1 minggu]</title>
   <desc>竜仁会山際組・若頭・東堂(白竜)は組長の山際(石井愃一)のところに相談に来た竹下建設社長・竹下(元木大介)のスキャンダルをもみ消すため、強請ってきた黒岩組組員を力ずくで追い返した。逆上した黒岩は山際のタマを取るために刺客を送り込み、山際を抹殺することに成功した。山際組の一大事に次の組長は東堂のはずだったが、東堂は山際の実子・幸太郎(阿部亮平)を推薦した。しかし、幸太郎は普通の会社員で、父親の仕事を嫌っていた。竜仁会内部からも反発の声が上がる中、東堂は山際が死に際に発した遺言を守るために幸太郎を説得するのだが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-34_s1_p1/thumb001.png" />
 </programme>
@@ -10347,7 +10314,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p194/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20261218220000 +0000" stop="20261219023000 +0000" catchup-id="8fryg9zjkD9Kew">
-  <title>X-ファイル Season 2 第21〜25話</title>
+  <title>X-Files Musim 2 Episode 21-25</title>
   <desc>モルダーは、ある子どもの死についてポルターガイストの関連を疑っている。その子の祖母がもう1人の孫を守るため、古い世界の神秘主義を実践しているのだ。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s2_p121/thumb001.png" />
 </programme>
@@ -10508,7 +10475,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-24_s1_p138/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261218230000 +0000" stop="20261219032000 +0000" catchup-id="8fs14BqWiVWCZD">
-  <title>奥さまは悪女～城主が愛した花嫁の秘密～ 第1〜8話</title>
+  <title>Nyonya adalah Wanita Jahat ~Rahasia Mempelai Wanita yang Dicintai Penguasa Kastil~ Episode 1-8</title>
   <desc>友人の未完小説を手伝おうとした呉琳(ごりん)は、ノートパソコンのコードにつまずいた拍子に意識を失い、気づけばそこは小説の世界。そこでは城主・宋巍(そうぎ)と夫人・呉玉琳(ごぎょくりん)が馬車で刺客に襲われる最中で、呉琳の魂は呉玉琳の身体へ入り込んでしまっていた。かつて玉琳が王美人に流産薬を使ったとされる噂のせいで、周囲には疑惑と危険が渦巻いている。悪女の評判を覆して現実へ戻りたい呉琳だが、突然の変貌に戸惑う人々からは厳しい視線が注がれ、先行きは不透明。何とか物語の筋書きを変えようと動き始めるものの、刺客や流産のうわさが後を引き、事態は簡単には収束しそうにない。はたして彼女はこの世界の運命を覆し、自分の世界へ戻る手段をつかめるのか…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/158-156_s1_p1/thumb001.png" />
 </programme>
@@ -10672,7 +10639,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-60_s1_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261219003300 +0000" stop="20261219023600 +0000" catchup-id="9QBhJdmsxGRw4j">
-  <title>釣りバカ日誌13 ハマちゃん危機一髪!</title>
+  <title>Fishing Idiot Diary 13 Panggilan akrab Hama-chan!</title>
   <desc>釣り仲間である富山の老舗薬問屋の会長、黒部五郎(丹波哲郎)から美術館建設という大きな仕事を取ってきたハマちゃん(西田敏行)。ところがその発注主である黒部会長はとんだ変わり者で、思いがけないトラブルが発生!!難題解決のため、社長のスーさん(三國連太郎)から、急遽富山出張を命ぜられたハマちゃんだったが、設計部のエースで、ミス・スズケンと称される桐山桂(鈴木京香)が同行したことで、事態は思わぬ方向に...!!釣りバカ史上最大のピンチがハマちゃんを襲う!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/319-58_s1_p1/thumb001.png" />
 </programme>
@@ -10713,7 +10680,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47691/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261219010000 +0000" stop="20261219023000 +0000" catchup-id="8cZmVWsGSGToEw">
-  <title>極道の紋章 レジェンド 第十七章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 17 [gratis 1 minggu]</title>
   <desc>嶺井と相馬は兄弟の盃を交わし、この報せは瞬く間に日本中の任侠団体を駆け巡った。黒岩(小沢和義)の指示による兄弟盃に本格的に東北進出を目論む弘和会。時を同じくして、義真会の前崎(松田一三)と津浪(白竜)が東北奥羽連合へと直接交渉しに東北へ向かう。嶺井と相馬の盃により、一層危機感が高まる東北。義真会が奥羽連合につくことを知り、焦った相馬組が弘和会の力を借り、三原組に攻め込もうと動く。一方その頃横浜では、黒岩が道場組・東堂(本宮泰風)にある提案を持ちかけ、啓仁会・鷹森(武蔵拳)は相馬組・溝口の件により思うように動けない中、溝口の仇をとろうと東北にいる相良達と連絡を取り合っているのだった―</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p17/thumb001.png" />
 </programme>
@@ -10771,7 +10738,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-27_s1_p1/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261219013000 +0000" stop="20261219030000 +0000" catchup-id="9Rg6UM5bejKn3h">
-  <title>聖闘士星矢 #5〜7【無料ビデオ1週間】</title>
+  <title>Saint Seiya #5-7 [Video gratis selama 1 minggu]</title>
   <desc>星矢と紫龍は聖衣を脱ぎ捨て、決着をつけるべく激闘を繰り広げる。聖闘士の攻撃力は超人的だが、身体は普通の人間と同じ。必殺の一撃を受けることは死を意味する…。自分の力に絶対の自信がある紫龍は余裕の表情を崩さない。しかし星矢は、紫龍の必殺技・廬山昇龍覇の弱点が「龍の右拳」に隠されていることに気付いていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-10hjwcazjicg_s0_p5/thumb001.png" />
 </programme>
@@ -11217,7 +11184,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s200_p7/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261219053000 +0000" stop="20261219070000 +0000" catchup-id="8cZmW82xMwgThH">
-  <title>極道の紋章 レジェンド 第十七章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 17 [gratis 1 minggu]</title>
   <desc>嶺井と相馬は兄弟の盃を交わし、この報せは瞬く間に日本中の任侠団体を駆け巡った。黒岩(小沢和義)の指示による兄弟盃に本格的に東北進出を目論む弘和会。時を同じくして、義真会の前崎(松田一三)と津浪(白竜)が東北奥羽連合へと直接交渉しに東北へ向かう。嶺井と相馬の盃により、一層危機感が高まる東北。義真会が奥羽連合につくことを知り、焦った相馬組が弘和会の力を借り、三原組に攻め込もうと動く。一方その頃横浜では、黒岩が道場組・東堂(本宮泰風)にある提案を持ちかけ、啓仁会・鷹森(武蔵拳)は相馬組・溝口の件により思うように動けない中、溝口の仇をとろうと東北にいる相良達と連絡を取り合っているのだった―</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p17/thumb001.png" />
 </programme>
@@ -11232,7 +11199,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s5_p5/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261219054000 +0000" stop="20261219074500 +0000" catchup-id="9HnM7VqbbyyKsd">
-  <title>釣りバカ日誌13 ハマちゃん危機一髪!</title>
+  <title>Fishing Idiot Diary 13 Panggilan akrab Hama-chan!</title>
   <desc>釣り仲間である富山の老舗薬問屋の会長、黒部五郎(丹波哲郎)から美術館建設という大きな仕事を取ってきたハマちゃん(西田敏行)。ところがその発注主である黒部会長はとんだ変わり者で、思いがけないトラブルが発生!!難題解決のため、社長のスーさん(三國連太郎)から、急遽富山出張を命ぜられたハマちゃんだったが、設計部のエースで、ミス・スズケンと称される桐山桂(鈴木京香)が同行したことで、事態は思わぬ方向に...!!釣りバカ史上最大のピンチがハマちゃんを襲う!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/319-58_s1_p1/thumb001.png" />
 </programme>
@@ -11577,7 +11544,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/111-1yyirbkzgnz_s100_p21/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261219083000 +0000" stop="20261219100000 +0000" catchup-id="8cZkqvWb4Lvh5Z">
-  <title>覇者の掟 第一章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 1 [gratis 1 minggu]</title>
   <desc>竜仁会山際組・若頭・東堂(白竜)は組長の山際(石井愃一)のところに相談に来た竹下建設社長・竹下(元木大介)のスキャンダルをもみ消すため、強請ってきた黒岩組組員を力ずくで追い返した。逆上した黒岩は山際のタマを取るために刺客を送り込み、山際を抹殺することに成功した。山際組の一大事に次の組長は東堂のはずだったが、東堂は山際の実子・幸太郎(阿部亮平)を推薦した。しかし、幸太郎は普通の会社員で、父親の仕事を嫌っていた。竜仁会内部からも反発の声が上がる中、東堂は山際が死に際に発した遺言を守るために幸太郎を説得するのだが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-34_s1_p1/thumb001.png" />
 </programme>
@@ -11592,7 +11559,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-51_s0_p1/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20261219084500 +0000" stop="20261219130000 +0000" catchup-id="8cZ2dGDewSbmTD">
-  <title>偉大な誘惑者 第1〜5話【今日のイチオシ！】</title>
+  <title>The Great Seducer Episode 1-5 [Pilihan Teratas Hari Ini! ]</title>
   <desc>シヒョン、スジそしてセジュは固い絆で結ばれいつも3人で過ごしていた。高校生活も残すところあと僅か。彼らは美術教師との結婚を控えた国語教師と担任の不適切な関係を卒業式で暴露することを思いつく。担任の車に隠しカメラを仕込み、着々と準備を進めていく3人だった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-3_s1_p1/thumb001.png" />
 </programme>
@@ -11664,7 +11631,7 @@ J1“初昇格”チーム「FC町田ゼルビア」躍進の裏側に迫る…!
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2012_s1_p10/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261219093000 +0000" stop="20261219110000 +0000" catchup-id="9Rg6UxFHaQYSW3">
-  <title>聖闘士星矢 #5〜7【無料ビデオ1週間】</title>
+  <title>Saint Seiya #5-7 [Video gratis selama 1 minggu]</title>
   <desc>星矢と紫龍は聖衣を脱ぎ捨て、決着をつけるべく激闘を繰り広げる。聖闘士の攻撃力は超人的だが、身体は普通の人間と同じ。必殺の一撃を受けることは死を意味する…。自分の力に絶対の自信がある紫龍は余裕の表情を崩さない。しかし星矢は、紫龍の必殺技・廬山昇龍覇の弱点が「龍の右拳」に隠されていることに気付いていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-10hjwcazjicg_s0_p5/thumb001.png" />
 </programme>
@@ -11912,7 +11879,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-34_s1_p263/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261219111000 +0000" stop="20261219152000 +0000" catchup-id="8fry2ZGWXZD4Yo">
-  <title>カンテク〜運命の愛〜 第19〜24話</title>
+  <title>Kantech ~Cinta yang Takdir~ Episode 19-24</title>
   <desc>左議政チョ・フンギョンに脅された王は、やむを得ずヨンジを王妃に迎える。そんな中、ケピョンに誘拐されたウンボの母とホン・ヨンは、王命により無事救出され、ペク・チャヨンが面倒を見ることに。一方、ウンボと一緒にいたい王は、ヨンジとの初夜の日さえもウンボに会いに行き...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-40_s1_p19/thumb001.png" />
 </programme>
@@ -12142,7 +12109,7 @@ ALLYZとともに未知なる道へ進んでいく「ロードトリップ」を
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/199-25_s2_p1/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261219120500 +0000" stop="20261219142000 +0000" catchup-id="9HhvvX5bbQ6ood">
-  <title>【再】FIBAアジアカップ2025 準々決勝進出決定戦 日本vsレバノン</title>
+  <title>[Ulangi] Laga penentuan perempatfinal Piala Asia FIBA ​​2025 Jepang vs Lebanon</title>
   <desc>バスケ男子日本代表がアジアNo.1を懸けて争う「FIBAアジアカップ2025」
 目指すは、54年ぶりのアジア制覇。
 大注目の熱戦をアベマ・テレビ朝日系列で無料生中継!</desc>
@@ -12267,7 +12234,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-896_s17_p26/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261219130000 +0000" stop="20261219143000 +0000" catchup-id="8cZkrXgGz29MXu">
-  <title>極道の紋章 レジェンド 第十七章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 17 [gratis 1 minggu]</title>
   <desc>嶺井と相馬は兄弟の盃を交わし、この報せは瞬く間に日本中の任侠団体を駆け巡った。黒岩(小沢和義)の指示による兄弟盃に本格的に東北進出を目論む弘和会。時を同じくして、義真会の前崎(松田一三)と津浪(白竜)が東北奥羽連合へと直接交渉しに東北へ向かう。嶺井と相馬の盃により、一層危機感が高まる東北。義真会が奥羽連合につくことを知り、焦った相馬組が弘和会の力を借り、三原組に攻め込もうと動く。一方その頃横浜では、黒岩が道場組・東堂(本宮泰風)にある提案を持ちかけ、啓仁会・鷹森(武蔵拳)は相馬組・溝口の件により思うように動けない中、溝口の仇をとろうと東北にいる相良達と連絡を取り合っているのだった―</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p17/thumb001.png" />
 </programme>
@@ -12476,7 +12443,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p30/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261219143000 +0000" stop="20261219160000 +0000" catchup-id="AFJf3RUCj6bprj">
-  <title>鶴瓶＆ナイナイの英語禁止ボウリング2026【鶴ナイ2027放送決定】</title>
+  <title>Bowling Terlarang Bahasa Inggris Tsurube &amp; Nainai 2026 [Siaran Tsurunai 2027 diputuskan]</title>
   <desc>伝説の「英語禁止ボウリング」が今年も復活！
 
 中田 翔が始球式に登場し、
@@ -12716,7 +12683,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2025_s4_p9/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261219160000 +0000" stop="20261219173000 +0000" catchup-id="9Rg5pkivGonftK">
-  <title>聖闘士星矢 #5〜7【無料ビデオ1週間】</title>
+  <title>Saint Seiya #5-7 [Video gratis selama 1 minggu]</title>
   <desc>星矢と紫龍は聖衣を脱ぎ捨て、決着をつけるべく激闘を繰り広げる。聖闘士の攻撃力は超人的だが、身体は普通の人間と同じ。必殺の一撃を受けることは死を意味する…。自分の力に絶対の自信がある紫龍は余裕の表情を崩さない。しかし星矢は、紫龍の必殺技・廬山昇龍覇の弱点が「龍の右拳」に隠されていることに気付いていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-10hjwcazjicg_s0_p5/thumb001.png" />
 </programme>
@@ -12795,7 +12762,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/553-11_s1_p10020/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261219165500 +0000" stop="20261219190000 +0000" catchup-id="9LvhUnvWXwiS1u">
-  <title>人間失格 太宰治と3人の女たち[R15+]</title>
+  <title>Bukan Manusia Lagi: Osamu Dazai dan Tiga Wanita [R15+]</title>
   <desc>天才作家・太宰治。
 
 
@@ -12808,7 +12775,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/12-32_s1_p12/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261219170000 +0000" stop="20261219175200 +0000" catchup-id="9QBhGp8CVT1f2F">
-  <title>さらばの合法オークション#6：武尊の初体験を売る＆千賀滉大が緊急出演…その訳は？</title>
+  <title>Lelang Hukum Perpisahan #6: Menjual pengalaman pertama Takeru &amp; Kodai Senga muncul secara darurat... Apa alasannya?</title>
   <desc>森脇梨々夏に朝起こしてもらえる体験はいくらで売れるのか!?
 
 村重・田中はK-1史上初の3階級制覇王者 武尊のもとへ！
@@ -12850,7 +12817,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-121_s6_p1/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261219170000 +0000" stop="20261219191000 +0000" catchup-id="9HnMAqdK2wooNP">
-  <title>ちょっと思い出しただけ【~12/20無料！青春・恋愛映画が毎月入荷＆毎週無料】</title>
+  <title>Sekadar pengingat kecil [~20/12 Gratis! Film Remaja/Romantis Hadir Setiap Bulan &amp; Gratis Setiap Minggu]</title>
   <desc>2021年7月26日、この日34回目の誕生日を迎えた佐伯照生(池松壮亮)は、朝起きていつものようにサボテンに水をあげ、ラジオから流れる音楽に合わせて体を動かす。ステージ照明の仕事をしている彼は、誕生日の今日もダンサーに照明を当てている。一方、タクシー運転手の葉(伊藤沙莉)は、ミュージシャンの男を乗せてコロナ禍の東京の夜の街を走っていた。目的地へ向かう途中でトイレに行きたいという男を降ろし、自身もタクシーを降りると、どこからか聴こえてくる足音に吸い込まれるように歩いて行く葉。すると彼女の視線の先にはステージで踊る照生の姿があった。
 
  時は遡り、2020年7月26日。照生は部屋でリモート会議をし、葉は飛沫シートを付けたタクシーをマスク姿で運転している。照生は誕生日の夜に誰もいない部屋で静かに眠りにつく。また一年遡り、誕生日を迎えた照生は、昼間は散髪屋で伸びた髪を切り、夜はライブハウスでの仕事を終えたあとに行きつけのバーで常連のフミオ(成田凌)とダンス仲間の泉美(河合優実)と飲んでいた。同じ頃、居酒屋で合コンをしていた葉は、煙草を吸いに店の外に出たところで見知らぬ男から声をかけられ、話の流れでLINEを交換することに。葉のアイコンを見た男が「あれ、猫飼ってるんですか?」と尋ねると、葉は「いや...今は飼ってないけど」と返し、続けて「向こうが引き取ったから」と切ない表情でポツリと呟く。彼女がLINEのアイコンにしていた猫は、いまも照生が飼っているモンジャだった...。</desc>
@@ -12895,7 +12862,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-3_s1_p140/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261219173000 +0000" stop="20261219190000 +0000" catchup-id="8cZknHWxPThCt7">
-  <title>覇者の掟 第一章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 1 [gratis 1 minggu]</title>
   <desc>竜仁会山際組・若頭・東堂(白竜)は組長の山際(石井愃一)のところに相談に来た竹下建設社長・竹下(元木大介)のスキャンダルをもみ消すため、強請ってきた黒岩組組員を力ずくで追い返した。逆上した黒岩は山際のタマを取るために刺客を送り込み、山際を抹殺することに成功した。山際組の一大事に次の組長は東堂のはずだったが、東堂は山際の実子・幸太郎(阿部亮平)を推薦した。しかし、幸太郎は普通の会社員で、父親の仕事を嫌っていた。竜仁会内部からも反発の声が上がる中、東堂は山際が死に際に発した遺言を守るために幸太郎を説得するのだが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-34_s1_p1/thumb001.png" />
 </programme>
@@ -12960,7 +12927,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/84-719_s11_p11/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261219180500 +0000" stop="20261219221000 +0000" catchup-id="8frzNAecz79vgw">
-  <title>遊郭の剣士 第1〜4話【今日のイチオシ！】</title>
+  <title>Pendekar Distrik Lampu Merah Episode 1-4 [Pilihan Teratas Hari Ini! ]</title>
   <desc>政敵であるカン家の息子イェランと駆け落ちしようとしていたチョンソルだったが、父ギチョルが逆賊の汚名をきせられ惨殺されてしまい、自分も闇市の人身売買にかけられてしまう。しかし、そこで父の友人であるグッコムに拾われ、グッコム率いる武闘集団アンシンジョンのメンバーとなる。そして、チョンソルは父の復讐を胸に武闘の訓練を始めるのだった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/743-22_s1_p1/thumb001.png" />
 </programme>
@@ -13071,7 +13038,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-46_s0_p8/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261219190000 +0000" stop="20261219211000 +0000" catchup-id="9LvhXDrhhaXALo">
-  <title>彼女がその名を知らない鳥たち[R15+]</title>
+  <title>Burung yang namanya tidak dia ketahui [R15+]</title>
   <desc>八年前に別れた男・黒崎を忘れられない十和子は、今は15歳上の男・陣治と暮らしている。下品で、貧相で、地位もお金もない陣治を激しく嫌悪しながらも、彼の稼ぎで働きもせず日々を過ごしていた。ある日、十和子は黒崎の面影を思い起こさせる妻子ある男・水島と関係を持ち、彼との情事に溺れていく。そんな時、家に訪ねてきた刑事から「黒崎が行方不明だ」と知らされる。どんなに足蹴にされても文句を言わず、「十和子のためなら 何でもできる」と言い続ける陣治が、執拗に自分をつけ回していることに気付いた十和子は、黒崎の失踪に陣治が関わっているのではないかと疑い、水島にも危険が及ぶのではないかと怯え始める――</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/122-14_s0_p1/thumb001.png" />
 </programme>
@@ -13215,7 +13182,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-224_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261219203000 +0000" stop="20261219220000 +0000" catchup-id="8cZknb6oMJJY7H">
-  <title>覇者の掟 第二章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 2 [gratis 1 minggu]</title>
   <desc>竜仁会山際組・若頭・東堂(白竜)は組長暗殺の黒幕・黒岩(指宿豪)を殺害し、今回の騒動の決着をつけた。その後東堂は二代目山際組組長・山際幸太郎(阿部亮平)の薦めで、山際組から分家して東堂組組長として新たなスタートを切った。そして竜仁会の直参として迎えられることが決まった。そんな中、弘和会・黒岩組幹部・影山(黒石高大)が出所し、同じ弘和会の桐島組で預かることとなった。山際組に復讐を狙う影山と桐島は山際組の組員・高井を桐島組の連中に襲わせる。幸太郎はすぐに桐島(黒瀬義明)に連絡して会うのだが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-34_s1_p2/thumb001.png" />
 </programme>
@@ -13358,7 +13325,7 @@ M-1ラストイヤーのグラビアアイドルコンビ・爆乳パンチが�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-9_s1_p3/thumb001.png" />
 </programme>
 <programme channel="njpw" start="20261219214500 +0000" stop="20261220015500 +0000" catchup-id="A5Xfq47cgq7tk7">
-  <title>レスリングどんたく 2026 5.3</title>
+  <title>Gulat Dontaku 2026 5.3</title>
   <desc>第1試合 矢野通＆YOH＆マスター・ワト vs タイガーマスク＆田口隆祐＆中原大誠 | 2026/5/3 レスリングどんたく 2026 福岡・福岡国際センター</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1864158500065880644/thumb001.png" />
 </programme>
@@ -13425,7 +13392,7 @@ M-1ラストイヤーのグラビアアイドルコンビ・爆乳パンチが�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-209_s1_p82/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20261219220000 +0000" stop="20261220023000 +0000" catchup-id="8fry2G4DQSztGP">
-  <title>X-ファイル Season 3 第1〜5話</title>
+  <title>X-Files Musim 3 Episode 1-5</title>
   <desc>ネイティブアメリカンの神秘的な儀式により、モルダーは蘇る。一方、スカリーはエイリアンの実験に関する秘密のファイルを追い、知らず知らずのうちに命を狙われる羽目になってしまう。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s3_p101/thumb001.png" />
 </programme>
@@ -13647,12 +13614,12 @@ https://www.winticket.jp/keirin/matsuyama/racecard/2026121875/races?index=3</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p53/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261219233100 +0000" stop="20261220040000 +0000" catchup-id="9Rg6VsCoo5sgtf">
-  <title>ポケットモンスター アドバンスジェネレーション #69〜77【無料1週間】</title>
+  <title>Pokemon Advanced Generation #69-77 [gratis 1 minggu]</title>
   <desc>再びセンリにジム戦を挑み、五つ目のバッジをゲットするためにサトシはトウカシティにやってきた。この街はハルカとマサトにとっては久しぶりの故郷でもあった。実家に戻ったハルカたちは、両親に会えるのを楽しみにしていたが、父センリの姿は見えず、母ミツコの様子がなんだかいつもと違うことを不思議に思う。テーブルを囲み楽しい食事の時間になってもおちつかない様子のミツコ。聞けば、センリがジョーイと浮気してるというではないか！？ラブラブだった二人の間に一体何が起こったのか？その頃、トウカジム内の巨大な温室では、ヤルキモノ、ナマケロ、ケッキングを奪おうとロケット団が忍び込んでいた・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-25_s1_p69/thumb001.png" />
 </programme>
 <programme channel="pokemon-2" start="20261219233100 +0000" stop="20261220040000 +0000" catchup-id="ABqrBC6SPYW5eP">
-  <title>ポケットモンスターXY #14〜22【無料ビデオ1週間】</title>
+  <title>Pokemon XY #14-22 [Video gratis selama 1 minggu]</title>
   <desc>旅の途中、サトシ達は通りかかった屋敷で雨宿りをしようと中に入る。その頃、ロケット団も同様に雨宿りをしようと屋敷の中へ入っていた。屋敷は人の気配はしないのだが、明かりがついたりドアが勝手に閉まったりと不思議な現象が起きる。このナゾの現象に怯えながらも屋敷の中をそれぞれ進んでいくサトシ達とロケット団。するとそこには怪しい姿が・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-26_s1_p14/thumb001.png" />
 </programme>
@@ -13795,7 +13762,7 @@ YUMEKI実演でのダンス解説はここでしか見られない!
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47715/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261220010000 +0000" stop="20261220023000 +0000" catchup-id="8cZkoCGVGyXCZd">
-  <title>極道の紋章 レジェンド 第十八章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 18 [1 minggu gratis]</title>
   <desc>津浪(白竜)の画策により相馬が失踪し、相馬組の役付きで唯一残っている牧村に解散届を書かせ、相馬組は解散。牧村組として東北奥羽連合に正式に加入することになった。それにより、弘和会は東北からの撤退を余儀なくされ、それから間もなく前崎(松田一三)と三原(城明男)は兄弟盃を交わし、義真会は東北進出を果たした。
 一方関東では、啓仁会・鷹森(武蔵拳)と破門された相良達との関係が続いていることが露見し、啓仁会は関東睦会からの除名が決定。完全に孤立した啓仁会に、警察の追求と弘和会、義真会による切り崩し工作が続き、構成員は激減。関東第二の巨大組織は壊滅状態に。行方をくらました鷹森から東堂(本宮泰風)へと着信が入る。遂に、鷹森と東堂の全面対決が始まろうとしていた―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p18/thumb001.png" />
@@ -14182,7 +14149,7 @@ U-18年代の真の日本一と高円宮杯を懸けて戦います!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-38_s18_p408/thumb001.png" />
 </programme>
 <programme channel="rizin" start="20261220040000 +0000" stop="20261220083000 +0000" catchup-id="9B9iEvh6R1kebZ">
-  <title>超RIZIN.6 公開練習&amp;榊󠄀原社長に呼び出されました【ABEMA拡大SP】</title>
+  <title>Super RIZIN.6 Praktek Umum &amp; Dipanggil oleh Presiden Sakakihara [ABEMA Expansion SP]</title>
   <desc>▶︎前半概要
 【合同公開練習】
 出場選手が続々と登場し、試合直前のリアルな仕上がりを生披露
@@ -14346,7 +14313,7 @@ TOMORROW X TOGETHERのスビン・ヒュニンカイなど豪華ゲストも続�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/216-46_s1_p34/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261220053000 +0000" stop="20261220070000 +0000" catchup-id="8cZkooSBCejs1y">
-  <title>極道の紋章 レジェンド 第十八章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 18 [1 minggu gratis]</title>
   <desc>津浪(白竜)の画策により相馬が失踪し、相馬組の役付きで唯一残っている牧村に解散届を書かせ、相馬組は解散。牧村組として東北奥羽連合に正式に加入することになった。それにより、弘和会は東北からの撤退を余儀なくされ、それから間もなく前崎(松田一三)と三原(城明男)は兄弟盃を交わし、義真会は東北進出を果たした。
 一方関東では、啓仁会・鷹森(武蔵拳)と破門された相良達との関係が続いていることが露見し、啓仁会は関東睦会からの除名が決定。完全に孤立した啓仁会に、警察の追求と弘和会、義真会による切り崩し工作が続き、構成員は激減。関東第二の巨大組織は壊滅状態に。行方をくらました鷹森から東堂(本宮泰風)へと着信が入る。遂に、鷹森と東堂の全面対決が始まろうとしていた―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p18/thumb001.png" />
@@ -14661,7 +14628,7 @@ YouTubeで「【アニメ】あたしンち公式チャンネル」と検索！<
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-278_s1_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261220081500 +0000" stop="20261220123000 +0000" catchup-id="9B9iKA9xjNkNJj">
-  <title>Spotify On Stage Tokyo 2026</title>
+  <title>Spotify Di Panggung Tokyo 2026</title>
   <desc>Spotifyが、12月20日(日)に東京ガーデンシアターにて開催するスペシャルライブイベント『Spotify On Stage Tokyo 2026 -10th Anniversary Special-』をアベマで無料生中継！
 
 2016年秋に日本でのサービスを開始し、今年で10周年を迎えるSpotify。
@@ -14678,7 +14645,7 @@ YouTubeで「【アニメ】あたしンち公式チャンネル」と検索！<
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-46_s0_p36/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261220083000 +0000" stop="20261220100000 +0000" catchup-id="8cZkp722AVMCF9">
-  <title>覇者の掟 第二章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 2 [gratis 1 minggu]</title>
   <desc>竜仁会山際組・若頭・東堂(白竜)は組長暗殺の黒幕・黒岩(指宿豪)を殺害し、今回の騒動の決着をつけた。その後東堂は二代目山際組組長・山際幸太郎(阿部亮平)の薦めで、山際組から分家して東堂組組長として新たなスタートを切った。そして竜仁会の直参として迎えられることが決まった。そんな中、弘和会・黒岩組幹部・影山(黒石高大)が出所し、同じ弘和会の桐島組で預かることとなった。山際組に復讐を狙う影山と桐島は山際組の組員・高井を桐島組の連中に襲わせる。幸太郎はすぐに桐島(黒瀬義明)に連絡して会うのだが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-34_s1_p2/thumb001.png" />
 </programme>
@@ -14749,7 +14716,7 @@ YouTubeで「【アニメ】あたしンち公式チャンネル」と検索！<
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-34_s1_p56/thumb001.png" />
 </programme>
 <programme channel="abema-anime-3" start="20261220090000 +0000" stop="20261220132800 +0000" catchup-id="8cZ1ztREyEToLT">
-  <title>無脳魔女 ブレインレス・ウィッチ #1〜9【無料ビデオ1週間】</title>
+  <title>Penyihir Tanpa Otak Penyihir Tanpa Otak #1-9 [1 minggu video gratis]</title>
   <desc>地獄谷で洪水が発生し、鬼族王子アスは調査の末、伝説の魔女・メノウの捨てた頭の半分が原因だと突き止める。アスはメノウを地獄へ連行するが、彼女は自ら災害を復興させる。礼としてアスはメノウに七日間の家事手伝いを申し出る。その後、過去にメノウに救われた男性が訪ねてきた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-130_s1_p1/thumb001.png" />
 </programme>
@@ -15305,7 +15272,7 @@ M-1ラストイヤーのグラビアアイドルコンビ・爆乳パンチが�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-896_s18_p26/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261220130000 +0000" stop="20261220143000 +0000" catchup-id="8cZkpiBi6AZrhV">
-  <title>極道の紋章 レジェンド 第十八章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 18 [1 minggu gratis]</title>
   <desc>津浪(白竜)の画策により相馬が失踪し、相馬組の役付きで唯一残っている牧村に解散届を書かせ、相馬組は解散。牧村組として東北奥羽連合に正式に加入することになった。それにより、弘和会は東北からの撤退を余儀なくされ、それから間もなく前崎(松田一三)と三原(城明男)は兄弟盃を交わし、義真会は東北進出を果たした。
 一方関東では、啓仁会・鷹森(武蔵拳)と破門された相良達との関係が続いていることが露見し、啓仁会は関東睦会からの除名が決定。完全に孤立した啓仁会に、警察の追求と弘和会、義真会による切り崩し工作が続き、構成員は激減。関東第二の巨大組織は壊滅状態に。行方をくらました鷹森から東堂(本宮泰風)へと着信が入る。遂に、鷹森と東堂の全面対決が始まろうとしていた―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p18/thumb001.png" />
@@ -15459,7 +15426,7 @@ M-1に狂わされた男、野澤輸出の再挑戦に完全密着！
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p220/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20261220140000 +0000" stop="20261220181500 +0000" catchup-id="8frygAW5mUHVyq">
-  <title>赤い月青い太陽 第8〜14話</title>
+  <title>Bulan Merah Matahari Biru Episode 8-14</title>
   <desc>変死したへソンには子供がいると考えるウギョンだったが、ジホンから元夫以外の家族はいないと聞かされる。しかし、ウギョンは腑に落ちず、へソンの元夫を訪ねる。そこで勝手に家内捜索をしたウギョンは、警察に連行される。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-105_s1_p8/thumb001.png" />
 </programme>
@@ -15526,7 +15493,7 @@ M-1に狂わされた男、野澤輸出の再挑戦に完全密着！
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-339_s1_p1/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261220143000 +0000" stop="20261220190000 +0000" catchup-id="B2fqm2BMYSyZX5">
-  <title>手札が多めのビクトリア #1〜9【無料ビデオ1週間】</title>
+  <title>Victoria dengan banyak kartu #1-9 [Video gratis selama 1 minggu]</title>
   <desc>組織を抜けた凄腕工作員の「クロエ」は、これまでの人生を捨て、別人の「ビクトリア」として生きる決意をする。新たな一歩を踏み出したアシュベリー王国で出会ったのは、母親に置き去りにされた少女・ノンナ。ビクトリアは彼女を警備隊へ届けるが、放っておけずに一晩だけ預かることを申し出る。その提案に協力したのは、騎士団の団長・ジェフリーだった。翌日、ノンナは保護施設の院長に引き渡されるが、そこでビクトリアは……。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-123_s1_p1/thumb001.png" />
 </programme>
@@ -15562,7 +15529,7 @@ M-1に狂わされた男、野澤輸出の再挑戦に完全密着！
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47729/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261220150000 +0000" stop="20261220163000 +0000" catchup-id="9HnMAq7YR3NjXd">
-  <title>鶴瓶＆ナイナイの英語禁止ボウリング2026【鶴ナイ2027放送決定】</title>
+  <title>Bowling Terlarang Bahasa Inggris Tsurube &amp; Nainai 2026 [Siaran Tsurunai 2027 diputuskan]</title>
   <desc>伝説の「英語禁止ボウリング」が今年も復活！
 
 中田 翔が始球式に登場し、
@@ -15760,7 +15727,7 @@ M-1に狂わされた男、野澤輸出の再挑戦に完全密着！
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1078_s1_p10/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261220163000 +0000" stop="20261220205700 +0000" catchup-id="9HnM8QakwfGnJT">
-  <title>アナザーゾーン〜リリスの世界へようこそ〜 #1~4</title>
+  <title>Zona Lain~Selamat datang di dunia Lilith~ #1~4</title>
   <desc>今回のアナザーゾーンは「やさしい世界」
 
 もしも、自分にだけ異常なほど甘くてやさしい世界が存在したら？
@@ -15808,7 +15775,7 @@ M-1に狂わされた男、野澤輸出の再挑戦に完全密着！
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-48_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261220165400 +0000" stop="20261220174600 +0000" catchup-id="9QBhFvQsgRGXRZ">
-  <title>さらばの合法オークション#6：武尊の初体験を売る＆千賀滉大が緊急出演…その訳は？</title>
+  <title>Lelang Hukum Perpisahan #6: Menjual pengalaman pertama Takeru &amp; Kodai Senga muncul secara darurat... Apa alasannya?</title>
   <desc>森脇梨々夏に朝起こしてもらえる体験はいくらで売れるのか!?
 
 村重・田中はK-1史上初の3階級制覇王者 武尊のもとへ！
@@ -15824,7 +15791,7 @@ M-1に狂わされた男、野澤輸出の再挑戦に完全密着！
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-51_s1_p4/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261220165500 +0000" stop="20261220190500 +0000" catchup-id="9LvhZ3ohqbtzJB">
-  <title>彼女がその名を知らない鳥たち[R15+]</title>
+  <title>Burung yang namanya tidak dia ketahui [R15+]</title>
   <desc>八年前に別れた男・黒崎を忘れられない十和子は、今は15歳上の男・陣治と暮らしている。下品で、貧相で、地位もお金もない陣治を激しく嫌悪しながらも、彼の稼ぎで働きもせず日々を過ごしていた。ある日、十和子は黒崎の面影を思い起こさせる妻子ある男・水島と関係を持ち、彼との情事に溺れていく。そんな時、家に訪ねてきた刑事から「黒崎が行方不明だ」と知らされる。どんなに足蹴にされても文句を言わず、「十和子のためなら 何でもできる」と言い続ける陣治が、執拗に自分をつけ回していることに気付いた十和子は、黒崎の失踪に陣治が関わっているのではないかと疑い、水島にも危険が及ぶのではないかと怯え始める――</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/122-14_s0_p1/thumb001.png" />
 </programme>
@@ -15881,7 +15848,7 @@ M-1に狂わされた男、野澤輸出の再挑戦に完全密着！
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-337_s1_p12/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261220173000 +0000" stop="20261220190000 +0000" catchup-id="8cZkqKMQ1qnX9q">
-  <title>覇者の掟 第二章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 2 [gratis 1 minggu]</title>
   <desc>竜仁会山際組・若頭・東堂(白竜)は組長暗殺の黒幕・黒岩(指宿豪)を殺害し、今回の騒動の決着をつけた。その後東堂は二代目山際組組長・山際幸太郎(阿部亮平)の薦めで、山際組から分家して東堂組組長として新たなスタートを切った。そして竜仁会の直参として迎えられることが決まった。そんな中、弘和会・黒岩組幹部・影山(黒石高大)が出所し、同じ弘和会の桐島組で預かることとなった。山際組に復讐を狙う影山と桐島は山際組の組員・高井を桐島組の連中に襲わせる。幸太郎はすぐに桐島(黒瀬義明)に連絡して会うのだが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-34_s1_p2/thumb001.png" />
 </programme>
@@ -16008,7 +15975,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p118/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20261220183500 +0000" stop="20261220230000 +0000" catchup-id="8fryhNwsFbezuD">
-  <title>恋人 第1〜3話【日替わり一挙】</title>
+  <title>Kekasih Episode 1-3 [Perubahan harian]</title>
   <desc>整形外科医のミジュの患者ヤングムは、ミジュに息子セヨンとのお見合いを持ちかける。一方、カン会長の養子ガンジェは身分を隠しながらホテル経営をしている。ガンジェは気が強く頭脳も明晰。カン会長は、息子セヨンよりも、ガンジェに強い信頼を寄せている。ガンジェの恋人ユジンは、ガンジェの子を身籠っていることに気づく。ある日、ミジュは父があるトラブルに巻き込まれたという知らせを受ける。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-40_s1_p1/thumb001.png" />
 </programme>
@@ -16023,7 +15990,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/195-1_s0_p6/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261220190000 +0000" stop="20261220200000 +0000" catchup-id="AJMqhbdHwm9wCj">
-  <title>六本木クラス 第13話【無料2日間】</title>
+  <title>Kelas Roppongi Episode 13 [Gratis 2 hari]</title>
   <desc>意識不明で病院に運ばれてきた宮部新(竹内涼真)だったが、やがて意識を回復。そのニュースを目にした長屋龍河(早乙女太一)は何かを企み、長屋茂(香川照之)に電話で麻宮葵(平手友梨奈)と長屋龍二(鈴鹿央士)の居場所を伝えた上で、「僕から最後に、父さんにプレゼントを贈るよ」と告げる。一方、龍河からあるメールを受け取った新は、涙ながらに訴える楠木優香(新木優子)の制止も振り切って、体を引きずりながら内山亮太(中尾明慶)と共に茂のもとへ向かう。龍二たちの居場所を聞く新に、この期に及んで茂は「この私に、土下座できるか?」と言い放ち...!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-111_s1_p13/thumb001.png" />
 </programme>
@@ -16220,7 +16187,7 @@ RISE女子トーナメント決勝戦 第13試合 寺山 日葵 vs 紅 絹
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-278_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261220203000 +0000" stop="20261220220000 +0000" catchup-id="8fwPvUHeVrLvyM">
-  <title>覇者の掟 第三章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 3 [gratis 1 minggu]</title>
   <desc>関東の二大組織、竜仁会と弘和会による抗争は、竜仁会・若頭補佐で東堂組組長・東堂(白竜)と弘和会・若頭補佐の佐伯組組長・佐伯(小沢和義)との間で一応の終息を迎えたかに見えた―。
 竜仁会内部では、対立する弘和会と手を組む案も出された。しかし東堂は「今は組の内部をまとめることが先決」としてそれを拒否。竜仁会・若頭補佐の木嶋(伊吹剛)は裏で弘和会を含む関東の親睦団体の結成、すなわち「大同団結」を佐伯に提案するが、同じく拒否されてしまう。両陣営の確執は、ますます深まる一方であった...。
 その最中、関西の明石組が動き出していた。横浜の兵藤組とすでに盃を交わした明石組は、さらなる関東侵出のため、山際幸太郎(阿部亮平)率いる竜仁会・山際組と揉めている松井組を傘下に取り込もうとしていた。それによる関東と関西の緊張状態に、果たして東堂はどう立ち向かうのか―!?</desc>
@@ -16771,7 +16738,7 @@ https://www.winticket.jp/keirin/nagoya/racecard/2026122142/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47739/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261221010000 +0000" stop="20261221023000 +0000" catchup-id="8fwQbaZYgxvhGb">
-  <title>極道の紋章 レジェンド 第十九章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 19 [1 minggu gratis]</title>
   <desc>緒方組から以前より津浪(白竜)が相談を受けていた増田組との抗争を手打ちにするため福岡に向かう義真会。一方、関東では啓仁会の崩壊によって、大幹部・羽佐間(岡田謙)が前崎(松田一三)と舎弟盃を交わしたことにより、着実に関東進出を進めている義真会を危惧する弘和会・黒岩(小沢和義)が、関東睦会を連合組織に再編成することを提案。しかし、睦会の親分衆を纏めるのに苦戦する黒岩によって、弘和会の大きな動きが無いことを理由に関東に攻め込もうと意気込む前崎に対して芝村(國本鍾建)との意見が対立。その最中、福岡で何者かによる緒方組幹部が狙撃、増田組の犯行を疑い抗争が再燃。義真会の介入により抗争が沈静した福岡で、陰で糸を引く巨大組織とは―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p19/thumb001.png" />
 </programme>
@@ -17242,7 +17209,7 @@ https://abema.tv/video/title/634-4
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47743/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261221050000 +0000" stop="20261221060100 +0000" catchup-id="8coo6DrZ4fmixf">
-  <title>六本木クラス 第13話【無料2日間】</title>
+  <title>Kelas Roppongi Episode 13 [Gratis 2 hari]</title>
   <desc>意識不明で病院に運ばれてきた宮部新(竹内涼真)だったが、やがて意識を回復。そのニュースを目にした長屋龍河(早乙女太一)は何かを企み、長屋茂(香川照之)に電話で麻宮葵(平手友梨奈)と長屋龍二(鈴鹿央士)の居場所を伝えた上で、「僕から最後に、父さんにプレゼントを贈るよ」と告げる。一方、龍河からあるメールを受け取った新は、涙ながらに訴える楠木優香(新木優子)の制止も振り切って、体を引きずりながら内山亮太(中尾明慶)と共に茂のもとへ向かう。龍二たちの居場所を聞く新に、この期に及んで茂は「この私に、土下座できるか?」と言い放ち...!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-111_s1_p13/thumb001.png" />
 </programme>
@@ -17285,7 +17252,7 @@ https://abema.tv/video/title/634-4
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-1272_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261221053000 +0000" stop="20261221070000 +0000" catchup-id="8fwQcBjEce9Miw">
-  <title>極道の紋章 レジェンド 第十九章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 19 [1 minggu gratis]</title>
   <desc>緒方組から以前より津浪(白竜)が相談を受けていた増田組との抗争を手打ちにするため福岡に向かう義真会。一方、関東では啓仁会の崩壊によって、大幹部・羽佐間(岡田謙)が前崎(松田一三)と舎弟盃を交わしたことにより、着実に関東進出を進めている義真会を危惧する弘和会・黒岩(小沢和義)が、関東睦会を連合組織に再編成することを提案。しかし、睦会の親分衆を纏めるのに苦戦する黒岩によって、弘和会の大きな動きが無いことを理由に関東に攻め込もうと意気込む前崎に対して芝村(國本鍾建)との意見が対立。その最中、福岡で何者かによる緒方組幹部が狙撃、増田組の犯行を疑い抗争が再燃。義真会の介入により抗争が沈静した福岡で、陰で糸を引く巨大組織とは―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p19/thumb001.png" />
 </programme>
@@ -17614,7 +17581,7 @@ AKLO「McLAREN」</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-18_s0_p40/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261221083000 +0000" stop="20261221100000 +0000" catchup-id="8fwPwgd2MCnFt3">
-  <title>覇者の掟 第三章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 3 [gratis 1 minggu]</title>
   <desc>関東の二大組織、竜仁会と弘和会による抗争は、竜仁会・若頭補佐で東堂組組長・東堂(白竜)と弘和会・若頭補佐の佐伯組組長・佐伯(小沢和義)との間で一応の終息を迎えたかに見えた―。
 竜仁会内部では、対立する弘和会と手を組む案も出された。しかし東堂は「今は組の内部をまとめることが先決」としてそれを拒否。竜仁会・若頭補佐の木嶋(伊吹剛)は裏で弘和会を含む関東の親睦団体の結成、すなわち「大同団結」を佐伯に提案するが、同じく拒否されてしまう。両陣営の確執は、ますます深まる一方であった...。
 その最中、関西の明石組が動き出していた。横浜の兵藤組とすでに盃を交わした明石組は、さらなる関東侵出のため、山際幸太郎(阿部亮平)率いる竜仁会・山際組と揉めている松井組を傘下に取り込もうとしていた。それによる関東と関西の緊張状態に、果たして東堂はどう立ち向かうのか―!?</desc>
@@ -17687,7 +17654,7 @@ AKLO「McLAREN」</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47747/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261221090000 +0000" stop="20261221100100 +0000" catchup-id="8conMB1BEqM9Eo">
-  <title>六本木クラス 第13話【無料2日間】</title>
+  <title>Kelas Roppongi Episode 13 [Gratis 2 hari]</title>
   <desc>意識不明で病院に運ばれてきた宮部新(竹内涼真)だったが、やがて意識を回復。そのニュースを目にした長屋龍河(早乙女太一)は何かを企み、長屋茂(香川照之)に電話で麻宮葵(平手友梨奈)と長屋龍二(鈴鹿央士)の居場所を伝えた上で、「僕から最後に、父さんにプレゼントを贈るよ」と告げる。一方、龍河からあるメールを受け取った新は、涙ながらに訴える楠木優香(新木優子)の制止も振り切って、体を引きずりながら内山亮太(中尾明慶)と共に茂のもとへ向かう。龍二たちの居場所を聞く新に、この期に及んで茂は「この私に、土下座できるか?」と言い放ち...!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-111_s1_p13/thumb001.png" />
 </programme>
@@ -17870,14 +17837,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p613/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261221100000 +0000" stop="20261221170000 +0000" catchup-id="B2fq7S7eSB7Mk3">
-  <title>Daiwa Securities M League JETS x Furin Kazan x Klub Pertarungan Mahjong x BEAST</title>
-  <desc>「この熱狂を外へ」
-数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
-優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
-Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p614/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261221100100 +0000" stop="20261221110000 +0000" catchup-id="8coo1yhEU7KaJs">
   <title>DOCTORS2 最強の名医 第5話【無料2日間】</title>
@@ -18288,7 +18247,7 @@ https://www.winticket.jp/keirin/nara/racecard/2026122153/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47751/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261221130000 +0000" stop="20261221140100 +0000" catchup-id="8conMUb2CfxUTy">
-  <title>六本木クラス 第13話【無料2日間】</title>
+  <title>Kelas Roppongi Episode 13 [Gratis 2 hari]</title>
   <desc>意識不明で病院に運ばれてきた宮部新(竹内涼真)だったが、やがて意識を回復。そのニュースを目にした長屋龍河(早乙女太一)は何かを企み、長屋茂(香川照之)に電話で麻宮葵(平手友梨奈)と長屋龍二(鈴鹿央士)の居場所を伝えた上で、「僕から最後に、父さんにプレゼントを贈るよ」と告げる。一方、龍河からあるメールを受け取った新は、涙ながらに訴える楠木優香(新木優子)の制止も振り切って、体を引きずりながら内山亮太(中尾明慶)と共に茂のもとへ向かう。龍二たちの居場所を聞く新に、この期に及んで茂は「この私に、土下座できるか?」と言い放ち...!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-111_s1_p13/thumb001.png" />
 </programme>
@@ -18331,7 +18290,7 @@ https://www.winticket.jp/keirin/nara/racecard/2026122153/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-896_s10012_p27/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261221130000 +0000" stop="20261221143000 +0000" catchup-id="8fwQcntvYKN2BH">
-  <title>極道の紋章 レジェンド 第十九章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 19 [1 minggu gratis]</title>
   <desc>緒方組から以前より津浪(白竜)が相談を受けていた増田組との抗争を手打ちにするため福岡に向かう義真会。一方、関東では啓仁会の崩壊によって、大幹部・羽佐間(岡田謙)が前崎(松田一三)と舎弟盃を交わしたことにより、着実に関東進出を進めている義真会を危惧する弘和会・黒岩(小沢和義)が、関東睦会を連合組織に再編成することを提案。しかし、睦会の親分衆を纏めるのに苦戦する黒岩によって、弘和会の大きな動きが無いことを理由に関東に攻め込もうと意気込む前崎に対して芝村(國本鍾建)との意見が対立。その最中、福岡で何者かによる緒方組幹部が狙撃、増田組の犯行を疑い抗争が再燃。義真会の介入により抗争が沈静した福岡で、陰で糸を引く巨大組織とは―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p19/thumb001.png" />
 </programme>
@@ -18835,7 +18794,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/149-35_s1_p13/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261221173000 +0000" stop="20261221190000 +0000" catchup-id="8fwRHuApjRwnUX">
-  <title>覇者の掟 第三章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 3 [gratis 1 minggu]</title>
   <desc>関東の二大組織、竜仁会と弘和会による抗争は、竜仁会・若頭補佐で東堂組組長・東堂(白竜)と弘和会・若頭補佐の佐伯組組長・佐伯(小沢和義)との間で一応の終息を迎えたかに見えた―。
 竜仁会内部では、対立する弘和会と手を組む案も出された。しかし東堂は「今は組の内部をまとめることが先決」としてそれを拒否。竜仁会・若頭補佐の木嶋(伊吹剛)は裏で弘和会を含む関東の親睦団体の結成、すなわち「大同団結」を佐伯に提案するが、同じく拒否されてしまう。両陣営の確執は、ますます深まる一方であった...。
 その最中、関西の明石組が動き出していた。横浜の兵藤組とすでに盃を交わした明石組は、さらなる関東侵出のため、山際幸太郎(阿部亮平)率いる竜仁会・山際組と揉めている松井組を傘下に取り込もうとしていた。それによる関東と関西の緊張状態に、果たして東堂はどう立ち向かうのか―!?</desc>
@@ -18964,7 +18923,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/568-5_s1_p3/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261221190000 +0000" stop="20261221211000 +0000" catchup-id="8fwPvUpKUBo3zX">
-  <title>D坂の殺人事件[R15+]</title>
+  <title>Pembunuhan di Bukit D [R15+]</title>
   <desc>D坂にある蕎麦屋の主人の自殺死体が見つかる。しかし名探偵・明智小五郎とその妻・文代は他殺ではないかとみて独自の捜査を開始する。明らかになる蕎麦屋の主人と古本屋夫人・悦子が不倫関係にあった事実。そして古本屋夫人につきまとう謎の男・郷田。情欲の嵐が吹き荒れる中、やがておぞましくも哀しい事件の真相が浮かび上がる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/177-726_s1_p1/thumb001.png" />
 </programme>
@@ -19031,7 +18990,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-7swizezassj_s6_p1/thumb001.png" />
 </programme>
 <programme channel="njpw" start="20261221193000 +0000" stop="20261221235000 +0000" catchup-id="FJXKcGy4ZLEJMV">
-  <title>レスリングどんたく 2025 2日目</title>
+  <title>Gulat Dontaku 2025 Hari ke-2</title>
   <desc>第0試合 田口隆祐＆村島克哉 vs 佐々木日田丸＆ジェット･ウィー | 2025/5/4 レスリングどんたく 2025 福岡・福岡国際センター</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1831167894267827004/thumb001.png" />
 </programme>
@@ -19103,7 +19062,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-253_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261221203000 +0000" stop="20261221220000 +0000" catchup-id="8fwQdQ4cTzagdd">
-  <title>覇者の掟 第四章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 4 [gratis 1 minggu]</title>
   <desc>関西の明石組傘下の兵藤組が、先の抗争で分裂した沖野組のシマを自分たちのものだと主張してきた。竜仁会本部でも明石組の関東進出への懸念が持たれていたが、今ひとつ解決策を見出せないでいた。そんな時、山際組がケツ持ちしている三栄建設が兵藤組から強請りを掛けられている話を聞く。組長の山際(阿部亮平)は東堂組組長・東堂(白竜)に相談を持ちかける。東堂は明石組との戦争覚悟で兵藤組と話すよう山際に言うが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-34_s1_p4/thumb001.png" />
 </programme>
@@ -19265,7 +19224,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47760/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261221220000 +0000" stop="20261221233000 +0000" catchup-id="8fwRJCkfhGZ7hh">
-  <title>極潰し【無料1週間】</title>
+  <title>Naksir ekstrim [gratis 1 minggu]</title>
   <desc>坂東組々長・坂東(中野英雄)の前に突如現れた堅気の男・片桐圭介(竹内 力)。坂東組が仕切るヤクを高額で見事に捌き、信頼を得る。しかしそれは、かつて坂東によって暗殺された、実兄・旭(船木誠勝)の弔い合戦の序章に過ぎなかった。
 片桐はやがて極道社会で“極潰し”と呼ばれる、組織ごと組を抹消する仕事人となっていく・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-50_s1_p1/thumb001.png" />
@@ -19327,7 +19286,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-76_s1_p85/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261221221100 +0000" stop="20261222002600 +0000" catchup-id="9QBhHRhk68XBGs">
-  <title>世界の果てに、くるま置いてきた #12~13</title>
+  <title>Saya meninggalkan mobil saya di ujung dunia #12~13</title>
   <desc>ブータンの財政を支える水力発電所を後にし、ミュージック・フェスに向かう3人。
 その夜、撮れ高を作ろうと熱唱するくるま…一体なぜ!?
 
@@ -19338,7 +19297,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1845_s3_p312/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261221221500 +0000" stop="20261222003000 +0000" catchup-id="8copRqXcq9SpdM">
-  <title>【再】バスケットボール男子 アジアカップ前 強化試合 日本×オランダ</title>
+  <title>[Ulangi] Pertandingan pemanasan bola basket putra sebelum Piala Asia Jepang x Belanda</title>
   <desc>世界を熱狂させたパリの夏から約1年。
 日本バスケは、世界にとって“侮れない強豪”として確かな地位を築きつつある。
 FIBAアジアカップ2025 メンバーの生き残りを懸けたアピール合戦にも注目。
@@ -19495,7 +19454,7 @@ https://www.winticket.jp/keirin/nagoya/racecard/2026122142/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/154-50_s0_p2/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261221233000 +0000" stop="20261222010000 +0000" catchup-id="8fwPxtxQCZDanj">
-  <title>日本統一55【無料1週間】</title>
+  <title>Unifikasi Jepang 55 [Gratis 1 minggu]</title>
   <desc>若松一家の襲撃から田村(山口祥行)を守るため負傷し、一人囮となり逮捕されてしまった虎(小手山雅)。
 その一件から、以前より侠和会を目の敵にしていた特捜班・松宮警部は激怒し、ますます侠和会を敵視。検挙しようと躍起になっていた。
 山崎一門は依然、フェンタニルの売人探しを続けるが、潜んだままの中森(大賀太郎)に向けてより大きい餌をぶら下げようと、三田(菅田俊)の別荘で侠和会と丸神会が落ち合うことに。
@@ -19598,7 +19557,7 @@ https://www.winticket.jp/keirin/nagoya/racecard/2026122142/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-240_s1_p1/thumb001.png" />
 </programme>
 <programme channel="mahjong" start="20261222000800 +0000" stop="20261222042700 +0000" catchup-id="8fry1MJaRaU4sy">
-  <title>RTDリーグ 2017 WHITE DIVISION 27回戦・28回戦</title>
+  <title>DIVISI PUTIH Liga RTD 2017 Putaran 27 dan 28</title>
   <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
 開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
 予選は全54回戦・一人27回戦で
@@ -19653,7 +19612,7 @@ https://www.winticket.jp/keirin/nagoya/racecard/2026122142/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47763/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261222010000 +0000" stop="20261222023000 +0000" catchup-id="8fwQdheTRqC1ro">
-  <title>極道の紋章 レジェンド 第二十章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 20 [1 minggu gratis]</title>
   <desc>単身で福岡に向かった義真会会長・芝村(國本鍾建)が現地で何者かに狙撃―。
 一命は取り留めたものの、その報せに先んじて福岡に向かう前崎(松田一三)と島谷(木村圭作)。しかし、警察の取り締まりにより事務所使用禁止と芝村を使用者責任で捕まえると宣言する警察に、2人は福岡で足止めされてしまうことになる。会長が襲われたにも関わらず、報復が出来ず苛立ちが募る義真会幹部達。単身で九州に向かった芝村に疑念を抱き、緒方組の身内に裏切りものがいると危惧した津浪(白竜)によって緒方組・小野田(山田浩市)を捉えるもまたしても何者かにより狙撃され死亡。したがって、増田組と緒方組の抗争は続き、九州抗争は激化。
 一方、関東でも、啓仁会の崩壊により緊張感が走る中もう一つの抗争の火種が燻っていた...。</desc>
@@ -19931,7 +19890,7 @@ https://www.winticket.jp/keirin/kumamoto/racecard/2026122187/races?index=2</desc
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2056_s820_p4/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20261222033000 +0000" stop="20261222053500 +0000" catchup-id="9Lvi9c6cH7sDbm">
-  <title>じれったいロマンス 第4〜5話【ソンフン主演】</title>
+  <title>Romansa yang Menjengkelkan Episode 4-5 [Dibintangi Sung Hoon]</title>
   <desc>ある日、いつものようにジヌクの執務室へ昼食を届けたユミは、ジヌクと親しげに接するアナウンサーのヘリと出くわす。ユミがジヌクの食事を作っていることが気に入らないヘリは、自分に食事内容を毎回チェックさせるようにユミに申し出るのだった。しかし、その場を目撃したジヌクは「彼女に指図するな」とユミを連れて出て行ってしまう。嫉妬に震えるヘリだったが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-9_s1_p4/thumb001.png" />
 </programme>
@@ -19975,7 +19934,7 @@ https://www.winticket.jp/keirin/kumamoto/racecard/2026122187/races?index=2</desc
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-66_s1_p40/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261222040000 +0000" stop="20261222053000 +0000" catchup-id="8fwPyCYFAPpv1u">
-  <title>日本統一55【無料1週間】</title>
+  <title>Unifikasi Jepang 55 [Gratis 1 minggu]</title>
   <desc>若松一家の襲撃から田村(山口祥行)を守るため負傷し、一人囮となり逮捕されてしまった虎(小手山雅)。
 その一件から、以前より侠和会を目の敵にしていた特捜班・松宮警部は激怒し、ますます侠和会を敵視。検挙しようと躍起になっていた。
 山崎一門は依然、フェンタニルの売人探しを続けるが、潜んだままの中森(大賀太郎)に向けてより大きい餌をぶら下げようと、三田(菅田俊)の別荘で侠和会と丸神会が落ち合うことに。
@@ -20122,7 +20081,7 @@ https://www.winticket.jp/keirin/kumamoto/racecard/2026122187/races?index=2</desc
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-1270_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261222053000 +0000" stop="20261222070000 +0000" catchup-id="8fwQe1EJPfoM5y">
-  <title>極道の紋章 レジェンド 第二十章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 20 [1 minggu gratis]</title>
   <desc>単身で福岡に向かった義真会会長・芝村(國本鍾建)が現地で何者かに狙撃―。
 一命は取り留めたものの、その報せに先んじて福岡に向かう前崎(松田一三)と島谷(木村圭作)。しかし、警察の取り締まりにより事務所使用禁止と芝村を使用者責任で捕まえると宣言する警察に、2人は福岡で足止めされてしまうことになる。会長が襲われたにも関わらず、報復が出来ず苛立ちが募る義真会幹部達。単身で九州に向かった芝村に疑念を抱き、緒方組の身内に裏切りものがいると危惧した津浪(白竜)によって緒方組・小野田(山田浩市)を捉えるもまたしても何者かにより狙撃され死亡。したがって、増田組と緒方組の抗争は続き、九州抗争は激化。
 一方、関東でも、啓仁会の崩壊により緊張感が走る中もう一つの抗争の火種が燻っていた...。</desc>
@@ -20358,7 +20317,7 @@ https://www.winticket.jp/keirin/kawasaki/racecard/2026121934/races?index=4</desc
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-10_s1_p1/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261222075500 +0000" stop="20261222100000 +0000" catchup-id="8cooh6G5y9da8f">
-  <title>【再】FIBAアジアカップ2025 グループステージ 日本vsイラン</title>
+  <title>[Pengulangan] Babak Grup Piala Asia FIBA ​​2025 Jepang vs Iran</title>
   <desc>バスケ男子日本代表がアジアNo.1を懸けて争う「FIBAアジアカップ2025」
 目指すは、54年ぶりのアジア制覇。
 大注目の熱戦をアベマ・テレビ朝日系列で無料生中継!</desc>
@@ -20467,7 +20426,7 @@ YOUNG JUJU「The Way」</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/726-5_s1_p2/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261222083000 +0000" stop="20261222100000 +0000" catchup-id="8fwQeJp9MWQgK9">
-  <title>覇者の掟 第四章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 4 [gratis 1 minggu]</title>
   <desc>関西の明石組傘下の兵藤組が、先の抗争で分裂した沖野組のシマを自分たちのものだと主張してきた。竜仁会本部でも明石組の関東進出への懸念が持たれていたが、今ひとつ解決策を見出せないでいた。そんな時、山際組がケツ持ちしている三栄建設が兵藤組から強請りを掛けられている話を聞く。組長の山際(阿部亮平)は東堂組組長・東堂(白竜)に相談を持ちかける。東堂は明石組との戦争覚悟で兵藤組と話すよう山際に言うが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-34_s1_p4/thumb001.png" />
 </programme>
@@ -20613,7 +20572,7 @@ YOUNG JUJU「The Way」</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47772/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261222100000 +0000" stop="20261222113000 +0000" catchup-id="8fwRK7WCanP7PD">
-  <title>極潰し【無料1週間】</title>
+  <title>Naksir ekstrim [gratis 1 minggu]</title>
   <desc>坂東組々長・坂東(中野英雄)の前に突如現れた堅気の男・片桐圭介(竹内 力)。坂東組が仕切るヤクを高額で見事に捌き、信頼を得る。しかしそれは、かつて坂東によって暗殺された、実兄・旭(船木誠勝)の弔い合戦の序章に過ぎなかった。
 片桐はやがて極道社会で“極潰し”と呼ばれる、組織ごと組を抹消する仕事人となっていく・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-50_s1_p1/thumb001.png" />
@@ -20690,14 +20649,6 @@ YOUNG JUJU「The Way」</desc>
 優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p615/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261222100000 +0000" stop="20261222170000 +0000" catchup-id="9Rg58jd3drHXAo">
-  <title>Klub Pertarungan Mahjong Liga M Daiwa Securities x ABEMAS x BEAST x Bajak Laut</title>
-  <desc>「この熱狂を外へ」
-数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
-優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
-Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p616/thumb001.png" />
 </programme>
 <programme channel="special-plus-7" start="20261222100000 +0000" stop="20261222220000 +0000" catchup-id="9HhvF6aTLCpweX">
   <title>Tokyo Ghoul:re #1~24 [1 minggu video gratis]</title>
@@ -20828,7 +20779,7 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s1_p1/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20261222110000 +0000" stop="20261222150500 +0000" catchup-id="9HhvtgoeMvpJF9">
-  <title>優雅な一族 第2〜4話</title>
+  <title>Klan Elegan Episode 2-4</title>
   <desc>MCグループに抗議したことでTOPに拘束された男性を救うため、ソッキは車で突っ込み、自分は飲酒運転のひき逃げ犯だと主張する。TOPから巨額の示談金を払わせることが狙いだった。ソッキのやり方に驚くユンドだが、悪くない方法だったと感心する。正式にTOPのインターンに採用されソッキの顧問弁護士を務めることになるが、15年前の母親の事件にジェグクが関わっていたことに気付き動揺する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-207_s1_p2/thumb001.png" />
 </programme>
@@ -20868,7 +20819,7 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-152_s10_p100/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261222113000 +0000" stop="20261222130000 +0000" catchup-id="8fwPtxNvZqNmN7">
-  <title>日本統一55【無料1週間】</title>
+  <title>Unifikasi Jepang 55 [Gratis 1 minggu]</title>
   <desc>若松一家の襲撃から田村(山口祥行)を守るため負傷し、一人囮となり逮捕されてしまった虎(小手山雅)。
 その一件から、以前より侠和会を目の敵にしていた特捜班・松宮警部は激怒し、ますます侠和会を敵視。検挙しようと躍起になっていた。
 山崎一門は依然、フェンタニルの売人探しを続けるが、潜んだままの中森(大賀太郎)に向けてより大きい餌をぶら下げようと、三田(菅田俊)の別荘で侠和会と丸神会が落ち合うことに。
@@ -21151,7 +21102,7 @@ VOISINGの中で最強のマッスルは誰なのか...!?
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-896_s10013_p27/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261222130000 +0000" stop="20261222143000 +0000" catchup-id="8fwQZm4yo7MCSB">
-  <title>極道の紋章 レジェンド 第二十章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 20 [1 minggu gratis]</title>
   <desc>単身で福岡に向かった義真会会長・芝村(國本鍾建)が現地で何者かに狙撃―。
 一命は取り留めたものの、その報せに先んじて福岡に向かう前崎(松田一三)と島谷(木村圭作)。しかし、警察の取り締まりにより事務所使用禁止と芝村を使用者責任で捕まえると宣言する警察に、2人は福岡で足止めされてしまうことになる。会長が襲われたにも関わらず、報復が出来ず苛立ちが募る義真会幹部達。単身で九州に向かった芝村に疑念を抱き、緒方組の身内に裏切りものがいると危惧した津浪(白竜)によって緒方組・小野田(山田浩市)を捉えるもまたしても何者かにより狙撃され死亡。したがって、増田組と緒方組の抗争は続き、九州抗争は激化。
 一方、関東でも、啓仁会の崩壊により緊張感が走る中もう一つの抗争の火種が燻っていた...。</desc>
@@ -21540,7 +21491,7 @@ RISE女子トーナメント決勝戦 第13試合 寺山 日葵 vs 紅 絹
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47778/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261222160000 +0000" stop="20261222173000 +0000" catchup-id="8fwPuFxmXfz6bH">
-  <title>極潰し【無料1週間】</title>
+  <title>Naksir ekstrim [gratis 1 minggu]</title>
   <desc>坂東組々長・坂東(中野英雄)の前に突如現れた堅気の男・片桐圭介(竹内 力)。坂東組が仕切るヤクを高額で見事に捌き、信頼を得る。しかしそれは、かつて坂東によって暗殺された、実兄・旭(船木誠勝)の弔い合戦の序章に過ぎなかった。
 片桐はやがて極道社会で“極潰し”と呼ばれる、組織ごと組を抹消する仕事人となっていく・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-50_s1_p1/thumb001.png" />
@@ -21571,7 +21522,7 @@ RISE女子トーナメント決勝戦 第13試合 寺山 日葵 vs 紅 絹
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/158-224_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261222161400 +0000" stop="20261222170600 +0000" catchup-id="9QBhHji8bHRYe3">
-  <title>さらばの合法オークション#6：武尊の初体験を売る＆千賀滉大が緊急出演…その訳は？</title>
+  <title>Lelang Hukum Perpisahan #6: Menjual pengalaman pertama Takeru &amp; Kodai Senga muncul secara darurat... Apa alasannya?</title>
   <desc>森脇梨々夏に朝起こしてもらえる体験はいくらで売れるのか!?
 
 村重・田中はK-1史上初の3階級制覇王者 武尊のもとへ！
@@ -21649,7 +21600,7 @@ RISE女子トーナメント決勝戦 第13試合 寺山 日葵 vs 紅 絹
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-121_s6_p6/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261222170000 +0000" stop="20261222191000 +0000" catchup-id="8fwPwzjYHNqi8P">
-  <title>D坂の殺人事件[R15+]</title>
+  <title>Pembunuhan di Bukit D [R15+]</title>
   <desc>D坂にある蕎麦屋の主人の自殺死体が見つかる。しかし名探偵・明智小五郎とその妻・文代は他殺ではないかとみて独自の捜査を開始する。明らかになる蕎麦屋の主人と古本屋夫人・悦子が不倫関係にあった事実。そして古本屋夫人につきまとう謎の男・郷田。情欲の嵐が吹き荒れる中、やがておぞましくも哀しい事件の真相が浮かび上がる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/177-726_s1_p1/thumb001.png" />
 </programme>
@@ -21701,7 +21652,7 @@ RISE女子トーナメント決勝戦 第13試合 寺山 日葵 vs 紅 絹
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/210-21_s1_p12/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261222173000 +0000" stop="20261222190000 +0000" catchup-id="8fwQa4epkwxXfM">
-  <title>覇者の掟 第四章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 4 [gratis 1 minggu]</title>
   <desc>関西の明石組傘下の兵藤組が、先の抗争で分裂した沖野組のシマを自分たちのものだと主張してきた。竜仁会本部でも明石組の関東進出への懸念が持たれていたが、今ひとつ解決策を見出せないでいた。そんな時、山際組がケツ持ちしている三栄建設が兵藤組から強請りを掛けられている話を聞く。組長の山際(阿部亮平)は東堂組組長・東堂(白竜)に相談を持ちかける。東堂は明石組との戦争覚悟で兵藤組と話すよう山際に言うが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-34_s1_p4/thumb001.png" />
 </programme>
@@ -21977,7 +21928,7 @@ Delgermuru拳信王 vs 相内 誠</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-51_s1_p46/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261222193000 +0000" stop="20261223000000 +0000" catchup-id="9LviAWvuENnGko">
-  <title>PSYREN -サイレン- #1〜9【無料ビデオ1週間】</title>
+  <title>PSYREN -Siren- #1~9 [Video gratis selama 1 minggu]</title>
   <desc>高校一年生の夜科アゲハは、人助けで事件を解決する万屋をやっている。だが実際は、暴れる理由が欲しいだけの空虚な少年だ。アゲハは、通りすがりの公衆電話で、怪しげなテレホンカードを見つける。それは幼馴染の雨宮桜子が持っていたものと同じものだった…。その後、雨宮は「助けてよ…」とアゲハに言い残し、行方不明になる。
 アゲハはカードを調べ、とある都市伝説に行き着く。『秘密結社サイレンとその使者・怪人ネメシスＱが、人間達を楽園へ導く…』噂を鼻で笑うアゲハだったが、カードを狙い、謎の刺客達が現れる。追い詰められるアゲハ…。助けを求め、鳴り響く電話に出た次の瞬間、その身は見知らぬ荒野に飛ばされていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/675-14_s1_p1/thumb001.png" />
@@ -22019,7 +21970,7 @@ Delgermuru拳信王 vs 相内 誠</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/84-719_s12_p5/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261222203000 +0000" stop="20261222220000 +0000" catchup-id="8fwPuZYcVWbRpT">
-  <title>覇者の掟 第五章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 5 [gratis 1 minggu]</title>
   <desc>関西の明石組との緊張状態が続く中、竜仁会若頭補佐の東堂憲伸(白竜)は、兄弟分である京浜連合本部長・桜井真三(川野太郎)に接触―。それは、京浜連合が明石組に近く傘下入りするとの情報を得たからであった。桜井は、京浜連合内で話はその方向で進んでいるが、桜井自身は傘下に入る気はなく、「総長の腹積り次第である」と東堂に告げる。
 その最中、竜仁会若頭の三好隆治(肥後克広)が脳溢血で緊急入院となり、一時的に若頭補佐の木嶋紀文(伊吹剛)を若頭とする新体制が編成された。しかしその一方で、二代目山際組組長・山際幸太郎(阿部亮平)は、若衆同士の喧嘩が火種となり、弘和会とのトラブルに直面することとなる―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-34_s1_p5/thumb001.png" />
@@ -22466,7 +22417,7 @@ https://www.winticket.jp/keirin/nagoya/racecard/2026122142/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-33_s0_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261222233400 +0000" stop="20261223010000 +0000" catchup-id="8fwRFAvix4YHxb">
-  <title>日本統一56【無料1週間】</title>
+  <title>Unifikasi Jepang 56 [Gratis 1 minggu]</title>
   <desc>ある日突然、特捜班による侠和会への一斉捜索が始まった。田村(山口祥行)は迫田組の岩尾(根岸大介)のチンコロだと決めつけるが、氷室(本宮泰風)はそれを否定。
 調べていた川谷(小沢仁志)によると、侠和会への追い込みは、特捜班の松宮警部(本郷弦)からのタレコミだという。不審に思った氷室らは松宮の情報源を探ろうとするが―。
 その頃、テル(喜矢武豊)と桜木(菅原卓磨)は取り仕切る賭場で横柄な態度を取る刑事・谷崎(山本修夢)に手を焼いていた。
@@ -22594,7 +22545,7 @@ https://www.winticket.jp/keirin/nagoya/racecard/2026122142/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47787/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261223010000 +0000" stop="20261223023000 +0000" catchup-id="8fwPus8TTMCm3d">
-  <title>極道の紋章 レジェンド 第二十一章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 21 [Gratis 1 minggu]</title>
   <desc>九州での抗争が終結、一命を取り留めた義真会会長の芝村(國本鍾建)は、津浪(白竜)が手配した病院に入院中である。
 義真会理事長の前崎(松田一三)がかつて関東の巨大組織だった啓仁会の大幹部・羽佐間(岡田謙)に舎弟盃を下ろし取り込むことに成功したことによる、その羽佐間の扱い方に義真会内部では新たな対立が生じる。急進派の前崎と、慎重派の新垣(大山大介)の間に、その方針と芝村会長不在による取り決めに、火種がくすぶり始めていた...。
 関東では、関東睦会を連合組織にすることにより、自らがトップに立とうと目論んでいる黒岩(小沢和義)だったが、菅沼組組長の菅沼(軍司眞人)らによる内部の抵抗に遭っていた。
@@ -22626,7 +22577,7 @@ https://www.winticket.jp/keirin/nagoya/racecard/2026122142/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-52_s1_p9/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261223012000 +0000" stop="20261223032500 +0000" catchup-id="8coo2Ha2jsf94b">
-  <title>【再】Rd.4 クロアチア・ラリー SS14｜WRC世界ラリー選手権</title>
+  <title>[Ulangi] Rd.4 Reli Kroasia SS14 | Kejuaraan Reli Dunia WRC</title>
   <desc>WRC世界ラリー選手権 2026 ABEMAモータースポーツで全14戦&quot;無料&quot;生中継決定! Rd.4 クロアチア・ラリー厳選SSを4月11日(土)〜12日(日)で放送!  &lt;生中継予定ステージ&gt; 4/11(土) 22:05頃〜(日本時間) SS14 開始予定 4/12(日) 20:15頃〜(日本時間) パワーステージ 開始予定  番組ではラリー初心者の方にも楽しんでいただくべく、WRCとは何か、注目ポイントを分かりやすくお伝え! 注目チームは日本メーカーのTOYOTA GAZOO Racing ! さらには、初優勝を狙う日本人唯一出場の勝田貴元(かつたたかもと)にも期待が高まる! 最高時速200キロ オーバー! 神技テクニックや衝撃のクラッシュにも注目!  ▼WRC 世界ラリー選手権とは▼ 1973年に創設され40年以上の歴史を誇るスプリントラリーの世界最高峰。 交通が遮断された一般道を市販車ベースのマシンで走り、 スペシャルステージの区間タイムを競うタイムアタック競技です。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-98_s40_p100/thumb001.png" />
 </programme>
@@ -22856,11 +22807,6 @@ https://www.winticket.jp/keirin/kumamoto/racecard/2026122187/races?index=3</desc
   <desc>一緒に買い物に行く母と水島さん。スーパーの入り口近くで店頭販売をしているのに気付き、駆け足でその前を通りすぎる。「一度見ちゃうと欲しくなるのよね」と母。「便利そうだなって、つい買っちゃうのよね～」と水島さんは答え、「結局むだなのよね～」と言う2人。次に野菜売り場に来た2人はキャベツを見て、一個買うと多すぎて困ると会話する。そして母は水島さんに野菜とかを半分ずつにわけない？と提案すると水島さんもその方が経済的と言い返す。2人は「半分こ～」と言いながら買い物をしはじめる…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-34_s1_p365/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261223030000 +0000" stop="20261223145000 +0000" catchup-id="B9BpYgrYMmn3d9">
-  <title>Pertandingan peringkat tertinggi ke-51 Putaran 4 [ABEMA Select]</title>
-  <desc>麻雀界で最も歴史あるプロ団体「最高位戦日本プロ麻雀協会」の頂点最高位を決める戦い</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/630-11_s10004_p4/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261223032000 +0000" stop="20261223044000 +0000" catchup-id="8xENhNZfJVD63R">
   <title>三食ごはん 山村編 #8</title>
   <desc>少し遅めの朝食はピリ辛のキムチチャーハン。それをおいしく食べたあとは五目並べで一勝負することに。果たしてジュヒョクの実力は?お昼のメイン料理は、サバの煮つけ。ジョンアがレシピを検索してタレを作り、大根の代わりにコールラビを入れる。サイドメニューには、どんぐりのムクと焼き餃子まで。ジュヒョクも、みんなも大満足の出来上がり。ご飯が大好きなソダムも箸が止まらない。</desc>
@@ -22925,7 +22871,7 @@ https://www.winticket.jp/keirin/kumamoto/racecard/2026122187/races?index=3</desc
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-66_s1_p41/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261223040000 +0000" stop="20261223053000 +0000" catchup-id="8fwRFUWZuu9dBm">
-  <title>日本統一56【無料1週間】</title>
+  <title>Unifikasi Jepang 56 [Gratis 1 minggu]</title>
   <desc>ある日突然、特捜班による侠和会への一斉捜索が始まった。田村(山口祥行)は迫田組の岩尾(根岸大介)のチンコロだと決めつけるが、氷室(本宮泰風)はそれを否定。
 調べていた川谷(小沢仁志)によると、侠和会への追い込みは、特捜班の松宮警部(本郷弦)からのタレコミだという。不審に思った氷室らは松宮の情報源を探ろうとするが―。
 その頃、テル(喜矢武豊)と桜木(菅原卓磨)は取り仕切る賭場で横柄な態度を取る刑事・谷崎(山本修夢)に手を焼いていた。
@@ -23084,7 +23030,7 @@ MASAKING vs 田丸辰
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s6_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261223053000 +0000" stop="20261223070000 +0000" catchup-id="8fwPvAiJRBp6Go">
-  <title>極道の紋章 レジェンド 第二十一章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 21 [Gratis 1 minggu]</title>
   <desc>九州での抗争が終結、一命を取り留めた義真会会長の芝村(國本鍾建)は、津浪(白竜)が手配した病院に入院中である。
 義真会理事長の前崎(松田一三)がかつて関東の巨大組織だった啓仁会の大幹部・羽佐間(岡田謙)に舎弟盃を下ろし取り込むことに成功したことによる、その羽佐間の扱い方に義真会内部では新たな対立が生じる。急進派の前崎と、慎重派の新垣(大山大介)の間に、その方針と芝村会長不在による取り決めに、火種がくすぶり始めていた...。
 関東では、関東睦会を連合組織にすることにより、自らがトップに立とうと目論んでいる黒岩(小沢和義)だったが、菅沼組組長の菅沼(軍司眞人)らによる内部の抵抗に遭っていた。
@@ -23208,7 +23154,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-128_s1_p13/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261223065500 +0000" stop="20261223110000 +0000" catchup-id="9HhvEniAbDQKvX">
-  <title>走れサバ! 第1〜5話【今日のイチオシ！】</title>
+  <title>Lari, Saba! Episode 1-5 [Pilihan teratas hari ini! ]</title>
   <desc>超一流高校に通うチャ・ゴンチャン。サッカーの全国大会決勝戦で、オウンゴールをしたせいで学校のつまみ者に。漢江のほとりで落ち込んでいるところに偶然現れたミン・ユンソを見て恋に落ちる。ゴンチャンは悩んだ末にサッカーを辞めて退学しようとするが、ユンソが同じクラスに転校してきたことを知り、心を入れ替える。しかし、担任はそんなゴンチャンに、容赦ない。あと1日でも欠席したら退学処分だと宣告。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-88_s1_p1/thumb001.png" />
 </programme>
@@ -23308,7 +23254,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s20_p765/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261223073000 +0000" stop="20261223120000 +0000" catchup-id="9QBhEhHMn3UkoH">
-  <title>【再放送】警視庁麻薬取締課 MOGURA #1~#6</title>
+  <title>[Siaran Ulang] Divisi Pengendalian Narkotika Departemen Kepolisian Metropolitan MOGURA #1~#6</title>
   <desc>問題を起こし部署を転々とする元マル暴の警察官・伊弉諾翔吉（般若）が配属されたのは、麻薬取締課。
 そこで上司の草田（吹越満）と同僚の高橋（成海璃子）から命じられたのは、大麻畑の発見とラッパーたちの一斉摘発のための潜入捜査だった。
 ラッパーに扮し、クラブに潜入する伊弉諾。薬物の裏取引を目の当たりにするも、「9門」のリーダー・火薬（Jin Dogg）とOG-T（G-k.i.d）に囲まれてしまう。「お前何者？」火薬に問い詰められる伊奘諾。無事にラッパー集団「9門」に潜り込めるのか。</desc>
@@ -23449,7 +23395,7 @@ https://www.winticket.jp/keirin/tamano/racecard/2026122361/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-96_s1_p15/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261223083000 +0000" stop="20261223100000 +0000" catchup-id="8fwRFn6QsjkxQw">
-  <title>覇者の掟 第五章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 5 [gratis 1 minggu]</title>
   <desc>関西の明石組との緊張状態が続く中、竜仁会若頭補佐の東堂憲伸(白竜)は、兄弟分である京浜連合本部長・桜井真三(川野太郎)に接触―。それは、京浜連合が明石組に近く傘下入りするとの情報を得たからであった。桜井は、京浜連合内で話はその方向で進んでいるが、桜井自身は傘下に入る気はなく、「総長の腹積り次第である」と東堂に告げる。
 その最中、竜仁会若頭の三好隆治(肥後克広)が脳溢血で緊急入院となり、一時的に若頭補佐の木嶋紀文(伊吹剛)を若頭とする新体制が編成された。しかしその一方で、二代目山際組組長・山際幸太郎(阿部亮平)は、若衆同士の喧嘩が火種となり、弘和会とのトラブルに直面することとなる―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-34_s1_p5/thumb001.png" />
@@ -23595,7 +23541,7 @@ https://abema.tv/video/title/634-4
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p65/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261223100000 +0000" stop="20261223140500 +0000" catchup-id="AFJf1142Gdeb5h">
-  <title>K-1 WORLD MAX 2025 11.15 後半</title>
+  <title>K-1 WORLD MAX 2025 11.15 Babak kedua</title>
   <desc>2025年11月15日に開催された「K-1 WORLD MAX」
 の様子をABEMAにて配信!
 
@@ -23872,7 +23818,7 @@ https://www.winticket.jp/keirin/nara/racecard/2026122153/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s3_p116/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261223113400 +0000" stop="20261223130000 +0000" catchup-id="8fwQbGzCcJPra3">
-  <title>日本統一56【無料1週間】</title>
+  <title>Unifikasi Jepang 56 [Gratis 1 minggu]</title>
   <desc>ある日突然、特捜班による侠和会への一斉捜索が始まった。田村(山口祥行)は迫田組の岩尾(根岸大介)のチンコロだと決めつけるが、氷室(本宮泰風)はそれを否定。
 調べていた川谷(小沢仁志)によると、侠和会への追い込みは、特捜班の松宮警部(本郷弦)からのタレコミだという。不審に思った氷室らは松宮の情報源を探ろうとするが―。
 その頃、テル(喜矢武豊)と桜木(菅原卓磨)は取り仕切る賭場で横柄な態度を取る刑事・谷崎(山本修夢)に手を焼いていた。
@@ -24074,7 +24020,7 @@ https://www.winticket.jp/keirin/nara/racecard/2026122153/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-896_s10014_p27/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261223130000 +0000" stop="20261223143000 +0000" catchup-id="8fwRG5gFqaNHe7">
-  <title>極道の紋章 レジェンド 第二十一章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 21 [Gratis 1 minggu]</title>
   <desc>九州での抗争が終結、一命を取り留めた義真会会長の芝村(國本鍾建)は、津浪(白竜)が手配した病院に入院中である。
 義真会理事長の前崎(松田一三)がかつて関東の巨大組織だった啓仁会の大幹部・羽佐間(岡田謙)に舎弟盃を下ろし取り込むことに成功したことによる、その羽佐間の扱い方に義真会内部では新たな対立が生じる。急進派の前崎と、慎重派の新垣(大山大介)の間に、その方針と芝村会長不在による取り決めに、火種がくすぶり始めていた...。
 関東では、関東睦会を連合組織にすることにより、自らがトップに立とうと目論んでいる黒岩(小沢和義)だったが、菅沼組組長の菅沼(軍司眞人)らによる内部の抵抗に遭っていた。
@@ -24603,7 +24549,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-6umtaxzfzfx_s0_p7278/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261223170000 +0000" stop="20261223213000 +0000" catchup-id="EoYHJAaZkYW3Dh">
-  <title>アナザーゾーン〜リリスの世界へようこそ〜 #2~5</title>
+  <title>Zona Lain~Selamat datang di dunia Lilith~ #2~5</title>
   <desc>今回のアナザーゾーンは「やさしい世界」
 
 もしも、自分にだけ異常なほど甘くてやさしい世界が存在したら？
@@ -24675,7 +24621,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-253_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261223173400 +0000" stop="20261223190000 +0000" catchup-id="8fwPw5TqJhe5xK">
-  <title>覇者の掟 第五章【無料1週間】</title>
+  <title>Rule of the Conqueror Bab 5 [gratis 1 minggu]</title>
   <desc>関西の明石組との緊張状態が続く中、竜仁会若頭補佐の東堂憲伸(白竜)は、兄弟分である京浜連合本部長・桜井真三(川野太郎)に接触―。それは、京浜連合が明石組に近く傘下入りするとの情報を得たからであった。桜井は、京浜連合内で話はその方向で進んでいるが、桜井自身は傘下に入る気はなく、「総長の腹積り次第である」と東堂に告げる。
 その最中、竜仁会若頭の三好隆治(肥後克広)が脳溢血で緊急入院となり、一時的に若頭補佐の木嶋紀文(伊吹剛)を若頭とする新体制が編成された。しかしその一方で、二代目山際組組長・山際幸太郎(阿部亮平)は、若衆同士の喧嘩が火種となり、弘和会とのトラブルに直面することとなる―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-34_s1_p5/thumb001.png" />
@@ -25129,7 +25075,7 @@ ABEMAパチンコNEWS
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-29_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261223220000 +0000" stop="20261223233000 +0000" catchup-id="8fwPwP3gGYFRBV">
-  <title>歌舞伎町黒社会2【無料1週間】</title>
+  <title>Kabukicho Black Society 2 [Gratis 1 minggu]</title>
   <desc>新宿・歌舞伎町のド真ん中で女性のスカウトをやっている元ホストの冴木司(北代高士)と作家志望で新宿ゴールデン街でバーテンダーをやっている大迫明利(山口大地)。司は女社長・美月(範田紗々)と距離を縮めていくが、美月が司の過去の話を聞くが答えようとしなかった。また額に残る傷跡。司がホストを辞めた理由とは?明利は城南連合のパーティーで被害にあった女優の卵・唯(小倉由菜)のことを献身的に支えていた。司と明利はパーティーの実態を雑誌にタレこみ、仕返しを果たしたが、城南連合の幹部・牧村譲二(高原知秀)が、タレこんだ二人の行方を捜していた-!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-81_s1_p2/thumb001.png" />
 </programme>
@@ -25361,7 +25307,7 @@ https://www.winticket.jp/keirin/matsuyama/racecard/2026122375/races?index=2</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/464-5_s9_p6/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261223233000 +0000" stop="20261224010000 +0000" catchup-id="8fwQcBjjVpDrFZ">
-  <title>日本統一57【無料1週間】</title>
+  <title>Unifikasi Jepang 57 [Gratis 1 minggu]</title>
   <desc>浜田が死亡し、悠成会の問題は一件落着かと思われたが、横浜で中森組の半グレが襲われる事件が起きてしまう。松宮(本郷弦)はまたしても侠和会の仕業だと決め込み、調査。一方で、捕まっていた川上(中澤達也)と竜次(岸田タツヤ)が釈放時に何者かにより襲撃されてしまう。一連の襲撃事件で、侠和会を陥れようとしているのではないかと、岩尾(根岸大介)を疑う中島(舘昌美)だったが、氷室(本宮泰風)は何者かが侠和会と丸神会が対立するように裏で糸を引いているのではないかと考えていた。この直後から七人会関係者への襲撃事件が続発し、またしても何者かによる松宮への密告により、事件化してしまう。
 佐原(金馬貴之)は松宮警部の情報源を不審に思い、後をつける。氷室と山崎一門も、松宮の情報源を調べることに。一方で岩尾と話すため横浜に向かった田村(山口祥行)は、ある人物を見かける―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p57/thumb001.png" />
@@ -25512,7 +25458,7 @@ https://www.winticket.jp/keirin/matsuyama/racecard/2026122375/races?index=2</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47811/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261224010000 +0000" stop="20261224023000 +0000" catchup-id="8fwRGzRnj6CHKd">
-  <title>極道の紋章 レジェンド 第二十二章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 22 [Gratis 1 minggu]</title>
   <desc>東京で義真会の羽佐間組と関東睦会の菅沼組の抗争が勃発し、舎弟である羽佐間を殺された前崎(松田一三)は菅沼組を壊滅に追い込んだ。そして羽佐間の葬儀を東京で大々的に執り行った義真会は、東京進出の狼煙を上げたのだった!前崎は武闘派の島谷(木村圭作)を東京に残し羽佐間のシマを仕切らせるが、津浪(白竜)の進言もあり、慎重派の新垣(大山大介)も東京に送ることに。
 黒岩(小沢和義)は義真会の東京進出を阻止すべく、兄弟盃で結ばれた連合組織・関東睦連合を結成。黒岩、そして木島(川本淳市)の二人理事体制でスタートさせた。前崎に殺された菅沼と懇意だった皆川(中山峻)はすぐに義真会を叩き潰すべきだと論じたが、黒岩は連合の結束を深めることに重きを置いた。連合内部で不穏な空気が漂う中、柳田(袴田吉彦)が五年の刑期を終え出所。柳田は菅沼の仇を討つことを表明、義真会と関東睦連合の緊張状態は、極限へと迫ることになる...!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p22/thumb001.png" />
@@ -25627,7 +25573,7 @@ https://www.winticket.jp/keirin/kishiwada/racecard/2026122356/races?index=2</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-76_s1_p26/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261224014000 +0000" stop="20261224035500 +0000" catchup-id="8cooi11crfTZpB">
-  <title>【再】帝京長岡 vs 東山 | U18日清食品トップリーグ2026</title>
+  <title>[Ulangi] Teikyo Nagaoka vs Higashiyama | Liga Teratas Nissin Foods U18 2026</title>
   <desc>バスケットボールU18世代最高峰のリーグ戦として三冠大会に定着した「U18日清食品トップリーグ」。U18世代のトップチーム(男女各8チーム)が、“日本一”のタイトルをかけて、数ヶ月にわたる戦いをABEMAでは厳選試合を無料生中継!
 ハイライトは全試合無料生配信!バスケットボールの未来を背負う若き才能の活躍を見逃すな!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-95_s1_p1/thumb001.png" />
@@ -25902,7 +25848,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-66_s1_p42/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261224040000 +0000" stop="20261224053000 +0000" catchup-id="8fwQcVKaTeqBUj">
-  <title>日本統一57【無料1週間】</title>
+  <title>Unifikasi Jepang 57 [Gratis 1 minggu]</title>
   <desc>浜田が死亡し、悠成会の問題は一件落着かと思われたが、横浜で中森組の半グレが襲われる事件が起きてしまう。松宮(本郷弦)はまたしても侠和会の仕業だと決め込み、調査。一方で、捕まっていた川上(中澤達也)と竜次(岸田タツヤ)が釈放時に何者かにより襲撃されてしまう。一連の襲撃事件で、侠和会を陥れようとしているのではないかと、岩尾(根岸大介)を疑う中島(舘昌美)だったが、氷室(本宮泰風)は何者かが侠和会と丸神会が対立するように裏で糸を引いているのではないかと考えていた。この直後から七人会関係者への襲撃事件が続発し、またしても何者かによる松宮への密告により、事件化してしまう。
 佐原(金馬貴之)は松宮警部の情報源を不審に思い、後をつける。氷室と山崎一門も、松宮の情報源を調べることに。一方で岩尾と話すため横浜に向かった田村(山口祥行)は、ある人物を見かける―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p57/thumb001.png" />
@@ -25928,7 +25874,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-26_s1_p59/thumb001.png" />
 </programme>
 <programme channel="mahjong" start="20261224040100 +0000" stop="20261224083100 +0000" catchup-id="A5Xh9mGHwhU5io">
-  <title>【再】Mリーグ2022-23 12月16日</title>
+  <title>[Ulangi] M League 2022-23 16 Desember</title>
   <desc>■毎週日曜深夜は熱闘Mリーグ
 https://abema.tv/video/title/444-15?s=444-15_s20
 
@@ -26071,7 +26017,7 @@ MC 永野&amp;井桁弘恵
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/464-10_s200_p6/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261224053000 +0000" stop="20261224070000 +0000" catchup-id="8fwRHJ1dgvocYo">
-  <title>極道の紋章 レジェンド 第二十二章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 22 [Gratis 1 minggu]</title>
   <desc>東京で義真会の羽佐間組と関東睦会の菅沼組の抗争が勃発し、舎弟である羽佐間を殺された前崎(松田一三)は菅沼組を壊滅に追い込んだ。そして羽佐間の葬儀を東京で大々的に執り行った義真会は、東京進出の狼煙を上げたのだった!前崎は武闘派の島谷(木村圭作)を東京に残し羽佐間のシマを仕切らせるが、津浪(白竜)の進言もあり、慎重派の新垣(大山大介)も東京に送ることに。
 黒岩(小沢和義)は義真会の東京進出を阻止すべく、兄弟盃で結ばれた連合組織・関東睦連合を結成。黒岩、そして木島(川本淳市)の二人理事体制でスタートさせた。前崎に殺された菅沼と懇意だった皆川(中山峻)はすぐに義真会を叩き潰すべきだと論じたが、黒岩は連合の結束を深めることに重きを置いた。連合内部で不穏な空気が漂う中、柳田(袴田吉彦)が五年の刑期を終え出所。柳田は菅沼の仇を討つことを表明、義真会と関東睦連合の緊張状態は、極限へと迫ることになる...!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p22/thumb001.png" />
@@ -26662,7 +26608,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20070/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261224095500 +0000" stop="20261224142000 +0000" catchup-id="AFJf1v6z9midPD">
-  <title>K-1 WORLD GP 2026～ -90kg世界最強決定トーナメント～ 後半</title>
+  <title>K-1 WORLD GP 2026~ -90kg Turnamen Terkuat Dunia~ ​​Babak kedua</title>
   <desc>2026年2月8日(日)に開催される「K-1 WORLD GP 2026」
 悲願のタイトルマッチを見据えた大久保琉唯がブアカーオの元へ修行へ!
 
@@ -26759,7 +26705,7 @@ SAHO vs ソフィア・ツォラキドゥ
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47820/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261224100000 +0000" stop="20261224113000 +0000" catchup-id="8fwRHbbUemQwmy">
-  <title>歌舞伎町黒社会2【無料1週間】</title>
+  <title>Kabukicho Black Society 2 [Gratis 1 minggu]</title>
   <desc>新宿・歌舞伎町のド真ん中で女性のスカウトをやっている元ホストの冴木司(北代高士)と作家志望で新宿ゴールデン街でバーテンダーをやっている大迫明利(山口大地)。司は女社長・美月(範田紗々)と距離を縮めていくが、美月が司の過去の話を聞くが答えようとしなかった。また額に残る傷跡。司がホストを辞めた理由とは?明利は城南連合のパーティーで被害にあった女優の卵・唯(小倉由菜)のことを献身的に支えていた。司と明利はパーティーの実態を雑誌にタレこみ、仕返しを果たしたが、城南連合の幹部・牧村譲二(高原知秀)が、タレこんだ二人の行方を捜していた-!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-81_s1_p2/thumb001.png" />
 </programme>
@@ -26790,14 +26736,6 @@ SAHO vs ソフィア・ツォラキドゥ
 優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p617/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261224100000 +0000" stop="20261224170000 +0000" catchup-id="B2fq6DCxdRrJjq">
-  <title>Daiwa Securities M League JETS x Klub Pertarungan Mahjong x BEAST x Bajak Laut</title>
-  <desc>「この熱狂を外へ」
-数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
-優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
-Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p618/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20261224101500 +0000" stop="20261224110500 +0000" catchup-id="9HhvCg1ADpRKzX">
   <title>オ・ジャリョンが行く 第27話</title>
@@ -26952,7 +26890,7 @@ LIGHTSUMとの楽しいクリスマスイブをお楽しみに！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-81_s1_p20/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261224113000 +0000" stop="20261224130000 +0000" catchup-id="8fwPxHoDA45Qs1">
-  <title>日本統一57【無料1週間】</title>
+  <title>Unifikasi Jepang 57 [Gratis 1 minggu]</title>
   <desc>浜田が死亡し、悠成会の問題は一件落着かと思われたが、横浜で中森組の半グレが襲われる事件が起きてしまう。松宮(本郷弦)はまたしても侠和会の仕業だと決め込み、調査。一方で、捕まっていた川上(中澤達也)と竜次(岸田タツヤ)が釈放時に何者かにより襲撃されてしまう。一連の襲撃事件で、侠和会を陥れようとしているのではないかと、岩尾(根岸大介)を疑う中島(舘昌美)だったが、氷室(本宮泰風)は何者かが侠和会と丸神会が対立するように裏で糸を引いているのではないかと考えていた。この直後から七人会関係者への襲撃事件が続発し、またしても何者かによる松宮への密告により、事件化してしまう。
 佐原(金馬貴之)は松宮警部の情報源を不審に思い、後をつける。氷室と山崎一門も、松宮の情報源を調べることに。一方で岩尾と話すため横浜に向かった田村(山口祥行)は、ある人物を見かける―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p57/thumb001.png" />
@@ -27213,7 +27151,7 @@ https://www.winticket.jp/keirin/matsusaka/racecard/2026122447/races?index=1</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2068_s1_p80/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261224130000 +0000" stop="20261224143000 +0000" catchup-id="8fwQd6VGPL3qw5">
-  <title>極道の紋章 レジェンド 第二十二章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 22 [Gratis 1 minggu]</title>
   <desc>東京で義真会の羽佐間組と関東睦会の菅沼組の抗争が勃発し、舎弟である羽佐間を殺された前崎(松田一三)は菅沼組を壊滅に追い込んだ。そして羽佐間の葬儀を東京で大々的に執り行った義真会は、東京進出の狼煙を上げたのだった!前崎は武闘派の島谷(木村圭作)を東京に残し羽佐間のシマを仕切らせるが、津浪(白竜)の進言もあり、慎重派の新垣(大山大介)も東京に送ることに。
 黒岩(小沢和義)は義真会の東京進出を阻止すべく、兄弟盃で結ばれた連合組織・関東睦連合を結成。黒岩、そして木島(川本淳市)の二人理事体制でスタートさせた。前崎に殺された菅沼と懇意だった皆川(中山峻)はすぐに義真会を叩き潰すべきだと論じたが、黒岩は連合の結束を深めることに重きを置いた。連合内部で不穏な空気が漂う中、柳田(袴田吉彦)が五年の刑期を終え出所。柳田は菅沼の仇を討つことを表明、義真会と関東睦連合の緊張状態は、極限へと迫ることになる...!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p22/thumb001.png" />
@@ -27550,7 +27488,7 @@ M-1に狂わされた男、野澤輸出の再挑戦に完全密着！
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-979_s1_p390/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261224160000 +0000" stop="20261224173000 +0000" catchup-id="8fwPxbP47tgk6B">
-  <title>歌舞伎町黒社会2【無料1週間】</title>
+  <title>Kabukicho Black Society 2 [Gratis 1 minggu]</title>
   <desc>新宿・歌舞伎町のド真ん中で女性のスカウトをやっている元ホストの冴木司(北代高士)と作家志望で新宿ゴールデン街でバーテンダーをやっている大迫明利(山口大地)。司は女社長・美月(範田紗々)と距離を縮めていくが、美月が司の過去の話を聞くが答えようとしなかった。また額に残る傷跡。司がホストを辞めた理由とは?明利は城南連合のパーティーで被害にあった女優の卵・唯(小倉由菜)のことを献身的に支えていた。司と明利はパーティーの実態を雑誌にタレこみ、仕返しを果たしたが、城南連合の幹部・牧村譲二(高原知秀)が、タレこんだ二人の行方を捜していた-!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-81_s1_p2/thumb001.png" />
 </programme>
@@ -28356,7 +28294,7 @@ https://www.winticket.jp/keirin/matsuyama/racecard/2026122375/races?index=3</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-1_s1_p2808/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261224233000 +0000" stop="20261225010000 +0000" catchup-id="8fwRJWM1YHEwTV">
-  <title>日本統一58【無料1週間】</title>
+  <title>Unifikasi Jepang 58 [Gratis 1 minggu]</title>
   <desc>岩尾(根岸大介)を撃った中森組・牧本(脇知弘)、有村(永岡佑)と鋼会・板垣(木村圭作)が逃走。氷室(本宮泰風)は、重傷を負った岩尾を病院へ連れていくことを優先する。
 病院に駆けつけた迫田(中野英雄)からの礼を、頑なに拒否する氷室と田村(山口祥行)。近々対立することを危惧し、鋼会という共通の敵がいながら結託することを避ける。
 横浜では、中森組組員で鋼会に取り込まれた人間を捜し出すべく、山崎一門を筆頭に、侠和会による人間狩りが始まろうとしていた。
@@ -28409,7 +28347,7 @@ https://www.winticket.jp/keirin/matsuyama/racecard/2026122375/races?index=3</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/195-1_s0_p6/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261225000000 +0000" stop="20261225010000 +0000" catchup-id="B9BpYzN5BUXvQw">
-  <title>DOCTORS2 最強の名医 第9話【無料2日間】</title>
+  <title>DOCTORS2 Dokter Terkuat Episode 9 [Gratis 2 hari]</title>
   <desc>肝臓ガンに加え、血管内平滑筋腫瘍という難病を併発している入院患者・奈加子(あめくみちこ)から、主治医になってくれるよう依頼された相良(沢村一樹)たち。だが、堂上総合病院には彼女の病気に対応出来る心臓血管外科が無い。相良は西都大学病院を訪れ、医学部長の松田(小日向文世)に合同オペを持ちかける。
 
 今までに例のない民間病院との合同オペに、消化器外科の諸星(篠井英介)や心臓血管外科の東条(野村宏伸)をはじめ院内から猛反対を受ける松田。一方、堂上総合病院でも当然のように反発する森山(高嶋政伸)をはじめ、たまき(野際陽子)、和枝(伊藤蘭)、佐知(比嘉愛未)らも不安を隠せない。
@@ -28501,7 +28439,7 @@ https://www.winticket.jp/keirin/matsuyama/racecard/2026122375/races?index=3</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47835/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261225010000 +0000" stop="20261225023000 +0000" catchup-id="8fwPyCYk3ZuQYX">
-  <title>極道の紋章 レジェンド 第二十三章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 23 [Gratis 1 minggu]</title>
   <desc>東京での抗争により菅沼組を壊滅に追い込んだ義真会の前崎(松田一三)と津浪(白竜)。菅沼の兄弟分だった柳田組の組長柳田(袴田吉彦)による仇討ちにより、関東睦連合との全面戦争寸前となる。しかし、関東睦連合理事長の黒岩(小沢和義)が柳田を抑え込み、その場を収める。間一髪で全面戦争を避け、痛み分けになった両者。その結果、菅沼組の残党たちによる不満が爆発し、徐々に一度ついた抗争の火種が大きく広がってゆく。その最中、警察に突然拘留される柳田、しかしそれは、警察に手を回し柳田の動きを封じこめようとした黒岩の策略であった...。
 一方名古屋では、義真会傘下の橋本組のシノギであるトミタ自動車へ、松原組が嫌がらせや脅迫を頻繁に行っていた。その松原組の後ろには、関東睦連合の傘下・深澤組が糸を引いており、名古屋でも関東睦連合との火種が生まれる。手に負えなくなり前崎に助けを求める橋本。また新たな抗争が始まろうとしていた...!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p23/thumb001.png" />
@@ -28834,7 +28772,7 @@ Rd.10 ラリー・フィンランド厳選SSを8月1日(土)〜2日(日)で放�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-66_s1_p43/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261225040000 +0000" stop="20261225053000 +0000" catchup-id="8fwRJovrW7rGgf">
-  <title>日本統一58【無料1週間】</title>
+  <title>Unifikasi Jepang 58 [Gratis 1 minggu]</title>
   <desc>岩尾(根岸大介)を撃った中森組・牧本(脇知弘)、有村(永岡佑)と鋼会・板垣(木村圭作)が逃走。氷室(本宮泰風)は、重傷を負った岩尾を病院へ連れていくことを優先する。
 病院に駆けつけた迫田(中野英雄)からの礼を、頑なに拒否する氷室と田村(山口祥行)。近々対立することを危惧し、鋼会という共通の敵がいながら結託することを避ける。
 横浜では、中森組組員で鋼会に取り込まれた人間を捜し出すべく、山崎一門を筆頭に、侠和会による人間狩りが始まろうとしていた。
@@ -28951,7 +28889,7 @@ https://abema.tv/video/title/444-15?s=444-15_s40
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s6_p5/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261225053000 +0000" stop="20261225070000 +0000" catchup-id="8fwPyW8b1QWjmh">
-  <title>極道の紋章 レジェンド 第二十三章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 23 [Gratis 1 minggu]</title>
   <desc>東京での抗争により菅沼組を壊滅に追い込んだ義真会の前崎(松田一三)と津浪(白竜)。菅沼の兄弟分だった柳田組の組長柳田(袴田吉彦)による仇討ちにより、関東睦連合との全面戦争寸前となる。しかし、関東睦連合理事長の黒岩(小沢和義)が柳田を抑え込み、その場を収める。間一髪で全面戦争を避け、痛み分けになった両者。その結果、菅沼組の残党たちによる不満が爆発し、徐々に一度ついた抗争の火種が大きく広がってゆく。その最中、警察に突然拘留される柳田、しかしそれは、警察に手を回し柳田の動きを封じこめようとした黒岩の策略であった...。
 一方名古屋では、義真会傘下の橋本組のシノギであるトミタ自動車へ、松原組が嫌がらせや脅迫を頻繁に行っていた。その松原組の後ろには、関東睦連合の傘下・深澤組が糸を引いており、名古屋でも関東睦連合との火種が生まれる。手に負えなくなり前崎に助けを求める橋本。また新たな抗争が始まろうとしていた...!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p23/thumb001.png" />
@@ -29191,7 +29129,7 @@ https://www.winticket.jp/keirin/tamano/racecard/2026122361/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47842/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261225080000 +0000" stop="20261225090400 +0000" catchup-id="8conR7beduLwif">
-  <title>DOCTORS2 最強の名医 第9話【無料2日間】</title>
+  <title>DOCTORS2 Dokter Terkuat Episode 9 [Gratis 2 hari]</title>
   <desc>肝臓ガンに加え、血管内平滑筋腫瘍という難病を併発している入院患者・奈加子(あめくみちこ)から、主治医になってくれるよう依頼された相良(沢村一樹)たち。だが、堂上総合病院には彼女の病気に対応出来る心臓血管外科が無い。相良は西都大学病院を訪れ、医学部長の松田(小日向文世)に合同オペを持ちかける。
 
 今までに例のない民間病院との合同オペに、消化器外科の諸星(篠井英介)や心臓血管外科の東条(野村宏伸)をはじめ院内から猛反対を受ける松田。一方、堂上総合病院でも当然のように反発する森山(高嶋政伸)をはじめ、たまき(野際陽子)、和枝(伊藤蘭)、佐知(比嘉愛未)らも不安を隠せない。
@@ -29370,7 +29308,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-98_s70_p101/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261225094500 +0000" stop="20261225135000 +0000" catchup-id="9QBhJeGFDY5CBZ">
-  <title>K-1 GENKI 2026 第2部 4.11</title>
+  <title>K-1 GENKI 2026 Bagian 2 4.11</title>
   <desc>2026年4月11日に開催された「K-1 GENKI 2026」の様子をABEMAにて配信!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/154-152_s30_p6/thumb001.png" />
 </programme>
@@ -29396,7 +29334,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47844/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261225100000 +0000" stop="20261225110400 +0000" catchup-id="8conRRBVbjxGwq">
-  <title>DOCTORS2 最強の名医 第9話【無料2日間】</title>
+  <title>DOCTORS2 Dokter Terkuat Episode 9 [Gratis 2 hari]</title>
   <desc>肝臓ガンに加え、血管内平滑筋腫瘍という難病を併発している入院患者・奈加子(あめくみちこ)から、主治医になってくれるよう依頼された相良(沢村一樹)たち。だが、堂上総合病院には彼女の病気に対応出来る心臓血管外科が無い。相良は西都大学病院を訪れ、医学部長の松田(小日向文世)に合同オペを持ちかける。
 
 今までに例のない民間病院との合同オペに、消化器外科の諸星(篠井英介)や心臓血管外科の東条(野村宏伸)をはじめ院内から猛反対を受ける松田。一方、堂上総合病院でも当然のように反発する森山(高嶋政伸)をはじめ、たまき(野際陽子)、和枝(伊藤蘭)、佐知(比嘉愛未)らも不安を隠せない。
@@ -29463,21 +29401,13 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p619/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261225100000 +0000" stop="20261225170000 +0000" catchup-id="B2fq4hXjZnKqEo">
-  <title>Liga M Daiwa Securities JETS×ABEMAS×Phoenix×Raiden</title>
-  <desc>「この熱狂を外へ」
-数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
-優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
-Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p620/thumb001.png" />
-</programme>
 <programme channel="asia-drama" start="20261225100500 +0000" stop="20261225113500 +0000" catchup-id="9HhvCgK66cjs99">
   <title>誰も知らない 第1〜2話</title>
   <desc>聖痕事件で親友のチェ・スジョンを失ったチャ・ヨンジン。スジョンの電話に出なかったことを後悔するヨンジンのもとに、犯人から連絡が来る。19年後、犯人を捕まえるために刑事となっていたヨンジンは事件を追い続けていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-203_s1_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261225101500 +0000" stop="20261225123000 +0000" catchup-id="EoYHJkuwyrA9bu">
-  <title>世界の果てに、くるま置いてきた #12~13</title>
+  <title>Saya meninggalkan mobil saya di ujung dunia #12~13</title>
   <desc>ブータンの財政を支える水力発電所を後にし、ミュージック・フェスに向かう3人。
 その夜、撮れ高を作ろうと熱唱するくるま…一体なぜ!?
 
@@ -29573,7 +29503,7 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s2_p5/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20261225110000 +0000" stop="20261225151000 +0000" catchup-id="9LvhYSsPeCuHdh">
-  <title>ハベクの新婦 第2〜4話【ナム・ジュヒョク主演】</title>
+  <title>Pengantin Habaek Episode 2-4 [Dibintangi oleh Nam Joo-hyuk]</title>
   <desc>自分は神の使用人の子孫だと自覚していないソア。ハベクは彼女を覚醒させようと、キスをする。それでも目は覚めず、ソアはハベクを避ける。だが、その日以来、幻聴が聞こえるように。一方、ハベクはかつて水国から逃げた神ゴルリンと再会する。神力を失っているせいで、襲いかかったゴルリンに唇を奪われ体に異変が...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-64_s1_p2/thumb001.png" />
 </programme>
@@ -29613,7 +29543,7 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/210-18_s1_p26/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261225113000 +0000" stop="20261225130000 +0000" catchup-id="8fwQZm5UgHRgxo">
-  <title>日本統一58【無料1週間】</title>
+  <title>Unifikasi Jepang 58 [Gratis 1 minggu]</title>
   <desc>岩尾(根岸大介)を撃った中森組・牧本(脇知弘)、有村(永岡佑)と鋼会・板垣(木村圭作)が逃走。氷室(本宮泰風)は、重傷を負った岩尾を病院へ連れていくことを優先する。
 病院に駆けつけた迫田(中野英雄)からの礼を、頑なに拒否する氷室と田村(山口祥行)。近々対立することを危惧し、鋼会という共通の敵がいながら結託することを避ける。
 横浜では、中森組組員で鋼会に取り込まれた人間を捜し出すべく、山崎一門を筆頭に、侠和会による人間狩りが始まろうとしていた。
@@ -29846,7 +29776,7 @@ ABEMA公式SNSでの事前投票でコンセプトを決定するスペシャル
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p150/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261225130000 +0000" stop="20261225143000 +0000" catchup-id="8fwPuFyGQr4b7u">
-  <title>極道の紋章 レジェンド 第二十三章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 23 [Gratis 1 minggu]</title>
   <desc>東京での抗争により菅沼組を壊滅に追い込んだ義真会の前崎(松田一三)と津浪(白竜)。菅沼の兄弟分だった柳田組の組長柳田(袴田吉彦)による仇討ちにより、関東睦連合との全面戦争寸前となる。しかし、関東睦連合理事長の黒岩(小沢和義)が柳田を抑え込み、その場を収める。間一髪で全面戦争を避け、痛み分けになった両者。その結果、菅沼組の残党たちによる不満が爆発し、徐々に一度ついた抗争の火種が大きく広がってゆく。その最中、警察に突然拘留される柳田、しかしそれは、警察に手を回し柳田の動きを封じこめようとした黒岩の策略であった...。
 一方名古屋では、義真会傘下の橋本組のシノギであるトミタ自動車へ、松原組が嫌がらせや脅迫を頻繁に行っていた。その松原組の後ろには、関東睦連合の傘下・深澤組が糸を引いており、名古屋でも関東睦連合との火種が生まれる。手に負えなくなり前崎に助けを求める橋本。また新たな抗争が始まろうとしていた...!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p23/thumb001.png" />
@@ -29968,7 +29898,7 @@ Delgermuru拳信王 vs 相内 誠</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47848/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261225140000 +0000" stop="20261225150400 +0000" catchup-id="8coo1g8PGcsE8w">
-  <title>DOCTORS2 最強の名医 第9話【無料2日間】</title>
+  <title>DOCTORS2 Dokter Terkuat Episode 9 [Gratis 2 hari]</title>
   <desc>肝臓ガンに加え、血管内平滑筋腫瘍という難病を併発している入院患者・奈加子(あめくみちこ)から、主治医になってくれるよう依頼された相良(沢村一樹)たち。だが、堂上総合病院には彼女の病気に対応出来る心臓血管外科が無い。相良は西都大学病院を訪れ、医学部長の松田(小日向文世)に合同オペを持ちかける。
 
 今までに例のない民間病院との合同オペに、消化器外科の諸星(篠井英介)や心臓血管外科の東条(野村宏伸)をはじめ院内から猛反対を受ける松田。一方、堂上総合病院でも当然のように反発する森山(高嶋政伸)をはじめ、たまき(野際陽子)、和枝(伊藤蘭)、佐知(比嘉愛未)らも不安を隠せない。
@@ -30244,7 +30174,7 @@ TVアニメ『夜桜さんちの大作戦』新章、作戦開始!!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-154_s1_p12/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261225154500 +0000" stop="20261225195000 +0000" catchup-id="9HhwXgNY56tEU7">
-  <title>大風水 第20〜22話</title>
+  <title>Feng Shui Besar Episode 20-22</title>
   <desc>国王を殺したイニムは王宮を掌握していた。さらにはソンゲも呼び出し殺そうとする。しかしチサンがそれに気づき、ソンゲは九死に一生を得た。そしてイニムはモニノを新しい王にしようと躍起になる。チサンはヘインと結婚することを決意した。それを知ったジョングンは邪魔をしようする。チサンはもう一度ヒョミョンに許しを請うために会いに行ったが、そこで2人の結婚に反対する本当の理由を聞かされチサンはぼう然とする。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-150_s1_p20/thumb001.png" />
 </programme>
@@ -30964,7 +30894,7 @@ TVアニメ『夜桜さんちの大作戦』新章、作戦開始!!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s2026_p18/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20261225220000 +0000" stop="20261226023000 +0000" catchup-id="8j5kKug7Mdhhno">
-  <title>X-ファイル Season 4 第8〜12話</title>
+  <title>X-Files Musim 4 Episode 8-12</title>
   <desc>1908年ロシアに落下した巨大隕石の謎。ホノルル空港の税関で、ロシアから外交ビザで到着した男の手荷物を調べていた検査官が何らかの菌に感染して死亡した。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s4_p108/thumb001.png" />
 </programme>
@@ -31130,7 +31060,7 @@ https://www.winticket.jp/keirin/sasebo/racecard/2026122685/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-24_s6_p5/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261225233000 +0000" stop="20261226010000 +0000" catchup-id="8fwQafq1ZoFgeK">
-  <title>日本統一59【無料1週間】</title>
+  <title>Unifikasi Jepang 59 [Gratis 1 minggu]</title>
   <desc>ある日、氷室(本宮泰風)と田村(山口祥行)、山崎一門がニュースを見ていると、衝撃的な速報が流れる。暴力団関係者が立てこもり、駆け付けた警察官に発砲しているのだ。現場が所沢だと知った氷室は、杉政組のシマではないかと思案。特捜班の佐原(金馬貴之)によると、事件のきっかけは、シャブの元締めが杉政組の組員・剛田だという密告が入ったからだというが、杉政組組長・宮園がそんなことをするはずがないと氷室は納得できずにいた。ところが、剛田の事務所からは、大量の銃火器やシャブが押収される。宮園は責任を取り、杉政組の解散を宣言。杉政のシマは宙に浮くことに。それをきっかけに、関東七人会と侠和会の抗争が始まる。所沢で、シャブの出処を巡り、様々な疑惑が浮上する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p59/thumb001.png" />
 </programme>
@@ -31225,7 +31155,7 @@ https://www.winticket.jp/keirin/sasebo/racecard/2026122685/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47859/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261226010000 +0000" stop="20261226023000 +0000" catchup-id="8fwPvAioJMtaoR">
-  <title>極道の紋章 レジェンド 第二十四章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 24 [Gratis 1 minggu]</title>
   <desc>前回の名古屋抗争直後、義真会の前崎(松田一三)と橋本組組長は、警察から徹底的に目を付けられることとなった。そんな中、謎の殺し屋に羽佐間組組長・蓮見が銃撃される。
 警察、関東睦連合、義真会と三つ巴の緊迫状態の中、菅沼組の仇討ちを仕掛け、警察に拘留されていた柳田(袴田吉彦)が釈放される。そして関東睦連合理事長・黒岩(小沢和義)は津浪(白竜)との因縁をけしかけ、柳田を連合に勧誘する。だが、柳田は黒岩の打診を強く拒み、津浪との直接対決をするため、横浜へと一人向かう。一方、関東睦連合は手薄な福島へと侵攻、義真会の東北のシマを荒らす。
 東京では、独立派の木俣組組長の暗躍により、皆川に連合脱退をそそのかし、皆川組と木俣は連合の許可なく、義真会の新垣らに宣戦布告する。陰で例の殺し屋に報酬を渡す木俣。襲撃の黒幕は木俣であった。木俣組にかちこみをかける前崎。木俣組は徹底抗戦で迎え、前崎らと砲煙弾雨の銃撃戦を繰り広げる。そしてとうとう、東京抗争にけじめをつける。
@@ -31238,7 +31168,7 @@ https://www.winticket.jp/keirin/sasebo/racecard/2026122685/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-150_s6_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261226010000 +0000" stop="20261226030400 +0000" catchup-id="9QBhE6oYxjSVLT">
-  <title>釣りバカ日誌19 ようこそ!鈴木建設御一行様</title>
+  <title>Buku Harian Idiot Memancing 19 Selamat datang! Grup Konstruksi Suzuki</title>
   <desc>会長になって相変わらず多忙なスーさんこと鈴木一之助(三國連太郎)。一方、相変わらず会社より釣りが命、元気が取り柄のハマちゃんこと浜崎伝助(西田敏行)。ある日、ハマちゃんが会社の健康診断にひっかかった。胃カメラを飲む、飲まないの大騒ぎとなり、総務部の派遣社員、河井波子(常盤貴子)はお手上げ。そんなやりとりを見過ごせず声をかけたのが、伝助の新しい部下・高田大輔(山本太郎)だった。実は大輔は大企業・高田製薬の御曹司なのだが、親の七光りを嫌う生真面目な若者で、一之助も大いに期待している存在だった。そんな中、ハマちゃんは部下の大輔ら営業三課の仲間たちと大分県へ社員旅行に出かける。旅行の幹事は波子。ハマちゃんは波子の兄、康平(竹内 力)が漁師だと知り、「釣りのついでに社員旅行に参加する」という本末転倒な誓いを胸にさっそく釣りの手配を頼むのだが・・・!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/319-64_s1_p1/thumb001.png" />
 </programme>
@@ -31383,7 +31313,7 @@ https://www.winticket.jp/keirin/toride/racecard/2026122523/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-95_s2_p1/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261226025000 +0000" stop="20261226072000 +0000" catchup-id="9HhvwRW8nxo2bh">
-  <title>この結婚は社内秘で 第16〜20話</title>
+  <title>Pernikahan ini adalah rahasia perusahaan Episode 16-20</title>
   <desc>饒静(ラオ・ジン)と趙方剛(ジャオ・ファンガン)にホテルで見つかった昱恒(ユーホン)は、出張のついでに来たとごまかし、その場を乗り切る。凌惟依(リン・ウェイイー)は斉郁(チー・ユー)を父親に紹介するが、2人の関係は棚上げになってしまう。春節を迎え、趙方剛は正月用品を抱え一人暮らしの饒静を訪ねる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-85_s1_p16/thumb001.png" />
 </programme>
@@ -31497,7 +31427,7 @@ https://www.winticket.jp/keirin/toride/racecard/2026122523/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47862/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261226040000 +0000" stop="20261226053000 +0000" catchup-id="8fwRFn6ukuqSwZ">
-  <title>日本統一59【無料1週間】</title>
+  <title>Unifikasi Jepang 59 [Gratis 1 minggu]</title>
   <desc>ある日、氷室(本宮泰風)と田村(山口祥行)、山崎一門がニュースを見ていると、衝撃的な速報が流れる。暴力団関係者が立てこもり、駆け付けた警察官に発砲しているのだ。現場が所沢だと知った氷室は、杉政組のシマではないかと思案。特捜班の佐原(金馬貴之)によると、事件のきっかけは、シャブの元締めが杉政組の組員・剛田だという密告が入ったからだというが、杉政組組長・宮園がそんなことをするはずがないと氷室は納得できずにいた。ところが、剛田の事務所からは、大量の銃火器やシャブが押収される。宮園は責任を取り、杉政組の解散を宣言。杉政のシマは宙に浮くことに。それをきっかけに、関東七人会と侠和会の抗争が始まる。所沢で、シャブの出処を巡り、様々な疑惑が浮上する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p59/thumb001.png" />
 </programme>
@@ -31607,7 +31537,7 @@ RISE女子トーナメント決勝戦 第13試合 寺山 日葵 vs 紅 絹
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/464-10_s210_p6/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261226053000 +0000" stop="20261226070000 +0000" catchup-id="8fwRvanxzBot1d">
-  <title>極道の紋章 レジェンド 第二十四章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 24 [Gratis 1 minggu]</title>
   <desc>前回の名古屋抗争直後、義真会の前崎(松田一三)と橋本組組長は、警察から徹底的に目を付けられることとなった。そんな中、謎の殺し屋に羽佐間組組長・蓮見が銃撃される。
 警察、関東睦連合、義真会と三つ巴の緊迫状態の中、菅沼組の仇討ちを仕掛け、警察に拘留されていた柳田(袴田吉彦)が釈放される。そして関東睦連合理事長・黒岩(小沢和義)は津浪(白竜)との因縁をけしかけ、柳田を連合に勧誘する。だが、柳田は黒岩の打診を強く拒み、津浪との直接対決をするため、横浜へと一人向かう。一方、関東睦連合は手薄な福島へと侵攻、義真会の東北のシマを荒らす。
 東京では、独立派の木俣組組長の暗躍により、皆川に連合脱退をそそのかし、皆川組と木俣は連合の許可なく、義真会の新垣らに宣戦布告する。陰で例の殺し屋に報酬を渡す木俣。襲撃の黒幕は木俣であった。木俣組にかちこみをかける前崎。木俣組は徹底抗戦で迎え、前崎らと砲煙弾雨の銃撃戦を繰り広げる。そしてとうとう、東京抗争にけじめをつける。
@@ -31853,7 +31783,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-109_s1_p40/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261226080500 +0000" stop="20261226102000 +0000" catchup-id="8cook86XbXitQP">
-  <title>【再】FIBAアジアカップ2025 準々決勝進出決定戦 日本vsレバノン</title>
+  <title>[Ulangi] Laga penentuan perempatfinal Piala Asia FIBA ​​2025 Jepang vs Lebanon</title>
   <desc>バスケ男子日本代表がアジアNo.1を懸けて争う「FIBAアジアカップ2025」
 目指すは、54年ぶりのアジア制覇。
 大注目の熱戦をアベマ・テレビ朝日系列で無料生中継!</desc>
@@ -31990,7 +31920,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s10000_p1039/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261226100000 +0000" stop="20261226120500 +0000" catchup-id="8fwQeKMKD1wHrw">
-  <title>釣りバカ日誌19 ようこそ!鈴木建設御一行様</title>
+  <title>Buku Harian Idiot Memancing 19 Selamat datang! Grup Konstruksi Suzuki</title>
   <desc>会長になって相変わらず多忙なスーさんこと鈴木一之助(三國連太郎)。一方、相変わらず会社より釣りが命、元気が取り柄のハマちゃんこと浜崎伝助(西田敏行)。ある日、ハマちゃんが会社の健康診断にひっかかった。胃カメラを飲む、飲まないの大騒ぎとなり、総務部の派遣社員、河井波子(常盤貴子)はお手上げ。そんなやりとりを見過ごせず声をかけたのが、伝助の新しい部下・高田大輔(山本太郎)だった。実は大輔は大企業・高田製薬の御曹司なのだが、親の七光りを嫌う生真面目な若者で、一之助も大いに期待している存在だった。そんな中、ハマちゃんは部下の大輔ら営業三課の仲間たちと大分県へ社員旅行に出かける。旅行の幹事は波子。ハマちゃんは波子の兄、康平(竹内 力)が漁師だと知り、「釣りのついでに社員旅行に参加する」という本末転倒な誓いを胸にさっそく釣りの手配を頼むのだが・・・!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/319-64_s1_p1/thumb001.png" />
 </programme>
@@ -32161,7 +32091,7 @@ K-1アマチュア~THE MASTERS~ -60kgスペシャルファイト
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-49_s5_p9/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261226112000 +0000" stop="20261226153500 +0000" catchup-id="9HhvCgA7YEA2nK">
-  <title>カンテク〜運命の愛〜 第25〜30話</title>
+  <title>Kantech ~Cinta yang Takdir~ Episode 25-30</title>
   <desc>ウンボを守ろうと盾になったヨウルは、ケピョンに銃で撃たれ命を落としてしまい、ウンボは王の腕の中でとめどなく涙を流す。そんな中、尋問にかけられたケピョンは、ヨンジとの約束を守り固く口を閉ざしていたが、死刑を恐れた間者の羅将が黒幕はチョ・フンギョンだと白状し...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-40_s1_p25/thumb001.png" />
 </programme>
@@ -32181,7 +32111,7 @@ K-1アマチュア~THE MASTERS~ -60kgスペシャルファイト
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-152_s10_p108/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261226113000 +0000" stop="20261226130000 +0000" catchup-id="8fwQbaaYTK5gKq">
-  <title>日本統一59【無料1週間】</title>
+  <title>Unifikasi Jepang 59 [Gratis 1 minggu]</title>
   <desc>ある日、氷室(本宮泰風)と田村(山口祥行)、山崎一門がニュースを見ていると、衝撃的な速報が流れる。暴力団関係者が立てこもり、駆け付けた警察官に発砲しているのだ。現場が所沢だと知った氷室は、杉政組のシマではないかと思案。特捜班の佐原(金馬貴之)によると、事件のきっかけは、シャブの元締めが杉政組の組員・剛田だという密告が入ったからだというが、杉政組組長・宮園がそんなことをするはずがないと氷室は納得できずにいた。ところが、剛田の事務所からは、大量の銃火器やシャブが押収される。宮園は責任を取り、杉政組の解散を宣言。杉政のシマは宙に浮くことに。それをきっかけに、関東七人会と侠和会の抗争が始まる。所沢で、シャブの出処を巡り、様々な疑惑が浮上する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p59/thumb001.png" />
 </programme>
@@ -32422,7 +32352,7 @@ https://www.winticket.jp/keirin/matsusaka/racecard/2026122447/races?index=3</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-86_s1_p7/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261226130000 +0000" stop="20261226143000 +0000" catchup-id="8fwRGPGbgb47Pu">
-  <title>極道の紋章 レジェンド 第二十四章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 24 [Gratis 1 minggu]</title>
   <desc>前回の名古屋抗争直後、義真会の前崎(松田一三)と橋本組組長は、警察から徹底的に目を付けられることとなった。そんな中、謎の殺し屋に羽佐間組組長・蓮見が銃撃される。
 警察、関東睦連合、義真会と三つ巴の緊迫状態の中、菅沼組の仇討ちを仕掛け、警察に拘留されていた柳田(袴田吉彦)が釈放される。そして関東睦連合理事長・黒岩(小沢和義)は津浪(白竜)との因縁をけしかけ、柳田を連合に勧誘する。だが、柳田は黒岩の打診を強く拒み、津浪との直接対決をするため、横浜へと一人向かう。一方、関東睦連合は手薄な福島へと侵攻、義真会の東北のシマを荒らす。
 東京では、独立派の木俣組組長の暗躍により、皆川に連合脱退をそそのかし、皆川組と木俣は連合の許可なく、義真会の新垣らに宣戦布告する。陰で例の殺し屋に報酬を渡す木俣。襲撃の黒幕は木俣であった。木俣組にかちこみをかける前崎。木俣組は徹底抗戦で迎え、前崎らと砲煙弾雨の銃撃戦を繰り広げる。そしてとうとう、東京抗争にけじめをつける。
@@ -33339,7 +33269,7 @@ HIPHOP界隈で今注目のトピックスについて深堀り！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p280/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20261226220000 +0000" stop="20261227023000 +0000" catchup-id="8j5kGaGKeb5YpX">
-  <title>X-ファイル Season 4 第13〜17話</title>
+  <title>X-Files Musim 4 Episode 13-17</title>
   <desc>モルダーの休暇中、スカリーはハンサムなバツイチ男に心が引かれてしまう。彼はまるで意志を持っているような、ベティ・ペイジに似たタトゥーを入れていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s4_p113/thumb001.png" />
 </programme>
@@ -33354,7 +33284,7 @@ HIPHOP界隈で今注目のトピックスについて深堀り！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-216_s1_p25/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261226220200 +0000" stop="20261226233000 +0000" catchup-id="8fwRGzSHcGGmrF">
-  <title>麻雀破壊神 むこうぶち傀 第1話</title>
+  <title>Dewa Penghancur Mahjong Mukoubuchi Episode 1</title>
   <desc>御無礼!!天獅子悦也原作による人気コミック「高レート裏麻雀列伝 むこうぶち(竹書房刊)」の待望の映像化、新シリーズ第1弾!
 アフリカで呪術師から魔術を教わったのだと言う男・与田(川本淳市)は直観力の優れた男で、傀(金子昇)とも互角に闘うことが出来る雀士だった。その腕を見込んだ商事会社の社長・松井(下元史朗)からヤクザの花会への誘いを受ける。マンション麻雀だが高レート、勝てば大金が入る。利益を稼ぎ出そうとする与田とヤクザとの付き合いで参加しなければといけない松井との利害関係が一致して、花会へ向かうが、そこには傀が参加していた。与田は傀との決着をつけようとするのだが・・・。&quot;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-7_s1_p1/thumb001.png" />
@@ -33497,7 +33427,7 @@ https://www.winticket.jp/keirin/sasebo/racecard/2026122685/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p75/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261226233000 +0000" stop="20261227010000 +0000" catchup-id="8fwPwge27YwEwH">
-  <title>日本統一60【無料1週間】</title>
+  <title>Unifikasi Jepang 60 [Gratis 1 minggu]</title>
   <desc>杉政組の清水(前田恭明)と高橋(合田雅吏)を潰すため、争いを起こした氷室(本宮泰風)。所沢で出回るシャブや、武器の密輸に関わっているのが高橋だと突き止めたが、口を割る前に高橋は自殺。杉政組の抗争のきっかけが侠和会と知った丸神会は介入。東西二大組織が直接対決の時を迎えることとなった。
 そんな最中、丈治(北代高士)は所沢に事務所を構え、所沢は侠和会と丸神会によって二分されることに。特捜班の松宮(本郷弦)と佐原(金馬貴之)が目を光らせている中、氷室と田村(山口祥行)の指示を受けた山崎一門は、シャブの売人を探していた。
 ”ルビー”という人間がシャブを仕切っているところまではたどり着いたものの、ルビーの正体が分からず苦戦。
@@ -33542,7 +33472,7 @@ MASAKING vs 田丸辰
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-7_s0_p79/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261226233100 +0000" stop="20261227040000 +0000" catchup-id="91N1bNFDfmFxGo">
-  <title>ポケットモンスター アドバンスジェネレーション #153〜161【無料1週間】</title>
+  <title>Pokemon Advanced Generation #153-161 [gratis 1 minggu]</title>
   <desc>いよいよバトルドームに辿り着いたサトシたち。この地のフロンティアブレーン、ヒースは観客から熱狂的に支持されている大人気のスーパースターだった。様々な演出でショーアップされた会場の雰囲気に圧倒されるサトシ。ほのおタイプのウインディとみずタイプのラグラージのコンビで戦いを挑むヒースに対して、サトシはヘイガニとオオスバメで対抗。だが、相手の一歩先を読むヒースの頭脳的な戦略に、サトシたちの攻撃はダメージを与えられずに反撃されてしまう。サトシはこのまま満足に攻めることもできないのか！？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-25_s1_p153/thumb001.png" />
 </programme>
@@ -33673,7 +33603,7 @@ MASAKING vs 田丸辰
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47883/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227010000 +0000" stop="20261227023000 +0000" catchup-id="8fwQcVL5Lpug1M">
-  <title>極道の紋章 レジェンド 第二十五章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 25 [1 minggu gratis]</title>
   <desc>津浪(白竜)は福島の抗争が深刻化すると踏み、前崎(松田一三)を福島に送り込んだ。福島開発の利権をめぐり、関東睦連合理事長・黒岩(小沢和義)の指示により白鳥組組長・白鳥が蔵田建設へ圧力をかける。古くから福島を牛耳っていた義真会川上組組長・川上は、それを苦虫を嚙み潰すような思いでいた。そんな中、蔵田建設・沢渡は金村組組長・金村に人探しの依頼をする。不信に思った金村は元柳田組組長・柳田(袴田吉彦)に、協力を求める。ある日、川谷組組員が街中を歩いていると、ヤクザに執拗に追われ逃げている蔵田建設・後藤に出会う。ヤクザを追い払った川谷組組員に後藤は、自分を匿って欲しいと懇願する。白鳥は沢渡より相談があるとの連絡を受け、蔵田建設へ向かった。しかし白鳥は蔵田建設を出た直後、狙撃され、殺されてしまう。白鳥組組員は川上組の仕業と思い、すぐに報復を仕掛ける。事態を収束させる為、前崎は白鳥組との話し合いの場を設けるが、黒岩が割り込んだ事により、話はまとまらずに終わる。一連の事件により、津浪は新たな敵の暗躍を予感するのであった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p25/thumb001.png" />
 </programme>
@@ -33958,7 +33888,7 @@ FIBAアジアカップ2025 メンバーの生き残りを懸けたアピール�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47886/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227040000 +0000" stop="20261227053000 +0000" catchup-id="8fwPwzDs5PYaAT">
-  <title>日本統一60【無料1週間】</title>
+  <title>Unifikasi Jepang 60 [Gratis 1 minggu]</title>
   <desc>杉政組の清水(前田恭明)と高橋(合田雅吏)を潰すため、争いを起こした氷室(本宮泰風)。所沢で出回るシャブや、武器の密輸に関わっているのが高橋だと突き止めたが、口を割る前に高橋は自殺。杉政組の抗争のきっかけが侠和会と知った丸神会は介入。東西二大組織が直接対決の時を迎えることとなった。
 そんな最中、丈治(北代高士)は所沢に事務所を構え、所沢は侠和会と丸神会によって二分されることに。特捜班の松宮(本郷弦)と佐原(金馬貴之)が目を光らせている中、氷室と田村(山口祥行)の指示を受けた山崎一門は、シャブの売人を探していた。
 ”ルビー”という人間がシャブを仕切っているところまではたどり着いたものの、ルビーの正体が分からず苦戦。
@@ -34044,7 +33974,7 @@ FIBAアジアカップ2025 メンバーの生き残りを懸けたアピール�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-81_s1_p73/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227053000 +0000" stop="20261227070000 +0000" catchup-id="8fwQcnuvJfX1EX">
-  <title>極道の紋章 レジェンド 第二十五章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 25 [1 minggu gratis]</title>
   <desc>津浪(白竜)は福島の抗争が深刻化すると踏み、前崎(松田一三)を福島に送り込んだ。福島開発の利権をめぐり、関東睦連合理事長・黒岩(小沢和義)の指示により白鳥組組長・白鳥が蔵田建設へ圧力をかける。古くから福島を牛耳っていた義真会川上組組長・川上は、それを苦虫を嚙み潰すような思いでいた。そんな中、蔵田建設・沢渡は金村組組長・金村に人探しの依頼をする。不信に思った金村は元柳田組組長・柳田(袴田吉彦)に、協力を求める。ある日、川谷組組員が街中を歩いていると、ヤクザに執拗に追われ逃げている蔵田建設・後藤に出会う。ヤクザを追い払った川谷組組員に後藤は、自分を匿って欲しいと懇願する。白鳥は沢渡より相談があるとの連絡を受け、蔵田建設へ向かった。しかし白鳥は蔵田建設を出た直後、狙撃され、殺されてしまう。白鳥組組員は川上組の仕業と思い、すぐに報復を仕掛ける。事態を収束させる為、前崎は白鳥組との話し合いの場を設けるが、黒岩が割り込んだ事により、話はまとまらずに終わる。一連の事件により、津浪は新たな敵の暗躍を予感するのであった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p25/thumb001.png" />
 </programme>
@@ -34493,7 +34423,7 @@ J1“初昇格”チーム「FC町田ゼルビア」躍進の裏側に迫る…!
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-25_s1_p162/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227100200 +0000" stop="20261227113000 +0000" catchup-id="8fwQd6VmGW8LTh">
-  <title>麻雀破壊神 むこうぶち傀 第1話</title>
+  <title>Dewa Penghancur Mahjong Mukoubuchi Episode 1</title>
   <desc>御無礼!!天獅子悦也原作による人気コミック「高レート裏麻雀列伝 むこうぶち(竹書房刊)」の待望の映像化、新シリーズ第1弾!
 アフリカで呪術師から魔術を教わったのだと言う男・与田(川本淳市)は直観力の優れた男で、傀(金子昇)とも互角に闘うことが出来る雀士だった。その腕を見込んだ商事会社の社長・松井(下元史朗)からヤクザの花会への誘いを受ける。マンション麻雀だが高レート、勝てば大金が入る。利益を稼ぎ出そうとする与田とヤクザとの付き合いで参加しなければといけない松井との利害関係が一致して、花会へ向かうが、そこには傀が参加していた。与田は傀との決着をつけようとするのだが・・・。&quot;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-7_s1_p1/thumb001.png" />
@@ -34622,7 +34552,7 @@ timeleszのコンサートに行くと
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-152_s0_p188/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227113000 +0000" stop="20261227130000 +0000" catchup-id="8fwRHuBpVn6mXm">
-  <title>日本統一60【無料1週間】</title>
+  <title>Unifikasi Jepang 60 [Gratis 1 minggu]</title>
   <desc>杉政組の清水(前田恭明)と高橋(合田雅吏)を潰すため、争いを起こした氷室(本宮泰風)。所沢で出回るシャブや、武器の密輸に関わっているのが高橋だと突き止めたが、口を割る前に高橋は自殺。杉政組の抗争のきっかけが侠和会と知った丸神会は介入。東西二大組織が直接対決の時を迎えることとなった。
 そんな最中、丈治(北代高士)は所沢に事務所を構え、所沢は侠和会と丸神会によって二分されることに。特捜班の松宮(本郷弦)と佐原(金馬貴之)が目を光らせている中、氷室と田村(山口祥行)の指示を受けた山崎一門は、シャブの売人を探していた。
 ”ルビー”という人間がシャブを仕切っているところまではたどり着いたものの、ルビーの正体が分からず苦戦。
@@ -34829,7 +34759,7 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-86_s1_p10/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227130000 +0000" stop="20261227143000 +0000" catchup-id="8fwPxbPZ14mEco">
-  <title>極道の紋章 レジェンド 第二十五章【無料1週間】</title>
+  <title>Yakuza Emblem Legend Bab 25 [1 minggu gratis]</title>
   <desc>津浪(白竜)は福島の抗争が深刻化すると踏み、前崎(松田一三)を福島に送り込んだ。福島開発の利権をめぐり、関東睦連合理事長・黒岩(小沢和義)の指示により白鳥組組長・白鳥が蔵田建設へ圧力をかける。古くから福島を牛耳っていた義真会川上組組長・川上は、それを苦虫を嚙み潰すような思いでいた。そんな中、蔵田建設・沢渡は金村組組長・金村に人探しの依頼をする。不信に思った金村は元柳田組組長・柳田(袴田吉彦)に、協力を求める。ある日、川谷組組員が街中を歩いていると、ヤクザに執拗に追われ逃げている蔵田建設・後藤に出会う。ヤクザを追い払った川谷組組員に後藤は、自分を匿って欲しいと懇願する。白鳥は沢渡より相談があるとの連絡を受け、蔵田建設へ向かった。しかし白鳥は蔵田建設を出た直後、狙撃され、殺されてしまう。白鳥組組員は川上組の仕業と思い、すぐに報復を仕掛ける。事態を収束させる為、前崎は白鳥組との話し合いの場を設けるが、黒岩が割り込んだ事により、話はまとまらずに終わる。一連の事件により、津浪は新たな敵の暗躍を予感するのであった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p25/thumb001.png" />
 </programme>
@@ -34968,7 +34898,7 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/66-16_s1_p1/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20261227140000 +0000" stop="20261227181500 +0000" catchup-id="9HhvEnxD3ogRyy">
-  <title>赤い月青い太陽 第15〜21話</title>
+  <title>Bulan Merah Matahari Biru Episode 15-21</title>
   <desc>捜査線上に浮かんだミン・ハジョン。彼女の娘ピンナはウギョンのカウンセリングを受けていた。“赤い涙”が使用する携帯電話の名義人であるハジョンは、前科があり、ウギョンと同じサークルのメンバーだったことも判明する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-105_s1_p15/thumb001.png" />
 </programme>
@@ -35204,7 +35134,7 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47898/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227160000 +0000" stop="20261227172800 +0000" catchup-id="8fwRJCmfTci6kw">
-  <title>麻雀破壊神 むこうぶち傀 第1話</title>
+  <title>Dewa Penghancur Mahjong Mukoubuchi Episode 1</title>
   <desc>御無礼!!天獅子悦也原作による人気コミック「高レート裏麻雀列伝 むこうぶち(竹書房刊)」の待望の映像化、新シリーズ第1弾!
 アフリカで呪術師から魔術を教わったのだと言う男・与田(川本淳市)は直観力の優れた男で、傀(金子昇)とも互角に闘うことが出来る雀士だった。その腕を見込んだ商事会社の社長・松井(下元史朗)からヤクザの花会への誘いを受ける。マンション麻雀だが高レート、勝てば大金が入る。利益を稼ぎ出そうとする与田とヤクザとの付き合いで参加しなければといけない松井との利害関係が一致して、花会へ向かうが、そこには傀が参加していた。与田は傀との決着をつけようとするのだが・・・。&quot;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-7_s1_p1/thumb001.png" />
@@ -35464,7 +35394,7 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47901/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261227190000 +0000" stop="20261227200100 +0000" catchup-id="AFJf3jC9HJryq9">
-  <title>六本木クラス 第1話【無料2日間】</title>
+  <title>Kelas Roppongi Episode 1 [Gratis 2 hari]</title>
   <desc>2006年秋――父子家庭で育った高校生の宮部新(竹内涼真)は、愛想はないが真っすぐな性格に育ち、父・宮部信二(光石研)からの教えである「信念を持って生きろ」という言葉を胸に、警察官になることを夢見ながら父と支え合い仲良く暮らしていた。そんなある日、信二が本社へ栄転することに伴って、新は転校することに。その前日、これまで信二が何かと気にかけていた養護施設に支援物資を届けるために一緒に向かった新は、信二が娘のように可愛がる楠木優香(新木優子)を紹介されるが、不愛想な性格ゆえにそっけない態度をとってしまう。
 
 そして迎えた転校初日。クラスに案内された新は、偶然にも優香の隣の席になり、気まずさを感じていると、突然、教室である事件が発生! クラスメイトの桐野雄大(矢本悠馬)が長屋龍河(早乙女太一)に使い走りにされた上、執拗ないじめを受けるのだが、なんと他の生徒だけでなく先生までも見て見ぬふりで...。</desc>
@@ -35503,7 +35433,7 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s3_p1/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261227190000 +0000" stop="20261227233000 +0000" catchup-id="9rFfGgSLNA3ckP">
-  <title>my name is【一挙放送】#54~#62</title>
+  <title>nama saya [siarkan sekaligus] #54~#62</title>
   <desc>ラッパー・シンガー・DJ・カメラマン・ダンサー・グラフィティアーティストなど、いつの時代にも不可欠な時代の先駆者たち。『my name is』は、そんな様々なジャンルで輝きを放ち、”今を生きるアーティスト&quot;に密着するリアルドキュメント。誰もが持つ”名前”に人生を掲げ、唯一無二として表現し続ける彼らの生き様とは・・・?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-97_s20_p64/thumb001.png" />
 </programme>
@@ -35534,17 +35464,17 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47902/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261227200100 +0000" stop="20261227210200 +0000" catchup-id="AFJf42mzF9UK4K">
-  <title>ザ・トラベルナース（2022） 第1話【無料2日間】</title>
+  <title>Perawat Perjalanan (2022) Episode 1 [Gratis 2 hari]</title>
   <desc>トラベルナースの那須田歩(岡田将生)は、アメリカ国内を転々としながら医療活動に従事。手術場で医師を補助し、一定の医療行為を実施できる看護資格「NP(=ナース・プラクティショナー)」を存分に生かし、数々の命を救っていた。そんな折、歩は“ある人物”からの要請で日本へ帰国し、民間病院「天乃総合メディカルセンター」で働くことになる。実は、同院では看護師が次々と辞め、慢性的な人手不足が深刻な問題に...。看護部長・愛川塔子(寺島しのぶ)も日々の激務に加え、院長・天乃隆之介(松平健)や、ナースを下に見ている医師たちへの謝罪に追われ、疲弊していた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-151_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261227203500 +0000" stop="20261227224500 +0000" catchup-id="9QBhGpq2RmhaYP">
-  <title>チェリーボーイズ[R15+]</title>
+  <title>Cherry Boys [R15+]</title>
   <desc>とある地方都市に住むボンクラ3人組――東京での音楽活動がうまくいかない見栄っ張りな“クンニ”こと国森信一、乳首にコンプレックスを持つイケメン“ビーチク”こと吉村達也、典型的なオタク気質の“カウパー”こと高杉誠。揃いも揃って25歳になっても童貞をこじらせている彼らが集まって考えること、話すことは、上手く行かない世の中への愚痴と女性とSEXのことのみ。そんな負け組認定の男たちが地元で下世話な噂が絶えない釈笛子をターゲットにして、自分と人生を変えるためにとんでもない計画を立てた!?いざ、脱童貞大作戦へ!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/184-58_s0_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227203600 +0000" stop="20261227220100 +0000" catchup-id="AFJf1v4sDhcKzP">
-  <title>極道天下布武 第二幕【無料1週間】</title>
+  <title>Yakuza Tenka Fubu Bagian 2 [Gratis 1 minggu]</title>
   <desc>現在、ヤクザ社会は戦国時代と化していた――。
 尾張の織木信秀(西岡徳馬)率いる『織木組』が尾張統一へと乗り出し、長男である織木信長(小沢仁志)は力ずくで他所のシマを強引に自らのモノとしていった。その頃、駿河の今西義元(誠直也)率いる『今西組』が尾張侵攻を敢行、今西の命を受けた徳澤家康(本宮泰風)だったが、織木組の跡目を目論む次男・信行(西守正樹)により拉致。その後その信行も今西組に拉致され、織木組組長・信秀と今西組組長・義元は、人質交換と尾張侵攻を止めることを条件に、手打ちにしたのであった。...しかしその直後、今西組若頭が不審の死を遂げる。その事をきっかけに、織木組・今西組の両者は、本格的な抗争へと発展してしまう!
 そしてさらに、美濃の斎門道三(堀田眞三)率いる『斎門組』も、尾張侵攻を狙い、愛知に事務所を構えていた。その偵察として、織木組若衆・豊海秀吉(中野英雄)が探りを入れに行くのだが...。</desc>
@@ -35567,7 +35497,7 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47903/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261227210200 +0000" stop="20261227220300 +0000" catchup-id="AFJf4LMqCz5eHV">
-  <title>六本木クラス 第1話【無料2日間】</title>
+  <title>Kelas Roppongi Episode 1 [Gratis 2 hari]</title>
   <desc>2006年秋――父子家庭で育った高校生の宮部新(竹内涼真)は、愛想はないが真っすぐな性格に育ち、父・宮部信二(光石研)からの教えである「信念を持って生きろ」という言葉を胸に、警察官になることを夢見ながら父と支え合い仲良く暮らしていた。そんなある日、信二が本社へ栄転することに伴って、新は転校することに。その前日、これまで信二が何かと気にかけていた養護施設に支援物資を届けるために一緒に向かった新は、信二が娘のように可愛がる楠木優香(新木優子)を紹介されるが、不愛想な性格ゆえにそっけない態度をとってしまう。
 
 そして迎えた転校初日。クラスに案内された新は、偶然にも優香の隣の席になり、気まずさを感じていると、突然、教室である事件が発生! クラスメイトの桐野雄大(矢本悠馬)が長屋龍河(早乙女太一)に使い走りにされた上、執拗ないじめを受けるのだが、なんと他の生徒だけでなく先生までも見て見ぬふりで...。</desc>
@@ -35623,7 +35553,7 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s4_p118/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227220100 +0000" stop="20261227233000 +0000" catchup-id="AFJf2DeiBYDfDZ">
-  <title>麻雀破壊神 むこうぶち傀 第2話</title>
+  <title>Dewa Penghancur Mahjong Mukoubuchi Episode 2</title>
   <desc>御無礼!!天獅子悦也原作による人気コミック「高レート裏麻雀列伝 むこうぶち(竹書房刊)」の待望の映像化、新シリーズ第2弾!
 新東新聞社の古谷浩司(小沢和義)は昔は政治部の記者として働ていたが、今は生活情報課に左遷され、暇を持て余していた。ある日、麻雀仲間の経済評論家・盛岡義朗(ドロンズ石本)から高レートのマンション麻雀の誘いを受ける。日頃から古谷は盛岡との相性が良い為、高レートのマンション麻雀で稼いだら、海外に永住しようと考えていた。約束の当日、古谷と盛岡、テレビ局の柴本(嶋田彦)そしてそこには傀(金子昇)が待っていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-7_s1_p2/thumb001.png" />
@@ -35653,7 +35583,7 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p71/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261227224500 +0000" stop="20261228003000 +0000" catchup-id="9QBhwdX5f3g1cT">
-  <title>特命係長 只野仁スペシャル（2005）【無料1週間】</title>
+  <title>Tokumeikancho Hitoshi Tadano Spesial (2005) [gratis 1 minggu]</title>
   <desc>ある日、制作部の社員・林田 緑(水谷ケイ)がマンションから飛び降り自殺をするという事件が発生する。
 
 だが、つい先日、只野は会長秘書の紀子(櫻井淳子)と一緒に彼女に会ったばかりだった。
@@ -35721,7 +35651,7 @@ https://www.winticket.jp/keirin/sasebo/racecard/2026122685/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-1_s1_p2811/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227233000 +0000" stop="20261228010000 +0000" catchup-id="AFJf2XEZ9NpzSj">
-  <title>日本統一61【無料1週間】</title>
+  <title>Unifikasi Jepang 61 [Gratis 1 minggu]</title>
   <desc>ルビーの正体を突き止め、大量の銃火器とシャブを発見した氷室(本宮泰風)と田村(山口祥行)たち。特捜班の佐原(金馬貴之)にのみ、一連の事件は侠和会及び丸神会の仕掛けたことではないと伝え、背後関係を調べるよう助言する。氷室は警察関係者に黒幕がいると睨んでいたが、佐原も同様に、松宮(本郷弦)らに疑いの目を向けていた。
 そんな中、警察は三田(菅田俊)の逮捕へと動き出す。突然侠和会から丸神会へとマトを変えたことを不審に思った氷室と佐原は、三川(新井康弘)が次長に就任してからだと気がつく。警察関係者を調べようとする佐原だったが、三川が大財閥・吉岡一族という理由で思い通りに捜査ができずやきもきしていた。
 一方の氷室は、テロ計画には宗教が関連しているのではと考え、世界カモメ教会に詳しい人間へ接触を図ることになるが...。</desc>
@@ -35760,7 +35690,7 @@ NBAへの切符を再び掴みことはできるのか——</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47906/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261228000000 +0000" stop="20261228010100 +0000" catchup-id="AFJf4wXX8fJJjq">
-  <title>ザ・トラベルナース（2022） 第1話【無料2日間】</title>
+  <title>Perawat Perjalanan (2022) Episode 1 [Gratis 2 hari]</title>
   <desc>トラベルナースの那須田歩(岡田将生)は、アメリカ国内を転々としながら医療活動に従事。手術場で医師を補助し、一定の医療行為を実施できる看護資格「NP(=ナース・プラクティショナー)」を存分に生かし、数々の命を救っていた。そんな折、歩は“ある人物”からの要請で日本へ帰国し、民間病院「天乃総合メディカルセンター」で働くことになる。実は、同院では看護師が次々と辞め、慢性的な人手不足が深刻な問題に...。看護部長・愛川塔子(寺島しのぶ)も日々の激務に加え、院長・天乃隆之介(松平健)や、ナースを下に見ている医師たちへの謝罪に追われ、疲弊していた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-151_s1_p1/thumb001.png" />
 </programme>
@@ -35823,7 +35753,7 @@ NBAへの切符を再び掴みことはできるのか——</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47907/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228010000 +0000" stop="20261228023000 +0000" catchup-id="AFJf2ppQ7DSKfu">
-  <title>静かなるドン 第1章【無料1週間】</title>
+  <title>Quiet Don Bab 1 [gratis 1 minggu]</title>
   <desc>関東最大規模の暴力団新鮮組のひとり息子近藤静也。けれど、彼は「ヤクザなんて嫌い、カタギとして平和に生きたい」と願い、デザイン会社で働き、イマドキの草食系男子として生きている。仕事ができないと怒られながらも、同僚の秋野さんに淡い恋心を抱き、普通に働く毎日。それが静也の幸せ。
 しかし、そんな静也の生活が一変する事件が起きるのだった・・・。
 普通に生きたいだけなのに、新鮮組の危機に直面した静也。いったいその危機とは!?そして新鮮組の行く末は・・・!?</desc>
@@ -36037,7 +35967,7 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=1</de
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47910/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228040000 +0000" stop="20261228053000 +0000" catchup-id="AFJf38QF543eu5">
-  <title>日本統一61【無料1週間】</title>
+  <title>Unifikasi Jepang 61 [Gratis 1 minggu]</title>
   <desc>ルビーの正体を突き止め、大量の銃火器とシャブを発見した氷室(本宮泰風)と田村(山口祥行)たち。特捜班の佐原(金馬貴之)にのみ、一連の事件は侠和会及び丸神会の仕掛けたことではないと伝え、背後関係を調べるよう助言する。氷室は警察関係者に黒幕がいると睨んでいたが、佐原も同様に、松宮(本郷弦)らに疑いの目を向けていた。
 そんな中、警察は三田(菅田俊)の逮捕へと動き出す。突然侠和会から丸神会へとマトを変えたことを不審に思った氷室と佐原は、三川(新井康弘)が次長に就任してからだと気がつく。警察関係者を調べようとする佐原だったが、三川が大財閥・吉岡一族という理由で思い通りに捜査ができずやきもきしていた。
 一方の氷室は、テロ計画には宗教が関連しているのではと考え、世界カモメ教会に詳しい人間へ接触を図ることになるが...。</desc>
@@ -36097,7 +36027,7 @@ https://abema.tv/video/title/444-15?s=444-15_s40
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-15_s10_p91/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228053000 +0000" stop="20261228070000 +0000" catchup-id="AFJf3Rz62tez8F">
-  <title>静かなるドン 第1章【無料1週間】</title>
+  <title>Quiet Don Bab 1 [gratis 1 minggu]</title>
   <desc>関東最大規模の暴力団新鮮組のひとり息子近藤静也。けれど、彼は「ヤクザなんて嫌い、カタギとして平和に生きたい」と願い、デザイン会社で働き、イマドキの草食系男子として生きている。仕事ができないと怒られながらも、同僚の秋野さんに淡い恋心を抱き、普通に働く毎日。それが静也の幸せ。
 しかし、そんな静也の生活が一変する事件が起きるのだった・・・。
 普通に生きたいだけなのに、新鮮組の危機に直面した静也。いったいその危機とは!?そして新鮮組の行く末は・・・!?</desc>
@@ -36230,7 +36160,7 @@ Rd.10 ラリー・フィンランド厳選SSを8月1日(土)〜2日(日)で放�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-7_s0_p94/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261228070100 +0000" stop="20261228080200 +0000" catchup-id="AFJf1c7jRcg9mZ">
-  <title>六本木クラス 第1話【無料2日間】</title>
+  <title>Kelas Roppongi Episode 1 [Gratis 2 hari]</title>
   <desc>2006年秋――父子家庭で育った高校生の宮部新(竹内涼真)は、愛想はないが真っすぐな性格に育ち、父・宮部信二(光石研)からの教えである「信念を持って生きろ」という言葉を胸に、警察官になることを夢見ながら父と支え合い仲良く暮らしていた。そんなある日、信二が本社へ栄転することに伴って、新は転校することに。その前日、これまで信二が何かと気にかけていた養護施設に支援物資を届けるために一緒に向かった新は、信二が娘のように可愛がる楠木優香(新木優子)を紹介されるが、不愛想な性格ゆえにそっけない態度をとってしまう。
 
 そして迎えた転校初日。クラスに案内された新は、偶然にも優香の隣の席になり、気まずさを感じていると、突然、教室である事件が発生! クラスメイトの桐野雄大(矢本悠馬)が長屋龍河(早乙女太一)に使い走りにされた上、執拗ないじめを受けるのだが、なんと他の生徒だけでなく先生までも見て見ぬふりで...。</desc>
@@ -36295,12 +36225,12 @@ https://www.winticket.jp/keirin/takeo/racecard/2026122884/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-109_s1_p72/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261228080200 +0000" stop="20261228090300 +0000" catchup-id="AFJf1uhaPTHUzj">
-  <title>ザ・トラベルナース（2022） 第1話【無料2日間】</title>
+  <title>Perawat Perjalanan (2022) Episode 1 [Gratis 2 hari]</title>
   <desc>トラベルナースの那須田歩(岡田将生)は、アメリカ国内を転々としながら医療活動に従事。手術場で医師を補助し、一定の医療行為を実施できる看護資格「NP(=ナース・プラクティショナー)」を存分に生かし、数々の命を救っていた。そんな折、歩は“ある人物”からの要請で日本へ帰国し、民間病院「天乃総合メディカルセンター」で働くことになる。実は、同院では看護師が次々と辞め、慢性的な人手不足が深刻な問題に...。看護部長・愛川塔子(寺島しのぶ)も日々の激務に加え、院長・天乃隆之介(松平健)や、ナースを下に見ている医師たちへの謝罪に追われ、疲弊していた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-151_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228083000 +0000" stop="20261228100000 +0000" catchup-id="AFJf3jZvzjGKMR">
-  <title>極道天下布武 第二幕【無料1週間】</title>
+  <title>Yakuza Tenka Fubu Bagian 2 [Gratis 1 minggu]</title>
   <desc>現在、ヤクザ社会は戦国時代と化していた――。
 尾張の織木信秀(西岡徳馬)率いる『織木組』が尾張統一へと乗り出し、長男である織木信長(小沢仁志)は力ずくで他所のシマを強引に自らのモノとしていった。その頃、駿河の今西義元(誠直也)率いる『今西組』が尾張侵攻を敢行、今西の命を受けた徳澤家康(本宮泰風)だったが、織木組の跡目を目論む次男・信行(西守正樹)により拉致。その後その信行も今西組に拉致され、織木組組長・信秀と今西組組長・義元は、人質交換と尾張侵攻を止めることを条件に、手打ちにしたのであった。...しかしその直後、今西組若頭が不審の死を遂げる。その事をきっかけに、織木組・今西組の両者は、本格的な抗争へと発展してしまう!
 そしてさらに、美濃の斎門道三(堀田眞三)率いる『斎門組』も、尾張侵攻を狙い、愛知に事務所を構えていた。その偵察として、織木組若衆・豊海秀吉(中野英雄)が探りを入れに行くのだが...。</desc>
@@ -36391,7 +36321,7 @@ J1“初昇格”チーム「FC町田ゼルビア」躍進の裏側に迫る…!
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47916/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228100000 +0000" stop="20261228113000 +0000" catchup-id="AFJfiYFzE1EkRV">
-  <title>麻雀破壊神 むこうぶち傀 第2話</title>
+  <title>Dewa Penghancur Mahjong Mukoubuchi Episode 2</title>
   <desc>御無礼!!天獅子悦也原作による人気コミック「高レート裏麻雀列伝 むこうぶち(竹書房刊)」の待望の映像化、新シリーズ第2弾!
 新東新聞社の古谷浩司(小沢和義)は昔は政治部の記者として働ていたが、今は生活情報課に左遷され、暇を持て余していた。ある日、麻雀仲間の経済評論家・盛岡義朗(ドロンズ石本)から高レートのマンション麻雀の誘いを受ける。日頃から古谷は盛岡との相性が良い為、高レートのマンション麻雀で稼いだら、海外に永住しようと考えていた。約束の当日、古谷と盛岡、テレビ局の柴本(嶋田彦)そしてそこには傀(金子昇)が待っていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-7_s1_p2/thumb001.png" />
@@ -36484,7 +36414,7 @@ J1“初昇格”チーム「FC町田ゼルビア」躍進の裏側に迫る…!
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-154_s6_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228113000 +0000" stop="20261228130000 +0000" catchup-id="AFJf439mxZseab">
-  <title>日本統一61【無料1週間】</title>
+  <title>Unifikasi Jepang 61 [Gratis 1 minggu]</title>
   <desc>ルビーの正体を突き止め、大量の銃火器とシャブを発見した氷室(本宮泰風)と田村(山口祥行)たち。特捜班の佐原(金馬貴之)にのみ、一連の事件は侠和会及び丸神会の仕掛けたことではないと伝え、背後関係を調べるよう助言する。氷室は警察関係者に黒幕がいると睨んでいたが、佐原も同様に、松宮(本郷弦)らに疑いの目を向けていた。
 そんな中、警察は三田(菅田俊)の逮捕へと動き出す。突然侠和会から丸神会へとマトを変えたことを不審に思った氷室と佐原は、三川(新井康弘)が次長に就任してからだと気がつく。警察関係者を調べようとする佐原だったが、三川が大財閥・吉岡一族という理由で思い通りに捜査ができずやきもきしていた。
 一方の氷室は、テロ計画には宗教が関連しているのではと考え、世界カモメ教会に詳しい人間へ接触を図ることになるが...。</desc>
@@ -36608,7 +36538,7 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p167/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228130000 +0000" stop="20261228143000 +0000" catchup-id="AFJf4LjcvQUyom">
-  <title>静かなるドン 第1章【無料1週間】</title>
+  <title>Quiet Don Bab 1 [gratis 1 minggu]</title>
   <desc>関東最大規模の暴力団新鮮組のひとり息子近藤静也。けれど、彼は「ヤクザなんて嫌い、カタギとして平和に生きたい」と願い、デザイン会社で働き、イマドキの草食系男子として生きている。仕事ができないと怒られながらも、同僚の秋野さんに淡い恋心を抱き、普通に働く毎日。それが静也の幸せ。
 しかし、そんな静也の生活が一変する事件が起きるのだった・・・。
 普通に生きたいだけなのに、新鮮組の危機に直面した静也。いったいその危機とは!?そして新鮮組の行く末は・・・!?</desc>
@@ -36686,7 +36616,7 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-107_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261228143500 +0000" stop="20261228165500 +0000" catchup-id="9QBhJLkFExkEgF">
-  <title>特命係長 只野仁スペシャル（2005）【無料1週間】</title>
+  <title>Tokumeikancho Hitoshi Tadano Spesial (2005) [gratis 1 minggu]</title>
   <desc>ある日、制作部の社員・林田 緑(水谷ケイ)がマンションから飛び降り自殺をするという事件が発生する。
 
 だが、つい先日、只野は会長秘書の紀子(櫻井淳子)と一緒に彼女に会ったばかりだった。
@@ -36774,7 +36704,7 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47922/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228160000 +0000" stop="20261228173000 +0000" catchup-id="AFJf4eKTtF6K2w">
-  <title>麻雀破壊神 むこうぶち傀 第2話</title>
+  <title>Dewa Penghancur Mahjong Mukoubuchi Episode 2</title>
   <desc>御無礼!!天獅子悦也原作による人気コミック「高レート裏麻雀列伝 むこうぶち(竹書房刊)」の待望の映像化、新シリーズ第2弾!
 新東新聞社の古谷浩司(小沢和義)は昔は政治部の記者として働ていたが、今は生活情報課に左遷され、暇を持て余していた。ある日、麻雀仲間の経済評論家・盛岡義朗(ドロンズ石本)から高レートのマンション麻雀の誘いを受ける。日頃から古谷は盛岡との相性が良い為、高レートのマンション麻雀で稼いだら、海外に永住しようと考えていた。約束の当日、古谷と盛岡、テレビ局の柴本(嶋田彦)そしてそこには傀(金子昇)が待っていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-7_s1_p2/thumb001.png" />
@@ -36790,12 +36720,12 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1078_s2_p12/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261228165500 +0000" stop="20261228191000 +0000" catchup-id="9QBhy9SJUEifkK">
-  <title>チェリーボーイズ[R15+]</title>
+  <title>Cherry Boys [R15+]</title>
   <desc>とある地方都市に住むボンクラ3人組――東京での音楽活動がうまくいかない見栄っ張りな“クンニ”こと国森信一、乳首にコンプレックスを持つイケメン“ビーチク”こと吉村達也、典型的なオタク気質の“カウパー”こと高杉誠。揃いも揃って25歳になっても童貞をこじらせている彼らが集まって考えること、話すことは、上手く行かない世の中への愚痴と女性とSEXのことのみ。そんな負け組認定の男たちが地元で下世話な噂が絶えない釈笛子をターゲットにして、自分と人生を変えるためにとんでもない計画を立てた!?いざ、脱童貞大作戦へ!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/184-58_s0_p1/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261228165800 +0000" stop="20261228175900 +0000" catchup-id="AFJf3jCeAUwUMm">
-  <title>ザ・トラベルナース（2022） 第1話【無料2日間】</title>
+  <title>Perawat Perjalanan (2022) Episode 1 [Gratis 2 hari]</title>
   <desc>トラベルナースの那須田歩(岡田将生)は、アメリカ国内を転々としながら医療活動に従事。手術場で医師を補助し、一定の医療行為を実施できる看護資格「NP(=ナース・プラクティショナー)」を存分に生かし、数々の命を救っていた。そんな折、歩は“ある人物”からの要請で日本へ帰国し、民間病院「天乃総合メディカルセンター」で働くことになる。実は、同院では看護師が次々と辞め、慢性的な人手不足が深刻な問題に...。看護部長・愛川塔子(寺島しのぶ)も日々の激務に加え、院長・天乃隆之介(松平健)や、ナースを下に見ている医師たちへの謝罪に追われ、疲弊していた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-151_s1_p1/thumb001.png" />
 </programme>
@@ -36835,14 +36765,14 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/38-465_s10_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228173000 +0000" stop="20261228190000 +0000" catchup-id="AFJf4wuJr5heG7">
-  <title>極道天下布武 第二幕【無料1週間】</title>
+  <title>Yakuza Tenka Fubu Bagian 2 [Gratis 1 minggu]</title>
   <desc>現在、ヤクザ社会は戦国時代と化していた――。
 尾張の織木信秀(西岡徳馬)率いる『織木組』が尾張統一へと乗り出し、長男である織木信長(小沢仁志)は力ずくで他所のシマを強引に自らのモノとしていった。その頃、駿河の今西義元(誠直也)率いる『今西組』が尾張侵攻を敢行、今西の命を受けた徳澤家康(本宮泰風)だったが、織木組の跡目を目論む次男・信行(西守正樹)により拉致。その後その信行も今西組に拉致され、織木組組長・信秀と今西組組長・義元は、人質交換と尾張侵攻を止めることを条件に、手打ちにしたのであった。...しかしその直後、今西組若頭が不審の死を遂げる。その事をきっかけに、織木組・今西組の両者は、本格的な抗争へと発展してしまう!
 そしてさらに、美濃の斎門道三(堀田眞三)率いる『斎門組』も、尾張侵攻を狙い、愛知に事務所を構えていた。その偵察として、織木組若衆・豊海秀吉(中野英雄)が探りを入れに行くのだが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-77_s1_p2/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261228175900 +0000" stop="20261228190000 +0000" catchup-id="AFJf42nV8KYoaw">
-  <title>六本木クラス 第1話【無料2日間】</title>
+  <title>Kelas Roppongi Episode 1 [Gratis 2 hari]</title>
   <desc>2006年秋――父子家庭で育った高校生の宮部新(竹内涼真)は、愛想はないが真っすぐな性格に育ち、父・宮部信二(光石研)からの教えである「信念を持って生きろ」という言葉を胸に、警察官になることを夢見ながら父と支え合い仲良く暮らしていた。そんなある日、信二が本社へ栄転することに伴って、新は転校することに。その前日、これまで信二が何かと気にかけていた養護施設に支援物資を届けるために一緒に向かった新は、信二が娘のように可愛がる楠木優香(新木優子)を紹介されるが、不愛想な性格ゆえにそっけない態度をとってしまう。
 
 そして迎えた転校初日。クラスに案内された新は、偶然にも優香の隣の席になり、気まずさを感じていると、突然、教室である事件が発生! クラスメイトの桐野雄大(矢本悠馬)が長屋龍河(早乙女太一)に使い走りにされた上、執拗ないじめを受けるのだが、なんと他の生徒だけでなく先生までも見て見ぬふりで...。</desc>
@@ -36982,7 +36912,7 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47926/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228203000 +0000" stop="20261228220000 +0000" catchup-id="AFJezQA9HgeAP9">
-  <title>極道天下布武 第三幕【無料1週間】</title>
+  <title>Yakuza Tenka Fubu Act 3 [gratis 1 minggu]</title>
   <desc>尾張統一を目論む織木組は、長男・信長(小沢仁志)と次男・信行(西守正樹)による跡目争いの確執を孕んでいた。信行の蛮行により、駿河の今西組が本格的に尾張に侵攻。徳澤家康(本宮泰風)を中心に、尾張東部を着々と今西組が制圧していく。その事態に激昂した織木組組長・信秀(西岡徳馬)は持病が悪化、ついには帰らぬ人となってしまう...。これにより織木組は、兄弟の跡目争いによる、内部抗争問題までも抱える事態となってしまうのであった。
 そして尾張を中心に、様々な火種が生まれる。信長と血縁関係にある、岩崎信安(松田一三)率いる、清洲の岩崎組。斉門道三(堀田眞三)率いる、美濃の斉門組。ヤクザ組織撲滅を企てる、警視庁の存在...。戦国の世と化したヤクザ社会に、さらなる波紋と抗争が繰り広げられるのであった...!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-77_s1_p3/thumb001.png" />
@@ -37147,7 +37077,7 @@ https://www.winticket.jp/keirin/nara/racecard/2026122853/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-1_s1_p2812/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228233000 +0000" stop="20261229010000 +0000" catchup-id="AFJffWS3UoDvgP">
-  <title>日本統一62【無料1週間】</title>
+  <title>Unifikasi Jepang 62 [Gratis 1 minggu]</title>
   <desc>宗教法人・世界カモメ教会に捕らわれてしまった、カモメ被害者の会の顧問弁護士・太田(松嶋亮太)の妻・奈緒(西川綾乃)。奈緒を救い出すために、単身で教団の施設に乗り込んだ田村(山口祥行)。田村が乗り込んだことに気が付いた氷室(本宮泰風)も、同じく単身で施設へと向かう。教祖・高原(西川瑞)の指示で武器を持ち立ち向かってくる信者たち相手に二人で戦うも、圧倒的な数に太刀打ちできず捕まってしまう。拘束された氷室たちの元へやってきた高原に氷室は、最終的な目的を尋ねると、意味深な発言をする高原。教団は恐るべきことを実行しようとしていた─
 一方、警察庁次長の三上(新井康弘)が教団関係者であると踏んだ特捜班の佐原(金馬貴之)は、松宮(本郷弦)に相談。三川と繋がる松宮への相談は賭けだったが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p62/thumb001.png" />
@@ -37226,7 +37156,7 @@ https://www.winticket.jp/keirin/nara/racecard/2026122853/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47931/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261229010000 +0000" stop="20261229023000 +0000" catchup-id="AFJf11KqDMrpqV">
-  <title>静かなるドン 第2章【無料1週間】</title>
+  <title>Silent Don Bab 2 [gratis 1 minggu]</title>
   <desc>総長の座を引き受けた静也は、平和な社会を作る新しいヤクザになるべく、街の清掃やぼったくり店の摘発など、クリーンな活動を展開していく。一方その頃、新鮮組を倒して関東進出を目論む関西最大の暴力団・鬼州組の内部では、新鮮組との対決方法をめぐって総長と幹部との間で対立が深まっていた。暴走した一部の組員が次々と新鮮組が管理する風俗店やカジノに攻め込むようになる中、あくまで穏便な方法での解決を目指す静也と息巻く組員との対立も深まっていく。そんな中、静也の同僚・秋野明美(筧美和子)の身に・・・!!
 そしてついに、新鮮組と鬼州組の全面対決が始まる―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-953_s1_p1/thumb001.png" />
@@ -37471,7 +37401,7 @@ K-1黄金階級、-70kgの世界一が横浜で決まる!
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47934/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261229040000 +0000" stop="20261229053000 +0000" catchup-id="AFJfg7bjQUSb8j">
-  <title>日本統一62【無料1週間】</title>
+  <title>Unifikasi Jepang 62 [Gratis 1 minggu]</title>
   <desc>宗教法人・世界カモメ教会に捕らわれてしまった、カモメ被害者の会の顧問弁護士・太田(松嶋亮太)の妻・奈緒(西川綾乃)。奈緒を救い出すために、単身で教団の施設に乗り込んだ田村(山口祥行)。田村が乗り込んだことに気が付いた氷室(本宮泰風)も、同じく単身で施設へと向かう。教祖・高原(西川瑞)の指示で武器を持ち立ち向かってくる信者たち相手に二人で戦うも、圧倒的な数に太刀打ちできず捕まってしまう。拘束された氷室たちの元へやってきた高原に氷室は、最終的な目的を尋ねると、意味深な発言をする高原。教団は恐るべきことを実行しようとしていた─
 一方、警察庁次長の三上(新井康弘)が教団関係者であると踏んだ特捜班の佐原(金馬貴之)は、松宮(本郷弦)に相談。三川と繋がる松宮への相談は賭けだったが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p62/thumb001.png" />
@@ -37533,7 +37463,7 @@ RAPSTARが主催するヒップホップフェス『STARZ』『RAPSTAR2026 FINAL
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s5_p103/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261229053000 +0000" stop="20261229070000 +0000" catchup-id="AFJf1cVX935VHq">
-  <title>静かなるドン 第2章【無料1週間】</title>
+  <title>Silent Don Bab 2 [gratis 1 minggu]</title>
   <desc>総長の座を引き受けた静也は、平和な社会を作る新しいヤクザになるべく、街の清掃やぼったくり店の摘発など、クリーンな活動を展開していく。一方その頃、新鮮組を倒して関東進出を目論む関西最大の暴力団・鬼州組の内部では、新鮮組との対決方法をめぐって総長と幹部との間で対立が深まっていた。暴走した一部の組員が次々と新鮮組が管理する風俗店やカジノに攻め込むようになる中、あくまで穏便な方法での解決を目指す静也と息巻く組員との対立も深まっていく。そんな中、静也の同僚・秋野明美(筧美和子)の身に・・・!!
 そしてついに、新鮮組と鬼州組の全面対決が始まる―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-953_s1_p1/thumb001.png" />
@@ -37544,7 +37474,7 @@ RAPSTARが主催するヒップホップフェス『STARZ』『RAPSTAR2026 FINAL
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261229054500 +0000" stop="20261229075000 +0000" catchup-id="8coo477f6tNJLw">
-  <title>【再】バスケットボール男子 アジアカップ前 強化試合 日本×オランダ</title>
+  <title>[Ulangi] Pertandingan pemanasan bola basket putra sebelum Piala Asia Jepang x Belanda</title>
   <desc>世界を熱狂させたパリの夏から約1年。
 日本バスケは、世界にとって“侮れない強豪”として確かな地位を築きつつある。
 FIBAアジアカップ2025 メンバーの生き残りを懸けたアピール合戦にも注目。
@@ -37710,7 +37640,7 @@ FIBAアジアカップ2025 メンバーの生き残りを懸けたアピール�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-109_s1_p89/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261229083000 +0000" stop="20261229100000 +0000" catchup-id="AFJfgimRL9fFb5">
-  <title>極道天下布武 第三幕【無料1週間】</title>
+  <title>Yakuza Tenka Fubu Act 3 [gratis 1 minggu]</title>
   <desc>尾張統一を目論む織木組は、長男・信長(小沢仁志)と次男・信行(西守正樹)による跡目争いの確執を孕んでいた。信行の蛮行により、駿河の今西組が本格的に尾張に侵攻。徳澤家康(本宮泰風)を中心に、尾張東部を着々と今西組が制圧していく。その事態に激昂した織木組組長・信秀(西岡徳馬)は持病が悪化、ついには帰らぬ人となってしまう...。これにより織木組は、兄弟の跡目争いによる、内部抗争問題までも抱える事態となってしまうのであった。
 そして尾張を中心に、様々な火種が生まれる。信長と血縁関係にある、岩崎信安(松田一三)率いる、清洲の岩崎組。斉門道三(堀田眞三)率いる、美濃の斉門組。ヤクザ組織撲滅を企てる、警視庁の存在...。戦国の世と化したヤクザ社会に、さらなる波紋と抗争が繰り広げられるのであった...!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-77_s1_p3/thumb001.png" />
@@ -37917,7 +37847,7 @@ https://www.winticket.jp/keirin/takeo/racecard/2026122884/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-152_s10_p116/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261229113000 +0000" stop="20261229130000 +0000" catchup-id="AFJf2XF42YuUyM">
-  <title>日本統一62【無料1週間】</title>
+  <title>Unifikasi Jepang 62 [Gratis 1 minggu]</title>
   <desc>宗教法人・世界カモメ教会に捕らわれてしまった、カモメ被害者の会の顧問弁護士・太田(松嶋亮太)の妻・奈緒(西川綾乃)。奈緒を救い出すために、単身で教団の施設に乗り込んだ田村(山口祥行)。田村が乗り込んだことに気が付いた氷室(本宮泰風)も、同じく単身で施設へと向かう。教祖・高原(西川瑞)の指示で武器を持ち立ち向かってくる信者たち相手に二人で戦うも、圧倒的な数に太刀打ちできず捕まってしまう。拘束された氷室たちの元へやってきた高原に氷室は、最終的な目的を尋ねると、意味深な発言をする高原。教団は恐るべきことを実行しようとしていた─
 一方、警察庁次長の三上(新井康弘)が教団関係者であると踏んだ特捜班の佐原(金馬貴之)は、松宮(本郷弦)に相談。三川と繋がる松宮への相談は賭けだったが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p62/thumb001.png" />
@@ -38045,7 +37975,7 @@ https://abema.tv/video/title/444-15?s=444-15_s40
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47943/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261229130000 +0000" stop="20261229143000 +0000" catchup-id="AFJfhKw7Fpsv3R">
-  <title>静かなるドン 第2章【無料1週間】</title>
+  <title>Silent Don Bab 2 [gratis 1 minggu]</title>
   <desc>総長の座を引き受けた静也は、平和な社会を作る新しいヤクザになるべく、街の清掃やぼったくり店の摘発など、クリーンな活動を展開していく。一方その頃、新鮮組を倒して関東進出を目論む関西最大の暴力団・鬼州組の内部では、新鮮組との対決方法をめぐって総長と幹部との間で対立が深まっていた。暴走した一部の組員が次々と新鮮組が管理する風俗店やカジノに攻め込むようになる中、あくまで穏便な方法での解決を目指す静也と息巻く組員との対立も深まっていく。そんな中、静也の同僚・秋野明美(筧美和子)の身に・・・!!
 そしてついに、新鮮組と鬼州組の全面対決が始まる―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-953_s1_p1/thumb001.png" />
@@ -38291,7 +38221,7 @@ https://abema.tv/video/title/444-15?s=444-15_s40
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/122-55_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261229173000 +0000" stop="20261229190000 +0000" catchup-id="AFJfhw6oBW6aVm">
-  <title>極道天下布武 第三幕【無料1週間】</title>
+  <title>Yakuza Tenka Fubu Act 3 [gratis 1 minggu]</title>
   <desc>尾張統一を目論む織木組は、長男・信長(小沢仁志)と次男・信行(西守正樹)による跡目争いの確執を孕んでいた。信行の蛮行により、駿河の今西組が本格的に尾張に侵攻。徳澤家康(本宮泰風)を中心に、尾張東部を着々と今西組が制圧していく。その事態に激昂した織木組組長・信秀(西岡徳馬)は持病が悪化、ついには帰らぬ人となってしまう...。これにより織木組は、兄弟の跡目争いによる、内部抗争問題までも抱える事態となってしまうのであった。
 そして尾張を中心に、様々な火種が生まれる。信長と血縁関係にある、岩崎信安(松田一三)率いる、清洲の岩崎組。斉門道三(堀田眞三)率いる、美濃の斉門組。ヤクザ組織撲滅を企てる、警視庁の存在...。戦国の世と化したヤクザ社会に、さらなる波紋と抗争が繰り広げられるのであった...!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-77_s1_p3/thumb001.png" />
@@ -38616,7 +38546,7 @@ https://www.winticket.jp/keirin/nara/racecard/2026122853/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-1_s1_p2813/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261229233000 +0000" stop="20261230010000 +0000" catchup-id="AFJf43AGqjx97D">
-  <title>日本統一63【無料1週間】</title>
+  <title>Unifikasi Jepang 63 [Gratis 1 minggu]</title>
   <desc>カモメ教会を壊滅に追いやった氷室(本宮泰風)と田村(山口祥行)たち。
 一件落着した氷室は、丈治(北代高士)と共に神戸に一度戻ることに。留守を任された田村と共に、すっかり神戸が我が家になったと感じ、横浜で暴れまわり、“瞬間湯沸かし器”と呼ばれていた過去の自分たちの事を思い返していた。
 一方神戸では、過去の氷室と田村を彷彿とさせる、勇(比嘉秀海)と信光(根岸拓哉)が率いる不良グループが真崎組のシマを荒らしていた。 
@@ -38683,7 +38613,7 @@ https://www.winticket.jp/keirin/nara/racecard/2026122853/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47955/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261230010000 +0000" stop="20261230023000 +0000" catchup-id="AFJf4Lk7oaZULP">
-  <title>静かなるドン 第3章【無料1週間】</title>
+  <title>Silent Don Bab 3 [gratis 1 minggu]</title>
   <desc>新鮮組との抗争で組長の坂本(寺島進)が死亡し、鬼州組内部では次期組長の座を巡って混乱が広がっていた。坂本と妻・龍子(筒井真理子)の寵愛を受けていた若頭の沢木(朝井大智)は幹部の座から追われ・・・。一方、静也は好意を寄せる秋野との関係を続ける為には、日本から抗争をなくし、ヤクザの世界から身を引かなくてはと考えていた。その為に静也が提案したのはとんでもない提案だった!!そのことで双方の組には動揺が広がり、龍子は一人思い悩む。そして迎えた運命の日―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-954_s1_p1/thumb001.png" />
 </programme>
@@ -38869,7 +38799,7 @@ Rd.13 ラリー・イタリア・サルディニア厳選SSを10月3日(土)〜4
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47958/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261230040000 +0000" stop="20261230053000 +0000" catchup-id="AFJf4eKxmRAoZZ">
-  <title>日本統一63【無料1週間】</title>
+  <title>Unifikasi Jepang 63 [Gratis 1 minggu]</title>
   <desc>カモメ教会を壊滅に追いやった氷室(本宮泰風)と田村(山口祥行)たち。
 一件落着した氷室は、丈治(北代高士)と共に神戸に一度戻ることに。留守を任された田村と共に、すっかり神戸が我が家になったと感じ、横浜で暴れまわり、“瞬間湯沸かし器”と呼ばれていた過去の自分たちの事を思い返していた。
 一方神戸では、過去の氷室と田村を彷彿とさせる、勇(比嘉秀海)と信光(根岸拓哉)が率いる不良グループが真崎組のシマを荒らしていた。 
@@ -38918,7 +38848,7 @@ Rd.13 ラリー・イタリア・サルディニア厳選SSを10月3日(土)〜4
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s7_p3/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261230053000 +0000" stop="20261230070000 +0000" catchup-id="AFJf4wuojFn8nj">
-  <title>静かなるドン 第3章【無料1週間】</title>
+  <title>Silent Don Bab 3 [gratis 1 minggu]</title>
   <desc>新鮮組との抗争で組長の坂本(寺島進)が死亡し、鬼州組内部では次期組長の座を巡って混乱が広がっていた。坂本と妻・龍子(筒井真理子)の寵愛を受けていた若頭の沢木(朝井大智)は幹部の座から追われ・・・。一方、静也は好意を寄せる秋野との関係を続ける為には、日本から抗争をなくし、ヤクザの世界から身を引かなくてはと考えていた。その為に静也が提案したのはとんでもない提案だった!!そのことで双方の組には動揺が広がり、龍子は一人思い悩む。そして迎えた運命の日―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-954_s1_p1/thumb001.png" />
 </programme>
@@ -39262,7 +39192,7 @@ NBAへの切符を再び掴みことはできるのか——</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-152_s10_p118/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261230113000 +0000" stop="20261230130000 +0000" catchup-id="AFJffWSYMyJRD1">
-  <title>日本統一63【無料1週間】</title>
+  <title>Unifikasi Jepang 63 [Gratis 1 minggu]</title>
   <desc>カモメ教会を壊滅に追いやった氷室(本宮泰風)と田村(山口祥行)たち。
 一件落着した氷室は、丈治(北代高士)と共に神戸に一度戻ることに。留守を任された田村と共に、すっかり神戸が我が家になったと感じ、横浜で暴れまわり、“瞬間湯沸かし器”と呼ばれていた過去の自分たちの事を思い返していた。
 一方神戸では、過去の氷室と田村を彷彿とさせる、勇(比嘉秀海)と信光(根岸拓哉)が率いる不良グループが真崎組のシマを荒らしていた。 
@@ -39376,7 +39306,7 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=1</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47967/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261230130000 +0000" stop="20261230143000 +0000" catchup-id="AFJf11LL6XwKN7">
-  <title>静かなるドン 第3章【無料1週間】</title>
+  <title>Silent Don Bab 3 [gratis 1 minggu]</title>
   <desc>新鮮組との抗争で組長の坂本(寺島進)が死亡し、鬼州組内部では次期組長の座を巡って混乱が広がっていた。坂本と妻・龍子(筒井真理子)の寵愛を受けていた若頭の沢木(朝井大智)は幹部の座から追われ・・・。一方、静也は好意を寄せる秋野との関係を続ける為には、日本から抗争をなくし、ヤクザの世界から身を引かなくてはと考えていた。その為に静也が提案したのはとんでもない提案だった!!そのことで双方の組には動揺が広がり、龍子は一人思い悩む。そして迎えた運命の日―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-954_s1_p1/thumb001.png" />
 </programme>
