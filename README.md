@@ -4,7 +4,7 @@ Epg for abema multi language
 <!-- ABEMA_EPG_REPORT:START -->
 ## Laporan Progress Translate EPG
 
-Bagian ini di-generate otomatis oleh `scripts/generate_abema_epg.py` setelah satu siklus jalan (cron `*/30 * * * *`, `keep_days=0`, update terakhir UTC: `2026-12-22T19:55:00.445688+00:00`). EPG Jepang (`abema.xml`) dibuat penuh tanpa batas hari, sedangkan bahasa terjemahan dicicil per run dengan deduplikasi dan cache persisten.
+Bagian ini di-generate otomatis oleh `scripts/generate_abema_epg.py` setelah satu siklus jalan (cron `*/30 * * * *`, `keep_days=0`, update terakhir UTC: `2026-12-22T20:00:02.942735+00:00`). EPG Jepang (`abema.xml`) dibuat penuh tanpa batas hari, sedangkan bahasa terjemahan dicicil per run dengan deduplikasi dan cache persisten.
 
 ### Cara Pasang & Alamat Raw
 
@@ -22,6 +22,6 @@ curl -s "https://raw.githubusercontent.com/herycp/epg-Abema/main/dist/epg/status
 | Bahasa | Mode / Status | Raw Total | Unique After Dedup | Dedup Removed | Dedup (%) | Total Queue | Cached | Batch / Queued | Done Now | Remaining | Coverage |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `ja` | `full` | 6179 | 6179 | 0 | 0.0% | 6179 | - | 0 | 0 | 0 | 100.0% |
-| `en` | `running` | 12358 | 5903 | 6455 | 52.2% | 5903 | 4526 | 120 | 120 | 1257 | 78.7% |
-| `id` | `running` | 12358 | 5903 | 6455 | 52.2% | 5903 | 4545 | 120 | 120 | 1238 | 79.0% |
+| `en` | `running` | 12358 | 5903 | 6455 | 52.2% | 5903 | 4646 | 120 | 120 | 1137 | 80.7% |
+| `id` | `running` | 12358 | 5903 | 6455 | 52.2% | 5903 | 4665 | 120 | 120 | 1118 | 81.1% |
 <!-- ABEMA_EPG_REPORT:END -->
