@@ -246,7 +246,7 @@
 </channel>
 <programme channel="special-plus-7" start="20261215003000 +0000" stop="20261215190000 +0000" catchup-id="9Rg5m7hVNA1x3Z">
   <title>DEATH NOTE -Death Note- #1~37 [Free video for 1 week]</title>
-  <desc>｢このノートに名前を書かれた人間は死ぬ｣という力を持つ、死神が落とした恐るべき“デスノート”。ノートを拾い、世の中の犯罪者たちを抹殺して理想的な新世界を築こうとする高校生･夜神月と、彼の行為を止めるべく捜査に乗り出す謎の名探偵･L。一冊のノートから始まる天才vs天才の壮絶な頭脳戦が繰り広げられる……</desc>
+  <desc>A terrifying ``Death Note&#x27;&#x27; dropped by the god of death, which has the power to ``death anyone whose name is written in this notebook.&#x27;&#x27; Light Yagami, a high school student who picks up a notebook and tries to build an ideal new world by eliminating criminals in the world, and L, a mysterious detective who embarks on an investigation to stop him. A fierce battle of brains between geniuses and geniuses begins with a single notebook...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/143-51_s1_p1/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261215023800 +0000" stop="20261215155400 +0000" catchup-id="8j5m1JwnetrahM">
@@ -291,11 +291,11 @@ In M League 2026-27, two simultaneous games will be held every day during the re
 </programme>
 <programme channel="anime-live2" start="20261215110000 +0000" stop="20261215170000 +0000" catchup-id="ABqrqgwkDXdNwH">
   <title>You&#x27;ve been killed again, Mr. Detective #1-12 [1 week of free videos]</title>
-  <desc>高校生探偵・追月朔也は、助手のリリテアと共に豪華客船クイーン・アイリィ号に乗船する。
-今回の依頼は浮気調査。調査対象は映画プロデューサーの葛城。
-葛城を探っていると、新人女優の灰ヶ峰ゆりうと出会う。朔也が探偵と知ったゆりうは、葛城の猫探しを依頼し、手分けして捜すことに。
-だが見つかったのは猫ではなく首を吊った死体だった。
-現場の手掛かりを調べる朔也。その後ろから誰かが忍び寄り……。</desc>
+  <desc>High school detective Sakuya Oizuki boards the luxury cruise ship Queen Eyrie with his assistant Lilitea.
+This time&#x27;s request is an infidelity investigation. The subject of the investigation is Katsuragi, a movie producer.
+While exploring Katsuragi, he meets Yuri Haigamine, a new actress. Yuriu learns that Sakuya is a detective, and asks him to help find Katsuragi&#x27;s cat, and they split up and search.
+However, what they found was not a cat, but a hanging corpse.
+Sakuya investigates clues at the scene. Someone sneaks up from behind...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/169-154_s1_p1/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261215110000 +0000" stop="20261215170000 +0000" catchup-id="ABqrt7wSoLLhFD">
@@ -2845,7 +2845,7 @@ How do you capture greenling in the middle of winter, which requires delicate te
 </programme>
 <programme channel="asia-loveromance" start="20261216110000 +0000" stop="20261216133500 +0000" catchup-id="8fry2GbULKWu7D">
   <title>I Hear Your Voice Episodes 1-2 [Starring Lee Jong Suk]</title>
-  <desc>高校生のスハは目を見て人の心を読むことができる能力を持ち、騒々しい世界を生きている。しかし、その裏にはつらい過去があった。一方弁護士のヘソンは仕事がうまくいかず、安定した収入を得るために国選弁護士の試験を受ける。ヘソンは面接で自分を印象づけるため、高校を中退せざるをえなかった理由や法廷での証言歴を語る。そんな彼女こそ10年前にスハの裁判で証言をし、スハが捜し続けている初恋の相手なのだが...</desc>
+  <desc>Suha, a high school student, has the ability to read people&#x27;s minds by looking at their eyes, and lives in a noisy world. However, there was a painful past behind it. Meanwhile, lawyer Hae-sung is not doing well at her job, and in order to earn a stable income, she takes the exam to become a state-appointed lawyer. In order to impress herself in the interview, Hye-sung talks about the reason she had to drop out of high school and her history of testifying in court. She is the first love that Suha has been searching for since she testified at Sooha&#x27;s trial 10 years ago...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-173_s1_p1/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261216110000 +0000" stop="20261216144000 +0000" catchup-id="8cZkqdQyUFsvRD">
@@ -4280,9 +4280,9 @@ Will the rift between the two be resolved...!?</desc>
 </programme>
 <programme channel="mahjong" start="20261216220500 +0000" stop="20261217003800 +0000" catchup-id="ABqrsD12S8XN5d">
   <title>RTD League 2017 BLACK DIVISION 17th and 18th rounds</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!昨年大好評だったRTDリーグが、ついに2017シーズンの幕を開けた!!
+  <desc>Inviting the top professionals in the mahjong world, we will decide the true champion in a long league match!The RTD League, which was very popular last year, has finally begun its 2017 season!!
 
-予選BLACK DIVISIOV第17回戦は達也・佐々木・滝沢・猿川の対戦。</desc>
+The 17th round of the BLACK DIVISIOV qualifying round will be a match between Tatsuya, Sasaki, Takizawa, and Sarukawa.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p35/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261216220600 +0000" stop="20261216233100 +0000" catchup-id="8cZmThMhn4jKMH">
@@ -4297,7 +4297,7 @@ Will the rift between the two be resolved...!?</desc>
 </programme>
 <programme channel="k-world" start="20261216221000 +0000" stop="20261216234500 +0000" catchup-id="9HhvDHGPuHbHJP">
   <title>Three Meals of Meal Gochang Edition (Gochang) #12 (Final)</title>
-  <desc>高敞編の未公開映像をお届け!実は4人は、ビリヤードもしていた?珍プレーを大公開。ヘジンに乗せてもらってバイクにハマった末、免許まで取ったのは誰?そして彼らが経験した数々の農作業と、チャおばさんの愛情たっぷりの料理を振り返る。各自が選んだ最高の料理とは?また、アヒルの誕生からその成長ぶりと、キョウルの姿ももう一度。三食ファミリーが田植えをした田んぼは、9月にはすっかり黄金色の稲田になった。</desc>
+  <desc>Introducing unreleased footage from the Gochang edition! The four of them were actually playing billiards as well? Their rare play is revealed to the public. Who got Hye-jin&#x27;s ride, got hooked on motorcycles, and even got a driver&#x27;s license?Then, they look back on the many farm jobs they experienced and Aunt Cha&#x27;s loving cooking. What is the best dish that each person chose? We also look at the duck&#x27;s growth from its birth, and the appearance of the duck once again. The rice fields that the Sanshoku family planted were completely golden in color by September.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-8_s1_p12/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261216222000 +0000" stop="20261217000000 +0000" catchup-id="8fryib3FTx6yKM">
@@ -4603,12 +4603,12 @@ Fearless Ryo-san faces off against the all-knowing and all-powerful (?) God!</de
 </programme>
 <programme channel="mahjong" start="20261217003800 +0000" stop="20261217040000 +0000" catchup-id="ABqrChtpAhAGEj">
   <title>RTD League 2017 WHITE DIVISION 19th and 20th rounds</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!予選は全54回戦・一人27回戦で行われ、各組4位までが準決勝へ進出する。
+  <desc>We will invite the top professionals in the mahjong world to determine the true champion in a long league match!The RTD League 2017, which has been exciting since the beginning, will enter the middle stage!The qualifying rounds will be held in 54 rounds, 27 rounds per person, and the top 4 in each group will advance to the semi-finals.
 
-予選WHITE DIVISION第19回戦
-石橋・内川・勝又・村上
-同20回戦
-石橋・勝又・小林・瀬戸熊</desc>
+Qualifying WHITE DIVISION 19th round
+Ishibashi, Uchikawa, Katsumata, Murakami
+20th round
+Ishibashi, Katsumata, Kobayashi, Setokuma</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p37/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20261217004500 +0000" stop="20261217011500 +0000" catchup-id="9HhvC5BvqAtB4b">
@@ -5859,7 +5859,7 @@ In order to become rich, he works on developing a voice translation machine...</
 </programme>
 <programme channel="isekai-anime-4" start="20261217110000 +0000" stop="20261217170000 +0000" catchup-id="ABqrC6T63ZfRUK">
   <title>The Failed Knight&#x27;s Heroic Tale #1-12 [1 week of free videos]</title>
-  <desc>魂を魔剣に変えて戦う「魔導騎士」。黒鉄一輝はその育成を目的とする破軍学園で、あまりの能力の低さから「落第騎士（ワースト・ワン）」と呼ばれていた。ある日、志を胸に修行に励む彼のもとに「最強の天才騎士」と呼ばれるステラ・ヴァーミリオンが転校してきた。出会った二人は不幸なアクシデントから決闘する事に……。</desc>
+  <desc>A &quot;magic knight&quot; who fights by turning his soul into a magic sword.黒鉄一輝はその育成を目的とする破軍学園で、あまりの能力の低さから「落第騎士（ワースト・ワン）」と呼ばれていた。ある日、志を胸に修行に励む彼のもとに「最強の天才騎士」と呼ばれるステラ・ヴァーミリオンが転校してきた。 The two meet and duel due to an unfortunate accident...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-5_s0_p1/thumb001.png" />
 </programme>
 <programme channel="atashinchi" start="20261217110000 +0000" stop="20261217190000 +0000" catchup-id="ABqrspvVzBPx1M">
@@ -7168,14 +7168,14 @@ They had a lot of fun in class and lunch, and they hit it off!</desc>
 </programme>
 <programme channel="mahjong" start="20261217214400 +0000" stop="20261218003500 +0000" catchup-id="ABqr8mKLXyKSp7">
   <title>RTD League 2017 BLACK DIVISION Rounds 19 and 20</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
 予選BLACK DIVISION第19回戦
 多井・佐々木・滝沢・平賀
-同20回戦
+20th round
 多井・佐々木・白鳥・達也</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p43/thumb001.png" />
 </programme>
@@ -7573,13 +7573,13 @@ Dark live streaming conducted by reseller organizations
 </programme>
 <programme channel="mahjong" start="20261218003500 +0000" stop="20261218033300 +0000" catchup-id="ABqroa1PmFHstB">
   <title>RTD League 2017 WHITE DIVISION 21st and 22nd rounds</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!予選は全54回戦・一人27回戦で行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+The RTD League 2017, which has been exciting since the start, is entering its mid-game! The qualifying rounds will be held in a total of 54 rounds and 27 rounds per person, with the top four in each group advancing to the semi-finals.
 
-予選WHITE DIVISION第21回戦
-小林・瀬戸熊・たろう・藤田
-同22回戦
-内川・たろう・藤田・村上</desc>
+Qualifying WHITE DIVISION 21st round
+Kobayashi, Setokuma, Taro, Fujita
+22nd round
+Uchikawa, Taro, Fujita, Murakami</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p39/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20261218004000 +0000" stop="20261218020500 +0000" catchup-id="8fryiGt5XoQTRq">
@@ -9213,18 +9213,18 @@ It contains the passionate moments of the emotional first tour.</desc>
 </programme>
 <programme channel="abema-special" start="20261218133800 +0000" stop="20261218140000 +0000" catchup-id="9QBhFJCwDxdw4j">
   <title>[Carefully selected talk] Uraraka #2</title>
-  <desc>麒麟川島MC！新時代のトークバラエティ！
-「飛行機の機内食で一喜一憂してるやつ正気か？そんなに美味くないだろ！」
-「キャッシュレス決済してない人、自分のことしか考えてない！レジ混んでるんですけど」
-「不倫と女遊びは全然違う！タダなら不倫で、金払えば女遊びだから」
-「SNSに『結婚してください』ってコメントするやつ、どういうつもり！？」
-「置き配指定してるのにピンポン鳴らされる現象、あれ何なん！？」
-「SNSで急にゴルフの投稿が増える女子、バックにおじさんがいるんじゃない？」
-ついSNSで本音を言ってしまうと、すぐに炎上してしまうこの時代。
-そんな世の中だからこそ、豪華芸能人ゲストが抱える本音を“番組専用の裏垢”に匿名で投稿！
-SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸々なトークを繰り広げる。
+  <desc>Kirin Kawashima MC! A new era of talk variety!
+&quot;Is the person who is happy and sad about the airplane meal insane? It&#x27;s not that delicious!&quot;
+&quot;People who don&#x27;t pay cashless are only thinking about themselves! The registers are crowded.&quot;
+&quot;Adultery and playing with women are completely different! If it&#x27;s free, it&#x27;s adultery, but if you pay, it&#x27;s playing with women.&quot;
+``What do you mean when you comment on SNS saying, ``Please marry me&#x27;&#x27;?&#x27;&#x27;
+&quot;What&#x27;s that phenomenon where I hear a ping pong sound even though I&#x27;ve specified the placement?&quot;
+&quot;Women who are suddenly posting more golf posts on SNS, don&#x27;t you think there&#x27;s an old man behind them?&quot;
+In this day and age, if you express your true feelings on SNS, it will immediately become a hot topic.
+Precisely because we live in such a world, gorgeous celebrity guests will anonymously post their true feelings on the &quot;program-specific behind-the-scenes&quot; section!
+Guests will have candid talks on the theme of forbidden true feelings that cannot be posted on SNS.
 
-普段は言えない思いを吐き出して、最後は必ずウララカな気持ちになるトークバラエティ番組、開宴！</desc>
+A talk variety show where you can express your feelings that you can&#x27;t usually express and you&#x27;ll definitely feel happy at the end!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2067_s1_p1002/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261218134700 +0000" stop="20261218232200 +0000" catchup-id="8coo6DhZUkLjGj">
@@ -10062,7 +10062,7 @@ Despite having two children with his pregnant wife, Michiko, there are constant 
 </programme>
 <programme channel="asia-historical" start="20261218193500 +0000" stop="20261218230000 +0000" catchup-id="8fryh4NinzaAPh">
   <title>King Gwanggaeto Episodes 1-3 [Today&#x27;s top picks! ]</title>
-  <desc>高句麗の第2王子タムドクは、王宮を離れ将軍として遼東城の防備にあたり、後燕の太子・慕容宝の軍勢を撃退する。後燕の皇帝・慕容垂が大軍を率いて進撃するとの情報に遼東城は全兵力を集結させるが、その情報に疑問に感じたタムドクは...。</desc>
+  <desc>Tamdeok, the second prince of Goguryeo, leaves the royal palace and works as a general to defend Liaodong City, repelling the army of Murong Bao, the crown prince of Lateryan. Liaodongseong gathers all its troops after hearing that the Emperor of Later Yan, Murong-ju, is advancing with a large army, but Tamdeok is suspicious of the information.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-137_s1_p1/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261218194500 +0000" stop="20261218230000 +0000" catchup-id="8cZmXL2mT7PGUw">
@@ -10587,7 +10587,7 @@ The two finally decide to enter the mansion of the emperor in Kamakura. What is 
 </programme>
 <programme channel="k-world" start="20261218235000 +0000" stop="20261219014500 +0000" catchup-id="9B9iH3C5dDdkt7">
   <title>Home vacation #8</title>
-  <desc>高城に来てから度々パン作りに挑戦していたウシクは、近所の行きつけのカフェへパン作りを習いに行くことに。カフェの店主から、牛乳食パンととうもろこしスコーンの作り方を教えてもらう。一方ユミは、ウシクのパンと一緒に食べるポテトサラダ作りに精を出す。翌日に写真家のチェ・ヨンビンと女優のアン・ソヒを招待していた2人はホームバカンスが終わるまでの食料の買い出しに行き、友人たちをもてなすための食材や夕食に食べるきのこ鍋の材料を買っていく。</desc>
+  <desc>Wooshik, who has often tried making bread since coming to Takajo, decides to go to his favorite cafe in the neighborhood to learn how to make bread. The cafe owner teaches us how to make milk bread and corn scones. Meanwhile, Yumi is busy making potato salad to eat with Wooshik&#x27;s bread. The next day, the two, who had invited photographer Choi Young-bin and actress Ahn So-hee, went shopping for food until the end of their home vacation, buying ingredients to entertain friends and mushroom hotpot for dinner.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-347_s1_p8/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261219000000 +0000" stop="20261219004500 +0000" catchup-id="91MzD2nQorv2eb">
@@ -11422,18 +11422,18 @@ https://www.winticket.jp/keirin/kawasaki/racecard/2026121934/races?index=1</desc
 </programme>
 <programme channel="special-plus" start="20261219074500 +0000" stop="20261219100000 +0000" catchup-id="9HnM9cnYuLBksZ">
   <title>Ura dirt Uraraka #2~3</title>
-  <desc>麒麟川島MC！&quot;&quot;SNS&quot;&quot;トークバラエティ！
-「デートは男が奢るのが当たり前と思ってる女まだいたの？男女平等じゃないの？」
-「乾杯直後にトイレ行くやつキツイわ〜！お前の尿意で会話止めるなよ」
-「ありがとうが言えない大人って何なの？言うと寿命が縮むんですか？」
-「地方ロケ行った時のお土産配る文化やめて！キーホルダーとか使わないから」
-「毎回いいねしてくるのにフォローしない人何なんだよ怖えよ」
+  <desc>Kirin Kawashima MC! &quot;SNS&quot; talk variety!
+&quot;Are there still women who think it&#x27;s normal for a man to buy something on a date? Aren&#x27;t men and women equal?&quot;
+&quot;It&#x27;s tough when you go to the bathroom right after toasting! Don&#x27;t stop the conversation because of your urge to urinate.&quot;
+&quot;What kind of adult can&#x27;t say thank you? Does saying thank you shorten your lifespan?&quot;
+&quot;Stop the culture of handing out souvenirs when you go to local locations! I don&#x27;t use key chains.&quot;
+&quot;What&#x27;s wrong with people who like me every time but don&#x27;t follow me? That&#x27;s scary.&quot;
 
-ついSNSで本音を言ってしまうと、すぐに炎上してしまうこの時代。
-そんな世の中だからこそ、豪華芸能人ゲストが抱える本音を“番組専用の裏垢”に匿名で投稿！
-SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸々なトークを繰り広げる。
+In this day and age, if you express your true feelings on SNS, it will immediately become a hot topic.
+Precisely because we live in such a world, gorgeous celebrity guests will anonymously post their true feelings on the &quot;program-specific behind-the-scenes&quot; section!
+Guests will have candid talks on the theme of forbidden true feelings that cannot be posted on SNS.
 
-普段は言えない思いを吐き出して、最後は必ずウララカな気持ちになるトークバラエティ番組、開宴！</desc>
+A talk variety show where you can express your feelings that you can&#x27;t usually express and you&#x27;ll definitely feel happy at the end!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2067_s1_p6/thumb001.png" />
 </programme>
 <programme channel="anime-live2" start="20261219075000 +0000" stop="20261219135000 +0000" catchup-id="9Rg5nwkNgFFoLB">
@@ -13630,7 +13630,7 @@ Nakamori cuts Shira, but Himuro glares at him as if there is someone behind him.
 </programme>
 <programme channel="anime-live" start="20261219234000 +0000" stop="20261219234500 +0000" catchup-id="B2fqkibWacNEHu">
   <title>Sirotan #12 [Latest episode]</title>
-  <desc>～きょうも、ふわふわ。～今日も、しろたんはなんだかポジティブ！考えすぎちゃう日も、がんばりすぎちゃう日も、しろたんのふんわりした言葉がみんなを励ましてくれます。お友だちのらっこいぬ、しぇる、らむねも集まって、みんなの心をふんわりほどく、楽しい冒険のはじまりです。</desc>
+  <desc>~ Today is also fluffy. ~Today too, Sirotan is somehow positive! Even on days when you think too much or try too hard, Sirotan&#x27;s gentle words will encourage you. Friends Rakko Inu, Sheru, and Ramune gather together, and it&#x27;s the beginning of a fun adventure that will gently unravel everyone&#x27;s hearts.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/12-33_s1_p12/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261219234500 +0000" stop="20261220000000 +0000" catchup-id="ABqr9NxEx2MBro">
@@ -14069,7 +14069,7 @@ Audition participants will choose one song from among the beats created by popul
 </programme>
 <programme channel="mahjong" start="20261220030000 +0000" stop="20261220140000 +0000" catchup-id="Ah7rae7Dih9ni3">
   <title>26th Women&#x27;s Highest Ranking Match Day 1 [ABEMA Select]</title>
-  <desc>麻雀界で最も歴史あるプロ団体「最高位戦日本プロ麻雀協会」の女流リーグの頂点女流最高位を決める戦い</desc>
+  <desc>A battle to decide the top female league of the Japan Professional Mahjong Association, the oldest professional organization in the mahjong world.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/630-12_s10000_p1/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261220032500 +0000" stop="20261220034500 +0000" catchup-id="8j5kJhDf4ipZKd">
@@ -16312,14 +16312,14 @@ Husband Kenta (26), a gym owner who has participated in Breaking Down, and wife 
 </programme>
 <programme channel="mahjong" start="20261220214000 +0000" stop="20261221002300 +0000" catchup-id="8frxzSZ3Y4e5CT">
   <title>RTD League 2017 BLACK DIVISION 21st and 22nd rounds</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
 予選BLACK DIVISION第21回戦
 猿川・達也・藤田・白鳥
-同22回戦
+22nd round
 藤田・平賀・猿川・滝沢</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p45/thumb001.png" />
 </programme>
@@ -16695,15 +16695,15 @@ Make full use of the skills cultivated in the home of America! I was planning to
 </programme>
 <programme channel="mahjong" start="20261221002300 +0000" stop="20261221025400 +0000" catchup-id="8fryfFF6mLcWGX">
   <title>RTD League 2017 WHITE DIVISION Rounds 23 and 24</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
-予選WHITE DIVISION第23回戦
-石橋・たろう・内川・小林
-同24回戦
-勝又・瀬戸熊・藤田・村上</desc>
+Qualifying WHITE DIVISION 23rd round
+Ishibashi, Taro, Uchikawa, Kobayashi
+24th round
+Katsumata, Setokuma, Fujita, Murakami</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p41/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261221002500 +0000" stop="20261221024500 +0000" catchup-id="9HhvG1UbvMM9no">
@@ -16919,14 +16919,14 @@ Even beginners can laugh and learn! SUPER GT programs are broadcast for free! Al
 </programme>
 <programme channel="mahjong" start="20261221025400 +0000" stop="20261221051800 +0000" catchup-id="8frxzk8tVuFQRd">
   <title>RTD League 2017 BLACK DIVISION Rounds 23 and 24</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
 予選BLACK DIVISION第23回戦
 藤田・滝沢・佐々木・白鳥
-同24回戦
+24th round
 平賀・達也・猿川・多井</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p47/thumb001.png" />
 </programme>
@@ -17230,15 +17230,15 @@ Fly fishing originated in England. Sugisaka takes on the target that can be call
 </programme>
 <programme channel="mahjong" start="20261221051800 +0000" stop="20261221083100 +0000" catchup-id="8fryfYpwjBDqVh">
   <title>RTD League 2017 WHITE DIVISION Rounds 25 and 26</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
-予選WHITE DIVISION第25回戦
-勝又・小林・たろう・村上
-同26回戦
-石橋・瀬戸熊・たろう・村上</desc>
+Qualifying WHITE DIVISION 25th round
+Katsumata, Kobayashi, Taro, Murakami
+26th round
+Ishibashi, Setokuma, Taro, Murakami</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p49/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261221052500 +0000" stop="20261221063500 +0000" catchup-id="8fwREss45PJbDy">
@@ -18979,7 +18979,7 @@ Due to the arrival of cold waves, the sea was very dry and fishing was limited t
 </programme>
 <programme channel="asia-drama" start="20261221192000 +0000" stop="20261221220000 +0000" catchup-id="9LvhW1fhxxp4wq">
   <title>Shirozumeso Episodes 1 to 4 [Daily changes]</title>
-  <desc>黄龍物産の女社長ヨン・ソンジュは、幼い娘ソヌと息子ムノを残してアメリカ出張に出かける。父親のジホは子供たちをキャンプに連れていくが、横領発覚を恐れた黄龍物産の部長ファン・ボンチョルがその後を追う。</desc>
+  <desc>Yeon Sung-joo, the female president of Hwangryong Bussan, goes on a business trip to America, leaving behind her young daughter Sun-woo and son Mun-ho. The father, Ji-ho, takes his children camping, but Hwang Bong-chul, the manager of Hwangryong Products, follows him out of fear that he will be found embezzling.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-8_s1_p1/thumb001.png" />
 </programme>
 <programme channel="00s-anime-1" start="20261221193000 +0000" stop="20261221230000 +0000" catchup-id="8fry2aHJtUHvdM">
@@ -19264,15 +19264,15 @@ Shortly after the Quinx were formed, incidents involving the ghouls known as &qu
 </programme>
 <programme channel="mahjong" start="20261221220300 +0000" stop="20261222000800 +0000" catchup-id="8fryfrQnh1qAis">
   <title>RTD League 2017 BLACK DIVISION Rounds 25 and 26</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
-予選BLACK DIVISION第25回戦
-白鳥・佐々木・猿川・平賀
-同26回戦
-白鳥・平賀・達也・滝沢</desc>
+Qualifying BLACK DIVISION 25th round
+Shiratori, Sasaki, Sarukawa, Hiraga
+26th round
+Shiratori, Hiraga, Tatsuya, Takizawa</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p55/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20261221220500 +0000" stop="20261221233500 +0000" catchup-id="9HhvDaXkApEXwu">
@@ -19558,15 +19558,15 @@ In late November, we targeted spots from the middle reaches of the river to the 
 </programme>
 <programme channel="mahjong" start="20261222000800 +0000" stop="20261222042700 +0000" catchup-id="8fry1MJaRaU4sy">
   <title>RTD League 2017 WHITE DIVISION Rounds 27 and 28</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
-予選WHITE DIVISION第27回戦
-内川・勝又・小林・藤田
-同28回戦
-石橋・内川・瀬戸熊・藤田</desc>
+Qualifying WHITE DIVISION 27th round
+Uchikawa, Katsumata, Kobayashi, Fujita
+28th round
+Ishibashi, Uchikawa, Setokuma, Fujita</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p51/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261222001000 +0000" stop="20261222050000 +0000" catchup-id="91MzrKFvfET7FV">
@@ -19986,14 +19986,14 @@ Actress Saya Takagi experiences meditation in a detention center
 </programme>
 <programme channel="mahjong" start="20261222042700 +0000" stop="20261222064300 +0000" catchup-id="8fryg9zderSVx3">
   <title>RTD League 2017 BLACK DIVISION Rounds 27 and 28</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
 予選BLACK DIVISION第27回戦
 滝沢・多井・達也・藤田
-同28回戦
+28th round
 猿川・多井・藤田・佐々木</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p57/thumb001.png" />
 </programme>
@@ -22103,15 +22103,15 @@ You can watch by team, so you can enjoy watching in between or watching all at o
 </programme>
 <programme channel="mahjong" start="20261222215700 +0000" stop="20261223002300 +0000" catchup-id="A5XfoYiVZUJZ8K">
   <title>RTD League 2017 WHITE DIVISION Rounds 29 and 30</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
-予選WHITE DIVISION第29回戦
-勝又・小林・藤田・村上
-同30回戦
-石橋・瀬戸熊・内川・たろう</desc>
+Qualifying WHITE DIVISION 29th round
+Katsumata, Kobayashi, Fujita, Murakami
+30th round
+Ishibashi, Setokuma, Uchikawa, Taro</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p53/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261222220000 +0000" stop="20261222225500 +0000" catchup-id="8fwQd71SUVRURd">
@@ -23891,7 +23891,7 @@ The mountains are changing color and taking on the appearance of winter. Althoug
 </programme>
 <programme channel="k-world" start="20261223120000 +0000" stop="20261223141000 +0000" catchup-id="AFJf38YAMujGbZ">
   <title>Shine on in Seoul #1～4</title>
-  <desc>高層ビルのガラスを交換するロープ技術者として働く、結婚6か月の新婚ママ・サラ。毎日着ているのは地味な作業着ばかりで、ふと鏡を見て「女性らしさを忘れてしまった」と感じる。作業着の下に隠れた本当の魅力を、もう一度見つけ出せるのか。</desc>
+  <desc>Sarah, a newlywed mom of six months, works as a rope technician replacing glass in skyscrapers. All she wears every day is plain work clothes, and when she looks in the mirror, she realizes that she has forgotten her femininity. Will she be able to once again discover the true charm hidden beneath her work clothes?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-266_s1_p1/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261223120000 +0000" stop="20261223142000 +0000" catchup-id="9LvhXXFXGj6Bdh">
@@ -24166,7 +24166,7 @@ Husband Kenta (26), a gym owner who has participated in Breaking Down, and wife 
 </programme>
 <programme channel="isekai-anime-3" start="20261223140000 +0000" stop="20261223200000 +0000" catchup-id="8cZ2dGADURiAsZ">
   <title>The Gluttonous Daughter and the Mad Blood Duke #1-12 [1 week of free videos]</title>
-  <desc>魔物を喰らうことから「悪食令嬢」と噂され、他の貴族から避けられているマーシャルレイド伯爵家の令嬢・メルフィエラ。婚約者を探すために参加した遊宴会で、彼女は狂化した魔獣に襲われてしまう。この絶体絶命な危機を救ったのは、「狂血公爵」の異名を持つガルブレイス公爵だった。</desc>
+  <desc>魔物を喰らうことから「悪食令嬢」と噂され、他の貴族から避けられているマーシャルレイド伯爵家の令嬢・メルフィエラ。 At a party she attends to find her fiancé, she is attacked by a monster that has gone mad. The person who saved this desperate crisis was Duke Galbraith, also known as the ``Mad Blood Duke.&#x27;&#x27;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-279_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261223140200 +0000" stop="20261223143000 +0000" catchup-id="8fwRHJuT2gkMJF">
@@ -24478,7 +24478,7 @@ At the center of the drama is Tsukasa Saeki (Takashi Kitashiro), a former host w
 </programme>
 <programme channel="asia-drama-4" start="20261223163500 +0000" stop="20261223184000 +0000" catchup-id="9LvhWcquLXmNeB">
   <title>The Bride/The Bride is a Gangster 2</title>
-  <desc>高層ビルが林立する都心のビルディングの屋上で、暴力団界の生きる伝説ウンジン組は、守勢に追い込まれていた。まさにその時、爆音と共にヘリコプター１機が建物の上に現れる。そして、あっという間に相手の組織員３、４人をなぎ倒して風のように現れた女がいる。彼女は、はさみ一つで絶対男性地域を評定したチャ・ウンジン（シン・ウンギョン）。しかし、守勢に追い込まれたあげく、屋上から転落し、頭に大きな怪我をしたウンジンは、記憶をなくしたまま偶然に通りかかった中華料理店厨房長ジェチョル（パク・チュンギュ）に助けられる。そうしてウンジンは、フュージョン中華料理店シューシューでスクーターに乗る配達員となる。ウンジンは、麺が伸びない出前持ちを開発するなど、その体力を活かして一生懸命働き、店は日増しに繁盛するようになる。一方、やもめのジェチョルは、ウンジンとの新しい愛を夢見て虎視耽々機会をねらう。自分の過去を思い出せないまま暮らしてきたウンジンは、偶然に銀行強盗をとらえて勇敢な市民賞を受ける。そして、ウンジンに復讐する日を待っていた白鮫組は、ウンジンの行方を知ることになる。</desc>
+  <desc>On the roof of a building in the heart of the city, surrounded by skyscrapers, the Eunjin gang, living legends in the organized crime world, are forced into a defensive position.まさにその時、爆音と共にヘリコプター１機が建物の上に現れる。そして、あっという間に相手の組織員３、４人をなぎ倒して風のように現れた女がいる。彼女は、はさみ一つで絶対男性地域を評定したチャ・ウンジン（シン・ウンギョン）。 However, after being forced into a defensive position, Eun-jin falls from the roof and suffers a serious head injury. She is rescued by Jae-chul (Park Chung-gyu), the head chef of a Chinese restaurant, who happens to be passing by with no memory.そうしてウンジンは、フュージョン中華料理店シューシューでスクーターに乗る配達員となる。 Eun-jin uses her physical strength to work hard, such as developing a delivery method that keeps the noodles from growing, and the restaurant becomes more and more prosperous day by day.一方、やもめのジェチョルは、ウンジンとの新しい愛を夢見て虎視耽々機会をねらう。 Eun-jin, who has lived without remembering her past, accidentally catches a bank robbery and receives a brave citizen award.そして、ウンジンに復讐する日を待っていた白鮫組は、ウンジンの行方を知ることになる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/158-212_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261223163800 +0000" stop="20261223190500 +0000" catchup-id="AFJf3Rtn2c7MfM">
@@ -25022,15 +25022,15 @@ Provided by: Maruhan Kitanihon Company</desc>
 </programme>
 <programme channel="mahjong" start="20261223214800 +0000" stop="20261224010200 +0000" catchup-id="A5Xfp9tBV9XDaf">
   <title>RTD League 2017 BLACK DIVISION Rounds 29 and 30</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
-予選BLACK DIVISION第29回戦
-平賀・滝沢・多井・佐々木
-同30回戦
-白鳥・達也・猿川・藤田</desc>
+Qualifying BLACK DIVISION 29th round
+Hiraga, Takizawa, Tai, Sasaki
+30th round
+Shiratori, Tatsuya, Sarukawa, Fujita</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p59/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261223220000 +0000" stop="20261223230000 +0000" catchup-id="9HhvGK7vQz3PBd">
@@ -25485,15 +25485,15 @@ Kuroiwa (Kazuyoshi Ozawa) forms the Kanto Mutsumi Alliance, a federation of brot
 </programme>
 <programme channel="mahjong" start="20261224010200 +0000" stop="20261224040100 +0000" catchup-id="A5XgUxaEiRVeej">
   <title>RTD League 2017 WHITE DIVISION 31st and 32nd rounds</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
-予選WHITE DIVISION第31回戦
-村上・石橋・瀬戸熊・小林
-同32回戦
-村上・小林・内川・たろう</desc>
+Qualifying WHITE DIVISION 31st round
+Murakami, Ishibashi, Setokuma, Kobayashi
+32nd round
+Murakami, Kobayashi, Uchikawa, Taro</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p61/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261224010500 +0000" stop="20261224020000 +0000" catchup-id="8fwREssYxZP5kb">
@@ -26155,7 +26155,7 @@ All artists&#x27; performances are available for free on ABEMA!</desc>
 </programme>
 <programme channel="asia-drama-4" start="20261224065500 +0000" stop="20261224090000 +0000" catchup-id="9LviBj7oXeM8wR">
   <title>Empress Myeongseong Episodes 11-12</title>
-  <desc>高宗はこれまでつらい思いをさせた明成皇后に謝罪し、耐え続けてくれたことに感謝する。これに対し明成皇后は、「たとえ訪ねてくるのが何年に一度だとしても、待ち続ける。自分を捨てさえしなければそれでいい」と、初夜の約束を思い出させる。高宗が王妃に会いに行ったことを知った李尚宮は、嫉妬のあまり子供が熱を出したと嘘をつき、高宗を呼びつける。それにより、高宗と明成皇后の仲はまた崩れてしまう。一方、大院君は王の子を産んだ李尚宮に高い階級を与えようとするが、高宗は明成皇后の立場が不憫に思え、大臣たちに相談するが...。</desc>
+  <desc>Gojong apologizes to Empress Myeongseong for the hardships he has caused her and thanks her for her continued patience. In response, Empress Myeongseong reminds him of the promise they made on their first night, saying, ``Even if he only comes once in a few years, I&#x27;ll keep waiting. As long as you don&#x27;t abandon yourself, that&#x27;s fine.&#x27;&#x27; When Yi Sanggung learns that Gojong went to see the queen, he lies that his child has a fever out of jealousy and calls for Gojong. As a result, the relationship between Gojong and Empress Myeongseong falls apart again. Meanwhile, Daewongun tries to give a high rank to Yi Sanggung, who gave birth to the king&#x27;s child, but Gojong feels sorry for Empress Myeongseong&#x27;s position and consults with the ministers...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-268_s1_p11/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261224070000 +0000" stop="20261224080000 +0000" catchup-id="9HhvC4xbpRbEXq">
@@ -26557,7 +26557,7 @@ What the heck is going on with Hiroyuki who is bumbling...!?</desc>
 </programme>
 <programme channel="asia-love-comedy" start="20261224093000 +0000" stop="20261224110000 +0000" catchup-id="9B9iKUP7GY5bbM">
   <title>Love Revolution Episodes 1-3 [Today&#x27;s Top Picks! ]</title>
-  <desc>高校入学とともに一人暮らしを始めたコン・ジュヨン。引っ越しの途中、昔描いた絵にそっくりなワン・ジャリムと出会う。次の日、バスの中でジャリムに会い、さらに親友ギョンウのクラスでもジャリムを発見したジュヨンは...。</desc>
+  <desc>Gong Joo-young started living alone when she entered high school. While moving, she meets Wang Ja Rim, who looks exactly like the picture she drew a long time ago. The next day, Joo-young meets Ja-rim on the bus and also discovers Ja-rim in his best friend Kyung-woo&#x27;s class...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-19_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime-2" start="20261224093000 +0000" stop="20261224113000 +0000" catchup-id="9Lvi9uXQwzHJET">
@@ -27078,7 +27078,7 @@ What is the new battle for local pride?</desc>
 </programme>
 <programme channel="asia-drama-2" start="20261224122500 +0000" stop="20261224130000 +0000" catchup-id="9B9iHM9ijun72f">
   <title>Competition of Goodwill Episode 1 [Today&#x27;s Top Picks! ]</title>
-  <desc>高校生のウ・スルギは地方の児童養護施設で育った。ある日、父親がソウルにいると知り、スルギは引っ越すことに。勉強に励んできたスルギは、ソウルにある名門私立のチェファ女子高に転校する。そこで出会ったのは...。</desc>
+  <desc>Woo Seulgi, a high school student, grew up in a local children&#x27;s home. One day, Seulgi learns that her father is in Seoul and decides to move there. Seulgi, who has been studying hard, transfers to Chaehwa Girls&#x27; High School, a prestigious private school in Seoul. That&#x27;s where I met...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-88_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261224123000 +0000" stop="20261224130000 +0000" catchup-id="9Lvi9uC21L8t4X">
@@ -27196,7 +27196,7 @@ After getting to know each other and forming an even stronger bond, Liebe and As
 </programme>
 <programme channel="asia-love-comedy" start="20261224134500 +0000" stop="20261224142500 +0000" catchup-id="9LvhYkHnHvAbQB">
   <title>No one can stop love Episode 1 [Today&#x27;s top pick! ]</title>
-  <desc>高校生のソ・ウンミンは姉の使いで図書館に行き、目当ての本を譲ってくれた大学生キム・テギョンと食事をすることに。シナリオライターの姉ウンジュは自分のシナリオに映画会社が共同作家ファン・ヨンミンを立てると聞き怒る。</desc>
+  <desc>Seo Eun-min, a high school student, goes to the library on an errand for her sister and ends up having dinner with Kim Tae-kyung, a college student who gave her the book she was looking for. Eun-joo, the older sister of a screenwriter, gets angry when she hears that the film company will hire co-writer Hwang Young-min for her scenario.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-120_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261224140000 +0000" stop="20261224150000 +0000" catchup-id="Ah7rd4cSFntmoV">
@@ -27754,7 +27754,7 @@ The most thrilling journey begins now!</desc>
 </programme>
 <programme channel="asia-loveromance" start="20261224185000 +0000" stop="20261224211500 +0000" catchup-id="9LvisT5pB5dVKV">
   <title>Remember ~Beyond memory~ Episodes 1-2 [Daily changes]</title>
-  <desc>高校生ジヌは、父のジェヒョクと2人暮らし。ある日、ジヌはバスの中で出会ったイナにスリと勘違いされるが、見たものすべてを記憶する超記憶症候群の驚異的な記憶力で真犯人を見つけ出す。一方、ジェヒョクはアルツハイマー病を患い、病気なのをいいことに、ぬれ衣を着せられ、殺人事件の犯人に仕立て上げられてしまう。事件が起きた時、高校生だったジヌは学校を中退し、史上最年少で弁護士試験に合格。弁護士という肩書を手にしたジヌは、父ジェヒョクの4年ぶりの再審を担当することになる。</desc>
+  <desc>High school student Jin-woo lives with his father, Jae-hyuk. One day, Jin-woo meets In-ha on the bus and is mistaken for a pickpocket, but he uses his amazing memory, which allows him to remember everything he sees, to find the real culprit. Meanwhile, Jae-hyuk suffers from Alzheimer&#x27;s disease, and taking advantage of his illness, he is framed and framed as the culprit in a murder case. Jin-woo, who was a high school student when the incident occurred, dropped out of school and became the youngest person in history to pass the bar exam. Jin-woo, who has earned the title of lawyer, will be in charge of his father Jae-hyuk&#x27;s retrial for the first time in four years.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-180_s1_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261224190000 +0000" stop="20261224200000 +0000" catchup-id="DGzwTkWPczzAe3">
@@ -28025,15 +28025,15 @@ All artists&#x27; performances are available for free on ABEMA!</desc>
 </programme>
 <programme channel="mahjong" start="20261224213200 +0000" stop="20261224235400 +0000" catchup-id="A5Xfpm3sQpjt31">
   <title>RTD League 2017 BLACK DIVISION 31st and 32nd rounds</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
-予選BLACK DIVISION第31回戦
-滝沢・佐々木・白鳥・猿川
-同32回戦
-滝沢・平賀・達也・白鳥</desc>
+Qualifying BLACK DIVISION 31st round
+Takizawa, Sasaki, Shiratori, Sarukawa
+32nd round
+Takizawa, Hiraga, Tatsuya, Shiratori</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p67/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261224213500 +0000" stop="20261224230000 +0000" catchup-id="9HhvGK9kD7PWym">
@@ -28058,7 +28058,7 @@ All artists&#x27; performances are available for free on ABEMA!</desc>
 </programme>
 <programme channel="chinese-drama" start="20261224220000 +0000" stop="20261224230000 +0000" catchup-id="8xENfYvjoDHjK5">
   <title>Madness Episode 1 [Today&#x27;s top picks! ]</title>
-  <desc>黒社会と官の癒着を取り除くため省から派遣された指導チームの徐忠(シュー・ジョン)と紀澤(ジー・ゾー)は、京海市の有名企業・強盛グループとの関係が疑われる市の幹部・龔開疆(ゴン・カイジャン)の調査から始めようとするが、その矢先に龔が急死してしまう。2人は手がかりを得るため市の公安局員に調査票を配布し、その中でただ1人まともに回答した宣伝課課長・安欣(アン・シン)に接触する。</desc>
+  <desc>Xu Zhong and Ji Ze, a leadership team dispatched by the province to eliminate collusion between black society and the government, begin an investigation into Gong Kaijiang, a city executive suspected of having ties to a famous company in Jinghai City, the Qiangsheng Group, but just as they are about to do so, Gong suddenly dies. In order to get clues, the two distribute a questionnaire to the city&#x27;s public security bureau members, and they contact Ahn Shin, the head of the public relations department, who is the only one to answer the question properly.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-149_s1_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261224220000 +0000" stop="20261224230000 +0000" catchup-id="DGzvoFQBMZd4o9">
@@ -28325,15 +28325,15 @@ It seems that a certain faith is behind the commotion caused by Itagaki and Mita
 </programme>
 <programme channel="mahjong" start="20261224235400 +0000" stop="20261225024600 +0000" catchup-id="A5XgVZjve6iK75">
   <title>RTD League 2017 WHITE DIVISION Rounds 33 and 34</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
-予選WHITE DIVISION第33回戦
-内川・藤田・たろう・勝又
-同34回戦
-瀬戸熊・石橋・勝又・藤田</desc>
+Qualifying WHITE DIVISION 33rd round
+Uchikawa, Fujita, Taro, Katsumata
+34th round
+Setokuma, Ishibashi, Katsumata, Fujita</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p63/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261224235500 +0000" stop="20261225011000 +0000" catchup-id="9HhvGdAV4YonKR">
@@ -28369,7 +28369,7 @@ But from the first shot, things turned out to be incredible! It&#x27;s like watc
 </programme>
 <programme channel="chinese-drama" start="20261225000000 +0000" stop="20261225015500 +0000" catchup-id="9Lvi9cVJTLSXUK">
   <title>Suikoden All Men Are Brothers Episode 85~Final episode</title>
-  <desc>魯智深の死を嘆きつつ林冲も病に倒れ、多くの仲間を失った宋江は悲しみに暮れる。都へ凱旋した宋江らは皇帝に拝謁、功績を評価され、それぞれ官職などを授かる。これで故郷に錦を飾れると、勇んで帰郷した宋江だったが、父親・宋太公はすでに亡くなっていた。一方、宋江たちの栄達を快く思わない高俅・童貫・蔡京は、宋江と盧俊義を謀殺しようと企む。まずは盧俊義を陥れようと、偽の情報で盧俊義を都へ召喚し、盧俊義が食べる料理にひそかに毒を盛ろうと画策する。</desc>
+  <desc>魯智深の死を嘆きつつ林冲も病に倒れ、多くの仲間を失った宋江は悲しみに暮れる。都へ凱旋した宋江らは皇帝に拝謁、功績を評価され、それぞれ官職などを授かる。 Song Jiang bravely returned to his hometown thinking that he could decorate his hometown with brocade, but his father, Song Taiko, had already passed away.一方、宋江たちの栄達を快く思わない高俅・童貫・蔡京は、宋江と盧俊義を謀殺しようと企む。 First, in order to trick Roh Jun-yi, he plans to summon Roh Jun-yi to the capital with false information and secretly poison the food he eats.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/274-150_s1_p85/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261225000000 +0000" stop="20261225030000 +0000" catchup-id="9HhvF6o3SogYoZ">
@@ -28586,15 +28586,15 @@ Meanwhile, Satsuki Yagami (Asaka Seto), a serious cancer patient who requests ch
 </programme>
 <programme channel="mahjong" start="20261225024600 +0000" stop="20261225050700 +0000" catchup-id="A5XhANRysNgkB9">
   <title>RTD League 2017 BLACK DIVISION Rounds 33 and 34</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
-予選 BLACK DIVISION 第33回戦
-多井・達也・藤田・平賀
-同34回戦
-多井・佐々木・猿川・藤田</desc>
+Qualifying BLACK DIVISION 33rd round
+Tai, Tatsuya, Fujita, Hiraga
+34th round
+Tai, Sasaki, Sarukawa, Fujita</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p69/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20261225025000 +0000" stop="20261225053500 +0000" catchup-id="9Hhvw7rQBq5bzo">
@@ -29597,7 +29597,7 @@ https://www.winticket.jp/keirin/matsusaka/racecard/2026122447/races?index=2</des
 </programme>
 <programme channel="asia-drama" start="20261225113500 +0000" stop="20261225120000 +0000" catchup-id="AFJf4eFg5UpDv7">
   <title>Number Six Episode 1 [Today&#x27;s Recommendation! ]</title>
-  <desc>高校時代から一緒に勉強し、青春を共にしてきたミンジュ・ウォンタク・チャンギョン・ウンギョン・セジュン・セラの6人。通称‘ナンバーシックス’。久しぶりに全員が集合し、一緒にお酒を飲むことになった。そんな彼らには、親しい仲でも言えない“秘密”が存在する。お互いに自分の“秘密”を隠しながら接する6人は、果たして友情・愛情を大切に出来るのだろうか...?</desc>
+  <desc>The six members are Minju, Won-tak, Chang-kyung, Eun-kyung, Se-jun, and Sera, who have studied and spent their youth together since high school.通称‘ナンバーシックス’。久しぶりに全員が集合し、一緒にお酒を飲むことになった。そんな彼らには、親しい仲でも言えない“秘密”が存在する。お互いに自分の“秘密”を隠しながら接する6人は、果たして友情・愛情を大切に出来るのだろうか...?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-20_s1_p1/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261225113500 +0000" stop="20261225172500 +0000" catchup-id="8conQD8aB9Ah35">
@@ -30469,7 +30469,7 @@ The two of them are eventually swallowed up by a majestic whirlpool of fate.</de
 </programme>
 <programme channel="asia-drama" start="20261225175700 +0000" stop="20261225200300 +0000" catchup-id="9Hhvt6AqFZvxfZ">
   <title>Your Wedding [Korean Midnight Theater]</title>
-  <desc>高校3年の夏、転校生のスンヒに一目惚れしたウヨン。スンヒをしつこく追いかけ回った末、ついに恋人同士になりそうだったその時―。「元気でね」という1本の電話を残したままスンヒは姿を消してしまい、ウヨンの初恋はこうして幕を下ろしてしまう。1年後、スンヒの行方を追って粘り強い努力で同じ大学に合格したウヨン。しかし、彼の前に立ちはだかったのは他でもない、スンヒの彼氏だった...!</desc>
+  <desc>In the summer of his third year of high school, Wooyoung falls in love with Seunghee, a transfer student. After persistently chasing Seung Hee, it seems like they might finally become lovers... Seung-hee disappears, leaving behind a phone call saying, ``I hope you&#x27;re doing well.&#x27;&#x27; This is how Woo-young&#x27;s first love story comes to an end. A year later, Wooyoung pursues Seunghee&#x27;s whereabouts and through his persistent efforts, gets accepted into the same university. However, the person standing in his way was none other than Seung Hee&#x27;s boyfriend...!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/274-21_s0_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261225180000 +0000" stop="20261225183000 +0000" catchup-id="8fwQdiYmemDF8s">
@@ -30675,8 +30675,8 @@ Jennie is a tutor who teaches him water magic because he has a water crest. Kuno
 </programme>
 <programme channel="isekai-anime-2" start="20261225193000 +0000" stop="20261226020000 +0000" catchup-id="9HnMBjwWuVWrh5">
   <title>Is It Wrong to Try to Pick Up Girls in a Dungeon? Season 2 + OVA #1-12</title>
-  <desc>１８階層にて黒い階層主（ゴライアス）を撃破し、無事に生還した【ヘスティア・ファミリア】所属のベル・クラネル。ダンジョン探索の合間に開かれたささやかな酒宴。その席でベルは、他の冒険者から、あからさまな挑発を受け、乱闘騒ぎを起こしてしまう。乱闘騒ぎの相手は【アポロン・ファミリア】。その団長であるＬｖ．３の冒険者、ヒュアキントスを相手に、ベルは完膚なきまでに叩きのめされる。
-　そして後日、ベルとヘスティアのもとに一通の書状が。それは、アポロンが主催する神の宴への招待状だった――</desc>
+  <desc>Bell Cranel, a member of [Hestia Familia], defeated the black floor master (Goliath) on the 18th floor and returned safely. A small drinking party held between dungeon explorations. At that seat, Bell is openly provoked by other adventurers and ends up causing a scuffle. The opponent in the brawl is [Apollo Familia]. Its leader, Lv. Bell is completely defeated by Hyakinthos, an adventurer from number 3.
+Later, a letter was sent to Bell and Hestia. It was an invitation to a divine banquet hosted by Apollo.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-12_s2_p1/thumb001.png" />
 </programme>
 <programme channel="anime-special-3" start="20261225193000 +0000" stop="20261226073000 +0000" catchup-id="9LvhXXbankQQvT">
@@ -30940,7 +30940,7 @@ Under a strict examination by a prestigious panel of judges, the winner who make
 </programme>
 <programme channel="asia-love-comedy" start="20261225224500 +0000" stop="20261226023000 +0000" catchup-id="9LvipigG5asyLs">
   <title>Second Twenty Years Old Episodes 1-3 [Starring Choi Ji-woo]</title>
-  <desc>高校時代にできちゃった結婚をしたハ・ノラは、これまで息子と夫に人生の全てをささげてきた。しかし今では息子に疎まれ夫には離婚を迫られている。大学に合格すれば夫の心を取り戻せると思い込んだ彼女は、家族に内緒で受験に挑み息子と同じ大学に補欠合格する。しかしノラの報告を聞いた夫と息子は入学に猛反対。一時は入学を諦めようとしたノラだったが病院の手違いでがんの宣告を受け、死ぬ前に青春を取り戻すべく進学を決意する。</desc>
+  <desc>Ha Nora got married in high school and has devoted her entire life to her son and husband. However, now she is shunned by her son and her husband is forcing her to divorce. Believing that she can win back her husband&#x27;s heart if she passes the university, she secretly takes the entrance exam without telling her family and gets accepted into the same university as her son. However, after hearing Nora&#x27;s report, her husband and son strongly opposed her admission. At one point, Nora wanted to give up on enrolling, but due to a mistake at the hospital, she was diagnosed with cancer and decided to enroll in the school in order to regain her youth before she dies.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-19_s1_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261225230000 +0000" stop="20261226000000 +0000" catchup-id="DGzvAGDBuKJd67">
@@ -31029,7 +31029,7 @@ A bombing occurred in the lobby of an office building. Grissom, Sarah, Katherine
 </programme>
 <programme channel="anime-live" start="20261225230000 +0000" stop="20261226130000 +0000" catchup-id="8fryfYdvw3a7bm">
   <title>Funeral Freelen #1-28 [1 week of free videos]</title>
-  <desc>魔王を倒し王都へ凱旋した勇者ヒンメル一行。各々が冒険した10年を振り返りながらこれからの人生に想いを馳せる中、エルフのフリーレンは感慨にふけることもなく、また魔法探求へと旅立っていく。50年後、皆との約束のためフリーレンは再び王都へ。その再会をきっかけに、彼女は新たな旅へと向かうことに―。</desc>
+  <desc>Hero Himmel and his party defeated the Demon King and returned triumphantly to the capital. While each of them looks back on the past 10 years of their adventures and thinks about their future lives, the elf Freelen is unimpressed and sets off on another quest for magic. 50 years later, Freelen returns to the capital to make a promise with everyone. After that reunion, she decides to embark on a new journey.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-171_s1_p1/thumb001.png" />
 </programme>
 <programme channel="keirin-auto" start="20261225232000 +0000" stop="20261226013000 +0000" catchup-id="9LvhXDgjaF1A6T">
@@ -32458,17 +32458,17 @@ You can watch by team, so you can enjoy watching in between or watching all at o
 </programme>
 <programme channel="abema-special" start="20261226140000 +0000" stop="20261226150000 +0000" catchup-id="B2fq6WrtrZKE39">
   <title>Uraraka #5: New York vs EBiDAN! Being small is a loss!? Full body high bra is uncool</title>
-  <desc>麒麟川島MC！&quot;&quot;SNS&quot;&quot;トークバラエティ！
-「焼肉で肉を焼きたがるヤツ、食通ぶるな！好きに食わせろよ」
-「芸能人って私服ダサすぎ！同じ芸能人として恥ずかしいんだがww」
-「結局、女って背の高い優しい男が好きだよな。ベタですね〜！」
-「芸能人が一般人との結婚発表する時、パートナーの顔隠してる写真キモくない？」
+  <desc>Kirin Kawashima MC! &quot;SNS&quot; talk variety!
+&quot;If you want to grill meat on Yakiniku, don&#x27;t act like a foodie! Let him eat whatever he wants.&quot;
+&quot;Celebrities&#x27; private clothes are so uncool! As a fellow celebrity, I&#x27;m embarrassed lol&quot;
+&quot;After all, women like tall, kind men. That&#x27;s so good!&quot;
+``Isn&#x27;t it creepy when a celebrity announces their marriage to an ordinary person and they hide their partner&#x27;s face?&#x27;&#x27;
 
-ついSNSで本音を言ってしまうと、すぐに炎上してしまうこの時代。
-そんな世の中だからこそ、豪華芸能人ゲストが抱える本音を“番組専用の裏垢”に匿名で投稿！
-SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸々なトークを繰り広げる。
+In this day and age, if you express your true feelings on SNS, it will immediately become a hot topic.
+Precisely because we live in such a world, gorgeous celebrity guests will anonymously post their true feelings on the &quot;program-specific behind-the-scenes&quot; section!
+Guests will have candid talks on the theme of forbidden true feelings that cannot be posted on SNS.
 
-普段は言えない思いを吐き出して、最後は必ずウララカな気持ちになるトークバラエティ番組、開宴！</desc>
+A talk variety show where you can express your feelings that you can&#x27;t usually express and you&#x27;ll definitely feel happy at the end!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p144/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261226140000 +0000" stop="20261226150000 +0000" catchup-id="DGzwRw1pj9Qfod">
@@ -32478,7 +32478,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 </programme>
 <programme channel="conan" start="20261226140000 +0000" stop="20261226150000 +0000" catchup-id="91Mzt8kzSG76cX">
   <title>Detective Conan season20 #802-803 [Free video until 12/31]</title>
-  <desc>鳥取の名家、熊堂家から家宝の香炉が盗まれた。小五郎は巌、万亀江、惣一、淳二という熊堂家の誰かが犯人と推理。コナンは直美のわざとらしいアリバイが引っかかり、直美の伯父、足立が働くなしっこ館を訪ねる。コナンは足立から修子が弱みを握られている状況を知り、修子が縛られていた訳に気付く。</desc>
+  <desc>An heirloom incense burner was stolen from the Kumado family, a prominent family in Tottori. Kogoro deduces that the culprit is one of the Kumado family members: Iwao, Makie, Soichi, and Junji. Conan is caught by Naomi&#x27;s artificial alibi and visits the Shikkokan where Naomi&#x27;s uncle Adachi works. Conan learns from Adachi that Shuko&#x27;s weakness is being held, and realizes why Shuko was tied up.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s20_p802/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261226140000 +0000" stop="20261226150000 +0000" catchup-id="8coo3oDJ1V8Yj9">
@@ -32956,7 +32956,7 @@ According to Guts, they have discovered a midwinter paradise. Moreover, there wa
 </programme>
 <programme channel="tenipuri" start="20261226180000 +0000" stop="20261226200000 +0000" catchup-id="AFJf3jRbnG9EwZ">
   <title>The Prince of Tennis OVA ANOTHER STORYⅡ #31-34</title>
-  <desc>２年生の白石を新部長として走り出した四天宝寺テニス部にいきなり襲いかかった存続の危機。部活動を続けるためには、最低ひとり、新入部員を入れなければならない！焦る白石たちは、新入生・財前にターゲットを絞り勧誘することになったのだが…。</desc>
+  <desc>The Shitenpoji Tennis Club, which has started running with second-year student Shiraishi as its new director, is suddenly faced with an existential crisis. In order to continue our club activities, we must bring in at least one new member! Impatient, Shiraishi and his friends decide to target and recruit a new student, Zaizen, but...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-23_s1_p31/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261226183000 +0000" stop="20261226190000 +0000" catchup-id="8fwQZmyJ23NRiF">
@@ -33483,15 +33483,15 @@ Yuki Kasahara vs Tenshin Nasukawa</desc>
 </programme>
 <programme channel="anime-live" start="20261226234000 +0000" stop="20261226234500 +0000" catchup-id="8fryg9ocrinn47">
   <title>Sirotan #13 [Latest episode]</title>
-  <desc>～きょうも、ふわふわ。～
+  <desc>~ Today is also fluffy. ～
 
-今日も、しろたんはなんだかポジティブ！
-考えすぎちゃう日も、がんばりすぎちゃう日も、
-しろたんのふんわりした言葉が
-みんなを励ましてくれます。
-お友だちのらっこいぬ、しぇる、らむねも集まって、
-みんなの心をふんわりほどく、
-楽しい冒険のはじまりです。</desc>
+Sirotan is somehow positive today too!
+There are days when I think too much and days when I try too hard.
+Sirotan&#x27;s soft words
+He encourages everyone.
+My friends Rakkoinu, Sheru, and Ramune gathered together,
+Unraveling everyone&#x27;s hearts,
+This is the beginning of a fun adventure.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p52/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261226234500 +0000" stop="20261226235000 +0000" catchup-id="8fryfroeZxdsao">
@@ -33631,7 +33631,7 @@ The person who caught the ball was Ryoma, who had gone to America to train as a 
 </programme>
 <programme channel="anime-live" start="20261227010000 +0000" stop="20261227073000 +0000" catchup-id="8fry1ehQbHRgDD">
   <title>Pointed Hat Atelier #1-13 [1 week of free videos]</title>
-  <desc>魔法が人々の生活に根付く世界で、『魔法を使うことが出来るのは魔法使いだけ』と知りつつも、魔法への憧れを抱き続ける小さな村の少女・ココ。『魔法をかける瞬間を見てはならない』と言われながらも、ある日村を訪れた魔法使いの青年・キーフリーが魔法をかけるところを目撃したココは、魔法に隠された”絶対の秘密”を知ってしまう。</desc>
+  <desc>In a world where magic is deeply rooted in people&#x27;s lives, Coco, a girl from a small village, continues to yearn for magic, even though she knows that ``only wizards can use magic.&#x27;&#x27; Although Coco is told not to watch the magic being cast, one day she witnesses a young magician named Keefly cast a spell on a visit to the village and learns of the ``absolute secret&#x27;&#x27; hidden in the magic.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/675-9_s1_p1/thumb001.png" />
 </programme>
 <programme channel="anime-special-2" start="20261227010000 +0000" stop="20261227130000 +0000" catchup-id="9QBhEhYn1i529V">
@@ -34150,7 +34150,7 @@ Meanwhile, Ryoma spends his days playing tennis with friends such as Ken and Roy
 </programme>
 <programme channel="anime-live" start="20261227073000 +0000" stop="20261227123000 +0000" catchup-id="8frygTPTpZQ7HH">
   <title>Funeral Free Ren Season 2 #29-38 [1 week of free videos]</title>
-  <desc>魔法都市オイサーストを後にし、北側諸国の道を行くフリーレン、フェルン、シュタルク。その道中、緩んだ地盤から穴の中へ落ちてしまう。そこは魔法を無効化する力を持った鉱石“封魔鉱”が一面に広がっていた。フリーレンとフェルンが魔法を使うことができず、地上に続く道を探すが、そこに魔物が現れて…。</desc>
+  <desc>Freelen, Fern, and Stark leave the magical city of Oythurst and travel to the northern countries. Along the way, he falls through the loose ground into a hole. There, an ore that has the power to nullify magic, ``Fuuma Ore,&#x27;&#x27; is spread out all over. Freelen and Fern are unable to use magic and search for a path that leads to the ground, but a monster appears there...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-171_s2_p29/thumb001.png" />
 </programme>
 <programme channel="lovecomedy-anime" start="20261227073000 +0000" stop="20261227133000 +0000" catchup-id="8frxz9P8Aa5UAT">
@@ -34419,7 +34419,7 @@ Match 9 K-1 Cruiserweight Tian Tarzan vs K-Jee</desc>
 </programme>
 <programme channel="pokemon-1" start="20261227100000 +0000" stop="20261227160000 +0000" catchup-id="91MzG4SxB3vRMq">
   <title>Pokemon Advanced Generation #162-173 [1 week free]</title>
-  <desc>３つ目のリボン獲得を目指すハルカのため、ユズリハ島のポケモンコンテストにやってきたサトシたち。そこでハルカはライバルのシュウに憧れる新米コーディネーター、ワカナと出会う。実は彼女、シュウから一目置かれているハルカに対抗意識を持っていたのだ。いよいよ始まるコンテスト一次審査、ハルカは気合充分のゴンベの演技で勝ち進み、負けじとワカナもアメタマとの華麗なコンビで会場を魅了する。そんなワカナの胸には、驚くべき野望があったのだった！</desc>
+  <desc>Satoshi and his friends come to Yuzuriha Island&#x27;s Pokémon contest to help Haruka aim to win her third ribbon. There, Haruka meets Wakana, a new coordinator who admires her rival Shu. In fact, she had a sense of rivalry with Haruka, who was respected by Shu. The first round of the contest is about to begin, and Haruka advances with her spirited Gombe performance, while Wakana, not to be outdone, captivates the audience with her brilliant combination with Ametama. There was an amazing ambition in Wakana&#x27;s heart!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-25_s1_p162/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227100200 +0000" stop="20261227113000 +0000" catchup-id="8fwQd6VmGW8LTh">
@@ -34739,8 +34739,8 @@ On the other hand, Yuzu Nakamura (Nochimo Morita), a new nurse who is as clumsy 
 </programme>
 <programme channel="fishing" start="20261227130000 +0000" stop="20261227140000 +0000" catchup-id="DjHS4TUiB8hCST">
   <title>Fishing Meal for Men 8 Hairtail off the coast of Kurihama, Kanagawa Prefecture</title>
-  <desc>魚の伝道師、ウエカツこと上田勝彦が釣魚料理を伝授する『オトコの釣りメシ』。今回は清水智一さんをゲストに迎え、東京湾で人気上昇中のタチウオテンヤを楽しみ、喰らう。
-強靭な筋肉が生み出す独特の食感と芳醇な脂は唯一無二。ウエカツ流神経締めで処理したタチウオを使って、刺身、船上酒塩干し、タチ玉のすまし、タチ蒲めしの4品を披露。</desc>
+  <desc>Fish evangelist Katsuhiko Ueda, also known as Uekatsu, teaches you how to cook diaoyu in ``Fishing Meals for Men.&#x27;&#x27; This time, we have Tomokazu Shimizu as our guest, and we will be enjoying and eating cutlassfish, which is becoming increasingly popular in Tokyo Bay.
+The unique texture and mellow fat produced by strong muscles are unique.ウエカツ流神経締めで処理したタチウオを使って、刺身、船上酒塩干し、タチ玉のすまし、タチ蒲めしの4品を披露。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/fv_12550_s1_p10080/thumb001.png" />
 </programme>
 <programme channel="news-plus" start="20261227130000 +0000" stop="20261227140000 +0000" catchup-id="9Rg59xjQag2wif">
@@ -34919,7 +34919,7 @@ WHO IS THE KING OF JAPAN!? Who is the KING of KINGs in the MC BATTLE scene where
 </programme>
 <programme channel="asia-historical" start="20261227142500 +0000" stop="20261227180500 +0000" catchup-id="9HhvvWPCR9mCnb">
   <title>The King Loves Episodes 1-3 [Today&#x27;s Top Picks! ]</title>
-  <desc>高麗の第25代王・忠烈王と元の元成公主の間に生まれた世子ワン・ウォンは、母方の蒙古の血を引くという理由で、周囲はおろか父親からも蔑まれていた。孤独な幼少期を過ごしたウォンが12歳になった時、ワン・リンという唯一の親友ができた。リンと共に王宮の外の世界へ飛び出したウォンは、ある日、ウン・ヨンベク商団が賊に襲われるところに出くわす。そこにはウンの財力を利用して大成しようとする者たちの陰謀が渦巻いていた。</desc>
+  <desc>Wang Won, the son of King Chungyeol, the 25th king of Goryeo, and Princess Wonseong of Yuan, was despised not only by those around him but also by his father because of his mother&#x27;s Mongolian heritage. Wong spent a lonely childhood, but when he turned 12, he found his only best friend, Wang Ling. One day, Won flies out to the world outside the royal palace with Rin and comes across the Eun Young-baek Merchant Group being attacked by thieves. There is a conspiracy swirling among those who want to use Eun&#x27;s financial power to become great.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/507-8_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261227143000 +0000" stop="20261227150000 +0000" catchup-id="8fwREtFCD9xC1V">
@@ -35571,15 +35571,15 @@ The time traveler is Ken Tokioka (Shinya Kote), an individual investor. He was s
 </programme>
 <programme channel="mahjong" start="20261227223700 +0000" stop="20261228020200 +0000" catchup-id="9QBhFJS3rJzYvB">
   <title>RTD League 2017 BLACK DIVISION Rounds 35 and 36</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
-予選 BLACK DIVISION 第35回戦
-猿川・滝沢・藤田・平賀
-同36回戦
-多井・佐々木・達也・白鳥</desc>
+Qualifying BLACK DIVISION 35th round
+Sarukawa, Takizawa, Fujita, Hiraga
+36th round
+Tai, Sasaki, Tatsuya, Shiratori</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p71/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261227224500 +0000" stop="20261228003000 +0000" catchup-id="9QBhwdX5f3g1cT">
@@ -35860,15 +35860,15 @@ Make full use of the skills cultivated in the home of America! I was planning to
 </programme>
 <programme channel="mahjong" start="20261228020200 +0000" stop="20261228052700 +0000" catchup-id="9QBhv7875axyzF">
   <title>RTD League 2017 WHITE DIVISION Rounds 37 and 38</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
-予選WHITE DIVISION第37回戦
-鈴木たろう・瀬戸熊直樹・勝又健志・小林剛
-同38回戦
-石橋伸洋・内川幸太郎・勝又健志・小林剛</desc>
+Qualifying WHITE DIVISION 37th round
+Taro Suzuki, Naoki Setokuma, Kenji Katsumata, Tsuyoshi Kobayashi
+38th round
+Nobuhiro Ishibashi, Kotaro Uchikawa, Kenji Katsumata, Tsuyoshi Kobayashi</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p73/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228023000 +0000" stop="20261228030000 +0000" catchup-id="9B9iG8E3YyjLJB">
@@ -36998,15 +36998,15 @@ When I examined the croquettes, I was sure that they were freshly fried based on
 </programme>
 <programme channel="mahjong" start="20261228222300 +0000" stop="20261229012000 +0000" catchup-id="9QBibDQ1GhYkHV">
   <title>RTD League 2017 BLACK DIVISION Rounds 37 and 38</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-激闘が続くRTDリーグ2017は、いよいよ予選後半戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。生き残るのは一体誰なのか!?
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+The fiercely competitive RTD League 2017 is finally entering the second half of the qualifying rounds!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals. Who will survive?
 
-予選BLACK DIVISION第37回戦
-猿川真寿.滝沢和典.鈴木達也.多井隆晴
-同38回戦
-藤田晋.平賀聡彦.白鳥翔.佐々木寿人</desc>
+Qualifying BLACK DIVISION 37th round
+Masatoshi Sarukawa. Kazunori Takizawa. Tatsuya Suzuki. Takaharu Tai.
+38th round
+Susumu Fujita.Ashihiko Hiraga.Sho Shiratori.Hisato Sasaki</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p79/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261228230000 +0000" stop="20261229000000 +0000" catchup-id="DGzvAGDgnVP7cj">
@@ -37188,15 +37188,15 @@ Will Nobita and his friends be able to defeat the legend and save the world? ?</
 </programme>
 <programme channel="mahjong" start="20261229012000 +0000" stop="20261229030000 +0000" catchup-id="9QBhFubjmzDDNX">
   <title>RTD League 2017 WHITE DIVISION 39th round</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Invite the top professionals in the mahjong world and decide the true champion in a long-term league match!
+RTD League 2017, which has been exciting since the start, has entered the mid-game!
+The qualifying round is 54 rounds in total, 27 rounds per person.
+The 4th place in each group will advance to the semi-finals.
 
-予選WHITE DIVISION第39回戦
-石橋伸洋・内川幸太郎・藤田晋・村上淳
-同40回戦
-瀬戸熊直樹・鈴木たろう・村上淳・藤田晋</desc>
+Qualifying WHITE DIVISION 39th round
+Nobuhiro Ishibashi, Kotaro Uchikawa, Susumu Fujita, Jun Murakami
+40th round
+Naoki Setokuma, Taro Suzuki, Jun Murakami, Susumu Fujita</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p75/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261229013000 +0000" stop="20261229043000 +0000" catchup-id="9rFfDf5kLnJaUf">
@@ -38305,7 +38305,7 @@ Top student swimmers gather!!</desc>
 </programme>
 <programme channel="drama-3" start="20261229190000 +0000" stop="20261229220000 +0000" catchup-id="AFJf2X2ZVQArKq">
   <title>Glee/Glee (dubbed) SEASON2 Episodes 18-20</title>
-  <desc>鼻を骨折したレイチェルは、これを機にコンプレックスである鼻の整形を考えるがみんなは猛反対する。一方、プロムクイーンにサンタナやローレンも立候補し、争いは激化。サンタナはカロフスキーの秘密を知りクイーンになるために付き合うことに。</desc>
+  <desc>Rachel, who suffered a broken nose, takes this opportunity to consider having rhinoplasty, but everyone is vehemently against it. Meanwhile, Santana and Lauren are also running for prom queen, and the competition intensifies. Santana learns Karofsky&#x27;s secret and decides to date him in order to become Queen.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1078_s2_p18/thumb001.png" />
 </programme>
 <programme channel="80s-anime-1" start="20261229190000 +0000" stop="20261229230000 +0000" catchup-id="8cook7q7XgRCJj">

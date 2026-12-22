@@ -246,7 +246,7 @@
 </channel>
 <programme channel="special-plus-7" start="20261215003000 +0000" stop="20261215190000 +0000" catchup-id="9Rg5m7hVNA1x3Z">
   <title>DEATH CATATAN -Death Note- #1~37 [Video gratis selama 1 minggu]</title>
-  <desc>｢このノートに名前を書かれた人間は死ぬ｣という力を持つ、死神が落とした恐るべき“デスノート”。ノートを拾い、世の中の犯罪者たちを抹殺して理想的な新世界を築こうとする高校生･夜神月と、彼の行為を止めるべく捜査に乗り出す謎の名探偵･L。一冊のノートから始まる天才vs天才の壮絶な頭脳戦が繰り広げられる……</desc>
+  <desc>``Death Note&#x27;&#x27; menakutkan yang dijatuhkan oleh dewa kematian, yang memiliki kekuatan untuk ``mematikan siapa pun yang namanya tertulis di buku catatan ini.&#x27;&#x27; Light Yagami, seorang siswa sekolah menengah yang mengambil buku catatan dan mencoba membangun dunia baru yang ideal dengan melenyapkan penjahat di dunia, dan L, seorang detektif misterius yang memulai penyelidikan untuk menghentikannya. Pertarungan sengit antara otak jenius dan jenius dimulai dengan satu buku catatan...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/143-51_s1_p1/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261215023800 +0000" stop="20261215155400 +0000" catchup-id="8j5m1JwnetrahM">
@@ -4280,9 +4280,9 @@ Akankah keretakan diantara keduanya terselesaikan...!?</desc>
 </programme>
 <programme channel="mahjong" start="20261216220500 +0000" stop="20261217003800 +0000" catchup-id="ABqrsD12S8XN5d">
   <title>Liga RTD 2017 DIVISI HITAM Putaran 17 dan 18</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!昨年大好評だったRTDリーグが、ついに2017シーズンの幕を開けた!!
+  <desc>Mengundang para profesional top di dunia mahjong, kami akan menentukan juara sejati dalam pertandingan liga panjang!Liga RTD yang sangat populer tahun lalu akhirnya memulai musim 2017!!
 
-予選BLACK DIVISIOV第17回戦は達也・佐々木・滝沢・猿川の対戦。</desc>
+Babak ke-17 babak kualifikasi BLACK DIVISIOV akan menjadi pertandingan antara Tatsuya, Sasaki, Takizawa, dan Sarukawa.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p35/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261216220600 +0000" stop="20261216233100 +0000" catchup-id="8cZmThMhn4jKMH">
@@ -4603,12 +4603,12 @@ Ryo-san yang tak kenal takut berhadapan dengan Tuhan yang maha tahu dan maha kua
 </programme>
 <programme channel="mahjong" start="20261217003800 +0000" stop="20261217040000 +0000" catchup-id="ABqrChtpAhAGEj">
   <title>Liga RTD 2017 DIVISI PUTIH putaran ke-19 dan ke-20</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!予選は全54回戦・一人27回戦で行われ、各組4位までが準決勝へ進出する。
+  <desc>Kami akan mengundang para profesional papan atas di dunia mahjong untuk menentukan juara sejati dalam pertandingan liga panjang!RTD League 2017 yang sudah seru sejak awal, akan memasuki babak tengah!Babak kualifikasi akan diadakan dalam 54 babak, 27 babak per orang, dan 4 teratas di setiap grup akan melaju ke semi final.
 
-予選WHITE DIVISION第19回戦
-石橋・内川・勝又・村上
-同20回戦
-石橋・勝又・小林・瀬戸熊</desc>
+Kualifikasi DIVISI PUTIH babak ke-19
+Ishibashi, Uchikawa, Katsumata, Murakami
+putaran ke-20
+Ishibashi, Katsumata, Kobayashi, Setokuma</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p37/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20261217004500 +0000" stop="20261217011500 +0000" catchup-id="9HhvC5BvqAtB4b">
@@ -7168,15 +7168,15 @@ Mereka bersenang-senang di kelas dan makan siang, dan mereka cocok!</desc>
 </programme>
 <programme channel="mahjong" start="20261217214400 +0000" stop="20261218003500 +0000" catchup-id="ABqr8mKLXyKSp7">
   <title>DIVISI HITAM Liga RTD 2017 Putaran 19 dan 20</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選BLACK DIVISION第19回戦
-多井・佐々木・滝沢・平賀
-同20回戦
-多井・佐々木・白鳥・達也</desc>
+Babak kualifikasi BLACK DIVISION ke-19
+Tai, Sasaki, Takizawa, Hiraga
+putaran ke-20
+Tai, Sasaki, Shiratori, Tatsuya</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p43/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261217214500 +0000" stop="20261217224000 +0000" catchup-id="9LvhYjsrctoTg3">
@@ -7573,13 +7573,13 @@ Streaming langsung gelap yang dilakukan oleh organisasi pengecer
 </programme>
 <programme channel="mahjong" start="20261218003500 +0000" stop="20261218033300 +0000" catchup-id="ABqroa1PmFHstB">
   <title>Liga RTD 2017 DIVISI PUTIH putaran ke-21 dan ke-22</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!予選は全54回戦・一人27回戦で行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang sudah seru sejak awal, kini memasuki pertengahan pertandingan! Babak kualifikasi akan diadakan dalam total 54 babak dan 27 babak per orang, dengan empat teratas di setiap grup melaju ke semi final.
 
-予選WHITE DIVISION第21回戦
-小林・瀬戸熊・たろう・藤田
-同22回戦
-内川・たろう・藤田・村上</desc>
+Babak 21 Kualifikasi DIVISI PUTIH
+Kobayashi, Setokuma, Taro, Fujita
+putaran ke-22
+Uchikawa, Taro, Fujita, Murakami</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p39/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20261218004000 +0000" stop="20261218020500 +0000" catchup-id="8fryiGt5XoQTRq">
@@ -9213,18 +9213,18 @@ Ini berisi momen-momen penuh gairah dari tur pertama yang emosional.</desc>
 </programme>
 <programme channel="abema-special" start="20261218133800 +0000" stop="20261218140000 +0000" catchup-id="9QBhFJCwDxdw4j">
   <title>[Pembicaraan yang dipilih dengan cermat] Uraraka #2</title>
-  <desc>麒麟川島MC！新時代のトークバラエティ！
-「飛行機の機内食で一喜一憂してるやつ正気か？そんなに美味くないだろ！」
-「キャッシュレス決済してない人、自分のことしか考えてない！レジ混んでるんですけど」
-「不倫と女遊びは全然違う！タダなら不倫で、金払えば女遊びだから」
-「SNSに『結婚してください』ってコメントするやつ、どういうつもり！？」
-「置き配指定してるのにピンポン鳴らされる現象、あれ何なん！？」
-「SNSで急にゴルフの投稿が増える女子、バックにおじさんがいるんじゃない？」
-ついSNSで本音を言ってしまうと、すぐに炎上してしまうこの時代。
-そんな世の中だからこそ、豪華芸能人ゲストが抱える本音を“番組専用の裏垢”に匿名で投稿！
-SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸々なトークを繰り広げる。
+  <desc>Kirin Kawashima MC! Era baru dalam variasi pembicaraan!
+&quot;Apakah orang yang senang dan sedih dengan makanan di pesawat itu gila? Tidak enak!&quot;
+&quot;Orang-orang yang tidak membayar secara tunai hanya memikirkan diri mereka sendiri! Mesin kasir penuh sesak.&quot;
+“Zina dan mempermainkan perempuan itu beda sekali! Kalau gratis berarti perzinahan, tapi kalau berbayar berarti mempermainkan perempuan.”
+``Apa yang kamu maksud ketika kamu berkomentar di SNS dengan mengatakan, ``Tolong menikahlah denganku&#x27;&#x27;?&#x27;&#x27;
+“Fenomena apa yang membuat saya mendengar suara pingpong padahal saya sudah menentukan penempatannya?”
+&quot;Wanita yang tiba-tiba memposting lebih banyak postingan golf di SNS, bukankah menurutmu ada lelaki tua di belakang mereka?&quot;
+Di zaman sekarang ini, jika Anda mengungkapkan perasaan Anda yang sebenarnya di SNS, itu akan langsung menjadi topik hangat.
+Justru karena kita hidup di dunia seperti itu, tamu selebriti cantik akan secara anonim mengungkapkan perasaan mereka yang sebenarnya di bagian &quot;di balik layar khusus program&quot;!
+Para tamu akan melakukan pembicaraan jujur ​​tentang tema perasaan terlarang yang sebenarnya yang tidak dapat diposting di SNS.
 
-普段は言えない思いを吐き出して、最後は必ずウララカな気持ちになるトークバラエティ番組、開宴！</desc>
+Sebuah variety show bincang-bincang di mana kamu bisa mengungkapkan perasaanmu yang biasanya tidak bisa kamu ungkapkan dan kamu pasti akan merasa bahagia di akhir!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2067_s1_p1002/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261218134700 +0000" stop="20261218232200 +0000" catchup-id="8coo6DhZUkLjGj">
@@ -11422,18 +11422,18 @@ https://www.winticket.jp/keirin/kawasaki/racecard/2026121934/races?index=1</desc
 </programme>
 <programme channel="special-plus" start="20261219074500 +0000" stop="20261219100000 +0000" catchup-id="9HnM9cnYuLBksZ">
   <title>Kotoran Ura Uraraka #2~3</title>
-  <desc>麒麟川島MC！&quot;&quot;SNS&quot;&quot;トークバラエティ！
-「デートは男が奢るのが当たり前と思ってる女まだいたの？男女平等じゃないの？」
-「乾杯直後にトイレ行くやつキツイわ〜！お前の尿意で会話止めるなよ」
-「ありがとうが言えない大人って何なの？言うと寿命が縮むんですか？」
-「地方ロケ行った時のお土産配る文化やめて！キーホルダーとか使わないから」
-「毎回いいねしてくるのにフォローしない人何なんだよ怖えよ」
+  <desc>Kirin Kawashima MC! Variasi pembicaraan &quot;SNS&quot;!
+&quot;Apakah masih ada perempuan yang menganggap laki-laki biasa membeli sesuatu saat berkencan? Bukankah laki-laki dan perempuan setara?&quot;
+&quot;Sulit kalau kamu langsung ke kamar mandi setelah bersulang! Jangan hentikan pembicaraan karena kamu ingin buang air kecil.&quot;
+“Orang dewasa macam apa yang tidak bisa mengucapkan terima kasih? Apakah mengucapkan terima kasih memperpendek umurmu?”
+&quot;Hentikan budaya membagi-bagikan oleh-oleh saat pergi ke lokasi lokal! Saya tidak menggunakan gantungan kunci.&quot;
+&quot;Apa yang salah dengan orang yang selalu menyukaiku tapi tidak mengikutiku? Itu menakutkan.&quot;
 
-ついSNSで本音を言ってしまうと、すぐに炎上してしまうこの時代。
-そんな世の中だからこそ、豪華芸能人ゲストが抱える本音を“番組専用の裏垢”に匿名で投稿！
-SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸々なトークを繰り広げる。
+Di zaman sekarang ini, jika Anda mengungkapkan perasaan Anda yang sebenarnya di SNS, itu akan langsung menjadi topik hangat.
+Justru karena kita hidup di dunia seperti itu, tamu selebriti cantik akan secara anonim mengungkapkan perasaan mereka yang sebenarnya di bagian &quot;di balik layar khusus program&quot;!
+Para tamu akan melakukan pembicaraan jujur ​​tentang tema perasaan terlarang yang sebenarnya yang tidak dapat diposting di SNS.
 
-普段は言えない思いを吐き出して、最後は必ずウララカな気持ちになるトークバラエティ番組、開宴！</desc>
+Sebuah variety show bincang-bincang di mana kamu bisa mengungkapkan perasaanmu yang biasanya tidak bisa kamu ungkapkan dan kamu pasti akan merasa bahagia di akhir!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2067_s1_p6/thumb001.png" />
 </programme>
 <programme channel="anime-live2" start="20261219075000 +0000" stop="20261219135000 +0000" catchup-id="9Rg5nwkNgFFoLB">
@@ -13630,7 +13630,7 @@ Nakamori memotong Shira, tapi Himuro memelototinya seolah ada seseorang di belak
 </programme>
 <programme channel="anime-live" start="20261219234000 +0000" stop="20261219234500 +0000" catchup-id="B2fqkibWacNEHu">
   <title>Sirotan #12 [Episode terbaru]</title>
-  <desc>～きょうも、ふわふわ。～今日も、しろたんはなんだかポジティブ！考えすぎちゃう日も、がんばりすぎちゃう日も、しろたんのふんわりした言葉がみんなを励ましてくれます。お友だちのらっこいぬ、しぇる、らむねも集まって、みんなの心をふんわりほどく、楽しい冒険のはじまりです。</desc>
+  <desc>~ Hari ini juga mengembang. ~Hari ini juga, Sirotan positif! Bahkan di hari-hari ketika Anda terlalu banyak berpikir atau berusaha terlalu keras, kata-kata lembut Sirotan akan menyemangati Anda. Teman Rakko Inu, Sheru, dan Ramune berkumpul, dan ini adalah awal dari petualangan seru yang dengan lembut akan mengungkap hati semua orang.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/12-33_s1_p12/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261219234500 +0000" stop="20261220000000 +0000" catchup-id="ABqr9NxEx2MBro">
@@ -14069,7 +14069,7 @@ Peserta audisi akan memilih satu lagu dari antara irama yang diciptakan oleh pem
 </programme>
 <programme channel="mahjong" start="20261220030000 +0000" stop="20261220140000 +0000" catchup-id="Ah7rae7Dih9ni3">
   <title>Pertandingan Peringkat Tertinggi Wanita ke-26 Hari 1 [ABEMA Select]</title>
-  <desc>麻雀界で最も歴史あるプロ団体「最高位戦日本プロ麻雀協会」の女流リーグの頂点女流最高位を決める戦い</desc>
+  <desc>Pertarungan untuk menentukan liga wanita teratas dari Asosiasi Mahjong Profesional Jepang, organisasi profesional tertua di dunia mahjong.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/630-12_s10000_p1/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261220032500 +0000" stop="20261220034500 +0000" catchup-id="8j5kJhDf4ipZKd">
@@ -16312,15 +16312,15 @@ Suami Kenta (26), pemilik gym yang pernah mengikuti Breaking Down, dan istri Nan
 </programme>
 <programme channel="mahjong" start="20261220214000 +0000" stop="20261221002300 +0000" catchup-id="8frxzSZ3Y4e5CT">
   <title>Liga RTD 2017 DIVISI HITAM putaran ke-21 dan ke-22</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選BLACK DIVISION第21回戦
-猿川・達也・藤田・白鳥
-同22回戦
-藤田・平賀・猿川・滝沢</desc>
+Babak kualifikasi BLACK DIVISION ke-21
+Sarukawa, Tatsuya, Fujita, Shiratori
+putaran ke-22
+Fujita, Hiraga, Sarukawa, Takizawa</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p45/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261220215500 +0000" stop="20261221025000 +0000" catchup-id="8coo5vZfQktdG3">
@@ -16695,15 +16695,15 @@ Manfaatkan sepenuhnya keterampilan yang dikembangkan di negara asal Amerika! Say
 </programme>
 <programme channel="mahjong" start="20261221002300 +0000" stop="20261221025400 +0000" catchup-id="8fryfFF6mLcWGX">
   <title>DIVISI PUTIH Liga RTD 2017 Putaran 23 dan 24</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選WHITE DIVISION第23回戦
-石橋・たろう・内川・小林
-同24回戦
-勝又・瀬戸熊・藤田・村上</desc>
+Kualifikasi DIVISI PUTIH babak ke-23
+Ishibashi, Taro, Uchikawa, Kobayashi
+putaran ke-24
+Katsumata, Setokuma, Fujita, Murakami</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p41/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261221002500 +0000" stop="20261221024500 +0000" catchup-id="9HhvG1UbvMM9no">
@@ -16919,15 +16919,15 @@ Bahkan pemula pun bisa tertawa dan belajar! Program SUPER GT disiarkan secara gr
 </programme>
 <programme channel="mahjong" start="20261221025400 +0000" stop="20261221051800 +0000" catchup-id="8frxzk8tVuFQRd">
   <title>DIVISI HITAM Liga RTD 2017 Putaran 23 dan 24</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選BLACK DIVISION第23回戦
-藤田・滝沢・佐々木・白鳥
-同24回戦
-平賀・達也・猿川・多井</desc>
+Babak kualifikasi BLACK DIVISION ke-23
+Fujita, Takizawa, Sasaki, Shiratori
+putaran ke-24
+Hiraga, Tatsuya, Sarukawa, Tai</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p47/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261221030000 +0000" stop="20261221040000 +0000" catchup-id="DGzvqg3wHvLjZH">
@@ -17230,15 +17230,15 @@ Fly fishing berasal dari Inggris. Sugisaka mengambil target yang bisa disebut se
 </programme>
 <programme channel="mahjong" start="20261221051800 +0000" stop="20261221083100 +0000" catchup-id="8fryfYpwjBDqVh">
   <title>DIVISI PUTIH Liga RTD 2017 Putaran 25 dan 26</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選WHITE DIVISION第25回戦
-勝又・小林・たろう・村上
-同26回戦
-石橋・瀬戸熊・たろう・村上</desc>
+Kualifikasi DIVISI PUTIH putaran ke-25
+Katsumata, Kobayashi, Taro, Murakami
+putaran ke-26
+Ishibashi, Setokuma, Taro, Murakami</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p49/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261221052500 +0000" stop="20261221063500 +0000" catchup-id="8fwREss45PJbDy">
@@ -18979,7 +18979,7 @@ Akibat datangnya gelombang dingin, laut menjadi sangat kering dan penangkapan ik
 </programme>
 <programme channel="asia-drama" start="20261221192000 +0000" stop="20261221220000 +0000" catchup-id="9LvhW1fhxxp4wq">
   <title>Shirozumeso Episode 1 hingga 4 [Perubahan harian]</title>
-  <desc>黄龍物産の女社長ヨン・ソンジュは、幼い娘ソヌと息子ムノを残してアメリカ出張に出かける。父親のジホは子供たちをキャンプに連れていくが、横領発覚を恐れた黄龍物産の部長ファン・ボンチョルがその後を追う。</desc>
+  <desc>Yeon Sung-joo, presiden wanita Hwangryong Bussan, melakukan perjalanan bisnis ke Amerika, meninggalkan putrinya yang masih kecil, Sun-woo dan putranya Mun-ho. Sang ayah, Ji-ho, mengajak anak-anaknya berkemah, tapi Hwang Bong-chul, manajer Produk Hwangryong, mengikutinya karena takut dia ketahuan melakukan penggelapan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-8_s1_p1/thumb001.png" />
 </programme>
 <programme channel="00s-anime-1" start="20261221193000 +0000" stop="20261221230000 +0000" catchup-id="8fry2aHJtUHvdM">
@@ -19264,15 +19264,15 @@ Tak lama setelah Quinx terbentuk, insiden yang melibatkan hantu yang dikenal seb
 </programme>
 <programme channel="mahjong" start="20261221220300 +0000" stop="20261222000800 +0000" catchup-id="8fryfrQnh1qAis">
   <title>DIVISI HITAM Liga RTD 2017 Putaran 25 dan 26</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選BLACK DIVISION第25回戦
-白鳥・佐々木・猿川・平賀
-同26回戦
-白鳥・平賀・達也・滝沢</desc>
+Babak kualifikasi BLACK DIVISION ke-25
+Shiratori, Sasaki, Sarukawa, Hiraga
+putaran ke-26
+Shiratori, Hiraga, Tatsuya, Takizawa</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p55/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20261221220500 +0000" stop="20261221233500 +0000" catchup-id="9HhvDaXkApEXwu">
@@ -19558,15 +19558,15 @@ Pada akhir bulan November, kami menargetkan titik-titik mulai dari bagian tengah
 </programme>
 <programme channel="mahjong" start="20261222000800 +0000" stop="20261222042700 +0000" catchup-id="8fry1MJaRaU4sy">
   <title>DIVISI PUTIH Liga RTD 2017 Putaran 27 dan 28</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選WHITE DIVISION第27回戦
-内川・勝又・小林・藤田
-同28回戦
-石橋・内川・瀬戸熊・藤田</desc>
+Kualifikasi DIVISI PUTIH babak ke-27
+Uchikawa, Katsumata, Kobayashi, Fujita
+putaran ke-28
+Ishibashi, Uchikawa, Setokuma, Fujita</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p51/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261222001000 +0000" stop="20261222050000 +0000" catchup-id="91MzrKFvfET7FV">
@@ -19986,15 +19986,15 @@ Aktris Saya Takagi mengalami meditasi di pusat penahanan
 </programme>
 <programme channel="mahjong" start="20261222042700 +0000" stop="20261222064300 +0000" catchup-id="8fryg9zderSVx3">
   <title>DIVISI HITAM Liga RTD 2017 Putaran 27 dan 28</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選BLACK DIVISION第27回戦
-滝沢・多井・達也・藤田
-同28回戦
-猿川・多井・藤田・佐々木</desc>
+Babak kualifikasi BLACK DIVISION ke-27
+Takizawa, Tai, Tatsuya, Fujita
+putaran ke-28
+Sarukawa, Tai, Fujita, Sasaki</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p57/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261222043000 +0000" stop="20261222055500 +0000" catchup-id="A5XfoYEVVia1hy">
@@ -22103,15 +22103,15 @@ Anda dapat menonton secara tim, sehingga Anda dapat menikmati menonton di sela-s
 </programme>
 <programme channel="mahjong" start="20261222215700 +0000" stop="20261223002300 +0000" catchup-id="A5XfoYiVZUJZ8K">
   <title>DIVISI PUTIH Liga RTD 2017 Putaran 29 dan 30</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選WHITE DIVISION第29回戦
-勝又・小林・藤田・村上
-同30回戦
-石橋・瀬戸熊・内川・たろう</desc>
+Kualifikasi DIVISI PUTIH babak ke-29
+Katsumata, Kobayashi, Fujita, Murakami
+putaran ke-30
+Ishibashi, Setokuma, Uchikawa, Taro</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p53/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261222220000 +0000" stop="20261222225500 +0000" catchup-id="8fwQd71SUVRURd">
@@ -24166,7 +24166,7 @@ Suami Kenta (26), pemilik gym yang pernah mengikuti Breaking Down, dan istri Nan
 </programme>
 <programme channel="isekai-anime-3" start="20261223140000 +0000" stop="20261223200000 +0000" catchup-id="8cZ2dGADURiAsZ">
   <title>Putri Rakus dan Adipati Darah Gila #1-12 [video gratis 1 minggu]</title>
-  <desc>魔物を喰らうことから「悪食令嬢」と噂され、他の貴族から避けられているマーシャルレイド伯爵家の令嬢・メルフィエラ。婚約者を探すために参加した遊宴会で、彼女は狂化した魔獣に襲われてしまう。この絶体絶命な危機を救ったのは、「狂血公爵」の異名を持つガルブレイス公爵だった。</desc>
+  <desc>Melfiera, putri Earl Marshall Reid, dikabarkan menjadi ``nyonya pemakan jahat&#x27;&#x27; karena kemampuannya memakan monster, dan dijauhi oleh bangsawan lainnya. Di sebuah pesta yang dia hadiri untuk mencari tunangannya, dia diserang oleh monster yang sudah gila. Orang yang menyelamatkan krisis yang menyedihkan ini adalah Duke Galbraith, yang juga dikenal sebagai ``Duke Darah Gila.&#x27;&#x27;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-279_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261223140200 +0000" stop="20261223143000 +0000" catchup-id="8fwRHJuT2gkMJF">
@@ -25022,15 +25022,15 @@ Disediakan oleh: Perusahaan Maruhan Kitanihon</desc>
 </programme>
 <programme channel="mahjong" start="20261223214800 +0000" stop="20261224010200 +0000" catchup-id="A5Xfp9tBV9XDaf">
   <title>DIVISI HITAM Liga RTD 2017 Putaran 29 dan 30</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選BLACK DIVISION第29回戦
-平賀・滝沢・多井・佐々木
-同30回戦
-白鳥・達也・猿川・藤田</desc>
+Babak kualifikasi BLACK DIVISION ke-29
+Hiraga, Takizawa, Tai, Sasaki
+putaran ke-30
+Shiratori, Tatsuya, Sarukawa, Fujita</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p59/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261223220000 +0000" stop="20261223230000 +0000" catchup-id="9HhvGK7vQz3PBd">
@@ -25485,15 +25485,15 @@ Kuroiwa (Kazuyoshi Ozawa) membentuk Aliansi Kanto Mutsumi, sebuah federasi sauda
 </programme>
 <programme channel="mahjong" start="20261224010200 +0000" stop="20261224040100 +0000" catchup-id="A5XgUxaEiRVeej">
   <title>Liga RTD 2017 DIVISI PUTIH putaran ke-31 dan ke-32</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選WHITE DIVISION第31回戦
-村上・石橋・瀬戸熊・小林
-同32回戦
-村上・小林・内川・たろう</desc>
+Kualifikasi DIVISI PUTIH babak ke-31
+Murakami, Ishibashi, Setokuma, Kobayashi
+putaran ke-32
+Murakami, Kobayashi, Uchikawa, Taro</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p61/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261224010500 +0000" stop="20261224020000 +0000" catchup-id="8fwREssYxZP5kb">
@@ -28025,15 +28025,15 @@ Semua penampilan artis tersedia gratis di ABEMA!</desc>
 </programme>
 <programme channel="mahjong" start="20261224213200 +0000" stop="20261224235400 +0000" catchup-id="A5Xfpm3sQpjt31">
   <title>Liga RTD 2017 DIVISI HITAM putaran ke-31 dan ke-32</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選BLACK DIVISION第31回戦
-滝沢・佐々木・白鳥・猿川
-同32回戦
-滝沢・平賀・達也・白鳥</desc>
+Babak kualifikasi BLACK DIVISION ke-31
+Takizawa, Sasaki, Shiratori, Sarukawa
+putaran ke-32
+Takizawa, Hiraga, Tatsuya, Shiratori</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p67/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261224213500 +0000" stop="20261224230000 +0000" catchup-id="9HhvGK9kD7PWym">
@@ -28058,7 +28058,7 @@ Semua penampilan artis tersedia gratis di ABEMA!</desc>
 </programme>
 <programme channel="chinese-drama" start="20261224220000 +0000" stop="20261224230000 +0000" catchup-id="8xENfYvjoDHjK5">
   <title>Madness Episode 1 [Pilihan teratas hari ini! ]</title>
-  <desc>黒社会と官の癒着を取り除くため省から派遣された指導チームの徐忠(シュー・ジョン)と紀澤(ジー・ゾー)は、京海市の有名企業・強盛グループとの関係が疑われる市の幹部・龔開疆(ゴン・カイジャン)の調査から始めようとするが、その矢先に龔が急死してしまう。2人は手がかりを得るため市の公安局員に調査票を配布し、その中でただ1人まともに回答した宣伝課課長・安欣(アン・シン)に接触する。</desc>
+  <desc>Xu Zhong dan Ji Ze, tim kepemimpinan yang dikirim oleh provinsi untuk menghilangkan kolusi antara masyarakat kulit hitam dan pemerintah, memulai penyelidikan terhadap Gong Kaijiang, seorang eksekutif kota yang dicurigai memiliki hubungan dengan perusahaan terkenal di Kota Jinghai, Grup Qiangsheng, tetapi saat mereka akan melakukannya, Gong tiba-tiba meninggal. Untuk mendapatkan petunjuk, keduanya membagikan kuesioner kepada anggota biro keamanan publik kota, dan mereka menghubungi Ahn Shin, kepala departemen hubungan masyarakat, yang merupakan satu-satunya yang menjawab pertanyaan tersebut dengan benar.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-149_s1_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261224220000 +0000" stop="20261224230000 +0000" catchup-id="DGzvoFQBMZd4o9">
@@ -28325,15 +28325,15 @@ Tampaknya ada keyakinan tertentu di balik keributan yang disebabkan oleh Itagaki
 </programme>
 <programme channel="mahjong" start="20261224235400 +0000" stop="20261225024600 +0000" catchup-id="A5XgVZjve6iK75">
   <title>DIVISI PUTIH Liga RTD 2017 Putaran 33 dan 34</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選WHITE DIVISION第33回戦
-内川・藤田・たろう・勝又
-同34回戦
-瀬戸熊・石橋・勝又・藤田</desc>
+Kualifikasi DIVISI PUTIH babak ke-33
+Uchikawa, Fujita, Taro, Katsumata
+putaran ke-34
+Setokuma, Ishibashi, Katsumata, Fujita</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p63/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261224235500 +0000" stop="20261225011000 +0000" catchup-id="9HhvGdAV4YonKR">
@@ -28369,7 +28369,7 @@ Namun sejak tembakan pertama, segalanya menjadi luar biasa! Ini seperti menonton
 </programme>
 <programme channel="chinese-drama" start="20261225000000 +0000" stop="20261225015500 +0000" catchup-id="9Lvi9cVJTLSXUK">
   <title>Suikoden Semua Pria Bersaudara Episode 85~Episode terakhir</title>
-  <desc>魯智深の死を嘆きつつ林冲も病に倒れ、多くの仲間を失った宋江は悲しみに暮れる。都へ凱旋した宋江らは皇帝に拝謁、功績を評価され、それぞれ官職などを授かる。これで故郷に錦を飾れると、勇んで帰郷した宋江だったが、父親・宋太公はすでに亡くなっていた。一方、宋江たちの栄達を快く思わない高俅・童貫・蔡京は、宋江と盧俊義を謀殺しようと企む。まずは盧俊義を陥れようと、偽の情報で盧俊義を都へ召喚し、盧俊義が食べる料理にひそかに毒を盛ろうと画策する。</desc>
+  <desc>Saat berduka atas kematian Lu Zhishen, Lin Chong juga jatuh sakit, dan Song Jiang, yang kehilangan banyak temannya, diliputi kesedihan. Song Jiang dan teman-temannya kembali ke ibu kota dengan penuh kemenangan, bertemu dengan kaisar, menghargai pencapaian mereka, dan masing-masing diberi posisi pemerintahan. Song Jiang dengan berani kembali ke kampung halamannya sambil berpikir bahwa dia bisa mendekorasi kampung halamannya dengan brokat, tetapi ayahnya, Song Taiko, telah meninggal dunia. Sementara itu, Gao, Tongguan, dan Cai Jing yang tidak senang dengan kesuksesan Song Jiang, berencana membunuh Song Jiang dan Lu Junyi. Pertama, untuk mengelabui Roh Jun-yi, dia berencana memanggil Roh Jun-yi ke ibu kota dengan informasi palsu dan diam-diam meracuni makanan yang dia makan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/274-150_s1_p85/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261225000000 +0000" stop="20261225030000 +0000" catchup-id="9HhvF6o3SogYoZ">
@@ -28586,15 +28586,15 @@ Sementara itu, Satsuki Yagami (Asaka Seto), seorang pasien kanker serius yang me
 </programme>
 <programme channel="mahjong" start="20261225024600 +0000" stop="20261225050700 +0000" catchup-id="A5XhANRysNgkB9">
   <title>DIVISI HITAM Liga RTD 2017 Putaran 33 dan 34</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選 BLACK DIVISION 第33回戦
-多井・達也・藤田・平賀
-同34回戦
-多井・佐々木・猿川・藤田</desc>
+Babak kualifikasi BLACK DIVISION ke-33
+Tai, Tatsuya, Fujita, Hiraga
+putaran ke-34
+Tai, Sasaki, Sarukawa, Fujita</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p69/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20261225025000 +0000" stop="20261225053500 +0000" catchup-id="9Hhvw7rQBq5bzo">
@@ -30675,8 +30675,8 @@ Jennie adalah seorang tutor yang mengajarinya sihir air karena dia memiliki jamb
 </programme>
 <programme channel="isekai-anime-2" start="20261225193000 +0000" stop="20261226020000 +0000" catchup-id="9HnMBjwWuVWrh5">
   <title>Apakah Salah Mencoba Menjemput Gadis di Penjara Bawah Tanah? Musim 2 + OVA #1-12</title>
-  <desc>１８階層にて黒い階層主（ゴライアス）を撃破し、無事に生還した【ヘスティア・ファミリア】所属のベル・クラネル。ダンジョン探索の合間に開かれたささやかな酒宴。その席でベルは、他の冒険者から、あからさまな挑発を受け、乱闘騒ぎを起こしてしまう。乱闘騒ぎの相手は【アポロン・ファミリア】。その団長であるＬｖ．３の冒険者、ヒュアキントスを相手に、ベルは完膚なきまでに叩きのめされる。
-　そして後日、ベルとヘスティアのもとに一通の書状が。それは、アポロンが主催する神の宴への招待状だった――</desc>
+  <desc>Bell Cranel, anggota [Hestia Familia], mengalahkan master lantai hitam (Goliath) di lantai 18 dan kembali dengan selamat. Pesta minum kecil diadakan di sela-sela penjelajahan bawah tanah. Di kursi itu, Bell secara terbuka diprovokasi oleh petualang lain dan akhirnya menyebabkan perkelahian. Lawan dalam tawuran itu adalah [Apollo Familia]. Pemimpinnya, Lv. Bell dikalahkan sepenuhnya oleh Hyakinthos, seorang petualang dari nomor 3.
+Belakangan, surat dikirim ke Bell dan Hestia. Itu adalah undangan ke perjamuan ilahi yang diselenggarakan oleh Apollo.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-12_s2_p1/thumb001.png" />
 </programme>
 <programme channel="anime-special-3" start="20261225193000 +0000" stop="20261226073000 +0000" catchup-id="9LvhXXbankQQvT">
@@ -31029,7 +31029,7 @@ Sebuah pemboman terjadi di lobi sebuah gedung perkantoran. Grissom, Sarah, Kathe
 </programme>
 <programme channel="anime-live" start="20261225230000 +0000" stop="20261226130000 +0000" catchup-id="8fryfYdvw3a7bm">
   <title>Funeral Freelen #1-28 [1 minggu video gratis]</title>
-  <desc>魔王を倒し王都へ凱旋した勇者ヒンメル一行。各々が冒険した10年を振り返りながらこれからの人生に想いを馳せる中、エルフのフリーレンは感慨にふけることもなく、また魔法探求へと旅立っていく。50年後、皆との約束のためフリーレンは再び王都へ。その再会をきっかけに、彼女は新たな旅へと向かうことに―。</desc>
+  <desc>Pahlawan Himmel dan kelompoknya mengalahkan Raja Iblis dan kembali dengan penuh kemenangan ke ibu kota. Sementara masing-masing dari mereka mengingat kembali petualangan mereka selama 10 tahun terakhir dan memikirkan kehidupan masa depan mereka, peri Freelen tidak terkesan dan memulai pencarian sihir lainnya. 50 tahun kemudian, Freelen kembali ke ibu kota untuk membuat janji dengan semua orang. Setelah reuni itu, dia memutuskan untuk memulai perjalanan baru.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-171_s1_p1/thumb001.png" />
 </programme>
 <programme channel="keirin-auto" start="20261225232000 +0000" stop="20261226013000 +0000" catchup-id="9LvhXDgjaF1A6T">
@@ -32458,17 +32458,17 @@ Anda dapat menonton secara tim, sehingga Anda dapat menikmati menonton di sela-s
 </programme>
 <programme channel="abema-special" start="20261226140000 +0000" stop="20261226150000 +0000" catchup-id="B2fq6WrtrZKE39">
   <title>Uraraka #5: New York vs EBiDAN! Menjadi kecil itu suatu kerugian!? Bra tinggi seluruh tubuh tidak keren</title>
-  <desc>麒麟川島MC！&quot;&quot;SNS&quot;&quot;トークバラエティ！
-「焼肉で肉を焼きたがるヤツ、食通ぶるな！好きに食わせろよ」
-「芸能人って私服ダサすぎ！同じ芸能人として恥ずかしいんだがww」
-「結局、女って背の高い優しい男が好きだよな。ベタですね〜！」
-「芸能人が一般人との結婚発表する時、パートナーの顔隠してる写真キモくない？」
+  <desc>Kirin Kawashima MC! Variasi pembicaraan &quot;SNS&quot;!
+“Jika kamu ingin memanggang daging di Yakiniku, jangan bertingkah seperti seorang pecinta kuliner! Biarkan dia makan apapun yang dia mau.”
+&quot;Pakaian pribadi selebriti sangat tidak keren! Sebagai sesama selebriti, aku malu haha&quot;
+&quot;Lagipula, wanita menyukai pria yang tinggi dan baik hati. Bagus sekali!&quot;
+``Bukankah menyeramkan jika seorang selebriti mengumumkan pernikahannya kepada orang biasa dan menyembunyikan wajah pasangannya?&#x27;&#x27;
 
-ついSNSで本音を言ってしまうと、すぐに炎上してしまうこの時代。
-そんな世の中だからこそ、豪華芸能人ゲストが抱える本音を“番組専用の裏垢”に匿名で投稿！
-SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸々なトークを繰り広げる。
+Di zaman sekarang ini, jika Anda mengungkapkan perasaan Anda yang sebenarnya di SNS, itu akan langsung menjadi topik hangat.
+Justru karena kita hidup di dunia seperti itu, tamu selebriti cantik akan secara anonim mengungkapkan perasaan mereka yang sebenarnya di bagian &quot;di balik layar khusus program&quot;!
+Para tamu akan melakukan pembicaraan jujur ​​tentang tema perasaan terlarang yang sebenarnya yang tidak dapat diposting di SNS.
 
-普段は言えない思いを吐き出して、最後は必ずウララカな気持ちになるトークバラエティ番組、開宴！</desc>
+Sebuah variety show bincang-bincang di mana kamu bisa mengungkapkan perasaanmu yang biasanya tidak bisa kamu ungkapkan dan kamu pasti akan merasa bahagia di akhir!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p144/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261226140000 +0000" stop="20261226150000 +0000" catchup-id="DGzwRw1pj9Qfod">
@@ -32478,7 +32478,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 </programme>
 <programme channel="conan" start="20261226140000 +0000" stop="20261226150000 +0000" catchup-id="91Mzt8kzSG76cX">
   <title>Detektif Conan season20 #802-803 [Video gratis hingga 31/12]</title>
-  <desc>鳥取の名家、熊堂家から家宝の香炉が盗まれた。小五郎は巌、万亀江、惣一、淳二という熊堂家の誰かが犯人と推理。コナンは直美のわざとらしいアリバイが引っかかり、直美の伯父、足立が働くなしっこ館を訪ねる。コナンは足立から修子が弱みを握られている状況を知り、修子が縛られていた訳に気付く。</desc>
+  <desc>Pembakar dupa pusaka dicuri dari keluarga Kumado, sebuah keluarga terkemuka di Tottori. Kogoro menyimpulkan bahwa pelakunya adalah salah satu anggota keluarga Kumado: Iwao, Makie, Soichi, dan Junji. Conan tertangkap oleh alibi palsu Naomi dan mengunjungi Shikkokan tempat paman Naomi, Adachi, bekerja. Conan mengetahui dari Adachi bahwa kelemahan Shuko ditahan, dan menyadari mengapa Shuko diikat.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s20_p802/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261226140000 +0000" stop="20261226150000 +0000" catchup-id="8coo3oDJ1V8Yj9">
@@ -32956,7 +32956,7 @@ Menurut Guts, mereka telah menemukan surga pertengahan musim dingin. Terlebih la
 </programme>
 <programme channel="tenipuri" start="20261226180000 +0000" stop="20261226200000 +0000" catchup-id="AFJf3jRbnG9EwZ">
   <title>Pangeran Tenis OVA CERITA LAINⅡ #31-34</title>
-  <desc>２年生の白石を新部長として走り出した四天宝寺テニス部にいきなり襲いかかった存続の危機。部活動を続けるためには、最低ひとり、新入部員を入れなければならない！焦る白石たちは、新入生・財前にターゲットを絞り勧誘することになったのだが…。</desc>
+  <desc>Klub Tenis Shitenpoji, yang mulai berjalan dengan siswa tahun kedua Shiraishi sebagai direktur barunya, tiba-tiba dihadapkan pada krisis eksistensial. Untuk melanjutkan aktivitas klub kami, kami harus mendatangkan setidaknya satu anggota baru! Karena tidak sabar, Shiraishi dan teman-temannya memutuskan untuk mengincar dan merekrut siswa baru, Zaizen, tapi...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-23_s1_p31/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261226183000 +0000" stop="20261226190000 +0000" catchup-id="8fwQZmyJ23NRiF">
@@ -33483,15 +33483,15 @@ Yuki Kasahara vs Tenshin Nasukawa</desc>
 </programme>
 <programme channel="anime-live" start="20261226234000 +0000" stop="20261226234500 +0000" catchup-id="8fryg9ocrinn47">
   <title>Sirotan #13 [Episode terbaru]</title>
-  <desc>～きょうも、ふわふわ。～
+  <desc>~ Hari ini juga mengembang. ～
 
-今日も、しろたんはなんだかポジティブ！
-考えすぎちゃう日も、がんばりすぎちゃう日も、
-しろたんのふんわりした言葉が
-みんなを励ましてくれます。
-お友だちのらっこいぬ、しぇる、らむねも集まって、
-みんなの心をふんわりほどく、
-楽しい冒険のはじまりです。</desc>
+Sirotan juga positif hari ini!
+Ada hari-hari ketika saya berpikir terlalu banyak dan ada hari-hari ketika saya berusaha terlalu keras.
+Kata-kata lembut Sirotan
+Dia menyemangati semua orang.
+Temanku Rakkoinu, Sheru, dan Ramune berkumpul,
+Mengurai hati semua orang,
+Ini adalah awal dari petualangan yang menyenangkan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p52/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261226234500 +0000" stop="20261226235000 +0000" catchup-id="8fryfroeZxdsao">
@@ -34150,7 +34150,7 @@ Sementara itu, Ryoma menghabiskan hari-harinya bermain tenis bersama teman-teman
 </programme>
 <programme channel="anime-live" start="20261227073000 +0000" stop="20261227123000 +0000" catchup-id="8frygTPTpZQ7HH">
   <title>Funeral Free Ren Musim 2 #29-38 [1 minggu video gratis]</title>
-  <desc>魔法都市オイサーストを後にし、北側諸国の道を行くフリーレン、フェルン、シュタルク。その道中、緩んだ地盤から穴の中へ落ちてしまう。そこは魔法を無効化する力を持った鉱石“封魔鉱”が一面に広がっていた。フリーレンとフェルンが魔法を使うことができず、地上に続く道を探すが、そこに魔物が現れて…。</desc>
+  <desc>Freelen, Fern, dan Stark meninggalkan kota ajaib Oythurst dan melakukan perjalanan ke negara-negara utara. Di tengah perjalanan, dia terjatuh melalui tanah lepas ke dalam sebuah lubang. Di sana, bijih yang memiliki kekuatan untuk menghilangkan sihir, ``Bijih Fuuma,&#x27;&#x27; tersebar dimana-mana. Freelen dan Fern tidak dapat menggunakan sihir dan mencari jalan menuju tanah, tetapi monster muncul di sana...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-171_s2_p29/thumb001.png" />
 </programme>
 <programme channel="lovecomedy-anime" start="20261227073000 +0000" stop="20261227133000 +0000" catchup-id="8frxz9P8Aa5UAT">
@@ -34419,7 +34419,7 @@ Pertandingan 9 Kelas Penjelajah K-1 Tian Tarzan vs K-Jee</desc>
 </programme>
 <programme channel="pokemon-1" start="20261227100000 +0000" stop="20261227160000 +0000" catchup-id="91MzG4SxB3vRMq">
   <title>Pokemon Advanced Generation #162-173 [gratis 1 minggu]</title>
-  <desc>３つ目のリボン獲得を目指すハルカのため、ユズリハ島のポケモンコンテストにやってきたサトシたち。そこでハルカはライバルのシュウに憧れる新米コーディネーター、ワカナと出会う。実は彼女、シュウから一目置かれているハルカに対抗意識を持っていたのだ。いよいよ始まるコンテスト一次審査、ハルカは気合充分のゴンベの演技で勝ち進み、負けじとワカナもアメタマとの華麗なコンビで会場を魅了する。そんなワカナの胸には、驚くべき野望があったのだった！</desc>
+  <desc>Satoshi dan teman-temannya datang ke kontes Pokémon di Pulau Yuzuriha untuk membantu Haruka berusaha memenangkan pita ketiganya. Di sana, Haruka bertemu Wakana, seorang koordinator baru yang mengagumi saingannya, Shu. Faktanya, dia memiliki rasa persaingan dengan Haruka, yang dihormati oleh Shu. Putaran pertama kontes akan segera dimulai, dan Haruka maju dengan penampilan Gombe yang penuh semangat, sementara Wakana, tidak mau kalah, memikat penonton dengan kombinasi briliannya dengan Ametama. Ada ambisi yang luar biasa di hati Wakana!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-25_s1_p162/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227100200 +0000" stop="20261227113000 +0000" catchup-id="8fwQd6VmGW8LTh">
@@ -34739,8 +34739,8 @@ Di sisi lain, Yuzu Nakamura (Nochimo Morita), seorang perawat baru yang kikuk se
 </programme>
 <programme channel="fishing" start="20261227130000 +0000" stop="20261227140000 +0000" catchup-id="DjHS4TUiB8hCST">
   <title>Fishing Meal for Men 8 Hairtail di lepas pantai Kurihama, Prefektur Kanagawa</title>
-  <desc>魚の伝道師、ウエカツこと上田勝彦が釣魚料理を伝授する『オトコの釣りメシ』。今回は清水智一さんをゲストに迎え、東京湾で人気上昇中のタチウオテンヤを楽しみ、喰らう。
-強靭な筋肉が生み出す独特の食感と芳醇な脂は唯一無二。ウエカツ流神経締めで処理したタチウオを使って、刺身、船上酒塩干し、タチ玉のすまし、タチ蒲めしの4品を披露。</desc>
+  <desc>Penginjil ikan Katsuhiko Ueda, juga dikenal sebagai Uekatsu, mengajari Anda cara memasak diaoyu di ``Makanan Memancing untuk Pria.&#x27;&#x27; Kali ini, kami kedatangan Tomokazu Shimizu sebagai tamu kami, dan kami akan menikmati dan menyantap ikan cutlassfish, yang semakin populer di Teluk Tokyo.
+Tekstur unik dan lemak lembut yang dihasilkan oleh otot kuat memang unik. Menggunakan ikan pedang pendek yang diolah dengan menegangkan saraf ala Uekatsu, empat hidangan disajikan: sashimi, sake kering garam di kapal, tachi-tama sumashi, dan tachi-kamameshi.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/fv_12550_s1_p10080/thumb001.png" />
 </programme>
 <programme channel="news-plus" start="20261227130000 +0000" stop="20261227140000 +0000" catchup-id="9Rg59xjQag2wif">
@@ -35571,15 +35571,15 @@ Penjelajah waktu adalah Ken Tokioka (Shinya Kote), seorang investor individu. Di
 </programme>
 <programme channel="mahjong" start="20261227223700 +0000" stop="20261228020200 +0000" catchup-id="9QBhFJS3rJzYvB">
   <title>DIVISI HITAM Liga RTD 2017 Putaran 35 dan 36</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選 BLACK DIVISION 第35回戦
-猿川・滝沢・藤田・平賀
-同36回戦
-多井・佐々木・達也・白鳥</desc>
+Babak kualifikasi BLACK DIVISION ke-35
+Sarukawa, Takizawa, Fujita, Hiraga
+putaran ke-36
+Tai, Sasaki, Tatsuya, Shiratori</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p71/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261227224500 +0000" stop="20261228003000 +0000" catchup-id="9QBhwdX5f3g1cT">
@@ -35860,15 +35860,15 @@ Manfaatkan sepenuhnya keterampilan yang dikembangkan di negara asal Amerika! Say
 </programme>
 <programme channel="mahjong" start="20261228020200 +0000" stop="20261228052700 +0000" catchup-id="9QBhv7875axyzF">
   <title>DIVISI PUTIH Liga RTD 2017 Putaran 37 dan 38</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選WHITE DIVISION第37回戦
-鈴木たろう・瀬戸熊直樹・勝又健志・小林剛
-同38回戦
-石橋伸洋・内川幸太郎・勝又健志・小林剛</desc>
+Kualifikasi DIVISI PUTIH babak ke-37
+Taro Suzuki, Naoki Setokuma, Kenji Katsumata, Tsuyoshi Kobayashi
+putaran ke-38
+Nobuhiro Ishibashi, Kotaro Uchikawa, Kenji Katsumata, Tsuyoshi Kobayashi</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p73/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228023000 +0000" stop="20261228030000 +0000" catchup-id="9B9iG8E3YyjLJB">
@@ -36998,15 +36998,15 @@ Ketika saya memeriksa kroketnya, saya yakin bahwa kroket tersebut baru digoreng 
 </programme>
 <programme channel="mahjong" start="20261228222300 +0000" stop="20261229012000 +0000" catchup-id="9QBibDQ1GhYkHV">
   <title>DIVISI HITAM Liga RTD 2017 Putaran 37 dan 38</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-激闘が続くRTDリーグ2017は、いよいよ予選後半戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。生き残るのは一体誰なのか!?
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+Persaingan sengit RTD League 2017 akhirnya memasuki babak kedua babak kualifikasi!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal. Siapa yang akan bertahan?
 
-予選BLACK DIVISION第37回戦
-猿川真寿.滝沢和典.鈴木達也.多井隆晴
-同38回戦
-藤田晋.平賀聡彦.白鳥翔.佐々木寿人</desc>
+Babak kualifikasi BLACK DIVISION ke-37
+Masatoshi Sarukawa. Kazunori Takizawa. Tatsuya Suzuki. Takaharu Tai.
+putaran ke-38
+Susumu Fujita.Ashihiko Hiraga.Sho Shiratori.Hisato Sasaki</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p79/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261228230000 +0000" stop="20261229000000 +0000" catchup-id="DGzvAGDgnVP7cj">
@@ -37188,15 +37188,15 @@ Akankah Nobita dan kawan-kawan mampu mengalahkan sang legenda dan menyelamatkan 
 </programme>
 <programme channel="mahjong" start="20261229012000 +0000" stop="20261229030000 +0000" catchup-id="9QBhFubjmzDDNX">
   <title>Liga RTD 2017 DIVISI PUTIH babak ke-39</title>
-  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
-開幕から盛り上がるRTDリーグ2017は、中盤戦に突入!
-予選は全54回戦・一人27回戦で
-行われ、各組4位までが準決勝へ進出する。
+  <desc>Undang para profesional terbaik di dunia mahjong dan tentukan juara sejati dalam pertandingan liga jangka panjang!
+RTD League 2017 yang seru sejak awal, kini telah memasuki mid-game!
+Babak kualifikasi totalnya 54 babak, 27 babak per orang.
+Tempat ke-4 di setiap grup akan melaju ke semifinal.
 
-予選WHITE DIVISION第39回戦
-石橋伸洋・内川幸太郎・藤田晋・村上淳
-同40回戦
-瀬戸熊直樹・鈴木たろう・村上淳・藤田晋</desc>
+Kualifikasi DIVISI PUTIH babak ke-39
+Nobuhiro Ishibashi, Kotaro Uchikawa, Susumu Fujita, Jun Murakami
+putaran ke-40
+Naoki Setokuma, Taro Suzuki, Jun Murakami, Susumu Fujita</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p75/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261229013000 +0000" stop="20261229043000 +0000" catchup-id="9rFfDf5kLnJaUf">
@@ -38305,7 +38305,7 @@ Perenang pelajar terbaik berkumpul!!</desc>
 </programme>
 <programme channel="drama-3" start="20261229190000 +0000" stop="20261229220000 +0000" catchup-id="AFJf2X2ZVQArKq">
   <title>Glee/Glee (dijuluki) MUSIM 2 Episode 18-20</title>
-  <desc>鼻を骨折したレイチェルは、これを機にコンプレックスである鼻の整形を考えるがみんなは猛反対する。一方、プロムクイーンにサンタナやローレンも立候補し、争いは激化。サンタナはカロフスキーの秘密を知りクイーンになるために付き合うことに。</desc>
+  <desc>Rachel, yang menderita patah hidung, menggunakan kesempatan ini untuk mempertimbangkan operasi hidung, namun semua orang dengan keras menentangnya. Sementara itu, Santana dan Lauren juga mencalonkan diri sebagai ratu prom, dan persaingan semakin ketat. Santana mengetahui rahasia Karofsky dan memutuskan untuk berkencan dengannya untuk menjadi Ratu.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1078_s2_p18/thumb001.png" />
 </programme>
 <programme channel="80s-anime-1" start="20261229190000 +0000" stop="20261229230000 +0000" catchup-id="8cook7q7XgRCJj">
