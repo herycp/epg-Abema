@@ -17,7 +17,7 @@ on:
       translate_desc:
         description: "Terjemahkan deskripsi juga? (true/false)"
         required: false
-        default: "false"
+        default: "true"
       max_runtime_sec:
         description: "Batas waktu fase translate per run (detik)"
         required: false
