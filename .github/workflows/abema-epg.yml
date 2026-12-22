@@ -1,0 +1,79 @@
+name: Generate Abema EPG
+
+on:
+  schedule:
+    # Tiap 30 menit sekali
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      translate_langs:
+        description: "Bahasa translate yang dicicil (contoh: en,id atau en)"
+        required: false
+        default: "en,id"
+      batch_per_lang:
+        description: "Budget item translate baru per bahasa per run"
+        required: false
+        default: "120"
+      translate_desc:
+        description: "Terjemahkan deskripsi juga? (true/false)"
+        required: false
+        default: "false"
+      max_runtime_sec:
+        description: "Batas waktu fase translate per run (detik)"
+        required: false
+        default: "180"
+
+concurrency:
+  group: abema-epg-pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build-epg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip requests
+
+      - name: Generate JA EPG (full) & incremental translated EPG
+        env:
+          ABEMA_TIMETABLE_URL: ${{ vars.ABEMA_TIMETABLE_URL }}
+          ABEMA_BEARER_TOKEN: ${{ secrets.ABEMA_BEARER_TOKEN }}
+          TRANSLATE_LANGS: ${{ github.event.inputs.translate_langs || 'en,id' }}
+          BATCH_PER_LANG: ${{ github.event.inputs.batch_per_lang || '120' }}
+          TRANSLATE_DESC: ${{ github.event.inputs.translate_desc || 'false' }}
+          MAX_RUNTIME_SEC: ${{ github.event.inputs.max_runtime_sec || '180' }}
+        run: |
+          python scripts/generate_abema_epg.py \
+            --keep-days 0 \
+            --translate-langs "${TRANSLATE_LANGS}" \
+            --batch-per-lang "${BATCH_PER_LANG}" \
+            --max-runtime-sec "${MAX_RUNTIME_SEC}" \
+            $( [ "${TRANSLATE_DESC}" = "true" ] && echo "--translate-desc" ) \
+            --out-dir "dist/epg" \
+            --cache-file "cache/abema_translate_cache.json"
+
+      - name: Commit & push updated EPG + cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(epg): incremental Abema EPG update [$(date -u +'%Y-%m-%d %H:%M UTC')]"
+          git pull --rebase --autostash origin HEAD
+          git push
