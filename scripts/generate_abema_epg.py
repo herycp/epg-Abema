@@ -53,6 +53,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--workers", type=int, default=6)
     parser.add_argument("--out-dir", default="dist/epg")
     parser.add_argument("--cache-file", default="cache/abema_translate_cache.json")
+    parser.add_argument("--fallback-timetable", default="cache/timetable.json")
     parser.add_argument("--readme-file", default="README.md")
     parser.add_argument("--repo-slug", default="", help="owner/repo (fallback GITHUB_REPOSITORY)")
     parser.add_argument("--branch", default="", help="branch (fallback GITHUB_REF_NAME)")
@@ -166,14 +167,33 @@ def build_priority_queue(slots: list[dict], translate_desc: bool) -> tuple[list[
     return queue, len(raw_texts), len(set(raw_texts))
 
 
-def fetch_timetable(session: requests.Session, input_json: str) -> dict:
+def _normalize_timetable(data: object) -> dict | None:
+    if not isinstance(data, dict):
+        return None
+    if "slots" in data or "channels" in data:
+        return data
+    inner = data.get("data")
+    if isinstance(inner, dict) and ("slots" in inner or "channels" in inner):
+        return inner
+    return None
+
+
+def fetch_timetable(
+    session: requests.Session,
+    input_json: str,
+    fallback_path: Path,
+) -> dict:
     if input_json:
-        return json.loads(Path(input_json).read_text(encoding="utf-8"))
+        loaded = _normalize_timetable(json.loads(Path(input_json).read_text(encoding="utf-8")))
+        if loaded is not None:
+            return loaded
+        raise RuntimeError(f"Invalid timetable JSON in --input-json: {input_json}")
 
     headers = {
-        "User-Agent": "Mozilla/5.0",
-        "Accept": "application/json",
-        "Accept-Encoding": "gzip, deflate",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+        "Accept": "application/json, text/plain, */*",
+        "Origin": "https://abema.tv",
+        "Referer": "https://abema.tv/",
     }
     token = os.getenv("ABEMA_BEARER_TOKEN", "").strip()
     if token:
@@ -190,16 +210,38 @@ def fetch_timetable(session: requests.Session, input_json: str) -> dict:
         try:
             resp = session.get(base_url, headers=headers, params=params, timeout=(8, 25))
             if resp.status_code == 200:
-                data = resp.json()
-                if isinstance(data, dict) and ("slots" in data or "channels" in data):
-                    return data
-                keys = list(data.keys()) if isinstance(data, dict) else type(data).__name__
-                errors.append(f"{base_url} -> 200 tapi struktur tidak sesuai ({keys})")
+                try:
+                    payload = resp.json()
+                except Exception as exc:
+                    snippet = (resp.text or "")[:120].replace("\n", " ")
+                    errors.append(f"{base_url} -> 200 non-JSON ({exc}): {snippet}")
+                    continue
+                normalized = _normalize_timetable(payload)
+                if normalized is not None:
+                    fallback_path.parent.mkdir(parents=True, exist_ok=True)
+                    tmp = fallback_path.with_suffix(".tmp")
+                    tmp.write_text(json.dumps(normalized, ensure_ascii=False), encoding="utf-8")
+                    tmp.replace(fallback_path)
+                    return normalized
+                keys = list(payload.keys()) if isinstance(payload, dict) else type(payload).__name__
+                errors.append(f"{base_url} -> 200 unexpected schema ({keys})")
             else:
                 snippet = (resp.text or "")[:160].replace("\n", " ")
                 errors.append(f"{base_url} -> HTTP {resp.status_code}: {snippet}")
         except Exception as exc:
             errors.append(f"{base_url} -> {type(exc).__name__}: {exc}")
+
+    if fallback_path.exists():
+        try:
+            cached = _normalize_timetable(json.loads(fallback_path.read_text(encoding="utf-8")))
+            if cached is not None:
+                print(
+                    f"[WARN] Upstream timetable failed ({' | '.join(errors)}); "
+                    f"using cached fallback: {fallback_path}"
+                )
+                return cached
+        except Exception as exc:
+            errors.append(f"fallback({fallback_path}) -> {type(exc).__name__}: {exc}")
 
     raise RuntimeError("Failed to fetch Abema timetable: " + " | ".join(errors))
 
@@ -471,10 +513,11 @@ def main() -> None:
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     cache_path = Path(args.cache_file)
+    fallback_path = Path(args.fallback_timetable)
     cache = load_cache(cache_path)
 
     with requests.Session() as session:
-        timetable = fetch_timetable(session, args.input_json)
+        timetable = fetch_timetable(session, args.input_json, fallback_path)
 
     channels = sorted(timetable.get("channels", []), key=lambda c: str(c.get("id", "")))
     filtered = filter_slots_by_keep_days(timetable.get("slots", []), keep_days=args.keep_days)
