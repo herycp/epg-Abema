@@ -14,6 +14,7 @@ import time
 import requests
 
 DEFAULT_TIMETABLE_URLS = [
+    "https://api.abema.io/v1/timetable/dataSet",
     "https://api.abema.io/v1/media/timetable",
 ]
 
@@ -172,25 +173,35 @@ def fetch_timetable(session: requests.Session, input_json: str) -> dict:
     headers = {
         "User-Agent": "Mozilla/5.0",
         "Accept": "application/json",
+        "Accept-Encoding": "gzip, deflate",
     }
     token = os.getenv("ABEMA_BEARER_TOKEN", "").strip()
     if token:
-        headers["Authorization"] = f"Bearer {token}"
+        headers["Authorization"] = (
+            token if token.lower().startswith("bearer ") else f"Bearer {token}"
+        )
 
     custom_url = os.getenv("ABEMA_TIMETABLE_URL", "").strip()
     urls = [custom_url] if custom_url else DEFAULT_TIMETABLE_URLS
 
-    last_err: Exception | None = None
+    errors: list[str] = []
     for base_url in urls:
+        params = {"debug": "false"} if "timetable/dataSet" in base_url else {}
         try:
-            resp = session.get(base_url, headers=headers, timeout=(8, 25))
+            resp = session.get(base_url, headers=headers, params=params, timeout=(8, 25))
             if resp.status_code == 200:
                 data = resp.json()
                 if isinstance(data, dict) and ("slots" in data or "channels" in data):
                     return data
+                keys = list(data.keys()) if isinstance(data, dict) else type(data).__name__
+                errors.append(f"{base_url} -> 200 tapi struktur tidak sesuai ({keys})")
+            else:
+                snippet = (resp.text or "")[:160].replace("\n", " ")
+                errors.append(f"{base_url} -> HTTP {resp.status_code}: {snippet}")
         except Exception as exc:
-            last_err = exc
-    raise RuntimeError(f"Failed to fetch Abema timetable: {last_err}")
+            errors.append(f"{base_url} -> {type(exc).__name__}: {exc}")
+
+    raise RuntimeError("Failed to fetch Abema timetable: " + " | ".join(errors))
 
 
 def load_cache(cache_path: Path) -> dict[str, dict[str, str]]:
