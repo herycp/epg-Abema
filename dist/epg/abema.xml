@@ -196,6 +196,10 @@
   <display-name>麻雀チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong/logo.png" />
 </channel>
+<channel id="mahjong-2">
+  <display-name>麻雀チャンネル2</display-name>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong-2/logo.png" />
+</channel>
 <channel id="news-plus">
   <display-name>ABEMA NEWS会見チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/news-plus/logo.png" />
@@ -288,6 +292,14 @@
 優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p607/thumb001.png" />
+</programme>
+<programme channel="mahjong-2" start="20261215100000 +0000" stop="20261215170000 +0000" catchup-id="9rHsf1haEtsa5M">
+  <title>大和証券 Mリーグ ドリブンズ×サクラナイツ×ABEMAS×雷電</title>
+  <desc>「この熱狂を外へ」
+数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
+優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
+Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p608/thumb001.png" />
 </programme>
 <programme channel="anime-live2" start="20261215110000 +0000" stop="20261215170000 +0000" catchup-id="ABqrqgwkDXdNwH">
   <title>また殺されてしまったのですね、探偵様 #1〜12【無料ビデオ1週間】</title>
@@ -1940,6 +1952,11 @@ https://www.winticket.jp/autorace/sanyo/racecard/2026121606?index=1</desc>
 しかし、ユズヒコは最近気が付いた。そんな母とやりあうことは全く無意味だということを。
 タチバナ家には“おかずの法則”があったのだっ!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-34_s1_p107/thumb001.png" />
+</programme>
+<programme channel="mahjong-2" start="20261216030000 +0000" stop="20261216145000 +0000" catchup-id="Ah7rcm6UG68WDm">
+  <title>第51期最高位決定戦 第3節【ABEMAセレクト】</title>
+  <desc>麻雀界で最も歴史あるプロ団体「最高位戦日本プロ麻雀協会」の頂点最高位を決める戦い</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/630-11_s10004_p3/thumb001.png" />
 </programme>
 <programme channel="mahjong" start="20261216030400 +0000" stop="20261216050000 +0000" catchup-id="ABqrBBybMW7c6s">
   <title>麻雀最強戦2022 著名人最強決戦 決勝戦</title>
@@ -5756,6 +5773,14 @@ RINO LATINA II「証言」</desc>
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p609/thumb001.png" />
 </programme>
+<programme channel="mahjong-2" start="20261217100000 +0000" stop="20261217170000 +0000" catchup-id="Ah7radiBMButaT">
+  <title>大和証券 Mリーグ 風林火山×麻雀格闘倶楽部×フェニックス×雷電</title>
+  <desc>「この熱狂を外へ」
+数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
+優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
+Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p610/thumb001.png" />
+</programme>
 <programme channel="special-plus" start="20261217100100 +0000" stop="20261217120500 +0000" catchup-id="9QBhFKHgNAYizB">
   <title>世界の果てに、くるま置いてきた #7~8</title>
   <desc>高級ホテル「モモイン」を後にし、インド国境を目指し大移動を開始するくるま。
@@ -8737,6 +8762,14 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p611/thumb001.png" />
+</programme>
+<programme channel="mahjong-2" start="20261218100000 +0000" stop="20261218170000 +0000" catchup-id="Ah7rdMUUM7msNw">
+  <title>大和証券 Mリーグ 風林火山×ABEMAS×雷電×Pirates</title>
+  <desc>「この熱狂を外へ」
+数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
+優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
+Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p612/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261218100500 +0000" stop="20261218120000 +0000" catchup-id="8cZmWRHEZbZGoR">
   <title>コネクション 第15〜17話【チソン主演】</title>
@@ -17838,6 +17871,14 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p613/thumb001.png" />
 </programme>
+<programme channel="mahjong-2" start="20261221100000 +0000" stop="20261221170000 +0000" catchup-id="B2fq7S7eSB7Mk3">
+  <title>大和証券 Mリーグ JETS×風林火山×麻雀格闘倶楽部×BEAST</title>
+  <desc>「この熱狂を外へ」
+数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
+優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
+Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p614/thumb001.png" />
+</programme>
 <programme channel="drama-4" start="20261221100100 +0000" stop="20261221110000 +0000" catchup-id="8coo1yhEU7KaJs">
   <title>DOCTORS2 最強の名医 第5話【無料2日間】</title>
   <desc>自分が堂上総合病院の院長になる、と宣言した相良(沢村一樹)に戸惑う佐知(比嘉愛未)。その時、突然、たまき(野際陽子)が倒れたとの知らせが入る。なぜかそこに、面識のない西都大学病院の松田教授(小日向文世)からお見舞いの電話が入り、森山(高嶋政伸)がお礼をすることに。
@@ -20650,6 +20691,14 @@ YOUNG JUJU「The Way」</desc>
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p615/thumb001.png" />
 </programme>
+<programme channel="mahjong-2" start="20261222100000 +0000" stop="20261222170000 +0000" catchup-id="9Rg58jd3drHXAo">
+  <title>大和証券 Mリーグ 麻雀格闘倶楽部×ABEMAS×BEAST×Pirates</title>
+  <desc>「この熱狂を外へ」
+数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
+優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
+Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p616/thumb001.png" />
+</programme>
 <programme channel="special-plus-7" start="20261222100000 +0000" stop="20261222220000 +0000" catchup-id="9HhvF6aTLCpweX">
   <title>東京喰種トーキョーグール:re #1〜24【無料ビデオ1週間】</title>
   <desc>“ヒト”と変わらぬ姿をしながら“ヒト”の肉を喰らうことでしか生きながらえることができない存在“喰種（グール）”――。　彼らの脅威から人々を守るために設立された[ＣＣＧ]（喰種対策局）”で、“クインクス”と呼ばれるチームが結成された。彼らは特殊な施術により喰種の能力を持つようになったヒトで構成されており、メンターとしてチームを率いる佐々木琲世（ささき はいせ）には、なぜか２年前までの記憶がない。そして彼には、[ＣＣＧ]内ではよく知られた秘密があった。
@@ -22711,7 +22760,7 @@ https://www.winticket.jp/keirin/kumamoto/racecard/2026122187/races?index=3</desc
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-180_s1_p11/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261223030000 +0000" stop="20261223040000 +0000" catchup-id="Ah7rcTbhm4weHD">
-  <title>わたしとニュース～そのモヤモヤ、話せば世界が晴れるかも。～</title>
+  <title>わたしとニュース なぜ!?ベランダない家が増加中 #モヤハレ</title>
   <desc>ニュースをもっと、身近に。
 日常で感じる「これって何で？」「ちょっと変だな」-そんなモヤモヤが、実はニュースの入り口かもしれません。社会や政治、そして暮らしの中の違和感をわたしたちの視点で語り尽くす新感覚の共感型ニュース番組。～そのモヤモヤ、話せば世界が晴れるかも。～</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-157_s0_p238/thumb001.png" />
@@ -22806,6 +22855,11 @@ https://www.winticket.jp/keirin/kumamoto/racecard/2026122187/races?index=3</desc
   <title>あたしンち #365〜416【無料ビデオ1週間】</title>
   <desc>一緒に買い物に行く母と水島さん。スーパーの入り口近くで店頭販売をしているのに気付き、駆け足でその前を通りすぎる。「一度見ちゃうと欲しくなるのよね」と母。「便利そうだなって、つい買っちゃうのよね～」と水島さんは答え、「結局むだなのよね～」と言う2人。次に野菜売り場に来た2人はキャベツを見て、一個買うと多すぎて困ると会話する。そして母は水島さんに野菜とかを半分ずつにわけない？と提案すると水島さんもその方が経済的と言い返す。2人は「半分こ～」と言いながら買い物をしはじめる…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-34_s1_p365/thumb001.png" />
+</programme>
+<programme channel="mahjong-2" start="20261223030000 +0000" stop="20261223145000 +0000" catchup-id="B9BpYgrYMmn3d9">
+  <title>第51期最高位決定戦 第4節【ABEMAセレクト】</title>
+  <desc>麻雀界で最も歴史あるプロ団体「最高位戦日本プロ麻雀協会」の頂点最高位を決める戦い</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/630-11_s10004_p4/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261223032000 +0000" stop="20261223044000 +0000" catchup-id="8xENhNZfJVD63R">
   <title>三食ごはん 山村編 #8</title>
@@ -26279,6 +26333,12 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <desc>≪灼熱のハロウィン≫から２か月。達也たちは交換留学でアメリカに行くことになった雫の送別会を楽しんでいた。そして新学期になって雫と交換でアメリカから留学生がやって来た。彼女の名はアンジェリーナ＝クドウ＝シールズ。深雪に匹敵するほど強い魔法力を持った彼女の正体とは……？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-156_s2_p1/thumb001.png" />
 </programme>
+<programme channel="lovecomedy-anime" start="20261224073000 +0000" stop="20261224140000 +0000" catchup-id="8frzNV1LQVRppX">
+  <title>青春ブタ野郎はバニーガール先輩の夢を見ない #1〜13【無料ビデオ1週間】</title>
+  <desc>峰ヶ原高校の2年生・梓川咲太は、ある日、図書館でバニーガールと出会う。その正体は、咲太と同じ高校の3年生で活動休止中の国民的女優、桜島麻衣だった。周囲からひと際目立つ麻衣だが、何故か彼女の姿は周囲の人間には見えていなかった。
+麻衣から金輪際、私に関わるなと言われるも気になった咲太は翌日、駅のホームで見かけた彼女に話しかける。そして咲太は、麻衣の身に起こっている不思議な現象について聞かされる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-59_s1_p1/thumb001.png" />
+</programme>
 <programme channel="asia-drama-2" start="20261224073500 +0000" stop="20261224085500 +0000" catchup-id="9HhvCNRKFyozmM">
   <title>トンイ 第43話</title>
   <desc>チャン禧嬪(ヒビン)の策略で粛宗(スクチョン)はトンイがケドラを助けようとする姿を目の当たりにする。トンイは自分が剣契(コムゲ)の前のかしらの娘チェ・ドンイであること、再結成された剣契(コムゲ)を放ってはおけず逃がそうとしたことを告白、罰を受けるので何も知らない他の者は許してほしいと願うが、粛宗(スクチョン)はトンイを居所に追い返す。
@@ -26736,6 +26796,14 @@ SAHO vs ソフィア・ツォラキドゥ
 優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p617/thumb001.png" />
+</programme>
+<programme channel="mahjong-2" start="20261224100000 +0000" stop="20261224170000 +0000" catchup-id="B2fq6DCxdRrJjq">
+  <title>大和証券 Mリーグ JETS×麻雀格闘倶楽部×BEAST×Pirates</title>
+  <desc>「この熱狂を外へ」
+数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
+優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
+Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p618/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20261224101500 +0000" stop="20261224110500 +0000" catchup-id="9HhvCg1ADpRKzX">
   <title>オ・ジャリョンが行く 第27話</title>
@@ -27241,6 +27309,23 @@ https://www.winticket.jp/keirin/matsusaka/racecard/2026122447/races?index=1</des
 お正月からとびきりのお笑いをお届けします！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1612_s2026_p10/thumb001.png" />
 </programme>
+<programme channel="abema-anime" start="20261224140000 +0000" stop="20261224154500 +0000" catchup-id="A5XfoYxhuVzsFd">
+  <title>映画 えんとつ町のプペル【無料ビデオ1週間】</title>
+  <desc>信じて、信じて、世界を変えろ。
+
+厚い煙に覆われた“えんとつ町”。煙の向こうに“星”があるなんて誰も想像すらしなかった。一年前、この町でただ一人、紙芝居に託して“星”を語っていたブルーノが突然消えてしまい、人々は海の怪物に食べられてしまったと噂した。ブルーノの息子・ルビッチは、学校を辞めてえんとつ掃除屋として家計を助ける。しかしその後も父の教えを守り“星”を信じ続けていたルビッチは町のみんなに嘘つきと後ろ指をさされ、ひとりぼっちになってしまう。そしてハロウィンの夜、彼の前に奇跡が起きた。ゴミから生まれたゴミ人間・プペルが現れ、のけもの同士、二人は友達となる。そんなある日、巨大なゴミの怪物が海から浮かび上がる。それは父の紙芝居に出てきた、閉ざされたこの世界には存在しないはずの“船”だった。父の話に確信を得たルビッチは、プペルと「星を見つけに行こう」と決意する。しかしこの町の治安を守る異端審問官が二人の計画を阻止するために立ちはだかる。それでも父を信じて、互いを信じあって飛び出した二人が、大冒険の先に見た、えんとつ町に隠された驚きの秘密とは？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-82_s0_p1/thumb001.png" />
+</programme>
+<programme channel="lovecomedy-anime" start="20261224140000 +0000" stop="20261224155000 +0000" catchup-id="8fry3BD4un6HuZ">
+  <title>青春ブタ野郎はゆめみる少女の夢を見ない【無料ビデオ1週間】</title>
+  <desc>空と海が輝く街“藤沢”に暮らす梓川咲太は高校二年生。
+先輩で恋人の桜島麻衣と過ごす心躍る日常は、初恋の相手、牧之原翔子の出現により一変する。
+何故か翔子は「中学生」と「大人」がふたり存在しているのだ。
+やむなく翔子と一緒に住むことになった咲太は「大人翔子」に翻弄され、
+麻衣との関係がぎくしゃくしてしまう。
+そんな中、「中学生翔子」が重い病気を患っていることが判明し、咲太の傷跡が疼き始める――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-111_s0_p1/thumb001.png" />
+</programme>
 <programme channel="80s-anime-1" start="20261224140000 +0000" stop="20261224190000 +0000" catchup-id="9HhvuuBAEZgJ1d">
   <title>北斗の拳 #39〜48【無料ビデオ12月31日まで】</title>
   <desc>ケンシロウたちはついにカサンドラに到着。これを迎え撃つためウイグル獄長は、カサンドラの伝説を守ってきた二神風雷拳のライガ、フウガに出撃を命じた。</desc>
@@ -27453,6 +27538,18 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 果たして栄光の「大賞」を受賞するのはどのアーティストか?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20070/thumb001.png" />
 </programme>
+<programme channel="lovecomedy-anime" start="20261224155000 +0000" stop="20261224172500 +0000" catchup-id="8fryhyu8944iyd">
+  <title>青春ブタ野郎はおでかけシスターの夢を見ない【無料ビデオ1週間】</title>
+  <desc>高校二年生の三学期を迎えた梓川咲太。
+三年生の先輩であり恋人の桜島麻衣と、峰ヶ原高校で一緒に過ごせる学生生活も残り僅かとなった。
+そんななか、長年おうち大好きだった妹の花楓は、誰にも明かしたことのない胸の内を咲太に打ち明ける。
+「お兄ちゃんが行ってる高校に行きたい」
+それは花楓にとって大きな決意。
+極めて難しい選択と知りながらも、咲太は優しく花楓の背中を押すことを決める。
+『かえで』から『花楓』へ託された想い。
+二人で踏み出す未来への物語。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-211_s1_p1/thumb001.png" />
+</programme>
 <programme channel="commercial" start="20261224160000 +0000" stop="20261224170000 +0000" catchup-id="DGzx8FcbtSMGUw">
   <title>CM</title>
   <desc>ABEMAで掲載されているCMを放送します。</desc>
@@ -27656,6 +27753,12 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>「やっぱりお似合いね。そろそろ私は、お役御免かな」。劉金鳳（りゅう・きんぽう）は、人々の喝采を受ける段雲嶂（だん・うんしょう）と劉白玉（りゅう・はくぎょく）の姿を眺め、そう考えていた。１人、花当て大会の会場を離れた彼女を、雲嶂は追う。そして「なぜ引き留めるの？」と問う金鳳に、突然、口づけするのだった。そんななか、霊枢院に新しい侍医が配属される。なんとそれは、金鳳の幼なじみの魚長崖（ぎょ・ちょうがい）で…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/216-52_s1_p13/thumb001.png" />
 </programme>
+<programme channel="lovecomedy-anime" start="20261224172500 +0000" stop="20261224190000 +0000" catchup-id="8fry3Unuschd8j">
+  <title>青春ブタ野郎はランドセルガールの夢を見ない【無料ビデオ1週間】</title>
+  <desc>三学期も残り１ヶ月。恋人の桜島麻衣の卒業式を迎えた梓川咲太。
+七里ヶ浜の海岸で麻衣を待っていると、彼の目の前に麻衣にそっくりな小学生が現れる―</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-245_s1_p1/thumb001.png" />
+</programme>
 <programme channel="abema-anime" start="20261224173000 +0000" stop="20261224180000 +0000" catchup-id="9LvhW1FVfZzSfy">
   <title>魔法少女育成計画restart #12【最新話】</title>
   <desc>この世界に人知れず存在する「魔法の国」に選ばれ、固有の力を授かった魔法少女たち。「料理を美味しくする」魔法を使うペチカは、個性豊かな見知らぬ16人の魔法少女達と共に謎の仮想ゲームへ強制参加させられる。それは魔法少女の能力向上の安全な訓練のはずだった。だがそれは禁断の試練ともいえる仕組まれた悪夢のはじまり。新たな「魔法少女育成計画」の再始動であった。</desc>
@@ -27853,6 +27956,12 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>夜桜さんちの大作戦　第2期 #40〜49【無料ビデオ2週間】</title>
   <desc>夜桜歴代当主に関わる一連の騒動が、愛する妻・零の復活を企む百の策略だったことが判明。歪んだ家族愛をささやきながら、百は六美たちの前から姿を消した。一方、太陽の「万花繚乱」によって救われた凶一郎は、兄妹たちの元へ帰宅。感動の再会はつかの間、家族を守るために自らを犠牲にしようとした凶一郎を反省させるべく、凶一郎の家族サービスデーが幕を開ける！長男を待ち受けるのは、弟妹たちからの容赦ないリクエスト…!?そんな折、六美に一通のメッセージが届く。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-60_s2_p40/thumb001.png" />
+</programme>
+<programme channel="lovecomedy-anime" start="20261224190000 +0000" stop="20261225013000 +0000" catchup-id="8fryiHUy6tg4Co">
+  <title>青春ブタ野郎はサンタクロースの夢を見ない #1〜13【無料ビデオ1週間】</title>
+  <desc>大学に入学して半年。高校時代からの友人や恋人の桜島麻衣に加え、新たな出会いも得て、穏やかなキャンパスライフを過ごしていた梓川咲太。
+10月のある日、咲太は同じ大学に通う麻衣の妹、豊浜のどかから相談を受ける。所属するアイドルグループ・スイートバレットのリーダーである広川卯月のソロオファーが増えており、グループとしての今後を心配している様子ののどか。その翌日、授業にやってきた卯月の様子に、咲太は違和感を覚えて……。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-246_s1_p1/thumb001.png" />
 </programme>
 <programme channel="atashinchi" start="20261224190000 +0000" stop="20261225030000 +0000" catchup-id="EoYHJAELUg5b5Z">
   <title>あたしンち #469〜520【無料ビデオ1週間】</title>
@@ -28507,6 +28616,12 @@ https://www.winticket.jp/keirin/toride/predictions/
 https://www.winticket.jp/keirin/toride/racecard/2026122523/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-2_s1_p2833/thumb001.png" />
 </programme>
+<programme channel="lovecomedy-anime" start="20261225013000 +0000" stop="20261225080000 +0000" catchup-id="8frzP6B2LAeVGs">
+  <title>青春ブタ野郎はバニーガール先輩の夢を見ない #1〜13【無料ビデオ1週間】</title>
+  <desc>峰ヶ原高校の2年生・梓川咲太は、ある日、図書館でバニーガールと出会う。その正体は、咲太と同じ高校の3年生で活動休止中の国民的女優、桜島麻衣だった。周囲からひと際目立つ麻衣だが、何故か彼女の姿は周囲の人間には見えていなかった。
+麻衣から金輪際、私に関わるなと言われるも気になった咲太は翌日、駅のホームで見かけた彼女に話しかける。そして咲太は、麻衣の身に起こっている不思議な現象について聞かされる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-59_s1_p1/thumb001.png" />
+</programme>
 <programme channel="drama" start="20261225013500 +0000" stop="20261225022500 +0000" catchup-id="8fwPw5zWH36CyV">
   <title>ワカコ酒 S6 第5〜6話【無料1週間】</title>
   <desc>昼休み。オカダ主任が鉄板焼きの匂いをさせて帰ってきた。取引先ともんじゃ焼きを食べてきたらしい。ワカコはもんじゃ焼きを食べたことがなく、浅草のお店に1人で向かう。うまく作れるか心配だったが...。</desc>
@@ -29144,6 +29259,16 @@ https://www.winticket.jp/keirin/tamano/racecard/2026122361/races?index=3</desc>
 大注目の熱戦をアベマ・テレビ朝日系列で無料生中継!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/38-438_s30_p102/thumb001.png" />
 </programme>
+<programme channel="lovecomedy-anime" start="20261225080000 +0000" stop="20261225095000 +0000" catchup-id="8fry3nNkqTJxMu">
+  <title>青春ブタ野郎はゆめみる少女の夢を見ない【無料ビデオ1週間】</title>
+  <desc>空と海が輝く街“藤沢”に暮らす梓川咲太は高校二年生。
+先輩で恋人の桜島麻衣と過ごす心躍る日常は、初恋の相手、牧之原翔子の出現により一変する。
+何故か翔子は「中学生」と「大人」がふたり存在しているのだ。
+やむなく翔子と一緒に住むことになった咲太は「大人翔子」に翻弄され、
+麻衣との関係がぎくしゃくしてしまう。
+そんな中、「中学生翔子」が重い病気を患っていることが判明し、咲太の傷跡が疼き始める――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-111_s0_p1/thumb001.png" />
+</programme>
 <programme channel="abema-news" start="20261225080000 +0000" stop="20261225100000 +0000" catchup-id="9HhvF6c1q5YZ9R">
   <title>ABEMA NEWS　最新ニュース＆トレンド情報</title>
   <desc>17時には最新ニュースをお届け。「わたしとニュース」の人気コーナー「モヤハレプラス」で話題のSNSをチェック！緊急ニュースは最速でジャストイン！注目会見は生中継でまるっとお届けします</desc>
@@ -29317,6 +29442,18 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <desc>バツイチで子持ちのゲファは、家政婦として働きながら職探し中の真っ最中。そんな彼女が“秘密厳守”で引き受けた仕事の派遣先は、演技がヘタクソだが人気のイケメン俳優のミヌのマンションだった。ところが、仕事中に娘のミンジから電話が入り急いで帰宅するが家賃滞納で家を追い出されてしまうゲファ。就職するまでの約束で、仕方なくミンジを元夫のビョンハクに預けミュージカル制作会社「ザ・ショーカンパニー」の面接へと出向が..</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-59_s1_p1/thumb001.png" />
 </programme>
+<programme channel="lovecomedy-anime" start="20261225095000 +0000" stop="20261225112500 +0000" catchup-id="8fryib4p4jHPRy">
+  <title>青春ブタ野郎はおでかけシスターの夢を見ない【無料ビデオ1週間】</title>
+  <desc>高校二年生の三学期を迎えた梓川咲太。
+三年生の先輩であり恋人の桜島麻衣と、峰ヶ原高校で一緒に過ごせる学生生活も残り僅かとなった。
+そんななか、長年おうち大好きだった妹の花楓は、誰にも明かしたことのない胸の内を咲太に打ち明ける。
+「お兄ちゃんが行ってる高校に行きたい」
+それは花楓にとって大きな決意。
+極めて難しい選択と知りながらも、咲太は優しく花楓の背中を押すことを決める。
+『かえで』から『花楓』へ託された想い。
+二人で踏み出す未来への物語。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-211_s1_p1/thumb001.png" />
+</programme>
 <programme channel="commercial" start="20261225100000 +0000" stop="20261225110000 +0000" catchup-id="DGzvpA9iF5T4Uf">
   <title>CM</title>
   <desc>ABEMAで掲載されているCMを放送します。</desc>
@@ -29400,6 +29537,14 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p619/thumb001.png" />
+</programme>
+<programme channel="mahjong-2" start="20261225100000 +0000" stop="20261225170000 +0000" catchup-id="B2fq4hXjZnKqEo">
+  <title>大和証券 Mリーグ JETS×ABEMAS×フェニックス×雷電</title>
+  <desc>「この熱狂を外へ」
+数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
+優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
+Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p620/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261225100500 +0000" stop="20261225113500 +0000" catchup-id="9HhvCgK66cjs99">
   <title>誰も知らない 第1〜2話</title>
@@ -29537,10 +29682,16 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
   <desc>柳承鋒(りゅうしょうほう)は、毒を盛って昏睡させた義父・崔倚(さいい)の前で崔琳(さいりん)と婚儀を行おうとするが、崔倚が目を覚ます。そこに崔琳と李嶷(りぎょく)も駆けつけ戦いとなるが、掲碩族の兵士に守られた柳承鋒は逃亡。これにより、崔倚は何(か)校尉こそが一人娘の崔琳であることを公にすることに。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-81_s1_p23/thumb001.png" />
 </programme>
-<programme channel="abema-anime" start="20261225113000 +0000" stop="20261225120000 +0000" catchup-id="8fwPxcGsTedUqd">
-  <title>追放された転生重騎士はゲーム知識で無双する #26・見逃し放送</title>
-  <desc>代々＜剣聖＞の血筋であるエドヴァン伯爵家に生まれたエルマは、跡継ぎとして大切な儀式である＜加護の儀＞で”欠陥”クラスといわれる＜重騎士＞を発現し、次期当主の座も奪われ不当に追放されてしまう。しかし、その際に前世の記憶を取り戻し、この世界が生前にやり込んでいたVR対応オンラインゲーム＜マジックワールド＞と全く同じであることに気がついた。そして、エルマは知っていた。＜重騎士＞こそが、最強のクラスであることを！伯爵家を追放されたエルマは、生前の知識をフル活用し、この世界の効率的な攻略を始めるのだった。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/210-18_s1_p26/thumb001.png" />
+<programme channel="lovecomedy-anime" start="20261225112500 +0000" stop="20261225130000 +0000" catchup-id="8frzPPksJ1FpW3">
+  <title>青春ブタ野郎はランドセルガールの夢を見ない【無料ビデオ1週間】</title>
+  <desc>三学期も残り１ヶ月。恋人の桜島麻衣の卒業式を迎えた梓川咲太。
+七里ヶ浜の海岸で麻衣を待っていると、彼の目の前に麻衣にそっくりな小学生が現れる―</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-245_s1_p1/thumb001.png" />
+</programme>
+<programme channel="abema-anime" start="20261225113000 +0000" stop="20261225115800 +0000" catchup-id="9xmekMjwrtUw9H">
+  <title>アオアシ Season2 #12・見逃し放送</title>
+  <desc>舞台はプレミアリーグへ―― ついにＡチーム編開幕！アシトの成長が加速する!!愛媛県から単身上京し、Jリーグ有数のクラブ「東京シティ・エスペリオン」のユースチームに入団した青井葦人。幾度も挫折を味わいながらも、俯瞰の視野＜イーグルアイ＞を武器に成長していく。そしてついに、BチームからAチームへと昇格を果たした。「ユース最高傑作」と呼ばれる栗林や圧倒的なフィジカルを持つ阿久津たちが属する最強のAチーム。Bチームとは明らかに次元の違うスピード・テクニック・発想力・強靭さ―…アシトは全てに練習初日から圧倒され、洗礼を受ける。日本最高峰の高校世代リーグ「プレミアリーグ」を舞台に、強豪が立ち並ぶ過酷な戦いの中で、アシトはどのような進化を遂げるのか―…</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-221_s2_p12/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261225113000 +0000" stop="20261225130000 +0000" catchup-id="8fwQZm5UgHRgxo">
   <title>日本統一58【無料1週間】</title>
@@ -29770,6 +29921,16 @@ ABEMA公式SNSでの事前投票でコンセプトを決定するスペシャル
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47847/thumb001.png" />
 </programme>
+<programme channel="njpw" start="20261225130000 +0000" stop="20261225140000 +0000" catchup-id="9QBhF162rJaks9">
+  <title>1.4まで待てない！クリスマスどころじゃないよスペシャル</title>
+  <desc>▼1/4(月)東京ドーム大会『WRESTLE KINGDOM 21』
+「ABEMA de 新日本プロレスワールド(月額850円・税込)」でLIVE配信!
+ご登録はこちら▶︎ https://abema.tv/subscription/lp/b62d41d9-b143-43ae-8a87-0f41b4a7f734
+※2027/4/1〜配信範囲が過去5年分に拡大し、月額980円(税込)となります。
+
+1972年、アントニオ猪木が旗揚げした新日本プロレスは、日本で長い歴史を誇るプロレス団体。「ストロング・スタイル」という熱く激しい闘いを旗印に80年代、90年代には一大プロレス・ブームを巻き起こし、常に日本プロレス界のド真ん中で業界を牽引してきた。現在は日本だけでなく世界中から注目を集めているプロレス団体。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/38-450_s10000_p3/thumb001.png" />
+</programme>
 <programme channel="special-plus" start="20261225130000 +0000" stop="20261225140000 +0000" catchup-id="AFJezPQJFVaQV5">
   <title>しくじり先生 俺みたいになるな!!#361</title>
   <desc>過去に大きな失敗を体験した“しくじり先生”が生徒たちにしくじった経験を教える反面教師バラエティ番組「しくじり先生」！今回も“しくじり先生”による熱血授業を開講します！次々飛び出す驚愕エピソードに教室が震撼！そして授業の最後には先生による熱いメッセージで教室は感動の嵐に！</desc>
@@ -29795,6 +29956,12 @@ ABEMA公式SNSでの事前投票でコンセプトを決定するスペシャル
   <title>バジリスク ～桜花忍法帖～ #1〜12【無料ビデオ1週間】</title>
   <desc>時は寛永、太平の世。“慈尊院村”で腕を磨く忍び達の中に交じる、異彩を放つ少年と少女。甲賀八郎、伊賀響――実の兄妹にして契りを結ぶことを宿命づけられた若き棟梁達――響はその事実を受け入れているようだが、八郎は…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/115-47_s1_p1/thumb001.png" />
+</programme>
+<programme channel="lovecomedy-anime" start="20261225130000 +0000" stop="20261225193000 +0000" catchup-id="8fry45xboHvHb5">
+  <title>青春ブタ野郎はサンタクロースの夢を見ない #1〜13【無料ビデオ1週間】</title>
+  <desc>大学に入学して半年。高校時代からの友人や恋人の桜島麻衣に加え、新たな出会いも得て、穏やかなキャンパスライフを過ごしていた梓川咲太。
+10月のある日、咲太は同じ大学に通う麻衣の妹、豊浜のどかから相談を受ける。所属するアイドルグループ・スイートバレットのリーダーである広川卯月のソロオファーが増えており、グループとしての今後を心配している様子ののどか。その翌日、授業にやってきた卯月の様子に、咲太は違和感を覚えて……。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-246_s1_p1/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261225130800 +0000" stop="20261225145000 +0000" catchup-id="9HhvsnazHjKdSP">
   <title>トッケビ〜君がくれた愛しい日々〜(字幕) 第1話【コン・ユ主演】</title>
@@ -35068,18 +35235,13 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
 只野は、チーマーに襲われている林を助けたことをきっかけに接近、彼の本心を聞き出す。どうやら彼は本気で江美に惚れており、いつか足を洗いたいと考えているようだ。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-1292t9-kg3za_s0_p10/thumb001.png" />
 </programme>
-<programme channel="abema-anime" start="20261227153000 +0000" stop="20261227160000 +0000" catchup-id="9LvhV6WTfEEwX5">
-  <title>ホテル・インヒューマンズ 第2期 #26【最新話】</title>
-  <desc>そのホテルの…「お客様は殺し屋様」。
-
-最高のホテルには条件がある。
-「極上の食事」、「至高の癒やし」、「魅惑の娯楽」…
-そして、“最新の武器手配”、“安心の身元詐称”、“完璧な死体処理”――!?
-
-死の境界線で 、
-決して『NOと告げない』二人のコンシェルジュ、生朗と沙羅が応える殺し屋達の願いとは――
-いざ、鮮烈のキリング・ホテル・ドラマ…開幕！</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p22/thumb001.png" />
+<programme channel="abema-anime" start="20261227153000 +0000" stop="20261227160000 +0000" catchup-id="8fwQaP8ywib6Ab">
+  <title>アオのハコ Season2 #37・見逃し放送</title>
+  <desc>毎朝一番に会いたい人がいる――
+中高一貫のスポーツ強豪校・栄明高校男子バドミントン部の猪股大喜は、毎日、朝練で顔を合わせる女子バスケットボール部のエースで一つ上の先輩、鹿野千夏に恋をする。
+ある日、千夏が親の海外転勤に伴い、猪股家に居候することになり、二人の距離は朝練仲間から一変。
+部活に恋に勉強に、大喜にとって忘れられない、新しい季節がはじまる――</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p26/thumb001.png" />
 </programme>
 <programme channel="tenipuri" start="20261227153000 +0000" stop="20261227213000 +0000" catchup-id="9HnMBSejGpeEqu">
   <title>新テニスの王子様 #1〜13【無料ビデオ12/31まで】</title>
@@ -35284,13 +35446,18 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
 そして、打倒『室八連合会』を掲げる駿河の今西義元(誠直也)率いる『今西組』が西日本制圧のために尾張侵略を敢行。今西の命を受けた徳澤家康(本宮泰風)が織木組と衝突することで、日本ヤクザ社会は、戦国の世と化すのであった...!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-77_s1_p1/thumb001.png" />
 </programme>
-<programme channel="abema-anime" start="20261227173000 +0000" stop="20261227180000 +0000" catchup-id="8fwQaP8ywib6Ab">
-  <title>アオのハコ Season2 #37・見逃し放送</title>
-  <desc>毎朝一番に会いたい人がいる――
-中高一貫のスポーツ強豪校・栄明高校男子バドミントン部の猪股大喜は、毎日、朝練で顔を合わせる女子バスケットボール部のエースで一つ上の先輩、鹿野千夏に恋をする。
-ある日、千夏が親の海外転勤に伴い、猪股家に居候することになり、二人の距離は朝練仲間から一変。
-部活に恋に勉強に、大喜にとって忘れられない、新しい季節がはじまる――</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p26/thumb001.png" />
+<programme channel="abema-anime" start="20261227173000 +0000" stop="20261227180000 +0000" catchup-id="9LvhV6WTfEEwX5">
+  <title>ホテル・インヒューマンズ 第2期 #26【最新話】</title>
+  <desc>そのホテルの…「お客様は殺し屋様」。
+
+最高のホテルには条件がある。
+「極上の食事」、「至高の癒やし」、「魅惑の娯楽」…
+そして、“最新の武器手配”、“安心の身元詐称”、“完璧な死体処理”――!?
+
+死の境界線で 、
+決して『NOと告げない』二人のコンシェルジュ、生朗と沙羅が応える殺し屋達の願いとは――
+いざ、鮮烈のキリング・ホテル・ドラマ…開幕！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p22/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261227175500 +0000" stop="20261227194500 +0000" catchup-id="9QBhJ2r7vufvhm">
   <title>Krush.63</title>
@@ -35446,6 +35613,11 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
   <title>聖闘士星矢 #57〜68【無料ビデオ1週間】</title>
   <desc>シャカの六道輪廻によって、意識を失ったかに見えた一輝だったが、起死回生の幻魔拳を放つことに成功する。だが、それすらもシャカには通用せず、自分自身が幻の世界におちて幼い日の己の姿を見てしまう。圧倒的な実力差の前になすすべもない一輝をあざ笑うかのように、シャカは不死身の鳳凰座の聖衣を粉砕してしまう！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-10hjwcazjicg_s0_p57/thumb001.png" />
+</programme>
+<programme channel="anime-special-2" start="20261227190000 +0000" stop="20261228010000 +0000" catchup-id="9QBhEzhiyQLb7u">
+  <title>DD北斗の拳 #1〜26【無料ビデオ1週間】</title>
+  <desc>第1話:世紀末の救世主となるはずだったケンシロウも、現代では北斗神拳を持て余し、仕事が見つからず困っていた。コンビニで偶然再会.したケンシロウ、トキ、ラオウの三兄弟は、たった一つのコンビニバイトの正式採用権の座を巡って、熾烈な戦いを始める。／第2話:コンビニの店長・リュウケンからお駄賃をもらった三兄弟がいそいそと向かった先は、スナックユリア！だが久しぶりの再会だというのに、カウンターの中にいるユリアの様子が、なにかおかしい。三人がユリアの機嫌を直そうと、カラオケを始めると…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/709-6_s1_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261227200000 +0000" stop="20261227210000 +0000" catchup-id="DGzv8Sid1Tj8Fh">
   <title>CM</title>
@@ -35978,10 +36150,65 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=1</de
   <desc>13時・14時には最新ニュースをお届け。緊急ニュースは最速でジャストイン！注目会見は生中継でまるっとお届けします</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p322/thumb001.png" />
 </programme>
+<programme channel="fighting-sports" start="20261228041500 +0000" stop="20261228070000 +0000" catchup-id="9rFfDLySsuq51q">
+  <title>K-1 WORLD MAX 2026 前日計量</title>
+  <desc>12月29日(火)、横浜BUNTAIで開催される「K-1 WORLD MAX 2026」。
+ABEMAにて前日公開計量を生中継!
+
+==========
+K-1黄金階級、-70kgの世界一が横浜で決まる!
+
+【K-1 WORLD MAX 2026 -70kg世界最強決定トーナメント・決勝ラウンド】
+開幕戦を勝ち抜いた8名が、1DAYトーナメントで激突。
+一日で頂点まで駆け上がり、世界最強の座をつかむのは誰だ!?
+
+【豪華4大タイトルマッチ】
+7年ぶりにK-1へ参戦する皇治が、ライト級王者・永澤サムエル聖光に挑む!
+
+女子フライ級 SAHO vs 木村萌那
+バンタム級 上遠野寧吾 vs 佐藤執斗
+ヘビー級 アリエル・マチャド vs マキシム・バクラノフ
+ライト級 永澤サムエル聖光 vs 皇治
+
+【ブアカーオ、日本ラストマッチ】
+「K-1 WORLD MAX」を2度制したブアカーオが、日本での最後の一戦へ。
+迎え撃つのは、現K-1 WORLD GPスーパー・ライト級王者の朝久泰央!
+
+2026年を締めくくる立ち技格闘技の祭典をお見逃しなく!
+==========
+
+ぜひ「ABEMA」にて無料でお楽しみください!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/154-152_s10000_p6/thumb001.png" />
+</programme>
 <programme channel="drama" start="20261228043000 +0000" stop="20261228063500 +0000" catchup-id="9QBhxEgmaitg4o">
   <title>孤独のグルメS7 第1〜4話【無料1週間】</title>
   <desc>埼玉県・上尾に降り立った井之頭五郎(松重豊)。この日の昼飯は、前日入ろうとしたところ、急ぎの仕事の電話が入り、泣く泣く諦めたとんかつに決めていた。商談を終え、疲れ切った五郎は必死にとんかつ屋さんを探すが、なかなか見つからない。ようやく見つけたのは、上尾駅からはるか遠くのある食堂。しかも本店が精肉店と知り、ニンマリしながら店内へ。 女将(田畑智子)が出迎える店内はかなり繁盛している様子。カツ以外のメニューに、五郎は心が揺れながらも、初志貫徹でカツ定食を注文。運ばれてきたカツの威圧感に舌を巻く。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-24_s7_p1/thumb001.png" />
+</programme>
+<programme channel="keirin-auto" start="20261228043500 +0000" stop="20261228080000 +0000" catchup-id="9xmemaHRgnkpa3">
+  <title>WINTICKETグレードレースSP～ヤンググランプリ2026～</title>
+  <desc>若手選手の頂上決戦「ヤンググランプリ」を豪華キャストたちが生予想！
+若き精鋭たちの熱い戦いを見逃すな！！
+
+全レース「WINTICKET」で投票可能！
+全競輪場のレースやオートレースのライブ映像をどの端末からでも無料で楽しめます。
+さらに、ミッドナイト時間帯にはオリジナル番組「WINTICKETミッドナイト競輪」を放送！
+
+WINTICKETとは競輪・オートレースのネット投票・ライブ映像の視聴・精算が可能なインターネット投票サービスです。
+
+▼ウィンチケット競輪
+https://www.winticket.jp/keirin/
+▼いわき平競輪
+https://www.winticket.jp/keirin/iwakidaira/
+▼いわき平出走表
+https://www.winticket.jp/keirin/iwakidaira/racecard/
+▼いわき平オッズ
+https://www.winticket.jp/keirin/iwakidaira/odds/
+▼いわき平予想
+https://www.winticket.jp/keirin/iwakidaira/predictions/
+▼いわき平 GP ヤンググランプリ（デイ）
+https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=1</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-2_s1_p22254/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261228050000 +0000" stop="20261228060000 +0000" catchup-id="DGzxoy4gtQEBm9">
   <title>CM</title>
@@ -36554,6 +36781,11 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=2</desc>
   <title>スラムダンク #51〜62【無料ビデオ1週間】</title>
   <desc>決勝リーグの初戦、海南VS湘北の火蓋が切って落とされた。王者・海南は一年生の信長がダンクを決めるなど、一気に引き離しにかかる。信長に対して自分が上だと思っていた花道は、信長にナメられていたと気付いて大激怒。リョータ直伝のフェイクで信長をかわし、鮮やかなシュートを決めることでやり返す｡</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-33_s5_p51/thumb001.png" />
+</programme>
+<programme channel="anime-special-2" start="20261228130000 +0000" stop="20261229010000 +0000" catchup-id="8conQpg8iDrnQo">
+  <title>アクセル・ワールド #1〜24【無料ビデオ2週間】</title>
+  <desc>梅郷中学に通う一年生・有田春雪。丸っこい身体に内気な性格の彼は、学内格差の最底辺にいた。昼休みは学内で唯一、心の休まる場所――トイレの個室からフルダイブしてゲームに興じる惨めな毎日。ひた隠しにしていたそんな姿を、幼馴染のチユリに知られてしまったある日、ハルユキは意外な人物に声をかけられる。もっと先へ――≪加速≫したくはないか、少年。その言葉の主は、誰もが憧れる上級生、黒雪姫であった―。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-8cwxyxikzsj_s0_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime-3" start="20261228132800 +0000" stop="20261228133000 +0000" catchup-id="9HnM8QnjbgzzZd">
   <title>アニメのトリこ #5</title>
@@ -37181,6 +37413,11 @@ https://www.winticket.jp/keirin/nara/racecard/2026122853/races?index=2</desc>
   <desc>U-17W杯（アンダーセブンティーンワールドカップ）開催地、オーストラリアには各国の代表選手達が集結していた。そこには、中学生１５名を含む、平等院率いる日本代表、そしてプロになるため日本から旅立った手塚を擁する強豪ドイツ代表の姿もあった。一方、日本代表合宿を追放されたリョーマはリョーガの誘いに応じ、アメリカ代表の選考会へ向かう。そこで、リョーマを軽んじ挑戦してくる他のアメリカ代表選手達。彼らを次々と退けたリョーマは、正式にアメリカ代表として迎えられる――。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-8_s1_p1/thumb001.png" />
 </programme>
+<programme channel="anime-special-2" start="20261229010000 +0000" stop="20261229130000 +0000" catchup-id="8coo5dNBwVqDUs">
+  <title>アクセル・ワールド #1〜24【無料ビデオ2週間】</title>
+  <desc>梅郷中学に通う一年生・有田春雪。丸っこい身体に内気な性格の彼は、学内格差の最底辺にいた。昼休みは学内で唯一、心の休まる場所――トイレの個室からフルダイブしてゲームに興じる惨めな毎日。ひた隠しにしていたそんな姿を、幼馴染のチユリに知られてしまったある日、ハルユキは意外な人物に声をかけられる。もっと先へ――≪加速≫したくはないか、少年。その言葉の主は、誰もが憧れる上級生、黒雪姫であった―。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-8cwxyxikzsj_s0_p1/thumb001.png" />
+</programme>
 <programme channel="drama" start="20261229010500 +0000" stop="20261229020000 +0000" catchup-id="9QBhE6aveQJ62T">
   <title>ワカコ酒 S7 第1〜2話【無料1週間】</title>
   <desc>会社からの帰り道、取り壊しが決まっているビルの中にハマグリ専門店を見つけたワカコは早速入ってみる。ハマグリしゃぶしゃぶと日本酒を堪能したワカコは、鍋の中で口を開くハマグリを見て誰かと話したくなり...。</desc>
@@ -37430,6 +37667,31 @@ K-1黄金階級、-70kgの世界一が横浜で決まる!
 
 RAPSTARが主催するヒップホップフェス『STARZ』『RAPSTAR2026 FINAL STAGE』独占生中継。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s10001_p10/thumb001.png" />
+</programme>
+<programme channel="keirin-auto" start="20261229043500 +0000" stop="20261229080000 +0000" catchup-id="9xmej9qPj2Bq4s">
+  <title>WINTICKETグレードレースSP～ガールズグランプリ2026～</title>
+  <desc>ガールズケイリン選手No.1を決める「ガールズグランプリ」を豪華キャストたちが生予想！
+今年最強女王に輝くのは？
+
+全レース「WINTICKET」で投票可能！
+全競輪場のレースやオートレースのライブ映像をどの端末からでも無料で楽しめます。
+さらに、ミッドナイト時間帯にはオリジナル番組「WINTICKETミッドナイト競輪」を放送！
+
+WINTICKETとは競輪・オートレースのネット投票・ライブ映像の視聴・精算が可能なインターネット投票サービスです。
+
+▼ウィンチケット競輪
+https://www.winticket.jp/keirin/
+▼いわき平競輪
+https://www.winticket.jp/keirin/iwakidaira/
+▼いわき平出走表
+https://www.winticket.jp/keirin/iwakidaira/racecard/
+▼いわき平オッズ
+https://www.winticket.jp/keirin/iwakidaira/odds/
+▼いわき平予想
+https://www.winticket.jp/keirin/iwakidaira/predictions/
+▼いわき平 GP ガールズグランプリ（デイ）
+https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=2</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-2_s1_p22255/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261229050000 +0000" stop="20261229060000 +0000" catchup-id="DGzwWBBeCswJz3">
   <title>CM</title>
@@ -38631,7 +38893,7 @@ https://www.winticket.jp/keirin/nara/racecard/2026122853/races?index=3</desc>
 <programme channel="anime-special-2" start="20261230010000 +0000" stop="20261230070000 +0000" catchup-id="8conR8Fyg4U7dy">
   <title>戦姫絶唱シンフォギアG #1〜13【無料ビデオ1週間】</title>
   <desc>それは、暗い嵐の夜であった。ルナ・アタックの脅威から100日あまり。戦姫たちをめぐる物語は、疾走する輸送列車と、空を覆いつくさんとするノイズにて幕をあける。何者かによって操られたと思しきノイズの群れを息の合ったコンビネーションにて撃退する響とクリス。列車は目的地である山口県・岩国の米軍基地に到着し、完全聖遺物「ソロモンの杖」の護送任務は完了するのであったが…。時同じくして、最大規模の音楽祭典「QUEENS of MUSIC」に出演する風鳴翼は、新進気鋭のアーティスト・マリアと特別ユニットを組み、登壇する。この舞台を、世界最後のステージと称するマリアの真意を知るものは少ない。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-4_s0_p1/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/115-141_s2_p1/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261230011000 +0000" stop="20261230020500 +0000" catchup-id="9QBibXU6sytwXd">
   <title>ワカコ酒 S7 第3〜4話【無料1週間】</title>
@@ -38955,7 +39217,7 @@ Rd.13 ラリー・イタリア・サルディニア厳選SSを10月3日(土)〜4
 <programme channel="anime-special-2" start="20261230070000 +0000" stop="20261230130000 +0000" catchup-id="8coo5vx2uLSYi3">
   <title>戦姫絶唱シンフォギアG #1〜13【無料ビデオ1週間】</title>
   <desc>それは、暗い嵐の夜であった。ルナ・アタックの脅威から100日あまり。戦姫たちをめぐる物語は、疾走する輸送列車と、空を覆いつくさんとするノイズにて幕をあける。何者かによって操られたと思しきノイズの群れを息の合ったコンビネーションにて撃退する響とクリス。列車は目的地である山口県・岩国の米軍基地に到着し、完全聖遺物「ソロモンの杖」の護送任務は完了するのであったが…。時同じくして、最大規模の音楽祭典「QUEENS of MUSIC」に出演する風鳴翼は、新進気鋭のアーティスト・マリアと特別ユニットを組み、登壇する。この舞台を、世界最後のステージと称するマリアの真意を知るものは少ない。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-4_s0_p1/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/115-141_s2_p1/thumb001.png" />
 </programme>
 <programme channel="isekai-anime-4" start="20261230070000 +0000" stop="20261230130000 +0000" catchup-id="91MzBpj8LCwxoR">
   <title>世界最高の暗殺者、異世界貴族に転生する #1〜12【無料ビデオ2週間】</title>
@@ -39323,8 +39585,25 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=1</des
 </programme>
 <programme channel="anime-special-2" start="20261230130000 +0000" stop="20261230190000 +0000" catchup-id="8cookje68cQyn7">
   <title>戦姫絶唱シンフォギアGX #1〜13【無料ビデオ1週間】</title>
-  <desc>特異災害対策機動部二課は日本政府から国連へと出向し、超常災害対策機動部タスクフォースS.O.N.G.として再編成される事となった。再観測が懸念されていた認定特異災害を含む、通常の対応力ではあたることすら難しい超常脅威への措置であったが、制御できなくなったシャトルの救助以降は、主に大規模な災害や事故を収束させるための機関として機能するにとどまっていた。だがある日、検知される謎の反応波形。赤き粒子が舞う月下にて人形は、黒衣に身を包んだ小さな人影を睥睨する。それは、新たな戦いの幕開けであった。突如立ち上った火柱は、たちまち炎の海と化し、周辺を舐め尽くしていく。火災救助の応援要請を受けた立花 響は、奇跡のカタチ、シンフォギアを身に纏って駆け抜けていくのだが……。向かう先にて、業火に涙するキャロルとの邂逅があることを知る由も無かった。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-5_s0_p1/thumb001.png" />
+  <desc>特異災害対策機動部二課は日本政府から国連へと出向し、
+超常災害対策機動部タスクフォースS.O.N.G.として再編成される事となった。
+
+再観測が懸念されていた認定特異災害を含む、
+通常の対応力ではあたることすら難しい超常脅威への措置であったが、
+制御できなくなったシャトルの救助以降は、
+主に大規模な災害や事故を収束させるための機関として機能するにとどまっていた。
+
+だがある日、検知される謎の反応波形。
+赤き粒子が舞う月下にて人形は、黒衣に身を包んだ小さな人影を睥睨する。
+
+それは、新たな戦いの幕開けであった。
+
+突如立ち上った火柱は、たちまち炎の海と化し、周辺を舐め尽くしていく。
+火災救助の応援要請を受けた立花 響は、
+奇跡のカタチ、シンフォギアを身に纏って駆け抜けていくのだが……
+
+向かう先にて、業火に涙するキャロルとの邂逅があることを知る由も無かった。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/115-141_s3_p1/thumb001.png" />
 </programme>
 <programme channel="isekai-anime-4" start="20261230130000 +0000" stop="20261230190000 +0000" catchup-id="9LvhXpy2BJhzhV">
   <title>世界最高の暗殺者、異世界貴族に転生する #1〜12【無料ビデオ2週間】</title>
