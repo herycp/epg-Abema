@@ -232,10 +232,6 @@
   <display-name>ABEMA SPECIAL 2チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus/logo.png" />
 </channel>
-<channel id="special-plus-2">
-  <display-name>ABEMA SPECIAL 3チャンネル</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus-2/logo.png" />
-</channel>
 <channel id="special-plus-7">
   <display-name>アニメSPECIALチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus-7/logo.png" />
@@ -20352,13 +20348,6 @@ https://www.winticket.jp/keirin/tamano/predictions/
 https://www.winticket.jp/keirin/tamano/racecard/2026122361/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-3_s1_p2826/thumb001.png" />
 </programme>
-<programme channel="special-plus-2" start="20261223074000 +0000" stop="20261223120000 +0000" catchup-id="EoYHLtveun5Fnf">
-  <title>Metropolitan Police Department Narcotics Control Division MOGURA All episodes at once</title>
-  <desc>Shokichi Izanagi (Hannya), a former gangster police officer who causes trouble and moves from department to department, is assigned to the Narcotics Control Division.
-There, he is ordered by his boss Kusada (Mitsuru Fukikoshi) and colleague Takahashi (Riko Narumi) to go undercover to discover a marijuana field and round up all the rappers.
-Izanagi disguises himself as a rapper and infiltrates a club. He witnesses drug dealing behind the scenes, but ends up being surrounded by the leaders of the Nine Gates, Jin Dogg and OG-T (G-k.i.d). “Who are you?” Gunpowder asks Izou. Will he be able to sneak into the rapper group ``9 Gate&#x27;&#x27; safely?</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s1_p1/thumb001.png" />
-</programme>
 <programme channel="rizin" start="20261223075900 +0000" stop="20261223100000 +0000" catchup-id="EoYHNQi1TfZbAF">
   <title>Mirai Asakura [Super RIZIN.6 participant]</title>
   <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
@@ -21032,16 +21021,6 @@ The mountains are changing color and taking on the appearance of winter. Althoug
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-31_s0_p25/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261223120000 +0000" stop="20261223173000 +0000" catchup-id="EoYHJm3WUW1kcP">
-  <title>Metropolitan Police Department Narcotics Control Division MOGURA - Undercover investigation of Kuro Tokuru -</title>
-  <desc>Give your name, in a world full of anonymous people.
-
-Haijima is a town where poverty and violence are rampant. Young rapper Legion (Pxrge Trxxxper) dreams of climbing the ranks through music with his friends. Doc (Hiroyuki Ikeuchi), a man who exposes evil on social media and gathers the support of young people, reaches out to these people who have no money or a place to live. That helping hand leads them into the world of crime.
-Meanwhile, former police officer and rapper Shokichi Izanou (Hannya) is ordered to go undercover again. The target is Tokuryu, an anonymous and mobile criminal group that disposes of young people through &quot;dark part-time jobs.&quot; Izanagi pursues the organization, and Legion is swallowed up inside it. Their paths cross, and the threat of crime approaches their friends.
-
-In a city where even your dreams of becoming someone are being used by someone. In order to protect their friends, their future, and the pride they inherited, they use their &quot;rap (words)&quot; to challenge the great darkness.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p1/thumb001.png" />
-</programme>
-<programme channel="special-plus-2" start="20261223120000 +0000" stop="20261223173000 +0000" catchup-id="9QBhGpwXaizyxK">
   <title>Metropolitan Police Department Narcotics Control Division MOGURA - Undercover investigation of Kuro Tokuru -</title>
   <desc>Give your name, in a world full of anonymous people.
 
@@ -36239,16 +36218,6 @@ Under a strict examination by a prestigious panel of judges, the winner who make
 
 Exclusive live broadcast of hip hop festivals “STARZ” and “RAPSTAR2026 FINAL STAGE” hosted by RAPSTAR.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s10001_p10/thumb001.png" />
-</programme>
-<programme channel="special-plus-2" start="20261229043000 +0000" stop="20261229130000 +0000" catchup-id="A5XfoqtL5juPiX">
-  <title>STARZ &amp; RAPSTAR2026 FINAL STAGE</title>
-  <desc>&quot;RAPSTAR 2026&quot; is an audition project to discover the next generation of rappers. 
-This is the 9th season, and the number of applicants is the highest ever at 12,953. 
-Audition participants will choose one song from among the beats created by popular beat makers and post a performance video with lyrics introducing themselves. 
-Under a strict examination by a prestigious panel of judges, the winner who makes it through the stage and becomes a “RAPSTAR” will be awarded “10 million yen” in funds to pave the way for their future.
-
-Exclusive live broadcast of hip hop festivals “STARZ” and “RAPSTAR2026 FINAL STAGE” hosted by RAPSTAR.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s10001_p11/thumb001.png" />
 </programme>
 <programme channel="keirin-auto" start="20261229043500 +0000" stop="20261229080000 +0000" catchup-id="9xmej9qPj2Bq4s">
   <title>WINTICKET Grade Race SP ~Girls Grand Prix 2026~</title>

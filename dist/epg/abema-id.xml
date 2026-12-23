@@ -232,10 +232,6 @@
   <display-name>ABEMA SPECIAL 2チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus/logo.png" />
 </channel>
-<channel id="special-plus-2">
-  <display-name>ABEMA SPECIAL 3チャンネル</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus-2/logo.png" />
-</channel>
 <channel id="special-plus-7">
   <display-name>アニメSPECIALチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus-7/logo.png" />
@@ -20352,13 +20348,6 @@ https://www.winticket.jp/keirin/tamano/predictions/
 https://www.winticket.jp/keirin/tamano/racecard/2026122361/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-3_s1_p2826/thumb001.png" />
 </programme>
-<programme channel="special-plus-2" start="20261223074000 +0000" stop="20261223120000 +0000" catchup-id="EoYHLtveun5Fnf">
-  <title>Divisi Pengendalian Narkoba Departemen Kepolisian Metropolitan MOGURA Semua episode sekaligus</title>
-  <desc>Shokichi Izanagi (Hannya), mantan petugas polisi gangster yang menyebabkan masalah dan berpindah dari satu departemen ke departemen lain, ditugaskan ke Divisi Pengendalian Narkotika.
-Di sana, dia diperintahkan oleh bosnya Kusada (Mitsuru Fukikoshi) dan rekannya Takahashi (Riko Narumi) untuk menyamar guna menemukan ladang ganja dan mengumpulkan semua rapper.
-Izanagi menyamar sebagai seorang rapper dan menyusup ke sebuah klub. Dia menyaksikan perdagangan narkoba di belakang layar, namun akhirnya dikelilingi oleh pemimpin Sembilan Gerbang, Jin Dogg dan OG-T (G-k.i.d). &quot;Siapa kamu?&quot; Bubuk mesiu bertanya pada Izou. Akankah dia bisa menyelinap ke grup rapper ``9 Gate&#x27;&#x27; dengan aman?</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s1_p1/thumb001.png" />
-</programme>
 <programme channel="rizin" start="20261223075900 +0000" stop="20261223100000 +0000" catchup-id="EoYHNQi1TfZbAF">
   <title>Mirai Asakura [Peserta Super RIZIN.6]</title>
   <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
@@ -21032,16 +21021,6 @@ Pegunungan berubah warna dan tampak seperti musim dingin. Meskipun saat ini pena
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-31_s0_p25/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261223120000 +0000" stop="20261223173000 +0000" catchup-id="EoYHJm3WUW1kcP">
-  <title>Divisi Pengendalian Narkotika Departemen Kepolisian Metropolitan MOGURA - Investigasi rahasia terhadap Kuro Tokuru -</title>
-  <desc>Berikan nama Anda, di dunia yang penuh dengan orang-orang tanpa nama.
-
-Haijima adalah kota dimana kemiskinan dan kekerasan merajalela. Rapper muda Legion (Pxrge Trxxxper) bermimpi untuk naik pangkat melalui musik bersama teman-temannya. Doc (Hiroyuki Ikeuchi), seorang pria yang mengungkap kejahatan di media sosial dan mengumpulkan dukungan dari kaum muda, menjangkau orang-orang yang tidak memiliki uang atau tempat tinggal. Uluran tangan itulah yang membawa mereka ke dunia kejahatan.
-Sementara itu, mantan petugas polisi dan rapper Shokichi Izanou (Hannya) diperintahkan untuk menyamar lagi. Targetnya adalah Tokuryu, sebuah kelompok kriminal anonim dan berpindah-pindah yang membuang generasi muda melalui &quot;pekerjaan paruh waktu yang gelap&quot;. Izanagi mengejar organisasi tersebut, dan Legiun ditelan di dalamnya. Jalan mereka bersilangan, dan ancaman kejahatan menghampiri teman-teman mereka.
-
-Di kota dimana impianmu untuk menjadi seseorang dimanfaatkan oleh seseorang. Untuk melindungi teman-teman mereka, masa depan mereka, dan harga diri yang mereka warisi, mereka menggunakan &quot;rap (kata-kata)&quot; mereka untuk menantang kegelapan besar.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p1/thumb001.png" />
-</programme>
-<programme channel="special-plus-2" start="20261223120000 +0000" stop="20261223173000 +0000" catchup-id="9QBhGpwXaizyxK">
   <title>Divisi Pengendalian Narkotika Departemen Kepolisian Metropolitan MOGURA - Investigasi rahasia terhadap Kuro Tokuru -</title>
   <desc>Berikan nama Anda, di dunia yang penuh dengan orang-orang tanpa nama.
 
@@ -36239,16 +36218,6 @@ Di bawah pemeriksaan ketat oleh panel juri bergengsi, pemenang yang berhasil lol
 
 Siaran langsung eksklusif festival hip hop “STARZ” dan “RAPSTAR2026 FINAL STAGE” yang dipandu oleh RAPSTAR.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s10001_p10/thumb001.png" />
-</programme>
-<programme channel="special-plus-2" start="20261229043000 +0000" stop="20261229130000 +0000" catchup-id="A5XfoqtL5juPiX">
-  <title>TAHAP AKHIR STARZ &amp; RAPSTAR2026</title>
-  <desc>&quot;RAPSTAR 2026&quot; adalah proyek audisi untuk menemukan rapper generasi berikutnya. 
-Ini adalah musim ke-9, dan jumlah pendaftar merupakan yang tertinggi yaitu 12.953. 
-Peserta audisi akan memilih satu lagu dari antara irama yang diciptakan oleh pembuat irama populer dan memposting video pertunjukan dengan lirik yang memperkenalkan diri mereka. 
-Di bawah pemeriksaan ketat oleh panel juri bergengsi, pemenang yang berhasil lolos dan menjadi “RAPSTAR” akan diberikan dana “10 juta yen” untuk membuka jalan bagi masa depan mereka.
-
-Siaran langsung eksklusif festival hip hop “STARZ” dan “RAPSTAR2026 FINAL STAGE” yang dipandu oleh RAPSTAR.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s10001_p11/thumb001.png" />
 </programme>
 <programme channel="keirin-auto" start="20261229043500 +0000" stop="20261229080000 +0000" catchup-id="9xmej9qPj2Bq4s">
   <title>Balap Kelas WINTICKET SP ~Grand Prix Putri 2026~</title>
