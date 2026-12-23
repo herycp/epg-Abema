@@ -232,6 +232,10 @@
   <display-name>ABEMA SPECIAL 2チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus/logo.png" />
 </channel>
+<channel id="special-plus-2">
+  <display-name>ABEMA SPECIAL 3チャンネル</display-name>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus-2/logo.png" />
+</channel>
 <channel id="special-plus-7">
   <display-name>アニメSPECIALチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus-7/logo.png" />
@@ -23346,6 +23350,13 @@ https://www.winticket.jp/keirin/tamano/predictions/
 https://www.winticket.jp/keirin/tamano/racecard/2026122361/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-3_s1_p2826/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261223074000 +0000" stop="20261223120000 +0000" catchup-id="EoYHLtveun5Fnf">
+  <title>警視庁麻薬取締課 MOGURA 全話一挙</title>
+  <desc>問題を起こし部署を転々とする元マル暴の警察官・伊弉諾翔吉（般若）が配属されたのは、麻薬取締課。
+そこで上司の草田（吹越満）と同僚の高橋（成海璃子）から命じられたのは、大麻畑の発見とラッパーたちの一斉摘発のための潜入捜査だった。
+ラッパーに扮し、クラブに潜入する伊弉諾。薬物の裏取引を目の当たりにするも、「9門」のリーダー・火薬（Jin Dogg）とOG-T（G-k.i.d）に囲まれてしまう。「お前何者？」火薬に問い詰められる伊奘諾。無事にラッパー集団「9門」に潜り込めるのか。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s1_p1/thumb001.png" />
+</programme>
 <programme channel="rizin" start="20261223075900 +0000" stop="20261223100000 +0000" catchup-id="EoYHNQi1TfZbAF">
   <title>朝倉未来【超RIZIN.6出場選手】</title>
   <desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
@@ -23973,6 +23984,16 @@ https://www.winticket.jp/keirin/nara/racecard/2026122153/races?index=3</desc>
 何者かになるための夢さえ、何者かに利用される街で。 仲間を、未来を、受け継いだ誇りを守るため、彼らは己の“ラップ＝言葉”で巨大な闇に挑む。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p1/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261223120000 +0000" stop="20261223173000 +0000" catchup-id="9QBhGpwXaizyxK">
+  <title>警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー</title>
+  <desc>名をあげろ、匿名だらけの世の中で。
+
+貧困と暴力がはびこる街・灰島。 若きラッパー・レギオン（Pxrge Trxxxper）は、仲間と音楽で這い上がることを夢見ていた。金も居場所もない彼らに手を差し伸べたのは、SNSで悪をさらし、若者たちの支持を集める男・ドク（池内博之）。その救いの手は、彼らを犯罪の世界へと導いていく。
+一方、元警察官のラッパー・伊弉諾翔吉（般若）には、再び潜入の命が下る。標的は、「闇バイト」で若者を使い捨てる匿名・流動型犯罪グループ〈トクリュウ〉。 組織を追う伊弉諾と、その内側へ呑み込まれていくレギオン。二人の道が交わり、犯罪の脅威は仲間たちの居場所にまで迫っていく。
+
+何者かになるための夢さえ、何者かに利用される街で。 仲間を、未来を、受け継いだ誇りを守るため、彼らは己の“ラップ＝言葉”で巨大な闇に挑む。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p1/thumb001.png" />
+</programme>
 <programme channel="dailylife-anime" start="20261223120000 +0000" stop="20261223180000 +0000" catchup-id="8cZmThoWvHv26K">
   <title>これ描いて死ね #1〜12【無料ビデオ1週間】</title>
   <desc>伊豆王島で暮らす漫画好きの高校生、安海相。☆野0の漫画『ロボ太とポコ太』が大好きで、彼女のそばにはイマジナリーフレンドのポコ太の姿が。ある日授業中に読んでいた漫画を担任の手島先生に没収され、漫画そのものを否定されてしまう。落ち込む安海だったが☆野0が新作を「コミティア」で頒布することを知り、ある計画を立てる―。</desc>
@@ -24167,7 +24188,7 @@ https://www.winticket.jp/keirin/nara/racecard/2026122153/races?index=3</desc>
 ㊙︎ゲストも登場し、波乱の展開に…!?
 
 東ブクロ・アリコンはDJ KOOを介して、あのM-1戦士を招集!?</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p86/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2071_s1_p7/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261223140000 +0000" stop="20261223150000 +0000" catchup-id="DGzv6KdDPRPK8s">
   <title>CM</title>
@@ -32558,11 +32579,8 @@ https://www.winticket.jp/keirin/matsusaka/racecard/2026122447/races?index=3</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p48/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261226133000 +0000" stop="20261226140000 +0000" catchup-id="Ah7rdfEGW9smU3">
-  <title>NO MAKE　-あの人を、話したくなる‐</title>
-  <desc>“あの人の素顔は…”
-俳優・タレント・アーティスト・モデルの素顔に密着。
-表舞台に立つ人の、知られざる過去とそれを受け止めた“イマ“に迫ります。
-見れば、きっと…「あの人を、話したくなる」</desc>
+  <title>NO MAKE 吉永健太朗 甲子園優勝から会社員のイマ</title>
+  <desc>2011年夏の甲子園、八戸学院光星との決勝で11対0の完封勝ちを収め、日大三高を10年ぶり2度目の全国制覇へ導いたエース・吉永健太朗さん(33)。魔球と称されたシンカーで全6試合に登板し59奪三振を記録した天才球児は、プロに進まず早稲田大学へ進学。1年生でリーグ戦の投手3冠と全日本大学野球選手権MVPを獲得したものの、2年生以降はスランプとイップスに苦しみ、社会人野球でも26歳で戦力外となり現役を退きました。「早稲田につぶされた」と言われ続けた真相を甲子園優勝から15年を経て恩師・小倉全由さんとの対談で告白。重圧で「朝ごはんも喉を通らなかった」当時の胸中や、ダメになっていく自分が申し訳なくて恩師に近づけなかった本音も。現在は東京・麻布台ヒルズの人材会社に勤務する会社員として入社当初はメール1件送るのに30分かかり、「前の担当に戻してほしい」とクレームに脇汗をかきながらもがいた日々も。かつての優勝投手が、進路に悩む人たちを支える仕事に就くまでの15年に『NO MAKE』が密着します。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-152_s0_p187/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261226133000 +0000" stop="20261226140000 +0000" catchup-id="91MzDL4wCz8fYT">
@@ -34385,7 +34403,7 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026122535/races?index=3</des
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47890/thumb001.png" />
 </programme>
-<programme channel="shogi" start="20261227080000 +0000" stop="20261227130000 +0000" catchup-id="9QBhJeZEsGYxzK">
+<programme channel="shogi" start="20261227080000 +0000" stop="20261227131200 +0000" catchup-id="9QBhJeZEsGYxzK">
   <title>第10回 侍゛</title>
   <desc>将棋イベント「侍”」 侍を超える「侍”(ざむらい)」のプロ棋士参加。 トーナメントで優勝を争うが、ここでは、なんとその対局の真横や周りにファンたちが座る。 棋士たちの息づかいや真剣勝負の迫力を肌で感じてもらうことがこのイベントの趣旨。 対局以外にも、爆笑トークショーやファンとのフリートーク、棋士全員との指導対局など、盛りだくさん。 このイベントのためだけに用意された棋士たちの超レアグッズも...。 将棋の楽しさだけでなく、棋士たちの素顔が垣間見られる貴重なイベントの様子をご紹介します。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-9_s0_p1/thumb001.png" />
@@ -34711,11 +34729,8 @@ timeleszのコンサートに行くと
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-23_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261227113000 +0000" stop="20261227120000 +0000" catchup-id="Ah7rd4ouE3s4oR">
-  <title>NO MAKE　-あの人を、話したくなる‐　【見逃し配信】</title>
-  <desc>“あの人の素顔は…”
-俳優・タレント・アーティスト・モデルの素顔に密着。
-表舞台に立つ人の、知られざる過去とそれを受け止めた“イマ“に迫ります。
-見れば、きっと…「あの人を、話したくなる」</desc>
+  <title>NO MAKE 吉永健太朗 甲子園優勝から会社員のイマ</title>
+  <desc>2011年夏の甲子園、八戸学院光星との決勝で11対0の完封勝ちを収め、日大三高を10年ぶり2度目の全国制覇へ導いたエース・吉永健太朗さん(33)。魔球と称されたシンカーで全6試合に登板し59奪三振を記録した天才球児は、プロに進まず早稲田大学へ進学。1年生でリーグ戦の投手3冠と全日本大学野球選手権MVPを獲得したものの、2年生以降はスランプとイップスに苦しみ、社会人野球でも26歳で戦力外となり現役を退きました。「早稲田につぶされた」と言われ続けた真相を甲子園優勝から15年を経て恩師・小倉全由さんとの対談で告白。重圧で「朝ごはんも喉を通らなかった」当時の胸中や、ダメになっていく自分が申し訳なくて恩師に近づけなかった本音も。現在は東京・麻布台ヒルズの人材会社に勤務する会社員として入社当初はメール1件送るのに30分かかり、「前の担当に戻してほしい」とクレームに脇汗をかきながらもがいた日々も。かつての優勝投手が、進路に悩む人たちを支える仕事に就くまでの15年に『NO MAKE』が密着します。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-152_s0_p188/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227113000 +0000" stop="20261227130000 +0000" catchup-id="8fwRHuBpVn6mXm">
@@ -36789,15 +36804,8 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=2</desc>
 </programme>
 <programme channel="abema-anime-3" start="20261228132800 +0000" stop="20261228133000 +0000" catchup-id="9HnM8QnjbgzzZd">
   <title>アニメのトリこ #5</title>
-  <desc>ほっと一息つける番組。…まあまあ、軽く１杯寄ってくだけよ？
-ここはアニメ好きが集まるガレージ居酒屋。
-毎回、素敵なお声を持つお客様がご来店！
-人気声優やアニメ好きゲストの素敵なお声を”お代”として頂き、
-アヒルの大将鳥山さん（麒麟・川島明）と、ゆるりとトークをしたり、
-声にまつわる企画で一緒に遊んだり…
-通にはたまらん、コンテンツゆる語りバラエティ。
-知れば知るほど、もっとトリこになる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-35_s1_p19/thumb001.png" />
+  <desc>今回は声優の日髙のり子を迎え、2026年３大ニュースを発表！約30年ぶりに演じた役でまさかの筋肉痛！！一体何が！？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2075_s1_p5/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228140000 +0000" stop="20261228143000 +0000" catchup-id="9HhvDtagQ2mau5">
   <title>ABEMA NEWS　お休み前に最新ニュース＆エンタメ</title>
@@ -37668,6 +37676,16 @@ K-1黄金階級、-70kgの世界一が横浜で決まる!
 RAPSTARが主催するヒップホップフェス『STARZ』『RAPSTAR2026 FINAL STAGE』独占生中継。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s10001_p10/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261229043000 +0000" stop="20261229130000 +0000" catchup-id="A5XfoqtL5juPiX">
+  <title>STARZ &amp; RAPSTAR2026 FINAL STAGE</title>
+  <desc>次世代ラッパーを発掘するオーディションプロジェクト「RAPSTAR 2026」。 
+9回目のシーズンとなる今回の応募者数は過去最多「12,953人」。 
+オーディション参加者は、人気ビートメイカーたちが制作したビートから1曲を選び、自己紹介のリリックを乗せたパフォーマンス動画を投稿。 
+豪華審査員による厳正な審査のもと、ステージを勝ち上がり、見事“RAPSTAR“に輝いた優勝者には、未来を切り開く活動資金「1000万円」を贈呈。
+
+RAPSTARが主催するヒップホップフェス『STARZ』『RAPSTAR2026 FINAL STAGE』独占生中継。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s10001_p11/thumb001.png" />
+</programme>
 <programme channel="keirin-auto" start="20261229043500 +0000" stop="20261229080000 +0000" catchup-id="9xmej9qPj2Bq4s">
   <title>WINTICKETグレードレースSP～ガールズグランプリ2026～</title>
   <desc>ガールズケイリン選手No.1を決める「ガールズグランプリ」を豪華キャストたちが生予想！
@@ -38274,15 +38292,8 @@ https://abema.tv/video/title/444-15?s=444-15_s40
 </programme>
 <programme channel="abema-anime-3" start="20261229132800 +0000" stop="20261229133000 +0000" catchup-id="9QBhHSKmXZW5hR">
   <title>アニメのトリこ #5</title>
-  <desc>ほっと一息つける番組。…まあまあ、軽く１杯寄ってくだけよ？
-ここはアニメ好きが集まるガレージ居酒屋。
-毎回、素敵なお声を持つお客様がご来店！
-人気声優やアニメ好きゲストの素敵なお声を”お代”として頂き、
-アヒルの大将鳥山さん（麒麟・川島明）と、ゆるりとトークをしたり、
-声にまつわる企画で一緒に遊んだり…
-通にはたまらん、コンテンツゆる語りバラエティ。
-知れば知るほど、もっとトリこになる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-35_s1_p19/thumb001.png" />
+  <desc>今回は声優の日髙のり子を迎え、2026年３大ニュースを発表！約30年ぶりに演じた役でまさかの筋肉痛！！一体何が！？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2075_s1_p5/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261229140000 +0000" stop="20261229143000 +0000" catchup-id="9HhvGKHRdRxCpw">
   <title>ABEMA NEWS　お休み前に最新ニュース＆エンタメ</title>
@@ -39612,15 +39623,8 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=1</des
 </programme>
 <programme channel="abema-anime-3" start="20261230132800 +0000" stop="20261230133000 +0000" catchup-id="9HnM7Cdr5ghH2P">
   <title>アニメのトリこ #5</title>
-  <desc>ほっと一息つける番組。…まあまあ、軽く１杯寄ってくだけよ？
-ここはアニメ好きが集まるガレージ居酒屋。
-毎回、素敵なお声を持つお客様がご来店！
-人気声優やアニメ好きゲストの素敵なお声を”お代”として頂き、
-アヒルの大将鳥山さん（麒麟・川島明）と、ゆるりとトークをしたり、
-声にまつわる企画で一緒に遊んだり…
-通にはたまらん、コンテンツゆる語りバラエティ。
-知れば知るほど、もっとトリこになる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-35_s1_p19/thumb001.png" />
+  <desc>今回は声優の日髙のり子を迎え、2026年３大ニュースを発表！約30年ぶりに演じた役でまさかの筋肉痛！！一体何が！？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2075_s1_p5/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261230140000 +0000" stop="20261230143000 +0000" catchup-id="9HhvG1j5K7aMBd">
   <title>ABEMA NEWS　お休み前に最新ニュース＆エンタメ</title>
