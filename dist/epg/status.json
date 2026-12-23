@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T13:00:53.272445+00:00",
+  "generated_at_utc": "2026-12-23T14:00:46.987481+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
   "channels": 64,
@@ -22,7 +22,7 @@
       "translated_now": 0,
       "remaining_after_run": 0,
       "coverage_pct": 100.0,
-      "elapsed_sec": 0.1
+      "elapsed_sec": 0.0
     },
     "id": {
       "file": "abema-id.xml",
