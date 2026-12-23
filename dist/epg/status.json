@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T12:02:28.064169+00:00",
+  "generated_at_utc": "2026-12-23T13:00:53.272445+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
   "channels": 64,
@@ -17,12 +17,12 @@
       "dedup_removed": 6687,
       "dedup_percent": 52.3,
       "total_unique": 6091,
-      "cached_before": 6032,
-      "batch_budget": 59,
-      "translated_now": 59,
+      "cached_before": 6091,
+      "batch_budget": 0,
+      "translated_now": 0,
       "remaining_after_run": 0,
       "coverage_pct": 100.0,
-      "elapsed_sec": 39.6
+      "elapsed_sec": 0.1
     },
     "id": {
       "file": "abema-id.xml",
@@ -32,12 +32,12 @@
       "dedup_removed": 6687,
       "dedup_percent": 52.3,
       "total_unique": 6091,
-      "cached_before": 6032,
-      "batch_budget": 59,
-      "translated_now": 59,
+      "cached_before": 6091,
+      "batch_budget": 0,
+      "translated_now": 0,
       "remaining_after_run": 0,
       "coverage_pct": 100.0,
-      "elapsed_sec": 62.1
+      "elapsed_sec": 0.0
     }
   }
 }
