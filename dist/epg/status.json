@@ -1,50 +1,50 @@
 {
-  "generated_at_utc": "2026-12-24T16:02:00.915471+00:00",
+  "generated_at_utc": "2026-12-24T16:19:51.598694+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
-  "channels": 64,
+  "channels": 65,
   "catchup_slots": {
     "file": "catchup_slots.json",
-    "updated": false,
-    "slots_count": 6045,
-    "channels_count": 62,
-    "slots_hash": "e49184e8392c1af5d05690438c35a45c65b66eade8fbd4699a88f2353d174dcc"
+    "updated": true,
+    "slots_count": 6136,
+    "channels_count": 63,
+    "slots_hash": "9d4a1aac61bdf36d04aed545682e6ab4b7788e2cbadc58560d4b5c900617375f"
   },
   "languages": {
     "ja": {
       "file": "abema.xml",
-      "slots": 6045,
+      "slots": 6136,
       "mode": "full"
     },
     "en": {
       "file": "abema-en.xml",
-      "slots": 6045,
-      "raw_total": 12090,
-      "unique_after_dedup": 5664,
-      "dedup_removed": 6426,
-      "dedup_percent": 53.2,
-      "total_unique": 5664,
-      "cached_before": 5621,
-      "batch_budget": 43,
-      "translated_now": 43,
+      "slots": 6136,
+      "raw_total": 6136,
+      "unique_after_dedup": 3075,
+      "dedup_removed": 3061,
+      "dedup_percent": 49.9,
+      "total_unique": 3075,
+      "cached_before": 3021,
+      "batch_budget": 54,
+      "translated_now": 54,
       "remaining_after_run": 0,
       "coverage_pct": 100.0,
-      "elapsed_sec": 26.5
+      "elapsed_sec": 36.3
     },
     "id": {
       "file": "abema-id.xml",
-      "slots": 6045,
-      "raw_total": 12090,
-      "unique_after_dedup": 5664,
-      "dedup_removed": 6426,
-      "dedup_percent": 53.2,
-      "total_unique": 5664,
-      "cached_before": 5624,
-      "batch_budget": 40,
-      "translated_now": 40,
+      "slots": 6136,
+      "raw_total": 6136,
+      "unique_after_dedup": 3075,
+      "dedup_removed": 3061,
+      "dedup_percent": 49.9,
+      "total_unique": 3075,
+      "cached_before": 3021,
+      "batch_budget": 54,
+      "translated_now": 54,
       "remaining_after_run": 0,
       "coverage_pct": 100.0,
-      "elapsed_sec": 46.4
+      "elapsed_sec": 52.7
     }
   }
 }
