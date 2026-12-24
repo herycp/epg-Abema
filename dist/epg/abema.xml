@@ -24117,48 +24117,31 @@ LIGHTSUMとの楽しいクリスマスイブをお楽しみに！</desc>
   <desc>木更津キャッアイのリーダー・ぶっさん(岡田准一)の死から3年が過ぎ、キャッツのメンバー・バンビ(櫻井翔)、うっちー(岡田義徳)、マスター(佐藤隆太)、アニ(塚本高史)はバラバラの生活を送っていた。しかし彼らにはぶっさんにちゃんとした別れを告げられなかった事を、心にずっと抱えたままであった...。そんなある日、死んだはずのぶっさんの声を耳にしたバンビは、久しぶりにアニやマスターに会いに行く。そして3人でぶっさんを甦らせようと、ぶっさんらしき声のいう通りに何かを作り始め、それを完成させる。すると、それが突然爆発し、3人は“ぶっさん復活”を期待したが、出てきたのは自衛隊訓練所から脱走してきたうっちーとゾンビ軍団であった。話の流れで、ゾンビ軍団と野球で対決し、負けたらうっちーとアニの2人が自衛隊になることに。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-1273_s1_p1/thumb001.png" />
 </programme>
-<programme channel="keirin-auto" start="20261224113000 +0000" stop="20261224144500 +0000" catchup-id="9LviE9ThYPEukj">
-  <title>WINTICKET ミッドナイト競輪 松阪 F2 初日</title>
-  <desc>いつでもどこでも楽しめる夜のエンターテイメント
-「ミッドナイト競輪」
-
-競輪・オートレースチャンネルでは豪華ゲストと共にほぼ毎日オリジナル番組を放送!
-
-
-元競輪選手の解説者による「展開予想解説」だけでなく、
-
-・テッパンレース
-・高配当チャンス
-・今日の推しメン!
-・ピックアップデータ
-・一発逆転!夢車券
-
-など、レースの特性に応じて買うべき車券とそのロジックを紹介する様々なコーナーも実施!
-
-
-予想あり!笑いあり!
-初心者から上級者まで競輪を楽しめる!それが「WINTICKETミッドナイト競輪」
-
-番組視聴は、お酒と共に!ご友人と共に!
-そして投票サービス「WINTICKET」と共にお楽しみください!
-まだご登録されていない方はWINTICKETをご登録の上ご視聴ください!
-
-▼ウィンチケット競輪
-https://www.winticket.jp/keirin/
-▼松阪競輪
-https://www.winticket.jp/keirin/matsusaka/
-▼松阪出走表
-https://www.winticket.jp/keirin/matsusaka/racecard/
-▼松阪オッズ
-https://www.winticket.jp/keirin/matsusaka/odds/
-▼松阪 F2 初日
-https://www.winticket.jp/keirin/matsusaka/racecard/2026122447/races?index=1</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-4_s1_p2824/thumb001.png" />
-</programme>
 <programme channel="drama-3" start="20261224113000 +0000" stop="20261224145500 +0000" catchup-id="8j5kxHhQtCoV3V">
   <title>X-ファイル Season 3 第21〜24話</title>
   <desc>ある女性と関係を持ったスキナーが目を覚ますと、彼女は殺されており、何が起こったのか分からない。モルダーとスカリーは、老婆の夢を繰り返し見るという睡眠障害との関連を疑う。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s3_p121/thumb001.png" />
+</programme>
+<programme channel="keirin-auto" start="20261224113000 +0000" stop="20261224150000 +0000" catchup-id="9LviE9ThYPEukj">
+  <title>WINTICKET ミッドナイトオートレース 山陽初日</title>
+  <desc>今夜はミッドナイトオートレースを放送！
+
+予想あり！笑いあり！
+初心者から上級者まで競輪を楽しめる！それが「WINTICKETミッドナイトオートレース」
+
+番組視聴は、お酒と共に！ご友人と共に！
+そして投票サービス「WINTICKET」と共にお楽しみください！
+まだご登録されていない方はWINTICKETをご登録の上ご視聴ください！
+
+▼ウィンチケット オートレース
+https://www.winticket.jp/autorace
+▼山陽オート
+https://www.winticket.jp/autorace/sanyo
+▼山陽オート出走表
+https://www.winticket.jp/autorace/sanyo/racecard/2026122406
+▼山陽 ミッドナイト 初日
+https://www.winticket.jp/autorace/sanyo/racecard/2026122406/1/1</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-4_s1_p2824/thumb001.png" />
 </programme>
 <programme channel="isekai-anime" start="20261224113000 +0000" stop="20261224173000 +0000" catchup-id="8cZkoCCXa4KFVH">
   <title>最凶の支援職【話術士】#1〜12【無料ビデオ1週間】</title>
@@ -33225,8 +33208,18 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47896/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261227140000 +0000" stop="20261227151500 +0000" catchup-id="9QBhGDwjRcR7SF">
-  <title>千鳥MCチャンスの時間#391</title>
-  <desc>千鳥MC「チャンスの時間」！ 身近にある、言われてみれば気になるクセ強めの疑問を取り上げたり、気になる若手芸人が対決したり、今後活躍するであろうニュースターを発掘していく番組！千鳥もこの番組に出る人も、またこの番組を観る人もチャンスをつかむための時間！</desc>
+  <title>チャンスの時間#391：「史上最低の回」ノブ大暴走！好感度爆下げ拡大SP</title>
+  <desc>【駆け込み下げ納め！ノブの好感度を下げておこう！】
+大物芸能人と肩を並べ、今やMC界の超売れっ子となったノブ
+そんなノブのスキャンダルが起きる前に、好感度の&quot;&quot;事前調整&quot;&quot;が始まる！
+
+現役弁護士で芸人女性人気1位のこたけ正義感には、セクハラ疑惑相談で下ネタを連発！誠実な弁護士のイメージをぶち壊す！？
+10代に絶大な人気のおひな様は、モラルゼロなノブにドン引き…！？「高校生でもそんなこと言わない」
+さらに、芸能生活41年の大先輩・中山秀征に失言の連発で好感度は急降下！
+
+大暴走のノブは果たして無事に好感度を下げ切ることができるのか！？
+
+千鳥MC「チャンスの時間」！身近にある、言われてみれば気になるクセ強めの疑問を取り上げたり、気になる若手芸人が対決したり、今後活躍するであろうニュースターを発掘していく番組！千鳥もこの番組に出る人も、またこの番組を観る人もチャンスをつかむための時間！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p89/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261227140000 +0000" stop="20261227163000 +0000" catchup-id="9rFfCkkDSnmhGj">
@@ -39739,6 +39732,14 @@ https://www.winticket.jp/keirin/nagoya/racecard/2026123042/races?index=2</desc>
 「絶対見逃せない戦い」や「いま覚えてほしい注目の選手」などを紹介!
 より一層スポーツが楽しくなる番組!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-152_s10_p120/thumb001.png" />
+</programme>
+<programme channel="abema-special" start="20261231102000 +0000" stop="20261231115700 +0000" catchup-id="9FgXx6NAXLG8EB">
+  <title>1/9(土),10(日) はGDA！KPOP歴代受賞グループのパフォーマンス集</title>
+  <desc>ゴールデンディスクアワード (GDA) は、1年間、ファンたちに多くの愛を受けた大韓民国の大衆音楽を選定、表彰する韓国最大の音楽授賞式であり、1986年の第1回開催以来、公正性と客観性、権威が認められ「歌手たちが最も受賞したがる賞」と言われています。
+2022年は、韓国・高尺スカイドームで開催。
+BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティストが多数出演し、圧巻のパフォーマンスを披露!
+果たして栄光の「大賞」を受賞するのはどのアーティストか?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20080/thumb001.png" />
 </programme>
 <programme channel="sponge-bob" start="20261231103000 +0000" stop="20261231110000 +0000" catchup-id="9QBhGD4eKXfLVm">
   <title>スポンジ・ボブ Season5 第1話</title>

@@ -24117,48 +24117,31 @@ Kami juga berencana untuk merilis informasi penting selama program berlangsung.
   <desc>Tiga tahun telah berlalu sejak kematian Bussan (Junichi Okada), pemimpin Kisarazu Cat Eye, dan anggota Kucing, Bambi (Sho Sakurai), Ucchi (Yoshinori Okada), Master (Ryuta Sato), dan Annie (Takashi Tsukamoto), telah menjalani kehidupan terpisah. Namun, mereka terus merasa bahwa mereka tidak dapat mengucapkan selamat tinggal dengan benar kepada Bussan... Suatu hari, Bambi mendengar suara Bussan, yang seharusnya sudah mati, dan pergi menemui Annie dan Master untuk pertama kalinya setelah sekian lama. Untuk menghidupkan kembali Bussan, mereka bertiga mulai membuat sesuatu sesuai dengan suara yang terdengar seperti Bussan, dan menyelesaikannya. Kemudian, tiba-tiba meledak, dan mereka bertiga mengharapkan Bussan kembali, namun yang muncul adalah Ucchi dan pasukan zombie yang melarikan diri dari kamp pelatihan Pasukan Bela Diri. Ceritanya, mereka berhadapan dengan pasukan zombie dalam pertandingan bisbol, dan jika kalah, Ucchi dan Ani memutuskan untuk bergabung dengan Pasukan Bela Diri.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-1273_s1_p1/thumb001.png" />
 </programme>
-<programme channel="keirin-auto" start="20261224113000 +0000" stop="20261224144500 +0000" catchup-id="9LviE9ThYPEukj">
-  <title>WINTICKET Midnight Keirin Matsusaka F2 hari pertama</title>
-  <desc>Hiburan malam yang dapat Anda nikmati kapan saja, di mana saja
-&quot;Tengah Malam Keirin&quot;
-
-Saluran Keirin/Auto Racing menyiarkan program orisinal hampir setiap hari dengan tamu-tamu cantik!
-
-
-Selain ``penjelasan perkembangan yang diharapkan&#x27;&#x27; oleh mantan komentator pembalap sepeda,
-
-・Renda teppan
-・Peluang dividen tinggi
-・Favorit hari ini!
-・Data pengambilan
-・Pembalikan satu pukulan! Tiket mobil impian
-
-Juga akan ada berbagai sudut yang memperkenalkan tiket yang harus dibeli tergantung pada karakteristik balapan dan logikanya!
-
-
-Prediksi! Tawa!
-Semua orang mulai dari pemula hingga ahli dapat menikmati keirin! Itu adalah &quot;WINTICKET Midnight Keirin&quot;
-
-Tonton programnya dengan alkohol dan teman-teman!
-Dan nikmatilah dengan layanan voting “WINTICKET”!
-Jika Anda belum mendaftar, silakan daftar dan tonton WINTICKET!
-
-▼Menangkan Tiket Keirin
-https://www.winticket.jp/keirin/
-▼Matsusaka Keirin
-https://www.winticket.jp/keirin/matsusaka/
-▼Daftar balapan Matsuzaka
-https://www.winticket.jp/keirin/matsusaka/racecard/
-▼ Peluang Matsusaka
-https://www.winticket.jp/keirin/matsusaka/odds/
-▼Matsusaka F2 hari pertama
-https://www.winticket.jp/keirin/matsusaka/racecard/2026122447/races?index=1</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-4_s1_p2824/thumb001.png" />
-</programme>
 <programme channel="drama-3" start="20261224113000 +0000" stop="20261224145500 +0000" catchup-id="8j5kxHhQtCoV3V">
   <title>X-Files Musim 3 Episode 21-24</title>
   <desc>Ketika Skinner bangun setelah berselingkuh dengan seorang wanita, dia dibunuh dan dia tidak tahu apa yang terjadi. Mulder dan Scully curiga bahwa mimpinya yang berulang tentang seorang wanita tua ada hubungannya dengan gangguan tidurnya.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s3_p121/thumb001.png" />
+</programme>
+<programme channel="keirin-auto" start="20261224113000 +0000" stop="20261224150000 +0000" catchup-id="9LviE9ThYPEukj">
+  <title>WINTICKET Midnight Auto Race Sanyo Hari Pertama</title>
+  <desc>Midnight Auto Race akan disiarkan malam ini!
+
+Ada prediksi! Ada tawa!
+Semua orang mulai dari pemula hingga ahli dapat menikmati keirin! Itu adalah &quot;Balapan Mobil Tengah Malam WINTICKET&quot;
+
+Tonton programnya sambil minum! Dengan teman-teman!
+Dan nikmatilah dengan layanan voting “WINTICKET”!
+Jika Anda belum mendaftar, silakan daftar dan tonton WINTICKET!
+
+▼ Menangkan Tiket Balap Mobil
+https://www.winticket.jp/autorace
+▼Sanyo Otomatis
+https://www.winticket.jp/autorace/sanyo
+▼Meja balap Sanyo Auto
+https://www.winticket.jp/autorace/sanyo/racecard/2026122406
+▼Sanyo Tengah Malam hari pertama
+https://www.winticket.jp/autorace/sanyo/racecard/2026122406/1/1</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-4_s1_p2824/thumb001.png" />
 </programme>
 <programme channel="isekai-anime" start="20261224113000 +0000" stop="20261224173000 +0000" catchup-id="8cZkoCCXa4KFVH">
   <title>Pekerjaan dukungan terburuk [Speaker] #1-12 [video gratis 1 minggu]</title>
@@ -33225,8 +33208,18 @@ Taro, Ishibashi, Fujita, Kobayashi</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47896/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261227140000 +0000" stop="20261227151500 +0000" catchup-id="9QBhGDwjRcR7SF">
-  <title>Kesempatan Chidori MC #391</title>
-  <desc>Chidori MC “Waktunya Kesempatan”! Ini adalah program yang menjawab pertanyaan-pertanyaan unik yang akrab bagi orang-orang di sekitar kita, di mana para komedian muda yang kita minati saling berhadapan, dan di mana kita menemukan bintang-bintang baru yang akan aktif di masa depan! Sudah waktunya bagi Chidori, orang-orang yang tampil di program ini, dan orang-orang yang menonton program ini untuk memanfaatkan peluang mereka!</desc>
+  <title>Time of Chance #391: “Waktu Terburuk dalam Sejarah” Nobu menjadi liar! Ekspansi pengeboman kesukaan SP</title>
+  <desc>[Jalankan dan selesaikan! Mari kita turunkan kesukaan Nobu! ]
+Nobu setara dengan selebriti ternama dan kini telah menjadi bintang super populer di dunia MC.
+Sebelum skandal Nobu terjadi, &quot;pra-penyesuaian&quot; kesukaan dimulai!
+
+Kotake Justice, seorang pengacara aktif dan entertainer wanita terpopuler, melontarkan serangkaian lelucon jorok tentang tuduhan pelecehan seksual! Hancurkan citra seorang pengacara yang jujur! ?
+Hina-sama, yang sangat populer di kalangan remaja, dimatikan oleh Nobu, yang tidak memiliki moral...! ? “Bahkan siswa SMA pun tidak mengatakan hal seperti itu.”
+Terlebih lagi, popularitasnya merosot karena serangkaian kesalahan dari Hideyuki Nakayama, seniornya dengan pengalaman 41 tahun di industri hiburan!
+
+Akankah Nobu yang sedang mengamuk berhasil menurunkan peringkat kesukaannya? ?
+
+Chidori MC “Waktunya Kesempatan”! Ini adalah program yang menjawab pertanyaan-pertanyaan unik yang akrab bagi orang-orang di sekitar kita, di mana para komedian muda yang kita minati saling berhadapan, dan di mana kita menemukan bintang-bintang baru yang akan aktif di masa depan! Sudah waktunya bagi Chidori, orang-orang yang tampil di program ini, dan orang-orang yang menonton program ini untuk memanfaatkan peluang mereka!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p89/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261227140000 +0000" stop="20261227163000 +0000" catchup-id="9rFfCkkDSnmhGj">
@@ -39739,6 +39732,14 @@ Selain itu, kami juga menawarkan liga utama dan sepak bola Eropa, level tertingg
 Memperkenalkan &quot;pertempuran yang tidak boleh Anda lewatkan&quot; dan &quot;pemain keren yang harus Anda ingat sekarang&quot;!
 Sebuah program yang membuat olahraga semakin menyenangkan!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-152_s10_p120/thumb001.png" />
+</programme>
+<programme channel="abema-special" start="20261231102000 +0000" stop="20261231115700 +0000" catchup-id="9FgXx6NAXLG8EB">
+  <title>Tanggal 9 Januari (Sabtu) dan 10 (Minggu) adalah GDA! Koleksi pertunjukan grup pemenang penghargaan KPOP</title>
+  <desc>Golden Disk Awards (GDA) adalah upacara penghargaan musik terbesar di Korea yang memilih dan menganugerahkan musik populer Korea yang telah menerima banyak cinta dari para penggemar selama setahun terakhir. Sejak edisi pertamanya pada tahun 1986, penghargaan ini telah diakui atas keadilan, objektivitas, dan otoritasnya, dan dikatakan sebagai ``penghargaan yang paling ingin diterima oleh para penyanyi.&#x27;&#x27;
+Pada tahun 2022, akan diadakan di Gocheok Sky Dome di Korea Selatan.
+Banyak artis cantik seperti BTS, SEVENTEEN, aespa, TOMORROW
+Artis mana yang akan memenangkan Grand Prize bergengsi?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20080/thumb001.png" />
 </programme>
 <programme channel="sponge-bob" start="20261231103000 +0000" stop="20261231110000 +0000" catchup-id="9QBhGD4eKXfLVm">
   <title>Spongebob Musim 5 Episode 1</title>
