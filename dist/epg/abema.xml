@@ -22874,7 +22874,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-237_s1_p19/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261224030000 +0000" stop="20261224040000 +0000" catchup-id="Ah7rcTdhHmFcPh">
-  <title>わたしとニュース～そのモヤモヤ、話せば世界が晴れるかも。～</title>
+  <title>わたしとニュース どうなる？来年の日米関係 #モヤハレ</title>
   <desc>ニュースをもっと、身近に。
 日常で感じる「これって何で？」「ちょっと変だな」-そんなモヤモヤが、実はニュースの入り口かもしれません。社会や政治、そして暮らしの中の違和感をわたしたちの視点で語り尽くす新感覚の共感型ニュース番組。～そのモヤモヤ、話せば世界が晴れるかも。～</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-157_s0_p239/thumb001.png" />
@@ -32956,10 +32956,10 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=1</desc>
 </programme>
 <programme channel="special-plus" start="20261227120000 +0000" stop="20261227130000 +0000" catchup-id="9QBhFcpBBqrqiF">
   <title>チョコプラ長田のどうしても勝田貴元選手と語り合いたいWRC熱血応援SP</title>
-  <desc>ラリーってこんなに面白い！勝田貴元＆長田庄平が語り尽くす60分！
-2026年WRCで日本人初の2連勝を飾った&quot;勝田貴元&quot;とお笑い界きってのラリー好き&quot;長田庄平&quot;が夢のタッグ！
+  <desc>ラリーってこんなに面白い!勝田貴元&amp;長田庄平が語り尽くす60分!
+2026年WRCで日本人初の2連勝を飾った&quot;勝田貴元&quot;とお笑い界きってのラリー好き&quot;長田庄平&quot;が夢のタッグ!
 ここでしか聞けない今シーズンの裏話から来季の注目ポイントまで、ラリーの醍醐味をたっぷりお届け。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-11_s0_p14/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-98_s140_p1/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20261227120000 +0000" stop="20261227143000 +0000" catchup-id="8xEPLMFvnkpGVd">
   <title>アベンジャーズ/エイジ・オブ・ウルトロン</title>
@@ -34173,6 +34173,11 @@ NBAへの切符を再び掴みことはできるのか——</desc>
 NBAへの切符を再び掴みことはできるのか——</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-186_s10_p13/thumb001.png" />
 </programme>
+<programme channel="shogi" start="20261228005000 +0000" stop="20261228160000 +0000" catchup-id="EoYHMBpAHyPvpw">
+  <title>【情報LIVE+】第40期 竜王戦 2組ランキング戦 豊島九段 対 稲葉八段</title>
+  <desc>竜王戦は全棋士と女流棋士4名・奨励会員1名・アマチュア5名で行われます。1組から6組に分けてトーナメント戦を行い、各組の上位者の計11名で挑戦者決定トーナメントを行い、挑戦者を決めます。例年10月から12月にかけて竜王と挑戦者が七番勝負を行います。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/268-12_s10000_p69/thumb001.png" />
+</programme>
 <programme channel="abema-news" start="20261228010000 +0000" stop="20261228020000 +0000" catchup-id="9HhvDbE9hS9w5q">
   <title>ABEMA NEWS　最新ニュース＆注目会見を速報</title>
   <desc>10時には最新ニュースをお届け。緊急ニュースは最速でジャストイン！注目会見は生中継でまるっとお届けします。</desc>
@@ -34486,9 +34491,9 @@ AMAKUSA vs 宮脇純太
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p322/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261228041500 +0000" stop="20261228070000 +0000" catchup-id="9rFfDLySsuq51q">
-  <title>K-1 WORLD MAX 2026 前日計量</title>
+  <title>K-1 WORLD MAX 2026 前日計量&amp;記者会見</title>
   <desc>12月29日(火)、横浜BUNTAIで開催される「K-1 WORLD MAX 2026」。
-ABEMAにて前日公開計量を生中継!
+ABEMAにて前日公開計量&amp;記者会見を生中継!
 
 ==========
 K-1黄金階級、-70kgの世界一が横浜で決まる!
@@ -35267,6 +35272,14 @@ KYOUSUKI MUSIC STAGE 2026
   <title>ダイヤのA #26〜75【無料1週間】</title>
   <desc>１回表、打席には明川のエース、楊 舜臣。異様な気迫に力む降谷は投げ損じてしまい、レフトへ長打をくらう。結果二点の先制を許してしまう。その裏の青道の攻撃、俊足で定評のある倉持がアウトに、さらにはチーム随一の技巧派、亮介まで打ち取られてしまう。続く伊佐敷は好打を見せるが、四番の結城は明川のファインプレイにより倒れ、試合の流れは明川に握られる。恐るべき「精密機械」のピッチングに戦慄が走る－－。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/316-1_s1_p26/thumb001.png" />
+</programme>
+<programme channel="abema-special" start="20261228142700 +0000" stop="20261228143000 +0000" catchup-id="9xmek4zVTifQGX">
+  <title>ダイキン空気予報 12/28</title>
+  <desc>人々の生活をよりよくする空気をお届けしたい。
+そんな想いをコンセプトに、明日の天気と空気情報を毎日放送する天気予報番組。天気のことはもちろん、温度や湿度バランスから美容や集中度などにまつわる、お役立ち”空気”予報をお届けします！
+
+【提供】ダイキン工業</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p82/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228143000 +0000" stop="20261228150000 +0000" catchup-id="9HhvDH1aSUFevB">
   <title>ファッションで振り返る皇室2026 家族のリンクコーデ</title>
@@ -37284,6 +37297,12 @@ https://abema.tv/video/title/444-15?s=444-15_s40
   <desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p118/thumb001.png" />
 </programme>
+<programme channel="mahjong" start="20261229193700 +0000" stop="20261229211700 +0000" catchup-id="EoYJ2J4Za8J2oy">
+  <title>モンド麻雀プロリーグ12/13 第7回名人戦 #3</title>
+  <desc>モンドTV麻雀プロリーグの3大タイトル戦のひとつ「名人戦」。 選抜された百戦錬磨のベテランプロ(over50age)8名による、円熟の技と巧みな心理戦。それぞれの個性にあふれた戦術が、競技の枠を超えたドラマを生み出す。 予選14戦(各自7戦)の、合計獲得ポイント上位4名が決勝進出!決勝はスコアー持越しなしの2戦勝負で争われ、『第7回名人戦』の覇者を決める!!優勝者には、麻雀プロリーグの最高タイトル戦、『王座決定戦』の出場権が与えられます。
+「予選第3戦」 対局者:小島武夫×土田浩翔×新津潔×前原雄大 解説:近藤誠一</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/726-2_s7_p3/thumb001.png" />
+</programme>
 <programme channel="commercial" start="20261229200000 +0000" stop="20261229210000 +0000" catchup-id="DGzx73JDoS4vdV">
   <title>CM</title>
   <desc>ABEMAで掲載されているCMを放送します。</desc>
@@ -37393,6 +37412,11 @@ KENTA マイバッハ谷口 vs マサ北宮 杉浦 貴
   <title>只野仁（2007年） 第1話【無料2日間】</title>
   <desc>ある日、電王堂のコンピューターシステムが何者かにハッキングされ、プロジェクトの極秘ファイルが盗まれるという事件が発生する。セキュリティシステムの責任者は矢崎(つぶやきシロー)という社員だが、彼はここ最近、さなえ(長澤つぐみ)という女に入れ込んでおり、多額の借金まで背負っているという。只野(高橋克典)は黒川会長(梅宮辰夫)の命令を受け、さなえの正体を探るべく、森脇(永井大)と共に調査を開始するが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-17rmrd-czaku_s0_p1/thumb001.png" />
+</programme>
+<programme channel="mahjong" start="20261229211700 +0000" stop="20261230000000 +0000" catchup-id="EoYHMnxMJgvvy5">
+  <title>麻雀最強戦2022 ファイナル1st Stage A卓</title>
+  <desc>日本で一番麻雀が強い奴は、誰だ!?それを決めるのが麻雀最強戦です。プロ、著名人、アマチュア、それぞれの部門で大会を行いその優勝者が12月のファイナルで集合、真の麻雀日本一が決まります。今回はファイナルの初日。一年間にわたって繰り広げた予選を勝ち上がった16名が集結し、各卓上位2人が翌日に進みます。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/68-34_s1_p49/thumb001.png" />
 </programme>
 <programme channel="special-plus-7" start="20261229213000 +0000" stop="20261229230000 +0000" catchup-id="9HhvCP4B1DXcf9">
   <title>転生したらスライムだった件 コリウスの夢 #1〜3【無料ビデオ3日間】</title>
@@ -37932,6 +37956,39 @@ Rd.13 ラリー・イタリア・サルディニア厳選SSを10月3日(土)〜4
   <title>ドクターX～外科医・大門未知子～（2012） 第3話【無料2日間】</title>
   <desc>★「ドクターX」最新シリーズ大ヒット記念!シリーズ第1作をAbemaTVで一挙放送!★テレビ出演や、レシピのブログが話題の人気料理研究家・花山三恵(平岩紙)が食道がんで入院してくる。立ち入り禁止の医局にまで入ってきて、医師らに自慢の手料理を振る舞い始める三恵。森本(田中圭)らは戸惑いつつも三恵の差し入れを口にするが、なぜか味は微妙...。加地(勝村政信)や原(鈴木浩介)は、三恵に気を遣ってお世辞を言うが、一口食べた未知子(米倉涼子)は「まずい」と一刀両断してしまう。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-2_s0_p3/thumb001.png" />
+</programme>
+<programme channel="rizin" start="20261230063000 +0000" stop="20261230083000 +0000" catchup-id="AkdcmfoLieXUX9">
+  <title>超RIZIN.6 前日公開計量</title>
+  <desc>2026年12月31日大晦日、バンテリンドーム ナゴヤにて開催される「超RIZIN.6 師走の尾張名古屋下剋上祭り」の前日計量をABEMAで無料生中継!
+
+=====
+
+12月31日(木)にバンテリンドーム ナゴヤにて開催される、
+『超RIZIN.6 師走の尾張名古屋下剋上祭り』の配信チケットを販売。
+
+ルイス・グスタボ vs. 朝倉未来
+ラジャブアリ・シェイドゥラエフ vs. 秋元強真
+ダニー・サバテロ vs. イリスベク・ティレノフ
+鈴木千裕 vs. YA-MAN
+青木真也 vs. 桜庭大世
+スダリオ剛 vs. エドポロキング
+大島沙緒里 vs. ナターシャ・クジュティナ
+クレベル・コイケ vs. 安井飛馬
+ヴガール・ケラモフ vs. 三井俊希
+ホセ・トーレス vs. ヤマザト・エンゾ・マサミ
+ヒロヤ vs. 平本丈
+冨澤大智 vs. ドンマイ川端
+村元友太郎 vs. 山本アーセン
+火の鳥 vs. 篠塚辰樹
+梅野源治 vs. 井原良太郎
+
+松尾クリスチャンアキラ vs. 金子蒼空
+稲田将 vs. 金田一孝介
+アラン“ヒロ”ヤマニハ vs. 山本有人
+濱口奏琉 vs. 小林大介
+
+===</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s10001_p8/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261230070000 +0000" stop="20261230080000 +0000" catchup-id="A24ruBtjFGQt7q">
   <title>ABEMA NEWS　海外最新ニュース＆話題の企画</title>
@@ -38620,6 +38677,12 @@ HAYATA&amp;YO-HEY vs AMAKUSA&amp;宮脇純太 vs アレハンドロ&amp;カイ�
   <desc>中世時代を再現したスタジアムに、馬上槍試合を見に行ったスポンジ・ボブとパトリック。そこで運良く試合を体験できることになった。だが試合中に激しくぶつかり合い、2人は空遠くへと飛ばされてしまう。目が覚めるとそこは本当の中世時代。すぐさま騎士に捕まり牢屋に入れられてしまった1人だが、何の疑いも抱かず、よくできた中世時代だと関心し、ビキニタウンの仲間たちによく似た人物に出会う。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s4_p6/thumb001.png" />
 </programme>
+<programme channel="mahjong" start="20261230150600 +0000" stop="20261230180700 +0000" catchup-id="EoYJ2beQXxuN39">
+  <title>モンド麻雀プロリーグ12/13 第7回名人戦 #4,5</title>
+  <desc>モンドTV麻雀プロリーグの3大タイトル戦のひとつ「名人戦」。 選抜された百戦錬磨のベテランプロ(over50age)8名による、円熟の技と巧みな心理戦。それぞれの個性にあふれた戦術が、競技の枠を超えたドラマを生み出す。 予選14戦(各自7戦)の、合計獲得ポイント上位4名が決勝進出!決勝はスコアー持越しなしの2戦勝負で争われ、『第7回名人戦』の覇者を決める!!優勝者には、麻雀プロリーグの最高タイトル戦、『王座決定戦』の出場権が与えられます。
+「予選第4戦」 対局者:荒正義×金子正輝×近藤誠一×森山茂和 解説:小島武夫</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/726-2_s7_p4/thumb001.png" />
+</programme>
 <programme channel="drama" start="20261230152500 +0000" stop="20261230170500 +0000" catchup-id="9QBhJLkk88pjCs">
   <title>只野仁（2007年） 第1〜2話【無料2日間】</title>
   <desc>ある日、電王堂のコンピューターシステムが何者かにハッキングされ、プロジェクトの極秘ファイルが盗まれるという事件が発生する。セキュリティシステムの責任者は矢崎(つぶやきシロー)という社員だが、彼はここ最近、さなえ(長澤つぐみ)という女に入れ込んでおり、多額の借金まで背負っているという。只野(高橋克典)は黒川会長(梅宮辰夫)の命令を受け、さなえの正体を探るべく、森脇(永井大)と共に調査を開始するが...。</desc>
@@ -38747,6 +38810,12 @@ HAYATA&amp;YO-HEY vs AMAKUSA&amp;宮脇純太 vs アレハンドロ&amp;カイ�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47972/thumb001.png" />
+</programme>
+<programme channel="mahjong" start="20261230180700 +0000" stop="20261230210800 +0000" catchup-id="EoYJhQLTmEso7D">
+  <title>モンド麻雀プロリーグ12/13 第7回名人戦 #6,7</title>
+  <desc>モンドTV麻雀プロリーグの3大タイトル戦のひとつ「名人戦」。 選抜された百戦錬磨のベテランプロ(over50age)8名による、円熟の技と巧みな心理戦。それぞれの個性にあふれた戦術が、競技の枠を超えたドラマを生み出す。 予選14戦(各自7戦)の、合計獲得ポイント上位4名が決勝進出!決勝はスコアー持越しなしの2戦勝負で争われ、『第7回名人戦』の覇者を決める!!優勝者には、麻雀プロリーグの最高タイトル戦、『王座決定戦』の出場権が与えられます。
+「予選第6戦」 対局者:荒正義×小島武夫×前原雄大×森山茂和 解説:金子正輝</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/726-2_s7_p6/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261230190000 +0000" stop="20261230200000 +0000" catchup-id="DGzv8Sj7tdocnK">
   <title>CM</title>
@@ -38964,6 +39033,19 @@ HIP HOP 界の“アニキ”たちと生バンドセッション。
   <desc>ある街に降り立った、さすらいのニワトリ・ケイジ。そこで出会った老人と交流するなかで、巨大な化け物「鬼獣（きじゅう）」に妹を食われた過去を思い出す…。 そこに突如「鬼獣」が現れ、街を蹂躙！老人があわや踏みつぶされそうになった瞬間、ケイジがさっそうと立ちはだかった。
 「超絶トサカにくるぜ！！テメーを、 ブッ倒す！！！」</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/283-36_s1_p1/thumb001.png" />
+</programme>
+<programme channel="mahjong" start="20261230210800 +0000" stop="20261230215800 +0000" catchup-id="EoYHN6YCP556LX">
+  <title>Mリーグベストコレクション</title>
+  <desc>ほんの一握りのトッププロだけが出場できる、麻雀プロリーグ戦「M.LEAGUE(Mリーグ)」。
+数々の名対局を見せるトッププロ達の対局を厳選。
+「スカッとする一発ツモ」「想像もしない和了ルート」「ビタ止め」など、
+チーム別で視聴可能となっており、隙間視聴でもイッキ見でもお楽しみいただけます。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s5_p100000/thumb001.png" />
+</programme>
+<programme channel="mahjong" start="20261230215800 +0000" stop="20261231000000 +0000" catchup-id="EoYHN6YCGXYGCF">
+  <title>麻雀最強戦2022 ファイナル1st Stage B卓</title>
+  <desc>日本で一番麻雀が強い奴は、誰だ!?それを決めるのが麻雀最強戦です。プロ、著名人、アマチュア、それぞれの部門で大会を行いその優勝者が12月のファイナルで集合、真の麻雀日本一が決まります。今回はファイナルの初日。一年間にわたって繰り広げた予選を勝ち上がった16名が集結し、各卓上位2人が翌日に進みます。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/68-34_s1_p50/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261230220000 +0000" stop="20261230230000 +0000" catchup-id="DGzx8roHaTiuzX">
   <title>CM</title>
@@ -40027,5 +40109,18 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=2</des
   <title>ドクターX～外科医・大門未知子～（2012） 第4話【無料2日間】</title>
   <desc>★「ドクターX」最新シリーズ大ヒット記念!シリーズ第1作をAbemaTVで一挙放送!★帝都医科大学付属第三病院・第二外科きっての敏腕ドクター・加地秀樹(勝村政信)が、スーパードクターを紹介するテレビ番組の取材を受ける。加地は“腹腔鏡の魔術師”として番組の中で華々しく紹介され、院長の毒島(伊東四朗)や事務長の金子(室井滋)も満足顔だ。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-2_s0_p4/thumb001.png" />
+</programme>
+<programme channel="mahjong" start="20261231145900 +0000" stop="20261231175900 +0000" catchup-id="EoYJ2uEFVoWhGK">
+  <title>RTDリーグ 2017 BLACK DIVISION 39回戦・40回戦</title>
+  <desc>麻雀界のトッププロ達を招待し、長期リーグ戦で真の強者を決める!
+激闘が続くRTDリーグ2017は、いよいよ予選後半戦に突入!
+予選は全54回戦・一人27回戦で
+行われ、各組4位までが準決勝へ進出する。生き残るのは一体誰なのか!?
+
+予選BLACK DIVISION第39回戦
+平賀聡彦.鈴木達也.猿川真寿.佐々木寿人
+同40回戦
+藤田晋.多井隆晴.白鳥翔.滝沢和典</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p81/thumb001.png" />
 </programme>
 </tv>
