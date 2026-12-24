@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-24T07:05:20.864555+00:00",
+  "generated_at_utc": "2026-12-24T08:00:45.824234+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
   "channels": 62,
   "catchup_slots": {
     "file": "catchup_slots.json",
-    "updated": true,
+    "updated": false,
     "slots_count": 6174,
     "channels_count": 60,
     "slots_hash": "0800e84c6af72052b987a5e2407feac2886f8a726e17894ef0add86df3d0dd74"
