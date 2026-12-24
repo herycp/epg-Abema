@@ -196,6 +196,10 @@
   <display-name>麻雀チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong/logo.png" />
 </channel>
+<channel id="mahjong-2">
+  <display-name>麻雀チャンネル2</display-name>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong-2/logo.png" />
+</channel>
 <channel id="news-plus">
   <display-name>ABEMA NEWS会見チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/news-plus/logo.png" />
@@ -2811,6 +2815,14 @@ Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian 
 Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p609/thumb001.png" />
+</programme>
+<programme channel="mahjong-2" start="20261217100000 +0000" stop="20261217170000 +0000" catchup-id="Ah7radiBMButaT">
+  <title>Liga M Daiwa Securities Furin Kazan x Klub Pertarungan Mahjong x Phoenix x Raiden</title>
+  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
+Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
+Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
+Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p610/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261217100100 +0000" stop="20261217120500 +0000" catchup-id="9QBhFKHgNAYizB">
   <title>Saya meninggalkan mobil saya di ujung dunia #7~8</title>
@@ -5793,6 +5805,14 @@ Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian 
 Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p611/thumb001.png" />
+</programme>
+<programme channel="mahjong-2" start="20261218100000 +0000" stop="20261218170000 +0000" catchup-id="Ah7rdMUUM7msNw">
+  <title>Liga M Daiwa Securities Furin Kazan x ABEMAS x Raiden x Bajak Laut</title>
+  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
+Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
+Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
+Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p612/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261218100500 +0000" stop="20261218120000 +0000" catchup-id="8cZmWRHEZbZGoR">
   <title>Connection Episode 15-17 [Dibintangi Ji Sung]</title>
@@ -14894,6 +14914,14 @@ Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, 
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p613/thumb001.png" />
 </programme>
+<programme channel="mahjong-2" start="20261221100000 +0000" stop="20261221170000 +0000" catchup-id="B2fq7S7eSB7Mk3">
+  <title>Daiwa Securities M League JETS x Furin Kazan x Klub Pertarungan Mahjong x BEAST</title>
+  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
+Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
+Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
+Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p614/thumb001.png" />
+</programme>
 <programme channel="drama-4" start="20261221100100 +0000" stop="20261221110000 +0000" catchup-id="8coo1yhEU7KaJs">
   <title>DOCTORS2 Dokter Terkuat Episode 5 [Gratis 2 hari]</title>
   <desc>Sachi (Ami Higa) bingung saat Sagara (Kazuki Sawamura) menyatakan dirinya akan menjadi direktur Rumah Sakit Umum Dojo. Saat itulah, mereka tiba-tiba mendapat kabar bahwa Tamaki (Yoko Nogiwa) pingsan. Untuk beberapa alasan, dia menerima panggilan telepon dari Profesor Matsuda (Fumiyo Kohinata) dari Rumah Sakit Universitas Saito, yang dia tidak kenal, meminta belasungkawa, dan Moriyama (Masanobu Takashima) memutuskan untuk berterima kasih padanya.
@@ -17706,6 +17734,14 @@ Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, 
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p615/thumb001.png" />
 </programme>
+<programme channel="mahjong-2" start="20261222100000 +0000" stop="20261222170000 +0000" catchup-id="9Rg58jd3drHXAo">
+  <title>Klub Pertarungan Mahjong Liga M Daiwa Securities x ABEMAS x BEAST x Bajak Laut</title>
+  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
+Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
+Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
+Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p616/thumb001.png" />
+</programme>
 <programme channel="special-plus-7" start="20261222100000 +0000" stop="20261222220000 +0000" catchup-id="9HhvF6aTLCpweX">
   <title>Tokyo Ghoul:re #1~24 [1 minggu video gratis]</title>
   <desc>Ghoul adalah makhluk yang terlihat seperti manusia tetapi hanya bisa bertahan hidup dengan memakan daging manusia. Di CCG (Biro Penanggulangan Ghoul), yang didirikan untuk melindungi orang-orang dari ancaman tersebut, sebuah tim bernama Quinx dibentuk. Mereka terdiri dari manusia yang memperoleh kemampuan hantu melalui perlakuan khusus, dan Haise Sasaki, yang memimpin tim sebagai mentor, tidak ingat apa yang terjadi dua tahun lalu. Dia juga memiliki rahasia yang terkenal di kalangan CCG.
@@ -19862,6 +19898,11 @@ Mayat seorang pemuda yang cacat ditemukan di padang pasir, beberapa hari setelah
   <title>Atashinchi #365-416 [Video gratis selama 1 minggu]</title>
   <desc>Mizushima-san dan ibunya pergi berbelanja bersama. Saya melihat sebuah toko bebas di dekat pintu masuk supermarket dan bergegas melewatinya. “Setelah kamu melihatnya, kamu menginginkannya,” kata ibuku. ``Orang-orang membelinya hanya karena mereka pikir itu nyaman,&#x27;&#x27; jawab Mizushima, dan mereka berdua berkata, ``Pada akhirnya, itu sia-sia, bukan?&#x27;&#x27; Selanjutnya, mereka berdua datang ke bagian sayuran, melihat kubis, dan berbicara tentang betapa membeli satu kubis akan terlalu mahal. Dan kemudian ibuku bertanya pada Mizushima-san apakah dia boleh memberinya setengah dari sayurannya. Saat saya usulkan, Pak Mizushima menjawab akan lebih hemat. Keduanya mulai berbelanja sambil berkata, &quot;Setengahnya.&quot;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-34_s1_p365/thumb001.png" />
+</programme>
+<programme channel="mahjong-2" start="20261223030000 +0000" stop="20261223145000 +0000" catchup-id="B9BpYgrYMmn3d9">
+  <title>Pertandingan peringkat tertinggi ke-51 Putaran 4 [ABEMA Select]</title>
+  <desc>Pertarungan untuk menentukan peringkat tertinggi organisasi profesional peringkat tertinggi di dunia mahjong, Asosiasi Mahjong Profesional Jepang.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/630-11_s10004_p4/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261223032000 +0000" stop="20261223044000 +0000" catchup-id="8xENhNZfJVD63R">
   <title>Tiga Kali Makan Yamamura Edisi #8</title>
@@ -23942,6 +23983,14 @@ Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, 
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p617/thumb001.png" />
 </programme>
+<programme channel="mahjong-2" start="20261224100000 +0000" stop="20261224170000 +0000" catchup-id="B2fq6DCxdRrJjq">
+  <title>Daiwa Securities M League JETS x Klub Pertarungan Mahjong x BEAST x Bajak Laut</title>
+  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
+Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
+Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
+Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p618/thumb001.png" />
+</programme>
 <programme channel="asia-drama-2" start="20261224101500 +0000" stop="20261224110500 +0000" catchup-id="9HhvCg1ADpRKzX">
   <title>Oh Ja Ryung Pergi Episode 27</title>
   <desc>Mari tiba-tiba menyerbu masuk ke rumah Yeon-seok. Ma-ri bertemu Gi-ja dan Ki-young dan mengonfrontasi Yeon-seok tentang sudah berapa lama dia berbohong padanya. Gi-ja terkejut mendengar apa yang keduanya bicarakan, tapi dengan cepat pulih dan mengatakan bahwa dia tidak tahu apakah bayi di perutnya adalah bayi Yeon-seok. Mari menjadi marah ketika dia mendengar kata-kata itu. Yeon-seok, yang menyaksikan percakapan keduanya, mau tidak mau menyeret Mari keluar. Ma-ri mengatakan bahwa dia tidak akan pernah membiarkan dia meninggalkan dia dan anaknya untuk menikahi gadis kaya, tapi Yeon-seok pergi, mengatakan bahwa meskipun mereka tidak bisa menikah, dia tidak akan kembali bersama Ma-ri dan bahwa dia akan membayar tunjangan anak selama sisa hidupnya. Terinspirasi oleh camilan larut malam Jae-ryeong, Jae-ryeong mulai menjual tteokbokki di taman, namun penjualannya tidak berjalan sesuai harapannya dan dia pusing. Jae-ryeong kebetulan melihat Ja-ryeong dan mengetahui bahwa dia telah dipecat dari toko.</desc>
@@ -24200,7 +24249,7 @@ Tersesat dan lapar, Ryotsu mengembara di kota, dan secara kebetulan bertemu Yopp
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s200_p24/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261224120000 +0000" stop="20261224130000 +0000" catchup-id="DjHS4AYckFAPa7">
-  <title>#Abepura ①EXIT, Menteri Gal, Yuzuki Muroi, Koji Yamamoto</title>
+  <title>#アベプラ ①EXIT×田母神俊雄｢自衛隊ってどんな組織？｣</title>
   <desc>Slogannya adalah ``Berita menjadi lebih menarik ketika semua orang membicarakannya.&#x27;&#x27; Ketika akal sehat dan nilai-nilai konvensional berubah secara dramatis, kami akan menerima tantangan untuk menciptakan wacana online baru yang sesuai dengan era saat ini. Anggota tetapnya berjumlah 70 orang. Berbagai diskusi baru akan kami sampaikan dengan debater dari berbagai latar belakang. Lagu temanya adalah &quot;Expert&quot; oleh KREVA. (MC) EXIT, Ranmaru Kishitani, Midnight Princess, Taiyu Shoinji, Jun Tamura, Hiroyuki, Tsubasa Masuwaka (Komentator) Aochanpe, Mr. Allen, Toshiki Abe, Miki Ando, Ayaka Ikezawa, Naomi Iwasawa, Atsushi Iwata, Minori Usami Ya, Sako Usubi, Nana Otsuki, Kensuke Ozawa, Brass Ohara, Taku Kamataku, Tamaki Kawasaki, Hasen Kuniyama, Hirokatsu Goto, Toshihisa Sasaki, Aya Shibata, Ryomi Suzuki, Tatsuhiro Mago, Nana Takamatsu, Heizo Takenaka, Aki Takei, Shintaro Tabata, Nobuhiro Tsuji, Thiesaki Raw, Toma Rose, Tehu, Junichiro Nakagawa, Mira Hasegawa, Go Natsuno, Shuzo Narita, Issei Nishioka, Nelson Babinkoi, Hamashaka, Pakkun, Kenro Hayami, Jun Hori, Kiyoshi Matsuo, Kazuyuki Minami, Yuzuki Muroi, Kenichiro Mogi, Tousei Moriwaki, Yama Topanx, Kuniko Yamada, Toshihiro Yamada, Mao Yamada, Moe Yamauchi, Masako Yamamoto, Koji Yamamoto, Yuna, Yoppi, Ryofu Karma, Yuzumi Wakashin (prosiding) Naoyuki Hiraishi, Yasushi Komatsu (narator) Satomi Arai, Atsuko Enomoto, Minami Shinoda, Azusa Tadokoro</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-6umtaxzfzfx_s0_p7269/thumb001.png" />
 </programme>
@@ -26948,6 +26997,14 @@ Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, 
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p619/thumb001.png" />
 </programme>
+<programme channel="mahjong-2" start="20261225100000 +0000" stop="20261225170000 +0000" catchup-id="B2fq4hXjZnKqEo">
+  <title>Liga M Daiwa Securities JETS×ABEMAS×Phoenix×Raiden</title>
+  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
+Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
+Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
+Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p620/thumb001.png" />
+</programme>
 <programme channel="asia-drama" start="20261225100500 +0000" stop="20261225113500 +0000" catchup-id="9HhvCgK66cjs99">
   <title>Tidak Ada yang Tahu Episode 1-2</title>
   <desc>Cha Young-jin kehilangan sahabatnya Choi Soo-jung dalam insiden stigmata. Young-jin, yang menyesal tidak menjawab panggilan telepon Soo-jung, menerima telepon dari penjahat. 19 tahun kemudian, Young-jin, yang menjadi detektif untuk menangkap penjahat, terus mengejar kasus tersebut.</desc>
@@ -27410,21 +27467,8 @@ Suatu hari di bulan Oktober, Sakuta menerima nasihat dari adik perempuan Mai, No
 </programme>
 <programme channel="abema-anime" start="20261225133000 +0000" stop="20261225140000 +0000" catchup-id="9LvhWcRBbFD78K">
   <title>Strategi Hebat Keluarga Yozakura Musim 2 #50 [Episode Terbaru]</title>
-  <desc>Dia berhasil menyelesaikan ``Front Yozakura&#x27;&#x27; dengan memusnahkan Danpopo, sebuah organisasi kriminal yang dipimpin oleh Makoto Huka.
-Selanjutnya, resepsi pernikahan Taiyo dan Mutsumi digelar dengan aman, dan keluarga Yozakura menjalani kehidupan yang damai.
-...Tapi misi baru muncul!?
-
-Suatu hari, Taiyo berbicara dengan Tsubomi Yozakura, kepala pertama keluarga Yozakura, dalam mimpi.
-Apa yang dia katakan padanya adalah keinginannya untuk “membunuhku” dan dua hal yang dia butuhkan.
-Mengikuti kata-kata Tsubomi, Taiyo menantang Ujian Mata-Mata Kelas Perak untuk melakukan kontak dengan kulit yang memegang kunci, tetapi penguji terburuk sedang menunggunya, karena dikabarkan tidak akan ada kandidat yang berhasil tahun ini!
-
-Dan akhirnya, Momo Yozakura, ayah Mutsumi dengan senyuman tak kenal takut, mulai bergerak.
-Apa tujuan misteriusnya?
-
-Berbagai kejadian menimpa keluarga Yozakura!
-Ikatan keluarga diuji!!
-Babak baru anime TV “Operasi Hebat Keluarga Yozakura”, operasi dimulai!!!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p50/thumb001.png" />
+  <desc>ある日夜桜屋敷を訪れたのは、夜桜家初代当主で一連の事件の中心にいる人物・つぼみだった。玄関で倒れ込んだつぼみは、身体のいたるところがひび割れ、呼吸もままならないほど弱りきっている状態。七悪が容態を観察する中、百や零の心臓と共に管理されていた研究室からどういうわけか逃げ出してきたことが判明する。さらに四怨が解析を進めるうちに、つぼみに関する今までの事件には、兄妹たちも深い関りがあることが分かり…!?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-60_s2_p50/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261225134500 +0000" stop="20261225150500 +0000" catchup-id="9LvhUoiJfCKmyZ">
   <title>Bisakah aku jatuh cinta padamu secara diam-diam? ? Episode 10 [Dibintangi Seo In Guk]</title>
@@ -27496,7 +27540,7 @@ Pelanggan tetap yang saya temui di salon pachinko adalah seorang playboy berusia
 
 
 Disediakan oleh: Perusahaan Maruhan Kitanihon</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p149/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2003_s1_p112/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261225140000 +0000" stop="20261225144500 +0000" catchup-id="A5Xfp9webzUPf5">
   <title>HYPE THE HARAPAN Kamui #8</title>
@@ -27616,7 +27660,7 @@ Sementara itu, Satsuki Yagami (Asaka Seto), seorang pasien kanker serius yang me
 <programme channel="abema-anime" start="20261225143000 +0000" stop="20261225150000 +0000" catchup-id="9LvhWv12Z5pSMV">
   <title>Aksi Ace of DiamondⅡ -Musim Kedua- #24 [Episode terbaru]</title>
   <desc>Musim panas tahun kedua Eijun Sawamura dimulai lagi, membawa nomor as tim bisbol SMA Seido. Sawamura terus berkembang selangkah demi selangkah, menggunakan rasa frustrasinya sebagai batu loncatan. Karena cedera dan gelombang pasang surut, Furuya mempercayakan nomor asnya kepada Sawamura. Sebagai kapten Seido, Miyuki memiliki kehadiran yang luar biasa dan menjadi andalan pendukung tim. Musim panas lalu saat Sawamura, Furuya, Miyuki dan yang lainnya sedang bersama. Saksikan keberanian dan pertempuran sengit mereka.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p48/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/316-1_s40_p24/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261225143000 +0000" stop="20261225150000 +0000" catchup-id="91MzEr3BM79AYP">
   <title>Jardugal di Tenda [Uji Coba #1 Untuk lebih lanjut, lihat video ABEMA]</title>
@@ -27774,21 +27818,8 @@ Anda tidak bisa tidak melihat sifat asli Anda! ? Pembicaraan bebas juga harus di
 </programme>
 <programme channel="abema-anime" start="20261225153000 +0000" stop="20261225160000 +0000" catchup-id="8fwPxuriRVEp4o">
   <title>Strategi Hebat Keluarga Yozakura Musim 2 #50/Siaran Terlewat</title>
-  <desc>Dia berhasil menyelesaikan ``Front Yozakura&#x27;&#x27; dengan memusnahkan Danpopo, sebuah organisasi kriminal yang dipimpin oleh Makoto Huka.
-Selanjutnya, resepsi pernikahan Taiyo dan Mutsumi digelar dengan aman, dan keluarga Yozakura menjalani kehidupan yang damai.
-...Tapi misi baru muncul!?
-
-Suatu hari, Taiyo berbicara dengan Tsubomi Yozakura, kepala pertama keluarga Yozakura, dalam mimpi.
-Apa yang dia katakan padanya adalah keinginannya untuk “membunuhku” dan dua hal yang dia butuhkan.
-Mengikuti kata-kata Tsubomi, Taiyo menantang Ujian Mata-Mata Kelas Perak untuk melakukan kontak dengan kulit yang memegang kunci, tetapi penguji terburuk sedang menunggunya, karena dikabarkan tidak akan ada kandidat yang berhasil tahun ini!
-
-Dan akhirnya, Momo Yozakura, ayah Mutsumi dengan senyuman tak kenal takut, mulai bergerak.
-Apa tujuan misteriusnya?
-
-Berbagai kejadian menimpa keluarga Yozakura!
-Ikatan keluarga diuji!!
-Babak baru anime TV “Operasi Hebat Keluarga Yozakura”, operasi dimulai!!!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p50/thumb001.png" />
+  <desc>ある日夜桜屋敷を訪れたのは、夜桜家初代当主で一連の事件の中心にいる人物・つぼみだった。玄関で倒れ込んだつぼみは、身体のいたるところがひび割れ、呼吸もままならないほど弱りきっている状態。七悪が容態を観察する中、百や零の心臓と共に管理されていた研究室からどういうわけか逃げ出してきたことが判明する。さらに四怨が解析を進めるうちに、つぼみに関する今までの事件には、兄妹たちも深い関りがあることが分かり…!?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-60_s2_p50/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261225153000 +0000" stop="20261225160000 +0000" catchup-id="8frxzSN2jvzMJX">
   <title>Souma Saito Hari yang anehS #313</title>
@@ -27799,7 +27830,7 @@ Sambil membicarakan berbagai pertanyaan dan hal seru,
 Pak Saito juga akan menjawab pertanyaan tentang dirinya yang mungkin membuat kalian penasaran.
 Pada malam akhir pekan, bagikan hal-hal yang membuat Anda penasaran,
 Apakah Anda ingin memiliki sedikit waktu ajaib?</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p70/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/390-7_s1_p313/thumb001.png" />
 </programme>
 <programme channel="anime-special-3" start="20261225153000 +0000" stop="20261225160000 +0000" catchup-id="8fry1MqzbG6Wy5">
   <title>Seorang gadis berkulit gelap yang tinggal bersama #11 [Terestrial pertama/WEB tercepat]</title>
@@ -27852,8 +27883,14 @@ Artis mana yang akan memenangkan Grand Prize bergengsi?</desc>
 </programme>
 <programme channel="anime-live" start="20261225160000 +0000" stop="20261225163000 +0000" catchup-id="8fryfF45yCxnNb">
   <title>Rajibase Kenichi Suzumura #248</title>
-  <desc>Program siaran langsung solo Kenichi Suzumura &quot;Pangkalan Radio Kenichi Suzumura&quot;! Seperti namanya, Kenichi Suzumura kembali ke dasar-dasar radio dan mempersembahkan radio ini untuk Anda. Dengan kata lain, siaran langsung 1 jam ditujukan untuk RADIO of RADIO! Sudut lelucon dan sudut serius semuanya serius! Anda bosan dengan pembicaraan yang dangkal dan hanya pembicaraan yang bertentangan! Apakah Anda ingin merasakan radio langsung di depan Anda untuk pertama kalinya setelah sekian lama? Saya sangat menantikan pesan dan tweet Anda!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p5/thumb001.png" />
+  <desc>Acara bincang-bincang satu orang Kenichi Suzumura &quot;Pangkalan Radio Kenichi Suzumura&quot;!
+Seperti namanya, Kenichi Suzumura kembali ke dasar-dasar radio dan mempersembahkan radio ini untuk Anda.
+Dengan kata lain, 30 menit bertujuan untuk RADIO dari RADIO!
+Sudut lelucon dan sudut serius semuanya serius!
+Anda bosan dengan pembicaraan yang dangkal dan hanya pembicaraan yang bertentangan!　
+Apakah Anda ingin merasakan radio langsung di depan Anda untuk pertama kalinya setelah sekian lama?
+Saya sangat menantikan pesan dan tweet Anda!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-533_s1_p1248/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261225160000 +0000" stop="20261225170000 +0000" catchup-id="91MzFADwZjK76P">
   <title>Film dokumenter ABEMA “My Life Back” Kelahiran kembali mantan prajurit perempuan</title>
@@ -27957,7 +27994,7 @@ Suatu bentuk cinta yang berbakti dan tak termaafkan.</desc>
 Program ini merupakan program pesta yang diselenggarakan oleh Chiaki Kobayashi dan dibuat bersama dengan para pendengar.
 Mari bersenang-senang bersama, baik yang berpartai maupun yang non-partai!
 Ini merupakan episode pertama yang tayang pada Jumat, 11 April 2025.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p4/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/390-8_s1_p90/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261225163000 +0000" stop="20261225175000 +0000" catchup-id="AFJf4daATT44a3">
   <title>Sel Yumi episode 8</title>
@@ -28157,21 +28194,8 @@ Keduanya akhirnya ditelan oleh pusaran takdir yang megah.</desc>
 </programme>
 <programme channel="abema-anime" start="20261225180000 +0000" stop="20261225183000 +0000" catchup-id="8fwQdiYmemDF8s">
   <title>Strategi Hebat Keluarga Yozakura Musim 2 #50/Siaran Terlewat</title>
-  <desc>Dia berhasil menyelesaikan ``Front Yozakura&#x27;&#x27; dengan memusnahkan Danpopo, sebuah organisasi kriminal yang dipimpin oleh Makoto Huka.
-Selanjutnya, resepsi pernikahan Taiyo dan Mutsumi digelar dengan aman, dan keluarga Yozakura menjalani kehidupan yang damai.
-...Tapi misi baru muncul!?
-
-Suatu hari, Taiyo berbicara dengan Tsubomi Yozakura, kepala pertama keluarga Yozakura, dalam mimpi.
-Apa yang dia katakan padanya adalah keinginannya untuk “membunuhku” dan dua hal yang dia butuhkan.
-Mengikuti kata-kata Tsubomi, Taiyo menantang Ujian Mata-Mata Kelas Perak untuk melakukan kontak dengan kulit yang memegang kunci, tetapi penguji terburuk sedang menunggunya, karena dikabarkan tidak akan ada kandidat yang berhasil tahun ini!
-
-Dan akhirnya, Momo Yozakura, ayah Mutsumi dengan senyuman tak kenal takut, mulai bergerak.
-Apa tujuan misteriusnya?
-
-Berbagai kejadian menimpa keluarga Yozakura!
-Ikatan keluarga diuji!!
-Babak baru anime TV “Operasi Hebat Keluarga Yozakura”, operasi dimulai!!!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p50/thumb001.png" />
+  <desc>ある日夜桜屋敷を訪れたのは、夜桜家初代当主で一連の事件の中心にいる人物・つぼみだった。玄関で倒れ込んだつぼみは、身体のいたるところがひび割れ、呼吸もままならないほど弱りきっている状態。七悪が容態を観察する中、百や零の心臓と共に管理されていた研究室からどういうわけか逃げ出してきたことが判明する。さらに四怨が解析を進めるうちに、つぼみに関する今までの事件には、兄妹たちも深い関りがあることが分かり…!?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-60_s2_p50/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261225180000 +0000" stop="20261225190000 +0000" catchup-id="DGzxpsoitjygv3">
   <title>CM</title>
@@ -28226,21 +28250,6 @@ Artis mana yang akan memenangkan Grand Prize bergengsi?</desc>
   <title>Yeon Gae So Moon Episode 50-51</title>
   <desc>Ketika Yang Kwang mengetahui pemberontakan Yang Hyung-gam, dia tidak dapat bergerak karena takut akan serangan penjepit dari tentara Goguryeo dan tentara pemberontak. Selanjutnya, Gok Sa-jeong yang mengetahui rahasia Dinasti Sui berencana untuk menyerah kepada Goguryeo. Meskipun Yang Guan yakin akan kemenangannya, dia membuat pilihan yang sulit dan mengumumkan penarikan seluruh pasukannya, menyeberangi Sungai Liao dalam upaya untuk melarikan diri. Sementara itu, keretakan mendalam terjadi antara Yang Hyung-gam dan Lee Miru, yang kehilangan tujuan awal mereka dalam keinginan mereka sendiri.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-146_s1_p50/thumb001.png" />
-</programme>
-<programme channel="abema-anime" start="20261225183000 +0000" stop="20261225190000 +0000" catchup-id="9LviCKrmi31Xsu">
-  <title>Vertex Force #12 [Episode terbaru]</title>
-  <desc>Michiaki Higashi, seorang siswa sekolah menengah pertama yang tinggal di bagian utara Okinawa, menjalani kehidupan yang damai bersama kakak perempuannya Haruka dan ibunya yang mengelola sebuah kafe.
- 
-Namun, keluarga ini punya rahasia.
-Haruka mewarisi kekuatan yang disebut &quot;Mesin&quot; dari ayahnya, dan dia menjalani hidupnya dengan menyembunyikan kekuatan itu dari orang lain.
-Di sisi lain, Akira tidak mewarisi kekuatan ayahnya dan memiliki kelemahan terhadap kelemahannya sendiri.
- 
-Sementara itu, terjadi fenomena “power down” yang melumpuhkan jaringan di seluruh dunia.
-Akira dan teman-temannya menjalani keseharian mereka dengan perasaan tidak nyaman, namun tiba-tiba dahi Haruka memerah.
-Fenomena serupa juga terjadi pada ayahnya saat EDVA mendekati Bumi.
-
-Pertarungan antara laki-laki dan perempuan yang membawa nasib alam semesta dimulai sekarang.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p69/thumb001.png" />
 </programme>
 <programme channel="isekai-anime" start="20261225183000 +0000" stop="20261226070000 +0000" catchup-id="8cZmUue7gr7gEs">
   <title>Perjalanan ke dunia lain yang dipimpin oleh bulan, Babak 2 #1-25 [video gratis 1 minggu]</title>
@@ -28480,7 +28489,7 @@ Pemain “Putaran 2 Final”: Yumi Uotani x Aki Nikaido x Mari Takamiya x Eri Mi
 <programme channel="abema-anime" start="20261225203000 +0000" stop="20261225210000 +0000" catchup-id="8fwRJXEpt3BgCw">
   <title>Aksi Ace of DiamondⅡ -Musim Kedua- #24・Kelewatan siaran</title>
   <desc>Musim panas tahun kedua Eijun Sawamura dimulai lagi, membawa nomor as tim bisbol SMA Seido. Sawamura terus berkembang selangkah demi selangkah, menggunakan rasa frustrasinya sebagai batu loncatan. Karena cedera dan gelombang pasang surut, Furuya mempercayakan nomor asnya kepada Sawamura. Sebagai kapten Seido, Miyuki memiliki kehadiran yang luar biasa dan menjadi andalan pendukung tim. Musim panas lalu saat Sawamura, Furuya, Miyuki dan yang lainnya sedang bersama. Saksikan keberanian dan pertempuran sengit mereka.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p48/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/316-1_s40_p24/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261225203000 +0000" stop="20261225220000 +0000" catchup-id="8fwRFAwDqEcnVD">
   <title>Shura no Hado Edisi Akhir [gratis 1 minggu]</title>
@@ -29973,8 +29982,8 @@ Berdasarkan konsep tersebut, program ramalan cuaca ini menyiarkan informasi cuac
 </programme>
 <programme channel="abema-anime" start="20261226110000 +0000" stop="20261226120000 +0000" catchup-id="8j5kGaCA6gzPtb">
   <title>Program spesial anime TV “Reincarnated Elf” sebelum ditayangkan</title>
-  <desc>segera hadir</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-35_s1_p22/thumb001.png" />
+  <desc>このたびABEMAにて無料放送が決定した特別番組『TVアニメ「転生エルフ」放送直前特番』には、山下大輝（リース役）、菱川花菜（ミノリ役）、照井春佳（ラハブ役）、下野紘（ガリウス役）らメインキャスト4名が出演。アニメの放送開始を目前に控え、個性豊かなキャラクターや、アニメの見どころなど、作品の魅力を徹底解説いたします。さらに、シンガーソングライター・aoも出演し、本作のオープニングテーマ「ブレス」を初披露いたします。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-944_s1_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261226110000 +0000" stop="20261226120000 +0000" catchup-id="DGzxBHT3WpSakf">
   <title>CM</title>
@@ -30364,7 +30373,7 @@ Di Kyoto pada musim panas Tensho 16, Kanetsugu diminta untuk mengawasi pemukulan
 <programme channel="abema-anime" start="20261226133000 +0000" stop="20261226140000 +0000" catchup-id="8fwQe28ccbpaN3">
   <title>Aksi Ace of DiamondⅡ -Musim Kedua- #24・Kelewatan siaran</title>
   <desc>Musim panas tahun kedua Eijun Sawamura dimulai lagi, membawa nomor as tim bisbol SMA Seido. Sawamura terus berkembang selangkah demi selangkah, menggunakan rasa frustrasinya sebagai batu loncatan. Karena cedera dan gelombang pasang surut, Furuya mempercayakan nomor asnya kepada Sawamura. Sebagai kapten Seido, Miyuki memiliki kehadiran yang luar biasa dan menjadi andalan pendukung tim. Musim panas lalu saat Sawamura, Furuya, Miyuki dan yang lainnya sedang bersama. Saksikan keberanian dan pertempuran sengit mereka.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p48/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/316-1_s40_p24/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261226133000 +0000" stop="20261226140000 +0000" catchup-id="Ah7rdfEGW9smU3">
   <title>TIDAK BUAT Kentaro Yoshinaga kini menjadi pekerja kantoran setelah memenangkan Koshien</title>
@@ -32547,7 +32556,7 @@ Mengapa hidupku harus ditargetkan dan aku harus bertarung melawan Ore?
 Untuk mengetahui alasannya, Fuuta melakukan perjalanan melalui ruang dan waktu ke zaman kuno dan masa depan yang jauh.
 Dia memulai perjalanan spiritual yang spektakuler melalui &quot;kehidupan masa lalunya&quot;.
 Ketika seluruh kebenaran terungkap, apakah nasib mereka akan hancur atau terselamatkan? ?</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p120/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/675-15_s1_p1/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20261227090000 +0000" stop="20261227140000 +0000" catchup-id="9HhvEVNN5y56ko">
   <title>Misi Aran Episode 12-15</title>
@@ -33584,8 +33593,8 @@ Tidak peduli di mana Anda berada atau apa yang Anda lakukan,
 Rilakkuma di sisimu.
 Sebuah cerita baru yang menarik.
 
-Silakan datang dan temui Rilakkuma.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p10/thumb001.png" />
+Silakan datang dan melihat Rilakkuma pada musim semi tahun 2026.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-291_s1_p38/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261227163000 +0000" stop="20261227190000 +0000" catchup-id="9rFfFAvUsoYJiT">
   <title>[Siaran Ulang] KOK 2021 -FINAL KEJUARAAN GRAND-</title>
@@ -34292,6 +34301,11 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=1</de
   <desc>Permainan sudah berakhir. Pada hari itu, Eijun Sawamura, seorang pelempar bola untuk tim bisbol sekolah menengah pertama yang lemah, mengalami kekalahan yang sangat disesalkan. Itu adalah pertandingan terakhir Sawamura di sekolah menengah. Ia berusaha mewujudkan mimpinya untuk mengikuti Koshien dengan masuk ke SMA yang sama dengan rekan satu timnya. Sawamura termotivasi dan bekerja keras dalam studinya. Tapi tiba-tiba ada tamu yang muncul. Namanya adalah &quot;Rei Takashima&quot;. Dia adalah wakil presiden SMA Seido, sebuah sekolah bisbol bergengsi di Tokyo. Takashima menyadari potensi Sawamura dan mengundangnya ke SMA Seido, namun jawaban Sawamura tidak terduga dan mengejutkan...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/316-1_s1_p1/thumb001.png" />
 </programme>
+<programme channel="anime-special-3" start="20261228013000 +0000" stop="20261228133000 +0000" catchup-id="8fwPvUsQdVuAab">
+  <title>とある科学の超電磁砲S #1〜24</title>
+  <desc>『学園都市』。一八〇万人を超える学生が集い、超能力開発が行われている巨大区域。教師によるボランティア組織『警備員(アンチスキル)』や学生による『風紀委員(ジャッジメント)』によって守られたその日常の裏側には、今日も路地裏でいたいけな少女に絡む不良学生たちの姿があった。そんな不良学生たちを、一筋の電光が一蹴する。しびれて地に伏す不良たちの中に傲然と立つその人の名は、御坂美琴。学園都市に七人しかいない『超能力者(レベル5)』の第三位にして、『超電磁砲(レールガン)』の異名を持つ少女の姿だった。そして、白井黒子、初春飾利、佐天涙子。四人による学園都市の日常が、ふたたび幕を開ける。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-27jhh4r7j72j_s0_p1/thumb001.png" />
+</programme>
 <programme channel="abema-news" start="20261228020000 +0000" stop="20261228023000 +0000" catchup-id="9LvhViYsJZFwtB">
   <title>Telementary Mengolah Masa Depan ~Budidaya padi dilakukan oleh siswa kelas satu setiap tahun~</title>
   <desc>Disebut sebagai ``Pemberontakan Beras Reiwa,&#x27;&#x27; lingkungan sekitar beras telah terguncang oleh melonjaknya harga dan perubahan kebijakan pemerintah.
@@ -34884,7 +34898,7 @@ Dapatkan di balik layar tim &quot;promosi pertama&quot; J1 &quot;FC Machida Zelv
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2012_s1_p10/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228090000 +0000" stop="20261228100000 +0000" catchup-id="9HhvG1utGAQv6b">
-  <title>Apakah kamu abemoni nyan? [Pilihan mahakarya] dan banyak lagi</title>
+  <title>#アベモニ にゃんですか【傑作選】　ほか</title>
   <desc>``ABEMA Pagi&#x27;&#x27; adalah program berita di mana Anda dapat dengan mudah melihat berita yang ingin Anda ketahui di pagi hari dengan video pendek di pagi hari kerja yang sibuk, sebelum pergi keluar atau di antara perjalanan ke tempat kerja atau sekolah. Selain berita trending di bidang politik, masyarakat, ekonomi, hiburan, olahraga, dan SNS, ada juga sudut 1 menit di mana Anda dapat mengetahui ramalan cuaca dan berita terbaru yang diambil dari program yang mungkin Anda minati sebelum Anda keluar!Di ``pojok komentar,&#x27;&#x27; yang menghubungkan dengan pemirsa, Anda dapat mengetahui wajah asli yang tak terduga dan perasaan sebenarnya dari para penyiar!?Kami menyiarkan langsung mulai jam 7 pagi pada hari kerja!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-56_s0_p3256/thumb001.png" />
 </programme>
@@ -35241,6 +35255,11 @@ Namun, sepertinya dia tidak akan bisa memiliki kehidupan pegawai negeri yang sta
 Pertemuan dengan burung pipit membawa perubahan besar dalam keseharian Sasaki!
 Pertarungan fantasi x supernatural dunia yang berbeda terjadi di dunia berbeda dan Jepang modern!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p133/thumb001.png" />
+</programme>
+<programme channel="anime-special-3" start="20261228133000 +0000" stop="20261229013000 +0000" catchup-id="8fwPvnTFbLWVom">
+  <title>とある科学の超電磁砲S #1〜24</title>
+  <desc>『学園都市』。一八〇万人を超える学生が集い、超能力開発が行われている巨大区域。教師によるボランティア組織『警備員(アンチスキル)』や学生による『風紀委員(ジャッジメント)』によって守られたその日常の裏側には、今日も路地裏でいたいけな少女に絡む不良学生たちの姿があった。そんな不良学生たちを、一筋の電光が一蹴する。しびれて地に伏す不良たちの中に傲然と立つその人の名は、御坂美琴。学園都市に七人しかいない『超能力者(レベル5)』の第三位にして、『超電磁砲(レールガン)』の異名を持つ少女の姿だった。そして、白井黒子、初春飾利、佐天涙子。四人による学園都市の日常が、ふたたび幕を開ける。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-27jhh4r7j72j_s0_p1/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228140000 +0000" stop="20261228143000 +0000" catchup-id="9HhvDtagQ2mau5">
   <title>BERITA ABEMA Berita &amp; hiburan terkini menjelang hari raya</title>
@@ -35978,6 +35997,11 @@ putaran ke-40
 Naoki Setokuma, Taro Suzuki, Jun Murakami, Susumu Fujita</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p75/thumb001.png" />
 </programme>
+<programme channel="anime-special-3" start="20261229013000 +0000" stop="20261229031500 +0000" catchup-id="8conMVGPwPWAzj">
+  <title>劇場版「とある魔術の禁書目録－エンデュミオンの奇蹟－」</title>
+  <desc>学園都市製宇宙エレベーター『エンデュミオン』。その完成を目前に控えたある日、上条とインデックスは無能力者(レベル0)の少女・鳴護アリサと出会う。路上ライブで素晴らしい歌声を披露していた彼女と意気投合し、放課後を楽しんでいたところ、アリサにオーディション合格の知らせが舞い込む。エンデュミオン開通キャンペーンのイメージソングに、彼女の曲が大抜擢されたのだ。そんな幸せもつかの間、魔術師を引き連れたステイルが突如襲いかかってくる。ターゲットは、アリサ。なぜ科学サイドの人間である彼女が魔術サイドに狙われるのか？ 魔術サイドの強襲を受け、学園都市側は女リーダー・シャットアウラ率いる秩序維持部隊『黒烏部隊(くろからすぶたい)』を展開する。上条とインデックス、そしてアリサを取り巻く状況が混迷を極める中、ステイルは、こう言った。｢そこの彼女は、魔術サイドと科学サイドの間で戦争を引き起こしかねない｣と――。科学と魔術、そして、歌と奇蹟が交差するとき、『エンデュミオン』を舞台に物語がはじまる――！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-35_s0_p1/thumb001.png" />
+</programme>
 <programme channel="hiphop" start="20261229013000 +0000" stop="20261229043000 +0000" catchup-id="9rFfDf5kLnJaUf">
   <title>[Terlewatkan] MAJALAH HIPHOP -HARAPAN- #25~#27</title>
   <desc>Informasi umum variety show “HIPHOP MAGAZINE -THE HOPE-”
@@ -36160,12 +36184,18 @@ Apakah itu kesalahan pihak hotel, ataukah dia meninggal karena sebab alami akiba
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/420-43_s1_p1/thumb001.png" />
 </programme>
 <programme channel="mahjong" start="20261229030000 +0000" stop="20261229120000 +0000" catchup-id="9HhvGcY7e3p2rj">
-  <title>Turnamen Sparrow King ke-25 Hari ke-5 [ABEMA Select]</title>
+  <title>Turnamen Sparrow King ke-25 Hari ke-4 [ABEMA Select]</title>
   <desc>Gelar tertinggi Asosiasi Mahjong Profesional Jepang.
 Puncak dari ini adalah pertarungan untuk menentukan Raja Burung Gereja.
 
 Setelah pertarungan yang panjang, empat pemain yang telah mendapatkan hak untuk menantang Sparrow King saat ini akan bersaing memperebutkan gelar &quot;Sparrow King&quot;.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/69-75_s10000_p33/thumb001.png" />
+</programme>
+<programme channel="anime-special-3" start="20261229031500 +0000" stop="20261229161500 +0000" catchup-id="8fwPw636ZB7q2w">
+  <title>とある魔術の禁書目録Ⅲ #1〜26</title>
+  <desc>夏の終わりに起こった、何者かによる学園都市への大規模な襲撃。外部の宗教組織による犯行と発表されたこの事件に端を発し、欧米のローマ正教圏では、学園都市に対する反発が高まっていた。各地で頻発し、過激さを増していくデモ活動。そんな状況をあおるかのように、学園都市では迎撃兵器ショーが開催され、両者の緊張はいや増していた。
+緊迫した世界情勢の中、学園都市のとある高校でも激しい戦いが繰り広げられていた。『クラスの三バカ』上条・土御門・青髪ピアスによるバニーガール最強論――男たちの真実を求める戦いに、鉄壁の女・吹寄を巻き込んで白熱する論戦は、罰当番の宣告によって終わりを告げる。しかし、そんな平和な日常風景の裏側で、事態は着々と動いており――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/199-24_s3_p1/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261229032500 +0000" stop="20261229054500 +0000" catchup-id="8conPJRbscPsGs">
   <title>4v4 JAPAN CUP 2024 MENGHORMATI ANDA, au 1</title>
@@ -36358,6 +36388,11 @@ Panggungnya adalah Sungai Pasang Surut, yang ketinggian airnya berubah-ubah terg
   <title>Streaming langsung agar Anda tidak ketinggalan konferensi berita terhangat. Berita terkini juga terus diupdate.</title>
   <desc>Kami akan mengirimkan Anda video konferensi pers segera setelah tersedia.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47936/thumb001.png" />
+</programme>
+<programme channel="abema-anime" start="20261229060000 +0000" stop="20261229120000 +0000" catchup-id="8conNPT7w32Fiw">
+  <title>薬屋のひとりごと 第2期 #37〜48</title>
+  <desc>猫猫はもうすぐ後宮での年季が明ける小蘭から、次の働き口について相談を受けていた。その話を一緒に聞いていた子翠から突然、伝手を作りに行こうと湯殿へと誘われる。下女だけでなく、下級妃や中級妃たちも利用している大浴場で、小蘭は妃たちへの“とある奉仕“で仕事の伝手探しを始める。そして風呂場で気の緩んだ妃たちからは、上級妃たちの懐妊、そして新しく入った美麗な宦官の噂が聞こえてきて…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-174_s2_p37/thumb001.png" />
 </programme>
 <programme channel="anime-live2" start="20261229060000 +0000" stop="20261229120000 +0000" catchup-id="9xmekNCnhXJLPH">
   <title>Dunia game otome adalah dunia yang sulit bagi massa 2 #1-12 [video gratis 2 minggu]</title>
@@ -37112,6 +37147,11 @@ Di sisi lain, mahasiswa Suga (Yutaro Furudate) mengetahui bahwa Yasunaga bermain
   <desc>Ibu Maruko memberitahunya bahwa dia menabung sebagian besar uang Tahun Barunya setiap tahun, dan dia mulai ragu apakah memang ada buku tabungan atas namanya. Saat ibunya menunjukkan buku tabungannya, ada 50.000 yen di dalamnya. Berpikir bahwa buku tabungan ini adalah harta karun, Maruko segera berlari ke bank, tapi...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-109_s1_p105/thumb001.png" />
 </programme>
+<programme channel="anime-special-3" start="20261229161500 +0000" stop="20261229223000 +0000" catchup-id="8coo2HxTAfUc4o">
+  <title>とある科学の一方通行 #1〜12</title>
+  <desc>夏休みの終わった学園都市。新学期の始まる中、とある事件で負傷していた学園都市第一位の『超能力者（レべル５）』アクセラレータは、いまだ入院生活を送っていた。その傍らには、なにかと世話を焼こうとまとわりつくラストオーダーの姿もあった。アクセラレータに命を救われていた彼女は、彼の快方を喜び『包帯取れた記念パーティ』を画策、『妹達（シスターズ）』を動員してその準備にいそしんでいた。そんな平和な昼下がり、病院を完全武装した数人の『警備員（アンチスキル）』が訪れる。第四学区にある大気連続体力学研究施設にて開発中の実験機器盗難事件が起こり、その機器が対アクセラレータ用秘匿兵器と判明したというのだ。当然、犯人の狙いはアクセラレータ本人。彼らの襲撃により病院は一転、騒然となり――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/199-28_s1_p1/thumb001.png" />
+</programme>
 <programme channel="drama-3" start="20261229162200 +0000" stop="20261229190000 +0000" catchup-id="AFJfh28mkqXxAj">
   <title>Glee/Glee (dijuluki) MUSIM 2 episode 15-17</title>
   <desc>Menanggapi skandal kehamilan Britney yang disebabkan oleh bangau yang membangun sarang, Will prihatin dengan kurangnya pengetahuan seksual di antara anggota klub Glee. Setelah berkonsultasi dengan Holly yang kembali sebagai guru pengganti, mereka memutuskan untuk mengajarkan pendidikan seks melalui lagu.</desc>
@@ -37272,6 +37312,11 @@ Seorang pendeta muncul yang bersikeras bahwa pria tersebut bukanlah pelakunya, d
 Sementara itu, Catherine dan Warwick menyelidiki penemuan mayat wanita di spa hotel mewah.
 Apakah itu kesalahan pihak hotel, ataukah dia meninggal karena sebab alami akibat kepanasan?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-19_s2_p6/thumb001.png" />
+</programme>
+<programme channel="abema-anime" start="20261229190000 +0000" stop="20261230003000 +0000" catchup-id="8fwQbbUMo52R5H">
+  <title>シャングリラ・フロンティア 2nd Season #26〜37【無料1週間】</title>
+  <desc>ビィラックの育成に必要な「魔力運用ユニット」を求めて、サンラクたちは「去栄の残骸遺道」に向かう。しかし、サンラクたちの行く手を神代の頃に作られたゴーレムが立ちはだかる。サンラクとエムルがゴーレムに立ち向かおうと思った矢先、その横をアラミースが駆け抜けた…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/632-3_s2_p26/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261229190000 +0000" stop="20261230010000 +0000" catchup-id="8cooiK7sVMYcEB">
   <title>Saint Seiya #81-92 [Video gratis selama 1 minggu]</title>
@@ -37650,6 +37695,11 @@ Oiwa memulai penyelidikan dengan Chiyoko Takai (Yoshiko Miyazaki), yang telah di
   <desc>Saat itu malam yang gelap dan penuh badai. Sudah lebih dari 100 hari sejak ancaman Serangan Bulan. Kisah tentang putri pejuang diawali dengan kereta angkut yang melaju kencang dan suara kebisingan yang seakan menutupi langit. Hibiki dan Chris melawan segerombolan suara yang sepertinya telah dimanipulasi oleh seseorang dengan kombinasi yang serasi. Kereta tiba di tujuannya, pangkalan militer AS di Iwakuni, Prefektur Yamaguchi, dan misi mengangkut relik suci ``Staf Sulaiman&#x27;&#x27; selesai. Pada saat yang sama, Tsubasa Kazanari, yang akan tampil di festival musik terbesar &quot;QUEENS of MUSIC&quot;, akan membentuk unit khusus dengan artis pendatang baru Maria dan tampil di atas panggung. Hanya sedikit orang yang mengetahui arti sebenarnya dari Maria yang menyebut tahap ini sebagai tahap terakhir di dunia.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/115-141_s2_p1/thumb001.png" />
 </programme>
+<programme channel="anime-special-3" start="20261230010000 +0000" stop="20261230133000 +0000" catchup-id="8conMnrEuE7WDu">
+  <title>とある科学の超電磁砲T #1〜25</title>
+  <desc>学園都市すべての学校が参加して7日間にわたって開催され、全世界にその様子が配信される『大覇星祭』。一大イベントを前に街中がお祭りムードの中、美琴と初春、佐天は『残骸（レムナント）』事件で重傷を負った黒子を見舞う。黒子は入院中にもかかわらず自分のせいで美琴が『大覇星祭』を楽しめないのではと気に病んでおり、3人は心配せずにはいられない。しかも黒子は早々に退院して『風紀委員（ジャッジメント）』の巡回に参加すると息巻いていると聞き、初春は黒子の分まで頑張らねばと張り切ることに。そんな日常の裏側では、『大覇星祭』の開会式で『超能力者（レベル５）』に選手宣誓をさせようという企てが持ち上がり、さっそく7人への打診が試みられて……。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/199-30_s3_p1/thumb001.png" />
+</programme>
 <programme channel="drama" start="20261230011000 +0000" stop="20261230020500 +0000" catchup-id="9QBibXU6sytwXd">
   <title>Wakako Sake S7 Episode 3-4 [gratis 1 minggu]</title>
   <desc>Dalam perjalanan pulang kerja, Wakako melihat toko khusus kerang di sebuah gedung yang dijadwalkan akan dibongkar dan segera masuk ke dalam. Setelah menikmati kerang shabu-shabu dan sake, Wakako melihat kerang membuka mulutnya di dalam panci dan ingin berbicara dengan seseorang...</desc>
@@ -37993,6 +38043,11 @@ Kanade Hamaguchi vs Daisuke Kobayashi
 ===</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s10001_p8/thumb001.png" />
 </programme>
+<programme channel="abema-anime" start="20261230063000 +0000" stop="20261230123000 +0000" catchup-id="8coo3C9BAJzgo1">
+  <title>Monolog Apoteker Musim 3 #49-60</title>
+  <desc>Buntut dari pemberontakan klan anak tersebut telah mereda, dan Maomao, yang telah dibebaskan dari perannya sebagai pendeteksi racun di bagian dalam istana, telah kembali ke kehidupan seorang apoteker di kawasan hiburan. Sementara itu, Jinji, yang telah mengumumkan bahwa ia adalah adik Kaisar, secara resmi berpartisipasi dalam politik, dan merasa terganggu dengan ``pertanda bencana yang akan menimpa negara&#x27;&#x27;, yang dipercayakan Louran kepadanya untuk terakhir kalinya. Suatu pagi, Maomao dan Zhao You disuguhi belalang rebus untuk sarapan oleh Yari Teba dari kedai teh hijau, dan setelah menggigitnya, Zhao You mengatakan sesuatu yang mengganggunya...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-174_s3_p49/thumb001.png" />
+</programme>
 <programme channel="abema-news" start="20261230070000 +0000" stop="20261230080000 +0000" catchup-id="A24ruBtjFGQt7q">
   <title>BERITA ABEMA Berita luar negeri terbaru &amp; proyek topikal</title>
   <desc>Pada jam 4 sore, CNNj akan disiarkan untuk membantu Anda memahami keadaan dunia saat ini. Berita darurat adalah yang tercepat! Konferensi pers akan disiarkan langsung secara keseluruhan.</desc>
@@ -38171,7 +38226,7 @@ Dan Yoshimoto Imanishi (Naoya Makoto) dari Suruga, kekuatan paling kuat, maju ke
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s7_p3/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261230090000 +0000" stop="20261230100000 +0000" catchup-id="9HhvG176TGSyu1">
-  <title>Apakah kamu abemoni nyan? [Pilihan karya agung] Distribusi yang terlewat, dll.</title>
+  <title>#アベモニ にゃんですか【傑作選】見逃し配信　ほか</title>
   <desc>``ABEMA Pagi&#x27;&#x27; adalah program berita di mana Anda dapat dengan mudah melihat berita yang ingin Anda ketahui di pagi hari dengan video pendek di pagi hari kerja yang sibuk, sebelum pergi keluar atau di antara perjalanan ke tempat kerja atau sekolah. Selain berita trending di bidang politik, masyarakat, ekonomi, hiburan, olahraga, dan SNS, ada juga sudut 1 menit di mana Anda dapat mengetahui ramalan cuaca dan berita terbaru yang diambil dari program yang mungkin Anda minati sebelum Anda keluar!Di ``pojok komentar,&#x27;&#x27; yang menghubungkan dengan pemirsa, Anda dapat mengetahui wajah asli yang tak terduga dan perasaan sebenarnya dari para penyiar!?Kami menyiarkan langsung mulai jam 7 pagi pada hari kerja!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-56_s0_p3257/thumb001.png" />
 </programme>
@@ -38536,6 +38591,11 @@ Tidak mungkin dia mengetahui bahwa dalam perjalanan ke sana, dia akan bertemu de
   <desc>Apa itu ``Seorang Bintang Rap Telah Lahir!&#x27;&#x27; Di suatu tempat di Jepang ada seorang rapper yang akan memimpin generasi berikutnya dan belum menjadi sorotan. Untuk memanfaatkan booming gaya bebas baru-baru ini, proyek audisi baru telah diluncurkan untuk menemukan rapper generasi berikutnya sebagai &quot;penglawan&quot; yang lengkap! Peserta audisi akan memilih satu lagu dari &quot;lagu (sumber suara)&quot; di situs resmi program, menambahkan &quot;lirik pengenalan diri&quot; yang dikembangkan dengan baik yang mencerminkan HIDUP mereka sendiri (bukan gaya bebas improvisasi), dan memposting video penampilan mereka! Salah satu rapper yang bangga memenangkan kejuaraan akan menerima dana sebesar 3 juta yen untuk membuka jalan bagi masa depan mereka!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1163_s1_p1/thumb001.png" />
 </programme>
+<programme channel="anime-special-3" start="20261230133000 +0000" stop="20261231020000 +0000" catchup-id="8fwQcCJzkHhbLB">
+  <title>とある科学の超電磁砲T #1〜25</title>
+  <desc>学園都市すべての学校が参加して7日間にわたって開催され、全世界にその様子が配信される『大覇星祭』。一大イベントを前に街中がお祭りムードの中、美琴と初春、佐天は『残骸（レムナント）』事件で重傷を負った黒子を見舞う。黒子は入院中にもかかわらず自分のせいで美琴が『大覇星祭』を楽しめないのではと気に病んでおり、3人は心配せずにはいられない。しかも黒子は早々に退院して『風紀委員（ジャッジメント）』の巡回に参加すると息巻いていると聞き、初春は黒子の分まで頑張らねばと張り切ることに。そんな日常の裏側では、『大覇星祭』の開会式で『超能力者（レベル５）』に選手宣誓をさせようという企てが持ち上がり、さっそく7人への打診が試みられて……。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/199-30_s3_p1/thumb001.png" />
+</programme>
 <programme channel="abema-news" start="20261230140000 +0000" stop="20261230143000 +0000" catchup-id="9HhvG1j5K7aMBd">
   <title>BERITA ABEMA Berita &amp; hiburan terkini menjelang hari raya</title>
   <desc>Lihat informasi baru di ponsel cerdas Anda di waktu luang Anda, termasuk berita terkini, berita darurat, cuplikan langsung dari lokasi wabah, konferensi pers yang belum dipotong, dan &quot;komentar reporter&quot; yang menggali lebih dalam topik yang menarik! Mahasiswa saat ini juga tampil sebagai kastor. Kami membawakan Anda berita terbaru! Saat Anda bepergian, saat istirahat makan siang, sebelum tidur...lihat berita hari ini di &quot;ABEMA NEWS&quot;!</desc>
@@ -38617,11 +38677,6 @@ Yu Owada vs Nozomi Haruto vs Shuhei Taniguchi vs Tadasuke vs Yuto Kikuchi vs LJ 
   <desc>Tsurumi-gumi dibubarkan karena pengunduran diri Kikumura. Higashino (Hiroaki Miyagawa), mantan kepala muda Tsurumi-gumi dan pemimpin Higashino-gumi, ditangkap setelah konflik internal. Hasebe (Masaki Nishimori), mantan asisten Tsurumi-gumi Wakagashira dan kepala Hasebe Sogyo-gumi, ditanyai terkait konflik dengan Higashino-gumi.
 Sementara itu, Himuro (Yasufu Motomiya) dan Tamura (Yoshiyuki Yamaguchi), yang telah kembali dari luka-lukanya, pergi ke Nagoya sekali lagi setelah menerima laporan bahwa Kozuchi (Kentaro Nakakura) ditangkap setelah membiarkan Himuro dan teman-temannya melarikan diri. Mereka berencana merayakan pembebasan Kozuchi dengan aman, namun rasa keadilan Tamura menjadi penyebab konflik lainnya.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p41/thumb001.png" />
-</programme>
-<programme channel="abema-anime-3" start="20261230143000 +0000" stop="20261230220000 +0000" catchup-id="9QBhJePmdvYioh">
-  <title>Fate/Strange Fake #0-13 [Video gratis selama 1 minggu]</title>
-  <desc>Karena pertempuran yang tidak biasa antara Archer dan Lancer di gurun, berbagai faksi mengetahui dimulainya Perang Cawan Suci. Ketika situasi menjadi sangat kacau, Faldeus, yang sibuk memahami dan memanipulasi informasi, melihat seorang gadis baru yang muncul di Snowfield. Namanya Ayaka Sajo, yang berjalan di jalanan tanpa tujuan. Sebuah pola yang menyerupai mantra perintah terukir di tubuhnya.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-206_s1_p2/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261230143500 +0000" stop="20261230152500 +0000" catchup-id="9QBhHS1DEczjXM">
   <title>Dokter X ~Ahli Bedah Michiko Daimon~ (2012) Episode 3 [Gratis 2 hari]</title>
@@ -39097,11 +39152,6 @@ Empat tahun yang lalu, Tamayo mengambil alih posisi presiden dari suaminya yang 
   <desc>Setelah mendengar desas-desus tentang sihir seputar pembunuhan aneh, Scully mengunjungi seorang gadis dan boneka terkutuk yang mungkin terlibat dalam pembunuhan tersebut.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s5_p110/thumb001.png" />
 </programme>
-<programme channel="abema-anime-3" start="20261230220000 +0000" stop="20261231050000 +0000" catchup-id="9QBhF1MAEiWS9u">
-  <title>Fate/Strange Fake #0-13 [Video gratis selama 1 minggu]</title>
-  <desc>Karena pertempuran yang tidak biasa antara Archer dan Lancer di gurun, berbagai faksi mengetahui dimulainya Perang Cawan Suci. Ketika situasi menjadi sangat kacau, Faldeus, yang sibuk memahami dan memanipulasi informasi, melihat seorang gadis baru yang muncul di Snowfield. Namanya Ayaka Sajo, yang berjalan di jalanan tanpa tujuan. Sebuah pola yang menyerupai mantra perintah terukir di tubuhnya.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-206_s1_p2/thumb001.png" />
-</programme>
 <programme channel="commercial" start="20261230230000 +0000" stop="20261231000000 +0000" catchup-id="DGzxofVLojhM4b">
   <title>CM</title>
   <desc>Kami akan menyiarkan iklan yang dipublikasikan di ABEMA.</desc>
@@ -39498,33 +39548,6 @@ Kotaro menetapkan tujuan mulia yaitu harus mengumpulkan tiga ikan besar yang ber
   <desc>Joharu (Takashi Kitashiro) ditembak oleh Isamu (Hideumi Higa) dan pingsan. Ishizawa (Hiroto Honda) dan Yamamura (Kenta Kawasaki) menyerbu masuk dan menodongkan senjata ke arahnya, membuatnya tersentak, tapi Joji menghentikan mereka. Prihatin dengan nasib Yuu dan teman-temannya, Joji memutuskan untuk tunduk pada Kawatani (Hitoshi Ozawa) dan Himuro (Yasufu Motomiya) untuk membantu mereka melarikan diri dari kelompok Masaki. Dia mendapat izin dari Masaki (Yoshiaki Umegaki), yang mengatakan bahwa dia tidak bisa membantu jika Isamu menerima cangkir Joji, dan Joji menuju ke arah Isamu dan yang lainnya, tapi dia hanyalah cangkang kosong. Meski dihukum oleh Ishizawa dan yang lainnya, Yuu dan teman-temannya tidak menyesal dan diam-diam melarikan diri. Isamu, Nobumitsu (Takuya Negishi) dan lainnya meninggalkan Kobe dan melarikan diri ke Yokohama. Saat itu di Yokohama, Kawakami (Tatsuya Nakazawa) dan Ryuji (Tatsuya Kishida) mewaspadai Sakagami (Yoshiki Kanahashi), yang baru diangkat sebagai ketua Federasi Keihin. Yusuke dan teman-temannya mendirikan Yushinkai di Yokohama, dan untuk meningkatkan kekuatan mereka, mereka mulai menghancurkan wilayah Fujishiro-gumi...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p64/thumb001.png" />
 </programme>
-<programme channel="abema-anime-3" start="20261231050000 +0000" stop="20261231060000 +0000" catchup-id="9QBhGWkknBVUSj">
-  <title>Versi teater “Kara no Kyoukai” Bab 1 Pemandangan luas [video gratis 1 minggu]</title>
-  <desc>&quot;Ayo pergi, ayo pergi, ayo pergi, ayo pergi...&quot;
-
-Saya hanya menginginkannya.
-Dunia di luar jendela ini.
-Aku hanya ingin dia membawaku.
-
-Ini adalah cerita tentang akhir musim panas, ketika serangkaian gadis bunuh diri dengan melompat. Gadis-gadis itu menari dari atap sebuah bangunan yang tiba-tiba berubah menjadi reruntuhan hingga ke langit. Dan kemudian jatuh. Kematian menunggu.
-Mereka bersekolah di sekolah yang berbeda, tidak memiliki persahabatan satu sama lain, dan meskipun dilaporkan sebagai kasus bunuh diri misterius tanpa hubungan atau alasan untuk bunuh diri, hanya ada satu orang yang menemukan hubungan tersebut.
-Orang itu adalah Touko Aosaki, seorang penyihir dengan peringkat tertinggi yang tidak mampu menjadi seorang penyihir.
-Sebaliknya, kesamaannya adalah tidak ada alasan.
-Dan perbedaan antara melayang dan terbang.
-
-Orang yang berangkat untuk menyelidiki rangkaian kasus bunuh diri ini adalah Ryo Rishi, yang memiliki &quot;Mata Jahat Kematian Langsung&quot;, kemampuan untuk melihat kehancuran kehidupan dan garis kematian.
-Ada keadaan yang memaksanya untuk terlibat dalam kejadian ini.
-Apa yang akan Shiki pikirkan ketika dia menggunakan kekuatan tak terduga yang diperolehnya untuk menangkap hantu gadis yang menari di langit di matanya?
-
-Misalnya, rasa kasihan terhadap rekan senegaranya yang mungkin mengikuti jalan yang sama, atau homofobia.
-Misalnya, permusuhan terhadap orang-orang yang membahayakan keberadaan seseorang yang penting bagi mereka.
-Atau niat membunuh yang sangat jelas.
-　
-Karena tidak ada hal seperti itu yang tersisa, Shiki menuju ke gedung tempat kejadian tragis itu terjadi...tanpa mengetahui bahwa ini hanyalah awal dari serangkaian jebakan.
-
-Kejadian pertama. Bagian pertama. Apa yang menanti Anda pada akhirnya adalah spiral yang tak terbatas. Kini, semuanya bergerak menuju akhir.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-36_s1_p1/thumb001.png" />
-</programme>
 <programme channel="abema-news" start="20261231050000 +0000" stop="20261231060000 +0000" catchup-id="9HhvG1V6aSMeYw">
   <title>Dipilih dengan cermat oleh dua peramal cuaca dari foto yang diposting! 2026 “Salah Satu Tahun Ini”</title>
   <desc>Dari foto yang melambangkan tahun 2026, yang mengalami cuaca ekstrem seperti ``hari panas&#x27;&#x27; dan mencatat hujan lebat, hingga foto yang sangat langka seperti ``matahari persegi&#x27;&#x27; dan ``cermin air&#x27;&#x27; yang fantastis, dua peramal cuaca telah dengan cermat memilih ``satu foto spesial&#x27;&#x27; berdasarkan tema dari antara gambar yang diposting di Berita Cuaca!
@@ -39593,33 +39616,6 @@ Meskipun merupakan tempat memancing batu kelas atas, permainan batu ini masih be
   <title>Streaming langsung agar Anda tidak ketinggalan konferensi berita terhangat. Berita terkini juga terus diupdate.</title>
   <desc>Kami akan mengirimkan Anda video konferensi pers segera setelah tersedia.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47984/thumb001.png" />
-</programme>
-<programme channel="abema-anime-3" start="20261231060000 +0000" stop="20261231071000 +0000" catchup-id="9QBhJLAqr1uNfq">
-  <title>Kara no Kyoukai the Movie Bab 2 Pertimbangan Pembunuhan (Sebelumnya) [1 minggu video gratis]</title>
-  <desc>Saya ingin melanggar Anda.
-
-Di musim semi, aku menemukanmu mengenakan kimono. aku memanggil. Itu dijawab kembali dengan curiga.
-Tak lama kemudian, Anda akan mulai bertukar kata dengan saya sedikit.
-Namun, Anda memiliki rahasia yang tidak dapat Anda bagikan kepada siapa pun – dorongan destruktif yang tak tertahankan.
-
-Ini adalah kisah Ryoushiki dan Mikiya Kurogiri yang berusia 16 tahun, yang bertemu ketika mereka masih siswa sekolah menengah.
-Mikiya, yang tertarik pada Shiki yang tidak berani berinteraksi dengan orang lain, mencoba untuk terlibat.
-Tanpa kusadari itu adalah cinta.
-Akhirnya, mereka mulai berbagi ruang yang sama, meskipun untuk waktu yang singkat, dan pada saat itu, mereka tentu saja merasa damai...
-Serangkaian pembunuhan aneh terjadi di kota.
-
-Suatu hari, Mikiya bertemu kepribadian lain, Ori, yang ada di dalam Shiki.
-Ekspresi afirmasi dan jalinan negasi.
-Shiki yang memiliki pemikiran dan selera yang bertolak belakang, lambat laun diganggu oleh seorang pengunjung bernama Mikiya.
-Jadi, Mikiya memiliki firasat di dalam hatinya.
-Siapakah yang melakukan pembunuhan aneh setiap malam?
-Namun, saya tidak dapat memastikan firasat saya sejak awal, dan yang bisa saya lakukan hanyalah percaya pada apa yang saya lihat.
-Namun, karena dia ingin mengetahui kebenarannya, dia diam-diam memutuskan...
-Namun, baru tiga tahun kemudian pertimbangan tersebut menjadi kenyataan.
-
-Syarat untuk menjadi pewaris keluarga Ryogi, hubungan yang tidak diketahui antara Shiki dan yang lainnya, gadis yang berdiri di genangan darah, takdir yang dibimbing sebelum dia menyadarinya,
-Bab 2, “Pertimbangan Pembunuhan (Sebelumnya),” menggambarkan awal lintasan antara Shiki dan Mikiya.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-36_s1_p2/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261231060000 +0000" stop="20261231130000 +0000" catchup-id="8coo4RBM9bQAqd">
   <title>Slam Dunk #87-101 [Video gratis selama 1 minggu]</title>
@@ -39722,34 +39718,6 @@ Sudah hampir waktunya bagi Tomoya dan siswa tahun ketiganya untuk memutuskan jal
 Dia masih menginap di rumah Nagisa. Sementara itu, Akio menawarkan untuk bermain bisbol melawan tim distrik perbelanjaan dari kota berikutnya.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-195_s2_p1/thumb001.png" />
 </programme>
-<programme channel="abema-anime-3" start="20261231071000 +0000" stop="20261231082000 +0000" catchup-id="9QBhFcs2EawVhZ">
-  <title>Versi teatrikal “Kara no Kyoukai” Bab 3: Rasa sakit yang berkepanjangan [video gratis 1 minggu]</title>
-  <desc>&quot;Aku tidak ingin membunuh siapa pun...&quot;
-“Tidak juga, sayang.”
-
-Saya menyadarinya saat saya melihatnya. Atau haruskah saya katakan, saya bisa melihatnya. 
-Keyakinan bahwa mereka adalah musuh dan penyangkalan bahwa mereka bukan musuh.
-Yang ada adalah seorang gadis yang melintasi perbatasan tanpa mengetahui di mana dia berada.
-Namun, dia hanya menatap dengan acuh tak acuh pada hinaan yang berulang-ulang.
-Misalkan otak seseorang mempunyai banyak saluran.
-Dengan asumsi bahwa ada saluran yang merupakan penyebut terbesar untuk hidup sesuai dengan kenyataan,
-Mungkin sebagian besar manusia memandang dan memahami dunia dengan cara ini, dan itulah sebabnya kita bisa hidup berdampingan.
-Namun, jika ada orang seperti itu yang hanya bisa mendengarkan saluran yang berbeda dari orang lain...
-Itu sudah tidak manusiawi.
-Tidak, saya menyebut mereka ``Nonkonformis Eksistensial.&#x27;&#x27;
-Bukan karena mereka tidak cocok dengan masyarakat, tapi karena keberadaan mereka tidak layak.
-Rupanya, itulah yang mereka sebut dengan &quot;orang psikis&quot;.
-
-Dan kemudian suatu malam.
-Pada suatu malam hujan setelah kembali dari pesta minum, Mikiya Kurogiri, yang sangat biasa namun memiliki bakat luar biasa dalam menemukan sesuatu,...
-Dia mengambil seorang gadis yang berjongkok di kegelapan.
-Tanpa menyadari bahwa &quot;itu&quot; adalah apa yang akhirnya dia cari, dia menemukannya bahkan sebelum dia mulai mencarinya...
-Tapi kita tidak pernah tahu fakta itu.
-Seorang junior yang hilang. Adikku dan temannya yang tidak bisa kutemui.
-Saat ini, jumlah mayat yang dibunuh secara brutal, dengan anggota badan dan bahkan leher yang terkoyak, meningkat satu kali lipat.
-Peristiwa yang cenderung berkembang ke arah yang berbeda pada akhirnya mencapai satu kesimpulan...</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-36_s1_p3/thumb001.png" />
-</programme>
 <programme channel="drama" start="20261231073000 +0000" stop="20261231085000 +0000" catchup-id="9HnNSo2e42tTfM">
   <title>Gaji Kintaro Kai Bab 1</title>
   <desc>Saat Kintaro diminta oleh Ketua Nakamura untuk membangun pembangkit listrik tenaga panas bumi, dia mengambil pekerjaan besar pertamanya sebagai pekerja kantoran. Namun, sesampainya di lokasi, perusahaan konstruksi, Hitotsubashi Civil Engineering, tidak melaksanakan pekerjaan tersebut, dan asosiasi sumber air panas menentangnya, sehingga pembangunan tidak berjalan sesuai harapan. Kintaro, yang hancur akibat pertengkaran dengan presiden Teknik Sipil Hitotsubashi, yang menolak memulai pembangunan, bangun di sebuah penginapan yang dikelola oleh Fuyu.</desc>
@@ -39809,28 +39777,6 @@ Danau Shinji terkenal dengan penangkapan kerang dan migrasi unggas airnya. Targe
   <desc>Setelah menonton acara TV tentang solo travelling, Maruko ingin mencoba traveling sendirian. Saya butuh uang untuk bepergian. Aku segera melihat celenganku, namun kosong karena terlalu banyak membuang-buang uang. Sadar betapa jauhnya perjalanan, Maruko memutuskan untuk naik kereta ke daerah terdekat. Orang tua yang saya temui di sana...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-109_s1_p121/thumb001.png" />
 </programme>
-<programme channel="abema-anime-3" start="20261231082000 +0000" stop="20261231092000 +0000" catchup-id="9HnM9KNf9cSYej">
-  <title>Film “Kara no Kyoukai” Bab 4 Gua Garan [video gratis 1 minggu]</title>
-  <desc>“Aku akan membunuh diriku yang lemah.
-Saya tidak akan menyerahkan kedua ritual itu kepada Anda.”
-
-Dua tahun telah berlalu sejak kecelakaan tak terduga itu.
-Kedua ritual tersebut, yang terus tertidur dalam keadaan pingsan, terus-menerus disentuh oleh ``kematian.&#x27;&#x27; Dan pada saat yang sama, saya merasa takut.
-Akhirnya saya terbangun.
-Namun, yang menantinya adalah kesepian yang mendalam dan pemandangan yang tak terduga.
-Yang hilang dariku adalah Ori, separuh lainnya yang selalu bersamaku di wadah yang sama. Apa yang dia peroleh adalah kekuatan aneh ``Mata Jahat Kematian Langsung&#x27;&#x27; yang memungkinkan dia melihat garis kematian dalam segala hal.
-Keduanya merupakan hasil balas dendam atas apa yang tidak disadari dan dilakukan oleh keluarga Ryogi hingga sampai pada keberadaan Shiki.
-Ori suka bermimpi.
-Ori memiliki keinginan membunuh yang dalam.
-Dia tidak bisa ditemukan sekarang.
-Gadis itu menjadi lumpuh karena perasaan kehilangan dan kematian yang tak terlukiskan. Dia bahkan tidak menyadari bahwa itu akan menjadi target sempurna bagi roh yang mencari wadah.
-
-Ada seorang anak laki-laki yang mengawasi gadis seperti itu. Atau haruskah saya katakan anak muda? Namanya Mikiya Kurogiri. Atasannya di tempat kerja adalah seorang wanita cantik yang berprofesi sebagai dalang dan pesulap, namun kini ia hanyalah pemilik bengkel bernama Garanodo. Namanya Touko Aozaki.
-Suatu hari, Touko pergi menemui Shiki. Saya senang saya tidak tahu apa namanya. Mungkin seorang konselor. Untuk beberapa alasan, saya memutuskan untuk bertemu dengannya, dan itu adalah Enishi. Sekilas, waktu terasa berjalan lambat. Tapi akhirnya akan tiba. Suatu malam, roh datang menyerang Garandou dalam wujud daging, mencari wadahnya.
-Untuk sesaat, apa yang dia lihat adalah garis yang memimpin kematian yang ganas namun tenang. Sebuah pisau di tangannya. Mata berbinar.
-Maka, gadis itu memutuskan untuk mulai berjalan dengan anggota tubuhnya sendiri.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-36_s1_p4/thumb001.png" />
-</programme>
 <programme channel="drama-2" start="20261231083000 +0000" stop="20261231100000 +0000" catchup-id="AFJfiEh92WnQFZ">
   <title>Yakuza Tenka Fubu Act 5 [gratis 1 minggu]</title>
   <desc>Rumor Nobunaga Oriki (Hitoshi Ozawa) yang mengalahkan Imanishi dari Suruga menyebar ke berbagai kalangan, dan pengaruh Orikigumi secara bertahap tumbuh, dengan kelompok tersebut bertukar ikatan persaudaraan dengan Nagamasa Asagawa (Daisuke Nagakura) dari tetangga Omi. Prihatin dengan hal ini, Komisaris Badan Kepolisian Nasional, Ichijo (Masahiko Tsugawa), memerintahkan penghancuran Oriki-gumi, tapi... Di sisi lain, Tokuzawa Ieyasu (Yasufu Motomiya) dari kelompok Imanishi meninggalkan kelompok Imanishi. Sebagai Tokuzawa-gumi, kami memutuskan untuk berusaha sekuat tenaga. Setelah mengetahui informasi ini, Nobunaga bekerja sama dengan Tokuzawa untuk mempersatukan negara. Lebih jauh lagi, Yoshiaki Ashitaga (Kazuyoshi Ozawa), yang dipecat dari Murohachi Rengokai, merasa bahwa membangun kembali Rengokai sangat penting mengingat keadaan masyarakat yakuza saat ini, jadi dia meminta bantuan Shingen Takebe (Shun Suda), tapi dia berbalik. Dan Oriki-gumi-lah yang memulai keributan ini karena aransemen Mitsuhide Akashi (Kio Osawa) dari Amakura-gumi Fukui.</desc>
@@ -39873,24 +39819,6 @@ Faktanya, dua tahun lalu, Moriyama mencoba menggali sumber air panas meski menda
   <title>Young Runaway Master Musim 2 #13-24 [1 minggu video gratis]</title>
   <desc>Waktu menunjukkan tahun 1334 di Suwa, Provinsi Shinano. Tokiyuki, yang sudah terbiasa tinggal di Suwa, mengenang makanan yang dia santap di Kamakura dari percakapannya suatu hari. Saya suka makan ikan air tawar segar dari Yuigahama dengan wasabi Izu dan kecap. Melihat tuannya menjadi sentimental saat memikirkan kampung halamannya yang jauh, para buronan bergegas maju dan berkendara menuju laut. Sementara itu, di Kamakura, pemerintahan baru oleh Ashikaga telah dimulai. Mereka akan menghalangi pertempuran untuk merebut kembali Kamakura suatu hari nanti, tapi mereka mendapat dukungan luar biasa dari rakyat...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-227_s2_p1/thumb001.png" />
-</programme>
-<programme channel="abema-anime-3" start="20261231092000 +0000" stop="20261231114000 +0000" catchup-id="9QBhFJVsD2M4iT">
-  <title>Kara no Kyoukai the Movie Bab 5 Spiral Kontradiksi [1 minggu video gratis]</title>
-  <desc>“Alaya, apa yang kamu inginkan?”
-“――――Kebijaksanaan sejati.”
-“Alaya, apa yang kamu cari?”
-“――――Hanya dalam diriku sendiri.”
-
-Setelah sekian lama, manusia putus asa dengan aktivitas manusia, yang merupakan primata segala sesuatu, dan untuk melihat akhir, ia mulai mengumpulkan kematian, kerinduan, kerinduan, dan kerinduan akan ``akar&#x27;&#x27; yang merupakan awal dan akhir dari segala sesuatu. Namanya Araya Soren.
-Suatu ketika, dia mempunyai saingan di sebuah sekolah di negara yang jauh. Namanya Touko Aozaki. Seorang pesulap yang mendapatkan gelar merah dari tiga warna primer, dan pembuat boneka dengan peringkat tertinggi yang ditunjuk sebagai segel. Keduanya ditakdirkan untuk bertemu di suatu tempat suatu hari nanti.
-
-Tidak ada yang tahu apakah fakta bahwa tempat itu adalah sebuah spiral yang ironisnya terletak di kota tempat tinggal Touko, dan di mana dia juga terlibat di dalamnya, adalah akibat dari “kekuatan jera” yang selalu muncul untuk menggagalkan hal-hal yang berusaha sampai ke akar-akarnya.
-Kekuatan pencegahan----Salah satunya adalah tubuh kolektif manusia yang tidak sadar, yang merupakan primata, yang dengan egois mengharapkan kelanjutan dunia kita. Yang lainnya adalah naluri bertahan hidup untuk kelangsungan bumi ini, apapun aktivitas manusia.
-Tanpa mengetahui cara kerjanya, dua insiden misterius terjadi, dan sebuah eksistensi terlempar dari kehidupan sehari-hari yang seharusnya berlanjut tanpa batas waktu. Namanya adalah…….
-
-Ryogi tidak mampu menanggung kekuatan dan tubuh yang diperolehnya karena ia dilahirkan dalam keluarga Ryogi. Soren Araya menemukan pintu menuju hal yang tidak diketahui dalam dirinya. Touko Aozaki memperhatikan rencananya. Mikiya Kurogiri memiliki perasaan yang tak tergoyahkan meskipun dia berada di bawah pengaruh keadaan yang tidak terduga. ...Dan Tomoe Ujo, yang bertemu Shiki dan tertarik padanya.
-Apakah pertemuan mereka kebetulan atau tidak bisa dihindari?</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-36_s1_p5/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261231094000 +0000" stop="20261231101500 +0000" catchup-id="8coo2tnn8i1Txs">
   <title>[Re-] Waktu Olahraga ABEMA #119</title>
@@ -40076,27 +40004,6 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=2</des
   <desc>Ketika Putra Mahkota Cecil berusia 10 tahun, dia mengambil Bertia sebagai tunangannya. Dia mengaku memiliki kenangan dari kehidupan sebelumnya, dan mengatakan bahwa ini adalah dunia permainan otome yang pernah dia mainkan, dan bahwa dia adalah putri seorang penjahat. Ucapan aneh itu menyulut rasa penasaran di benak Cecil yang bosan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/786-2_s1_p1/thumb001.png" />
 </programme>
-<programme channel="abema-anime-3" start="20261231114000 +0000" stop="20261231125800 +0000" catchup-id="9QBhJdfiKkLH3d">
-  <title>Versi teatrikal “Kara no Kyoukai” Bab 6 Rekaman Oblivion [video gratis 1 minggu]</title>
-  <desc>“Sejujurnya, Shiki. Aku menyukai hal-hal yang spesial. Sebaliknya, aku seperti tertarik pada hal-hal yang tabu.”
-
-Gadis itu menyadari hal ini ketika dia sudah sangat mencintai kakaknya sendiri.
-Namun entah kenapa, saya lupa kesempatan penting itu.
-Ini adalah titik awal baginya, yang cerdas, cantik, dan penuh kerendahan hati, dan karena itu sempurna, dan bahkan mungkin tak terkalahkan.
-
-Rencananya sempurna. Ini berkembang dengan tenang. Sebelum kakaknya mengenalinya sebagai saudara perempuan, dia pergi jauh, memurnikan dirinya, dan bertemu dengannya sebagai seorang wanita...
-Namun, keinginan kekanak-kanakan itu dengan cepat hancur oleh keberadaan Ryogi.
-
-Sekarang, sayangnya, untuk melenyapkan Shiki, dia memandang Touko Aosaki sebagai gurunya dan mengabdikan dirinya untuk berlatih sihir, tapi itu menjadi bumerang, dan dia akhirnya mengejar insiden tertentu dan bekerja dengan orang tersebut.
-Dengan cara ini, karena keseriusan dan kepintaran alaminya, dia secara tidak sengaja menjadi terlalu dekat dengan esensinya. Tanpa mengetahui seperti apa orang lain itu.
-Apakah dia menyadari bahwa bahaya, gairah, dan ketidakberdayaannya adalah daya tarik terbesarnya?
-
-Itu adalah upacara yang tidak kusukai, tapi itu merenggut adikku dan membahayakan Amatsu. Adikku menghargai upacara itu.
-
-Dia memiliki perasaan yang rumit, dan setelah melalui kejadian tersebut, dia menyadari hal yang paling jelas: dia bukanlah satu-satunya yang menjalani kehidupan yang rumit.
-Pada saat yang sama, karena dia begitu kompleks, kita juga mengetahui betapa kesepiannya pria yang berani bersikap murni, sederhana, dan sepenuhnya normal ini.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-36_s1_p6/thumb001.png" />
-</programme>
 <programme channel="abema-special" start="20261231120000 +0000" stop="20261231125600 +0000" catchup-id="9xmejmR9NBiyzF">
   <title>Pertemuan Mata-Mata Rahasia #5: Mimpi Prekognitif Ai Kago yang Mengejutkan &amp; Gandakan Penghasilan Anda! ? Teknik dompet rahasia</title>
   <desc>[Hari ini Spi-ku]
@@ -40194,13 +40101,6 @@ Pertarungan ini akan dilakukan dalam kompetisi beregu dan individu di Laut Pedal
   <desc>Peringatan 100 tahun Rumah Sakit Umum Dojo akan segera tiba tahun depan, dan direkturnya, Takashi Moriyama (Masanobu Takashima), sedang dalam pembicaraan dengan perusahaan periklanan tentang upacara peringatan tersebut. Manajer kantor, Shoichi Momoi (Takehiko Ono), memiliki ekspresi masam atas rencana Moriyama untuk menjadikannya acara akbar dengan mengundang anggota Diet, gubernur Tokyo, dan bahkan penghibur populer. Seperti yang diharapkan, Reiko Hanamura (Hikari Ishida), kepala departemen pinjaman di Tokyo Yotsuba Bank, dengan tegas menolak pinjaman untuk upacara tersebut, dengan total 14 juta yen.
 Faktanya, dua tahun lalu, Moriyama mencoba menggali sumber air panas meski mendapat tentangan dari orang-orang di sekitarnya. Pada akhirnya sumber air panas tersebut tidak dibuka, dan akibat kerugian yang besar, RSUD Dojo berada di zona merah untuk kedua kalinya berturut-turut. Ketika ditanya oleh Reiko, ``Bukankah hal ini memerlukan perbaikan konstitusional yang mendasar?&#x27;&#x27; Moriyama memutuskan untuk mengerjakan ``perbaikan konstitusional&#x27;&#x27; = reformasi manajemen. Namun, Kosuke Sagara (Kazuki Sawamura) dan Kazue Minagawa (Ran Ito) merasa bahwa masalah akan terjadi karena ``peningkatan fisik&#x27;&#x27; Moriyama berkembang ke arah yang salah seperti biasanya.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-116_s1_p40/thumb001.png" />
-</programme>
-<programme channel="abema-anime-3" start="20261231130000 +0000" stop="20261231150500 +0000" catchup-id="AFJezhsRDLQiXh">
-  <title>Proyek TYPE-MOON Spesial TV Malam Tahun Baru 2026</title>
-  <desc>Program spesial Malam Tahun Baru tahun ini bertajuk &quot;TYPE-MOON Project New Year&#x27;s Eve TV Special 2026&quot; dan akan ditayangkan secara langsung untuk pertama kalinya di program tersebut. Tamu studio Ayako Kawasumi, Haruki Ishitani, Gakuto Kajiwara, dan MC Haruka Mori akan mengerjakan anime TV &quot;Fate/strange Fake&quot; yang ditayangkan pada tahun 2026, &quot;The Wizard&#x27;s Night&quot; yang dirilis di bioskop, &quot;Fate/EXTRA Record&quot; dan &quot;MELTY BLOOD: TWI-LUMINA&quot; yang dijadwalkan akan dirilis pada tahun 2027, dan bagian kedua akan dirilis pada akhir tahun 2025. Para tamu akan berbicara banyak tentang ``Fate/Grand Order,&#x27;&#x27; yang telah mencapai babak terakhirnya dan cerita baru akan terungkap pada tahun 2026.
-
-Selanjutnya, dalam program ini, Maaya Sakamoto, Hana Hope, Kamiyagi x YOSUKE dari SPYAIR dari &quot;Fate/Grand Order&quot;, Hiroyuki Sawano/SawanoHiroyuki[nZk] (Vokal Tamu: Laco) dari &quot;Fate/strange Fake&quot;, 13.3g, &quot;Tsukihime -A piece of blue glass&quot; Kami juga akan membawakan video penampilan spesial dari lagu-lagu termasuk lagu tema dari setiap karya artis cantik seperti ReoNa dari `` bulan- &#x27;&#x27;.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-281_s10000_p1/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261231130000 +0000" stop="20261231190000 +0000" catchup-id="8conPv58tA34zj">
   <title>File Kasus Kindaichi #1-12 [1 minggu video gratis]</title>
