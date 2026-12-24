@@ -20971,7 +20971,7 @@ https://www.winticket.jp/keirin/nara/racecard/2026122153/races?index=3</desc>
 </programme>
 <programme channel="abema-anime" start="20261223120000 +0000" stop="20261223123000 +0000" catchup-id="9LviCw1xkY9hod">
   <title>DARK MACHINE #11【最新話】</title>
-  <desc>世界的に圧倒的な人気を誇るeスポーツ「ダークマシン」は人々を熱狂させ、日本の経済体系までも変革していた。日本で唯一、「ダークマシン」経済特区に指定されている街・ゴールデンバレー。 その頂点に君臨するのが、「ダークマシン」最強プレイヤーの称号『千鬼』を襲名している7代目『千鬼』のアジマだった。アジマは「ダークマシン」によってゴールデンバレーを実質的支配する存在となっていた。主人公のカイリは、亡き祖父の遺言「千鬼を探せ」を胸にゴールデンバレーを訪れたところ、偶然アジマ配下の「阿流堕美瑠」に追われる少女「ルドラ」と出会う。ルドラに巻き込まれる形で「ダークマシン」プレイヤーとなったカイリは、度重なる激戦の末、徐々にその才能を開花させていく。 カイリは『千鬼』と対峙し、運命を切り開けるのか―。「ダークマシン」の頂点を目指すカイリの戦いが今、始まる。</desc>
+  <desc>ルドラの悪魔的な強さに劣勢になる挑戦者「カーバンクル」。カイリとルドラは一対一の直接対決を迎え、その極限のやり取りの中で、２人は戦いの極致の世界へと辿り着く。一方、シン、ブランもアジマ、イサナと激戦を繰り広げていき、ついにグランドファイナルは決着の時を迎える――。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/190-33_s1_p11/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261223120000 +0000" stop="20261223125700 +0000" catchup-id="9HnM9uza1Smy9Z">
@@ -21639,7 +21639,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 </programme>
 <programme channel="abema-anime" start="20261223165900 +0000" stop="20261223170000 +0000" catchup-id="9LvhWvXJWSPGRM">
   <title>mofusand animation #51【最新話】</title>
-  <desc>サメスーツを着た茶トラの猫「サメにゃん」 ちょっぴりどんくさくて、のんびり屋さんだけど、仲良しのお友だちや保護猫のちびにゃんと過ごす日々は、いつも小さなハプニングでいっぱい！ 公園のぽかぽか陽だまり、海のきらめき、焼き芋の湯気、初雪のドキドキ…毎日のほんのささやかな出来事が、サメにゃんたちをあったかく彩っていく。 みているだけで思わず「あるある」と笑っちゃう！？ほっこりゆるゆる系猫アニメ。</desc>
+  <desc>こたつを出して冬ごもり準備万端のサメにゃん。ところが、おやつも飲み物も次々に消えていって…？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-284_s1_p51/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261223170000 +0000" stop="20261223173000 +0000" catchup-id="9LvhZLfHNccbeF">
@@ -24839,7 +24839,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 </programme>
 <programme channel="abema-anime" start="20261224165800 +0000" stop="20261224170000 +0000" catchup-id="8conMUhb3XCG3R">
   <title>mofusand animation #52【最新話】</title>
-  <desc>サメスーツを着た茶トラの猫「サメにゃん」 ちょっぴりどんくさくて、のんびり屋さんだけど、仲良しのお友だちや保護猫のちびにゃんと過ごす日々は、いつも小さなハプニングでいっぱい！ 公園のぽかぽか陽だまり、海のきらめき、焼き芋の湯気、初雪のドキドキ…毎日のほんのささやかな出来事が、サメにゃんたちをあったかく彩っていく。 みているだけで思わず「あるある」と笑っちゃう！？ほっこりゆるゆる系猫アニメ。</desc>
+  <desc>ツリーきらめく聖夜、仲間が次々サメにゃん家へ。ごちそうも心も灯る夜――今年はもう、ぼっちじゃない！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-284_s1_p52/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261224170000 +0000" stop="20261224173000 +0000" catchup-id="9LvhVhfehjP7So">
@@ -30059,6 +30059,11 @@ K-1アマチュア~THE MASTERS~ -60kgスペシャルファイト
 「プルル 恋する看護兵 であります」女子を調査するために、女子だけのお泊まり会を開いたケロロたち。その中、プルルの好きな男性の好みの話になり…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-49_s5_p9/thumb001.png" />
 </programme>
+<programme channel="rizin" start="20261226112000 +0000" stop="20261226130000 +0000" catchup-id="9xmg5NYBaGVhGB">
+  <title>YA-MAN【超RIZIN.6出場選手】</title>
+  <desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p113/thumb001.png" />
+</programme>
 <programme channel="asia-historical" start="20261226112000 +0000" stop="20261226153500 +0000" catchup-id="9HhvCgA7YEA2nK">
   <title>カンテク〜運命の愛〜 第25〜30話</title>
   <desc>ウンボを守ろうと盾になったヨウルは、ケピョンに銃で撃たれ命を落としてしまい、ウンボは王の腕の中でとめどなく涙を流す。そんな中、尋問にかけられたケピョンは、ヨンジとの約束を守り固く口を閉ざしていたが、死刑を恐れた間者の羅将が黒幕はチョ・フンギョンだと白状し...。</desc>
@@ -30083,11 +30088,6 @@ K-1アマチュア~THE MASTERS~ -60kgスペシャルファイト
   <title>日本統一59【無料1週間】</title>
   <desc>ある日、氷室(本宮泰風)と田村(山口祥行)、山崎一門がニュースを見ていると、衝撃的な速報が流れる。暴力団関係者が立てこもり、駆け付けた警察官に発砲しているのだ。現場が所沢だと知った氷室は、杉政組のシマではないかと思案。特捜班の佐原(金馬貴之)によると、事件のきっかけは、シャブの元締めが杉政組の組員・剛田だという密告が入ったからだというが、杉政組組長・宮園がそんなことをするはずがないと氷室は納得できずにいた。ところが、剛田の事務所からは、大量の銃火器やシャブが押収される。宮園は責任を取り、杉政組の解散を宣言。杉政のシマは宙に浮くことに。それをきっかけに、関東七人会と侠和会の抗争が始まる。所沢で、シャブの出処を巡り、様々な疑惑が浮上する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p59/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261226113000 +0000" stop="20261226130000 +0000" catchup-id="9xmg5NYBaGVhGB">
-  <title>YA-MAN【超RIZIN.6出場選手】</title>
-  <desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p113/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261226113000 +0000" stop="20261226133000 +0000" catchup-id="91N1YdsChhUCTR">
   <title>名探偵コナンseason20 #798〜801【無料ビデオ12/31まで】</title>
@@ -34101,6 +34101,11 @@ https://www.winticket.jp/keirin/sasebo/racecard/2026122685/races?index=3</desc>
   <desc>数々の人気アーティストを世に送り出してきた“高校生RAP選手権”!!全国の高校生達がフリースタイルラップで対決するMCバトル! 予選を突破して第23代王者の称号を手にするのは誰なのか!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-194_s23_p13/thumb001.png" />
 </programme>
+<programme channel="anime-live2" start="20261227233000 +0000" stop="20261228060000 +0000" catchup-id="8fwPyWxBs5amKM">
+  <title>とんがり帽子のアトリエ #1〜13【無料ビデオ1週間】</title>
+  <desc>魔法が人々の生活に根付く世界で、『魔法を使うことが出来るのは魔法使いだけ』と知りつつも、魔法への憧れを抱き続ける小さな村の少女・ココ。『魔法をかける瞬間を見てはならない』と言われながらも、ある日村を訪れた魔法使いの青年・キーフリーが魔法をかけるところを目撃したココは、魔法に隠された”絶対の秘密”を知ってしまう。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/675-9_s1_p1/thumb001.png" />
+</programme>
 <programme channel="world-sports" start="20261228000000 +0000" stop="20261228002000 +0000" catchup-id="9HnM7W2B8VT3Vq">
   <title>【再】河村勇輝 NBA SURVIVAL #1 覚悟</title>
   <desc>バスケットボール日本代表・河村勇輝に密着取材!
@@ -34210,7 +34215,7 @@ NBAへの切符を再び掴みことはできるのか——</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-18_s1_p1/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261228010000 +0000" stop="20261228060000 +0000" catchup-id="8fwPtxUmYZCpDM">
-  <title>ジャガーズvsカウボーイズ【NFL2026｜第１６週】</title>
+  <title>ジャガーズvsカウボーイズ:第16週【NFL2026】</title>
   <desc>NFLレギュラーシーズン第16週、注目の一戦を無料生中継!
 敵地AT&amp;Tスタジアムに乗り込むのは、エースQBトレバー・ローレンス率いるジャガーズ。
 迎え撃つのは、司令塔QBダック・プレスコットとWRシーディー・ラムの強力ホットラインを誇るカウボーイズ。
@@ -34627,6 +34632,11 @@ https://abema.tv/video/title/444-15?s=444-15_s40
   <title>新テニスの王子様 U-17 WORLD CUP #1〜13【無料ビデオ1週間】</title>
   <desc>U-17W杯（アンダーセブンティーンワールドカップ）開催地、オーストラリアには各国の代表選手達が集結していた。そこには、中学生１５名を含む、平等院率いる日本代表、そしてプロになるため日本から旅立った手塚を擁する強豪ドイツ代表の姿もあった。一方、日本代表合宿を追放されたリョーマはリョーガの誘いに応じ、アメリカ代表の選考会へ向かう。そこで、リョーマを軽んじ挑戦してくる他のアメリカ代表選手達。彼らを次々と退けたリョーマは、正式にアメリカ代表として迎えられる――。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-8_s1_p1/thumb001.png" />
+</programme>
+<programme channel="anime-live2" start="20261228060000 +0000" stop="20261228123000 +0000" catchup-id="8fwQeKeF6MZCPR">
+  <title>きみが死ぬまで恋をしたい #1〜13【無料ビデオ2週間】</title>
+  <desc>ルームメイトが戦いで命を落としたことに悲しんでいた孤児院兼国戦用魔術兵器育成機関の生徒、トツキ・シーナは、その日、大量の血に塗れた少女と邂逅する。シーナは、その夜、彼女のことで頭がいっぱいに。そして翌日、自身が通っているクラスへと、その少女、カガリ・ミミが転入してきた。新たなルームメイトとなった彼女は、圧倒的な戦闘能力を持つ秘密兵器として校内で噂になっていて……。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-329_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261228063000 +0000" stop="20261228123000 +0000" catchup-id="8conN5sGyCQvVm">
   <title>薬屋のひとりごと #13〜24</title>
@@ -35146,6 +35156,11 @@ KYOUSUKI MUSIC STAGE 2026
   <title>孤独のグルメS7 第1〜4話【無料1週間】</title>
   <desc>埼玉県・上尾に降り立った井之頭五郎(松重豊)。この日の昼飯は、前日入ろうとしたところ、急ぎの仕事の電話が入り、泣く泣く諦めたとんかつに決めていた。商談を終え、疲れ切った五郎は必死にとんかつ屋さんを探すが、なかなか見つからない。ようやく見つけたのは、上尾駅からはるか遠くのある食堂。しかも本店が精肉店と知り、ニンマリしながら店内へ。 女将(田畑智子)が出迎える店内はかなり繁盛している様子。カツ以外のメニューに、五郎は心が揺れながらも、初志貫徹でカツ定食を注文。運ばれてきたカツの威圧感に舌を巻く。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-24_s7_p1/thumb001.png" />
+</programme>
+<programme channel="anime-live2" start="20261228123000 +0000" stop="20261228200000 +0000" catchup-id="9B9iKAD6wALzVV">
+  <title>クレバテスⅡ-魔獣の王と偽りの勇者伝承- #1〜13【無料ビデオ2週間】</title>
+  <desc>長い戦いの末、再会を果たしたハイデン王太后トアラとその息子ルナ。クレンたち一行はトアラからルナを保護していたことへの褒美を与えられ、クレンは希望通りルナ専属の魔術教師に任命された。しかし、ルナの教育が始まるのは３歳から。それまでの約２年間、クレンはアリシアと共に神学校ソルセインに通うことにする。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-293_s2_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261228130000 +0000" stop="20261228140000 +0000" catchup-id="DGzwUxrGMXVz5M">
   <title>CM</title>
@@ -35845,6 +35860,11 @@ https://www.winticket.jp/keirin/nara/racecard/2026122853/races?index=2</desc>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47930/thumb001.png" />
 </programme>
+<programme channel="anime-live2" start="20261229000000 +0000" stop="20261229060000 +0000" catchup-id="9xmeiZ2eE1XNoH">
+  <title>乙女ゲー世界はモブに厳しい世界です #1〜12【無料ビデオ2週間】</title>
+  <desc>プレイしていた「乙女ゲー」の世界に転生し、貧乏男爵家の三男として生きることになったリオン。モブらしくそれなりの幸せを目指そうとするが、酷い縁談が舞い込んでくる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-201_s1_p1/thumb001.png" />
+</programme>
 <programme channel="chibimaruko" start="20261229000000 +0000" stop="20261229080000 +0000" catchup-id="8j5m11MXLLwcYF">
   <title>ちびまる子ちゃん 1期 #89〜104【無料ビデオ1週間】</title>
   <desc>いつもは町内会の催しに全然興味がないまる子だったが、今回は遊園地。それを知ったまる子は大はしゃぎで、お父さんとお姉ちゃんと一緒に参加する。嫌がるお父さんを連れ添って、大いに騒ぎまくる親子３人であった。</desc>
@@ -36326,6 +36346,11 @@ FIBAアジアカップ2025 メンバーの生き残りを懸けたアピール�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47936/thumb001.png" />
+</programme>
+<programme channel="anime-live2" start="20261229060000 +0000" stop="20261229120000 +0000" catchup-id="9xmekNCnhXJLPH">
+  <title>乙女ゲー世界はモブに厳しい世界です２ #1〜12【無料ビデオ2週間】</title>
+  <desc>「乙女ゲー」世界に転生し、数々の功績から子爵にまで出世したリオン。今度こそ平穏な暮らしを望むが、戦利品を神殿に奪われ、さらには聖女親衛隊にも抜擢されてしまう。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-201_s2_p1/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261229062000 +0000" stop="20261229073000 +0000" catchup-id="9QBhuCrpqWsrKh">
   <title>ドクターX～外科医・大門未知子～（2012） 第2話【無料2日間】</title>
@@ -37084,7 +37109,7 @@ https://abema.tv/video/title/444-15?s=444-15_s40
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1078_s2_p15/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261229162500 +0000" stop="20261229171500 +0000" catchup-id="9QBhFJvJVkjQw9">
-  <title>只野仁（2007年） 第1話【無料1週間】</title>
+  <title>只野仁（2007年） 第1話【無料2日間】</title>
   <desc>ある日、電王堂のコンピューターシステムが何者かにハッキングされ、プロジェクトの極秘ファイルが盗まれるという事件が発生する。セキュリティシステムの責任者は矢崎(つぶやきシロー)という社員だが、彼はここ最近、さなえ(長澤つぐみ)という女に入れ込んでおり、多額の借金まで背負っているという。只野(高橋克典)は黒川会長(梅宮辰夫)の命令を受け、さなえの正体を探るべく、森脇(永井大)と共に調査を開始するが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-17rmrd-czaku_s0_p1/thumb001.png" />
 </programme>
@@ -37159,6 +37184,11 @@ https://abema.tv/video/title/444-15?s=444-15_s40
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47948/thumb001.png" />
+</programme>
+<programme channel="anime-live2" start="20261229180000 +0000" stop="20261230003000 +0000" catchup-id="8fwPuaNiEMjwtj">
+  <title>グロウアップショウ ～ひまわりのサーカス団～ #1〜13【無料ビデオ1週間】</title>
+  <desc>昭和30年代ごろ、高度経済成長期真っ只中の日本。父親からの仕送りが途絶え、金欠の末に真夏の田舎道で行き倒れてしまった鶴巻瑞佳。そんな彼女を助けたのは、貧乏弱小サーカス団「ひまわりサーカス」の桜翔と凛だった。サーカスの天才でありながらサーカスが大嫌いな瑞佳は、足早にその場を去ろうとするが、宙を華麗に舞う桜翔の姿が目に入り——。この出会いは偶然か必然か……夢追う少女たちが描く唯一無二のサーカスショウ、開演！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-270_s1_p1/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261229183000 +0000" stop="20261230020000 +0000" catchup-id="9rFfGhR7rK8L5M">
   <title>my name is【一挙放送】#72~#86</title>
@@ -37367,7 +37397,7 @@ KENTA マイバッハ谷口 vs マサ北宮 杉浦 貴
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261229211500 +0000" stop="20261229220500 +0000" catchup-id="9QBhvRCCgsKBEP">
-  <title>只野仁（2007年） 第1話【無料1週間】</title>
+  <title>只野仁（2007年） 第1話【無料2日間】</title>
   <desc>ある日、電王堂のコンピューターシステムが何者かにハッキングされ、プロジェクトの極秘ファイルが盗まれるという事件が発生する。セキュリティシステムの責任者は矢崎(つぶやきシロー)という社員だが、彼はここ最近、さなえ(長澤つぐみ)という女に入れ込んでおり、多額の借金まで背負っているという。只野(高橋克典)は黒川会長(梅宮辰夫)の命令を受け、さなえの正体を探るべく、森脇(永井大)と共に調査を開始するが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-17rmrd-czaku_s0_p1/thumb001.png" />
 </programme>
@@ -37584,6 +37614,11 @@ https://www.winticket.jp/keirin/nara/racecard/2026122853/races?index=3</desc>
   <desc>浅草の裏路地で“大富豪”として有名なカリスマ経営者・漆原幸利(尾美としのり)が食い逃げして殺されたという知らせが入った。臨場した大岩純一捜査一課長(内藤剛志)は遺体を見て驚く。漆原はいつもビシッと決めたスーツ姿がトレードマークだったが、あまりにラフな普段着を身に着けていたのだ。首には凶器の真っ赤なスカーフがまかれたままになっていた。
 管理官に昇進した高井智代子(宮崎美子)と新人刑事・平野啓司(堀家一希)とともに捜査を開始した大岩。漆原は事件直前、1軒の居酒屋にふらりと入ってきて、店主の宮沢佳代(大久保佳代子)にウメキュウと焼酎を注文し、ひとりで静かに飲んでいたが、急に立ち上がって外に出たらしい。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-155_s1_p12/thumb001.png" />
+</programme>
+<programme channel="anime-live2" start="20261230010000 +0000" stop="20261230040000 +0000" catchup-id="9xmejAEUEywSKR">
+  <title>スーパーの裏でヤニ吸うふたり#1〜12 ABEMA限定ver【無料ビデオ1週間】</title>
+  <desc>社畜街道をひた走る中年男性・佐々木は仕事に疲れたある夜、奇抜な服装の女性・田山に「ここなら煙草が吸える」と声をかけられる。向かった先はスーパーの裏の喫煙所で――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/169-152_s1_p101/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261230010000 +0000" stop="20261230070000 +0000" catchup-id="8conP1KbzeD5KD">
   <title>スラムダンク #75〜86【無料ビデオ1週間】</title>
@@ -37813,6 +37848,11 @@ Rd.13 ラリー・イタリア・サルディニア厳選SSを10月3日(土)〜4
 昔ながらの考えを持つ真崎の長話に付き合わされ、ようやく開放された丈治たちの元に、勇たちから金を奪われた真崎組組員がやってくる。
 揉め事なら力を貸そうと声をかけた丈治だが、真崎組代貸・井出(藤田健彦)に断られてしまう。その後、真崎組の賭場に勇たちがやってくるが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p63/thumb001.png" />
+</programme>
+<programme channel="anime-live2" start="20261230040000 +0000" stop="20261230100000 +0000" catchup-id="8fwQaP4mTdiNxo">
+  <title>スーパーの裏でヤニ吸うふたり #1〜12【無料ビデオ1週間】</title>
+  <desc>社畜街道をひた走る中年男性・佐々木のひそやかな癒しは、愛煙する煙草と行きつけのスーパーで働く店員・山田さんの接客。仕事に疲れたある夜、奇抜な服装の女性・田山に「ここなら吸える」と声をかけられ――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/169-152_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261230050000 +0000" stop="20261230060000 +0000" catchup-id="9HhvDtHD9WQx9D">
   <title>よちよち姿がかわいい！2026年誕生 動物の赤ちゃん</title>
@@ -38067,6 +38107,11 @@ https://www.winticket.jp/keirin/takeo/racecard/2026122884/races?index=3</desc>
 そして最も大きな勢力、駿河の今西義元(誠直也)が自ら尾張進出。「象と蟻の戦争」と呼ばれる、最大の抗争劇が、ついに結末を迎えることとなる―!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-77_s1_p4/thumb001.png" />
 </programme>
+<programme channel="rizin" start="20261230083000 +0000" stop="20261230121000 +0000" catchup-id="9xmehe5fG2N14T">
+  <title>RIZIN師走の超強者祭り【後半】</title>
+  <desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p59/thumb001.png" />
+</programme>
 <programme channel="drama" start="20261230085000 +0000" stop="20261230100000 +0000" catchup-id="9QBhGpqXJwn551">
   <title>ワカコ酒 S7 第3〜4話【無料1週間】</title>
   <desc>会社からの帰り道、取り壊しが決まっているビルの中にハマグリ専門店を見つけたワカコは早速入ってみる。ハマグリしゃぶしゃぶと日本酒を堪能したワカコは、鍋の中で口を開くハマグリを見て誰かと話したくなり...。</desc>
@@ -38182,6 +38227,11 @@ NBAへの切符を再び掴みことはできるのか——</desc>
 「僕の代わりに家庭教師をしないか？」ギウはある時、エリート大学生の友人からアルバイトを頼まれる。そして向かった先は、IT企業の社長パク・ドンイク一家が暮らす高台の大豪邸だった。
 パク一家の心を掴んだギウは、続いて妹のギジョンを家庭教師として紹介する。更に、妹のギジョンはある仕掛けをしていき…。“半地下”で暮らすキム一家と、“高台の豪邸”で暮らすパク一家。相反する2つの家族が交差した先に、想像を遥かに超える衝撃の光景が広がっていく――。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/143-33_s0_p1/thumb001.png" />
+</programme>
+<programme channel="anime-live2" start="20261230100000 +0000" stop="20261230130000 +0000" catchup-id="9FgXy1jdLcMt3q">
+  <title>スーパーの裏でヤニ吸うふたり#1〜12 ABEMA限定ver【無料ビデオ1週間】</title>
+  <desc>社畜街道をひた走る中年男性・佐々木は仕事に疲れたある夜、奇抜な服装の女性・田山に「ここなら煙草が吸える」と声をかけられる。向かった先はスーパーの裏の喫煙所で――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/169-152_s1_p101/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261230101500 +0000" stop="20261230110500 +0000" catchup-id="8conRRWWcUfBs5">
   <title>【再】ABEMAスポーツタイム#117</title>
@@ -38352,6 +38402,11 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=1</des
   <desc>クレイマンを倒し魔王達の宴（ワルプルギス）から帰還したリムル。しかしファルムス王国への内部工作は進行中。攻略を一任されているディアブロは、悪魔的な計略の全貌をリムルに披露する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/420-11_s3_p49/thumb001.png" />
 </programme>
+<programme channel="rizin" start="20261230121000 +0000" stop="20261230130000 +0000" catchup-id="9xmfNSmiVJLS8X">
+  <title>最強野郎Aチーム #2「強真、いざタイトルマッチへ」</title>
+  <desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2073_s10_p2/thumb001.png" />
+</programme>
 <programme channel="drama" start="20261230123000 +0000" stop="20261230143500 +0000" catchup-id="9QBhH8RNGnPQJB">
   <title>孤独のグルメS7 第9〜12話【無料1週間】</title>
   <desc>突然イム社長(ソン・シギョン)に呼び出された井之頭五郎(松重豊)は、1週間後、韓国へ向かう。用件は、韓国の伝統工芸品をヨーロッパで販売する新規事業の相談だった。全州(チョンジュ)をめぐるうち、韓国で何も食べていないことに気づいた五郎は、1人で店探しを始める。とはいえ初韓国...勘で店に入るも、韓国語が読めない五郎はなんの店かわからないまま適当に頼んでしまう。すると次から次へと小皿が運ばれ、極めつけは石鍋!おかずのテーマパークか!?...と思いきや、実はこれでビビンパを作る“セルフビビンパ”の店だった。</desc>
@@ -38388,6 +38443,11 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=1</des
   <title>スラムダンク #75〜86【無料ビデオ1週間】</title>
   <desc>後半に入って絶好調の流川は、仙道と同等の戦力としてシーソーゲームを展開していた｡その最中に3つ目のファウルを取られる三井｡4つ目のファウルを取られればベンチに戻らざるを得なくなるとあり、敵・味方とも三井のプレーに敏感になる｡しかしそれは3ファウルの魚住も同様だった。そして陵南が恐れたことがついに起こってしまう。花道のシュートをディフェンスした魚住が、4つ目のファウルを取られたのだ。魚住をコートから追い出したことで調子に乗った花道は、ディフェンス面でもオフェンス面でもエンジン全開状態。湘北は3点リードを守り、さらなる得点を目指す｡</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-33_s7_p75/thumb001.png" />
+</programme>
+<programme channel="anime-live2" start="20261230130000 +0000" stop="20261230190000 +0000" catchup-id="8fwRFBkpgugp2s">
+  <title>スーパーの裏でヤニ吸うふたり #1〜12【無料ビデオ1週間】</title>
+  <desc>社畜街道をひた走る中年男性・佐々木のひそやかな癒しは、愛煙する煙草と行きつけのスーパーで働く店員・山田さんの接客。仕事に疲れたある夜、奇抜な服装の女性・田山に「ここなら吸える」と声をかけられ――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/169-152_s1_p1/thumb001.png" />
 </programme>
 <programme channel="anime-special-2" start="20261230130000 +0000" stop="20261230190000 +0000" catchup-id="8cookje68cQyn7">
   <title>戦姫絶唱シンフォギアGX #1〜13【無料ビデオ1週間】</title>
@@ -38568,9 +38628,14 @@ HAYATA&amp;YO-HEY vs AMAKUSA&amp;宮脇純太 vs アレハンドロ&amp;カイ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s4_p6/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261230152500 +0000" stop="20261230170500 +0000" catchup-id="9QBhJLkk88pjCs">
-  <title>只野仁（2007年） 第1〜2話【無料1週間】</title>
+  <title>只野仁（2007年） 第1〜2話【無料2日間】</title>
   <desc>ある日、電王堂のコンピューターシステムが何者かにハッキングされ、プロジェクトの極秘ファイルが盗まれるという事件が発生する。セキュリティシステムの責任者は矢崎(つぶやきシロー)という社員だが、彼はここ最近、さなえ(長澤つぐみ)という女に入れ込んでおり、多額の借金まで背負っているという。只野(高橋克典)は黒川会長(梅宮辰夫)の命令を受け、さなえの正体を探るべく、森脇(永井大)と共に調査を開始するが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-17rmrd-czaku_s0_p1/thumb001.png" />
+</programme>
+<programme channel="rizin" start="20261230153000 +0000" stop="20261230160000 +0000" catchup-id="9xmehwfWDryLHd">
+  <title>シェイドゥラエフ / 秋元強真【超RIZIN.6出場選手】</title>
+  <desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p182/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261230154500 +0000" stop="20261230192500 +0000" catchup-id="8conQpLpgoSXQj">
   <title>【再】インカレ水泳2026 最終日 【2026.9.6】</title>
@@ -38610,6 +38675,11 @@ HAYATA&amp;YO-HEY vs AMAKUSA&amp;宮脇純太 vs アレハンドロ&amp;カイ�
 そんな月島をはじめとする、成金たちと卓を構える傀(根岸拓哉)。一発で、1000万円がかかる勝負においても、圧倒的な強さを誇る傀に成金たちは次第に追い詰められていく。だが、圧倒的な資産をもとに、攻めの麻雀をする成金たちは、ついには3人が聴牌までこぎつけ傀を追い詰める局面へと、漕ぎつける。安永(藤重政孝)はその全てを観察しながら、傀の強さの奥に隠された何かを感じ取る。
 一方、かつて一匹狼のギャンブラー・傀に大敗し、復讐を誓う江崎(趙珉和)は、月島たちが参加する高レートのマンション麻雀を偵察する。すると、そこで、傀の姿をみつけるや、江崎は傀が月島たちと卓を囲む映像を眺めながら、再び復讐の炎を燃やしていた――。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-73_s1_p2/thumb001.png" />
+</programme>
+<programme channel="rizin" start="20261230160000 +0000" stop="20261230210000 +0000" catchup-id="9xmfNkMZT8wmMh">
+  <title>超RIZIN.5 浪速の超復活祭り</title>
+  <desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p67/thumb001.png" />
 </programme>
 <programme channel="chibimaruko" start="20261230160000 +0000" stop="20261231000000 +0000" catchup-id="8j5kM7QzzaoB9h">
   <title>ちびまる子ちゃん 1期 #121〜136【無料ビデオ1週間】</title>
@@ -38866,7 +38936,7 @@ HIP HOP 界の“アニキ”たちと生バンドセッション。
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1078_s3_p1/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261230205500 +0000" stop="20261230220000 +0000" catchup-id="9QBhHjbZ5dgZH9">
-  <title>只野仁（2007年） 第2話【無料1週間】</title>
+  <title>只野仁（2007年） 第2話【無料2日間】</title>
   <desc>電王堂初の女性人事局長として社内外から注目を集めている恭子(田中美奈子)。しかし、彼女が就任してからというもの、不正行為で処分される社員が急増しているという。いったい彼女はどうやって社員の個人的な情報を入手しているのだろうか? まるで秘密警察のような彼女の強引なやり方に不安を感じた黒川会長(梅宮辰夫)は、只野(高橋克典)に恭子の調査を命じるのだが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-17rmrd-czaku_s0_p2/thumb001.png" />
 </programme>
@@ -38890,6 +38960,17 @@ HIP HOP 界の“アニキ”たちと生バンドセッション。
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47975/thumb001.png" />
+</programme>
+<programme channel="rizin" start="20261230210000 +0000" stop="20261231020000 +0000" catchup-id="9xmg3Z3cgQvCRm">
+  <title>超RIZIN.5 浪速の超復活祭り</title>
+  <desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p67/thumb001.png" />
+</programme>
+<programme channel="anime-live2" start="20261230210000 +0000" stop="20261231030000 +0000" catchup-id="8fwPusxZCCMH7u">
+  <title>ニワトリ・ファイター #1〜12【無料ビデオ1週間】</title>
+  <desc>ある街に降り立った、さすらいのニワトリ・ケイジ。そこで出会った老人と交流するなかで、巨大な化け物「鬼獣（きじゅう）」に妹を食われた過去を思い出す…。 そこに突如「鬼獣」が現れ、街を蹂躙！老人があわや踏みつぶされそうになった瞬間、ケイジがさっそうと立ちはだかった。
+「超絶トサカにくるぜ！！テメーを、 ブッ倒す！！！」</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/283-36_s1_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261230220000 +0000" stop="20261230230000 +0000" catchup-id="DGzx8roHaTiuzX">
   <title>CM</title>
@@ -39293,6 +39374,11 @@ https://www.winticket.jp/autorace/kawaguchi/racecard/2026122702?index=5</desc>
 キャサリンがともに行動をとるはめに...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-19_s2_p14/thumb001.png" />
 </programme>
+<programme channel="anime-live2" start="20261231030000 +0000" stop="20261231090000 +0000" catchup-id="8fwQagecRUKiBy">
+  <title>逃げ上手の若君 #1〜12【無料ビデオ1週間】</title>
+  <desc>時は元弘三年（1333年）鎌倉。世を治める鎌倉幕府執権の跡継ぎ・北条時行は、武士の子ながらも争いを好まぬ、心優しき少年であった。戦いと死こそが武士の名誉といわれる時代にありながら、武芸の稽古を嫌い、臆病者と囁かれ、逃げることと隠れることばかりが得意な時行。ある日、いつものように稽古から逃げ出した時行の前に現れたのは、怪しき神官・諏訪頼重。未来を見通す力を持つという頼重は、時行が「天を揺るがす英雄になる」と告げるのだった。嵐のような運命に翻弄される少年の、天下をかけた鬼ごっこが始まる——！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-227_s1_p1/thumb001.png" />
+</programme>
 <programme channel="abema-anime-2" start="20261231030000 +0000" stop="20261231161500 +0000" catchup-id="8fry2ZowcaufmZ">
   <title>葬送のフリーレン #1〜28【無料ビデオ1週間】</title>
   <desc>魔王を倒し王都へ凱旋した勇者ヒンメル一行。各々が冒険した10年を振り返りながらこれからの人生に想いを馳せる中、エルフのフリーレンは感慨にふけることもなく、また魔法探求へと旅立っていく。50年後、皆との約束のためフリーレンは再び王都へ。その再会をきっかけに、彼女は新たな旅へと向かうことに―。</desc>
@@ -39595,6 +39681,11 @@ https://www.winticket.jp/keirin/nagoya/racecard/2026123042/races?index=2</desc>
   <desc>堂上総合病院の創立100周年を翌年に控え、院長の森山卓(高嶋政伸)は広告会社と記念式典についての協議を進めていた。国会議員に都知事、果ては人気芸人まで呼んで盛大に催そうとする森山に事務長の桃井正一(小野武彦)は渋い顔。案の定、東京よつば銀行の融資課課長・花村玲子(石田ひかり)からも、式典のための融資、総額1400万円は無下に断られてしまう。
 実は2年前、周囲の反対を押し切って温泉を掘ろうとした森山。結局温泉は出ず、多額の損失を出した結果、堂上総合病院は2期連続の赤字経営となっていたのだ。玲子から「根本的な“体質改善”が必要なのでは」と問われ、森山は“体質改善”=経営改革に取り組むことに。しかし、いつものことながら的外れな方向に進んでいく森山の“体質改善”に、相良浩介(沢村一樹)や皆川和枝(伊藤蘭)は面倒が起こりそうな予感を抱くのだった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-116_s1_p40/thumb001.png" />
+</programme>
+<programme channel="anime-live2" start="20261231090000 +0000" stop="20261231150000 +0000" catchup-id="8fwRFVLfekJ9G3">
+  <title>逃げ上手の若君 第二期 #13〜24【無料ビデオ1週間】</title>
+  <desc>時は建武一年（1334年）信濃の国・諏訪。諏訪での暮らしにもすっかり慣れてきた時行は、ある日の会話から、鎌倉での食事を思い返す。由比ヶ浜でとれた新鮮な鯛に、伊豆のワサビと醤油をかけて食べるのが大好きだった。遠く離れた故郷に思いを馳せ、感傷的になる主君の様子を見た逃若党は、勢い込んで一路海へと馬を走らせる。一方鎌倉では、足利による新たな統治が始まっていた。いずれ鎌倉奪還の戦で立ちはだかるであろう彼らは、民衆から圧倒的な支持を得ており……。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-227_s2_p1/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261231094000 +0000" stop="20261231101500 +0000" catchup-id="8coo2tnn8i1Txs">
   <title>【再】ABEMAスポーツタイム#119</title>
