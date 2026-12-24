@@ -200,10 +200,6 @@
   <display-name>麻雀チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong/logo.png" />
 </channel>
-<channel id="mahjong-2">
-  <display-name>麻雀チャンネル2</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong-2/logo.png" />
-</channel>
 <channel id="monogatari">
   <display-name>物語シリーズチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/monogatari/logo.png" />
@@ -305,14 +301,6 @@ Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian 
 Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p609/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261217100000 +0000" stop="20261217170000 +0000" catchup-id="Ah7radiBMButaT">
-  <title>Liga M Daiwa Securities Furin Kazan x Klub Pertarungan Mahjong x Phoenix x Raiden</title>
-  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
-Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
-Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
-Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p610/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20261217110000 +0000" stop="20261217151500 +0000" catchup-id="8cZ2hCo8aASasq">
   <title>Batas waktu saya adalah 49 hari Episode 17-19</title>
@@ -750,25 +738,25 @@ Dalam episode ini, STACK THE PINK berbicara tentang lirik (LYRIC) dari &quot;Gif
 </programme>
 <programme channel="boatrace" start="20261217160000 +0000" stop="20261218060000 +0000" catchup-id="8conNhAwwjvvDm">
   <title>Program ditangguhkan</title>
-  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
-クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
-スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+  <desc>Program Unggulan 1 Tokimeki Fanfare KEDUA (setiap hari Jumat mulai jam 7 malam)
+Kuro-chan, Reina Tanaka, dan Rin Okabe akan memimpin para idola dan membentuk sebuah tim. Bersenang-senang berkompetisi untuk mendapatkan poin dengan prediksi dan kuis lomba perahu!
+Sorotannya bukan hanya studionya, tetapi juga proyek lokasi di mana para idola melakukan tur balap perahu di seluruh negeri!
  
-あなたの推しはどのチーム!?
+Tim manakah yang menjadi favoritmu?
  
-注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
-MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
-レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+Program unggulan 2 Surami SPLASH CAFE Cabang ke-2 (setiap hari Sabtu mulai jam 7 malam)
+MC Shingo Fujimori mengerjakan berbagai proyek dengan tamu berbeda setiap kali, berlatar di kafe tempat berkumpulnya para penggemar balap perahu utama!
+Selain prediksi balapan, kami juga menghadirkan pesona balap perahu, seperti ``Tantangan 12 Detik&#x27;&#x27; yang diberi nama berdasarkan jam besar di lintasan balap perahu, dan ``Dolce Hari Ini&#x27;&#x27; yang memperkenalkan pembalap muda terbaik!
  
-毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+Jangan lewatkan anggota yang berganti setiap minggu serta pembicaraan dan proyek yang hanya dapat dilihat di sini!
  
-注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
-ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+Program Unggulan 3 Snack Ripple (Minggu malam saat diadakan Midnight Boat Race)
+Di &quot;Snack Sazanami&quot;, tempat berkumpulnya orang-orang yang menyukai lomba perahu tengah malam, Miki Nishino dan Yuka Nishizawa akan mencoba prediksi lomba perahu tengah malam, permainan papan orisinal, dan proyek karaoke dengan tamu yang pernah mengunjungi toko! Juga akan ada aspek mendalam dari para tamu yang hanya bisa dilihat di sini!
  
-他にも毎週違ったコンテンツが盛りだくさん!
-週末のボートレースはABEMAで!
+Banyak konten lain yang berubah setiap minggunya!
+Balapan perahu akhir pekan di ABEMA!
  
-【提供】BOATRACE振興会</desc>
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p3/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20261217160500 +0000" stop="20261217180000 +0000" catchup-id="9HhvG1vNTZeg8f">
@@ -2357,9 +2345,9 @@ Pada saat ini, ikan bass mulai turun ke laut untuk bertelur. Bidik jalur dengan 
 </programme>
 <programme channel="boatrace" start="20261218060000 +0000" stop="20261218080000 +0000" catchup-id="8xENfFZmpzW5E7">
   <title>Siaran ulang “Tokimeki Fanfare SECOND” #36</title>
-  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
-準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
-ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <desc>Kuro-chan (Yasuda Dai Circus) dan idola senior Reina Tanaka dan Rin Okabe tampil sebagai MC setiap minggunya.
+Selain idola yang merupakan anggota semi-reguler, Kuro-chan, Reina Tanaka, dan Rin Okabe telah membentuk tim mereka sendiri!
+Tim bersaing dalam berbagai proyek seperti prediksi lomba perahu dan kuis lomba perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p36/thumb001.png" />
 </programme>
 <programme channel="family-anime-2" start="20261218060000 +0000" stop="20261218090000 +0000" catchup-id="B2fqnXhtHxyjvf">
@@ -2637,9 +2625,9 @@ Di bawah pemeriksaan ketat oleh panel juri bergengsi, pemenang yang berhasil lol
 </programme>
 <programme channel="boatrace" start="20261218080000 +0000" stop="20261218100000 +0000" catchup-id="AFJf3Run7gxvoR">
   <title>Siaran ulang “Tokimeki Fanfare SECOND” #37</title>
-  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
-準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
-ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <desc>Kuro-chan (Yasuda Dai Circus) dan idola senior Reina Tanaka dan Rin Okabe tampil sebagai MC setiap minggunya.
+Selain idola yang merupakan anggota semi-reguler, Kuro-chan, Reina Tanaka, dan Rin Okabe telah membentuk tim mereka sendiri!
+Tim bersaing dalam berbagai proyek seperti prediksi lomba perahu dan kuis lomba perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p37/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261218080000 +0000" stop="20261218120000 +0000" catchup-id="91MzDwkbiM2e8o">
@@ -2913,14 +2901,6 @@ Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, 
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p611/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261218100000 +0000" stop="20261218170000 +0000" catchup-id="Ah7rdMUUM7msNw">
-  <title>Liga M Daiwa Securities Furin Kazan x ABEMAS x Raiden x Bajak Laut</title>
-  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
-Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
-Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
-Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p612/thumb001.png" />
-</programme>
 <programme channel="asia-drama" start="20261218100500 +0000" stop="20261218120000 +0000" catchup-id="8cZmWRHEZbZGoR">
   <title>Connection Episode 15-17 [Dibintangi Ji Sung]</title>
   <desc>Jae-kyung mendengar dari Sang-wi kisah hari kematian Jun-seo. Sang-wi mengatakan bahwa saat dia berada di lift bersama Tae-jin, Jong-su, dan Ji-hyun, dia melihat Jun-seo terjatuh. Jae-kyung mengira Sang-wi sedang menyusun alibi.</desc>
@@ -3154,9 +3134,9 @@ https://www.winticket.jp/keirin/ogaki/racecard/2026121844/races?index=1</desc>
 </programme>
 <programme channel="boatrace" start="20261218120000 +0000" stop="20261218122000 +0000" catchup-id="9B9iG8V17CXZno">
   <title>HARI #1 Manami Shimizu</title>
-  <desc>ボートレーサーの「ある一日」に密着!
-彼らは今何を思い、走っているのか?
-ボートレースにかける青春の苦さと輝きが織りなす感動作【A DAY】</desc>
+  <desc>Sekilas tentang ``satu hari&#x27;&#x27; seorang pembalap perahu!
+Apa yang mereka pikirkan dan jalankan sekarang?
+Film menyentuh yang memadukan kepahitan dan kecerahan masa muda dalam balap perahu [A DAY]</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-332_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261218120000 +0000" stop="20261218123000 +0000" catchup-id="8conMUs3opfc5D">
@@ -3254,12 +3234,12 @@ Namun, pada saat itu, Aron, alien dari Pokkuru yang mendarat darurat di Bumi, sa
 </programme>
 <programme channel="boatrace" start="20261218122000 +0000" stop="20261218130000 +0000" catchup-id="9B9iJZSgop2wZH">
   <title>Kunci #3 [Makoto Busujima x Michihiko Ueki]</title>
-  <desc>憧れた夢を追った先が、想い描いたものであったのかどうか・・・
-それはその先を選んだ者飲みが知り得ることであり
-その先へ進んだ者のみが、答えを導き出せるのかも知れない
-ひたすらに夢を掴む努力、真っ直ぐに道を切り開く勇気
-その途中には挫折や諦め、さまざまな想いが雑然と芽生え
-その選択への鍵を紐解く</desc>
+  <desc>Saya bertanya-tanya apakah tujuan yang saya kejar setelah mimpi saya adalah apa yang saya bayangkan...
+Itu adalah sesuatu yang hanya diketahui oleh mereka yang memilih untuk melampauinya.
+Hanya mereka yang telah melampaui hal tersebut yang dapat memperoleh jawabannya.
+Upaya menggapai impian dengan sungguh-sungguh, keberanian mengukir jalan yang lurus
+Dalam perjalanannya, kemunduran, pengunduran diri, dan berbagai pemikiran muncul.
+Mengungkap kunci dari pilihan itu</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-314_s1_p3/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261218123000 +0000" stop="20261218130000 +0000" catchup-id="AFJf4eSZK1URH9">
@@ -3281,9 +3261,9 @@ Ini berisi momen-momen penuh gairah dari tur pertama yang emosional.</desc>
 </programme>
 <programme channel="boatrace" start="20261218130000 +0000" stop="20261218131000 +0000" catchup-id="9B9iFXtgJAVri3">
   <title>BOAT SCOOP #49 Latihan apa yang dilakukan pembalap perahu?</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Makan saat lomba, penyiar langsung, pertukaran suku cadang, cara tinggal di asrama, cara menjadi pembalap perahu, dll. Saya membuat video tentang pertanyaan-pertanyaan tentang balap perahu yang sulit dipahami dan tidak memiliki ringkasan. sendok perahu.
+Segala macam informasi tentang orang-orang yang terlibat dalam balap perahu, serta penjelasan teknik balapan yang belum diketahui secara mengejutkan!
+Kami akan mengklarifikasi secara menyeluruh!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p49/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261218130000 +0000" stop="20261218133000 +0000" catchup-id="8fry45QgAD5vdd">
@@ -3388,16 +3368,16 @@ Sementara itu, hari ketika rentenir yang diawasi Tess dan yang lainnya, yang men
 </programme>
 <programme channel="boatrace" start="20261218131000 +0000" stop="20261218132000 +0000" catchup-id="9B9iHwjdQjU7z7">
   <title>BOAT SCOOP #51 Apa itu helm emas?</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Makan saat lomba, penyiar langsung, pertukaran suku cadang, cara tinggal di asrama, cara menjadi pembalap perahu, dll. Saya membuat video tentang pertanyaan-pertanyaan tentang balap perahu yang sulit dipahami dan tidak memiliki ringkasan. sendok perahu.
+Segala macam informasi tentang orang-orang yang terlibat dalam balap perahu, serta penjelasan teknik balapan yang belum diketahui secara mengejutkan!
+Kami akan mengklarifikasi secara menyeluruh!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p51/thumb001.png" />
 </programme>
 <programme channel="boatrace" start="20261218132000 +0000" stop="20261218133500 +0000" catchup-id="9B9iFpvA2Fc3m9">
   <title>BOAT SCOOP#52 Saya ingin melihat apa yang terjadi di asrama pembalap wanita! 2 bagian pertama</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Makan saat lomba, penyiar langsung, pertukaran suku cadang, cara tinggal di asrama, cara menjadi pembalap perahu, dll. Saya membuat video tentang pertanyaan-pertanyaan tentang balap perahu yang sulit dipahami dan tidak memiliki ringkasan. sendok perahu.
+Segala macam informasi tentang orang-orang yang terlibat dalam balap perahu, serta penjelasan teknik balapan yang belum diketahui secara mengejutkan!
+Kami akan mengklarifikasi secara menyeluruh!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p52/thumb001.png" />
 </programme>
 <programme channel="abema-anime-3" start="20261218132800 +0000" stop="20261218133000 +0000" catchup-id="8frxz9BjvH2TaP">
@@ -3422,9 +3402,9 @@ Sementara itu, hari ketika rentenir yang diawasi Tess dan yang lainnya, yang men
 </programme>
 <programme channel="boatrace" start="20261218133500 +0000" stop="20261218135000 +0000" catchup-id="9B9iGSRmEsvPLK">
   <title>BOAT SCOOP#53 Saya ingin melihat apa yang terjadi di asrama pembalap wanita! bagian ke-2</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Makan saat lomba, penyiar langsung, pertukaran suku cadang, cara tinggal di asrama, cara menjadi pembalap perahu, dll. Saya membuat video tentang pertanyaan-pertanyaan tentang balap perahu yang sulit dipahami dan tidak memiliki ringkasan. sendok perahu.
+Segala macam informasi tentang orang-orang yang terlibat dalam balap perahu, serta penjelasan teknik balapan yang belum diketahui secara mengejutkan!
+Kami akan mengklarifikasi secara menyeluruh!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p53/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20261218133500 +0000" stop="20261218150000 +0000" catchup-id="8cZ4hvT9DpyDKD">
@@ -3462,9 +3442,9 @@ Sebuah variety show bincang-bincang di mana kamu bisa mengungkapkan perasaanmu y
 </programme>
 <programme channel="boatrace" start="20261218135000 +0000" stop="20261218140000 +0000" catchup-id="A5Xfn35ZounQfZ">
   <title>BOAT SCOOP #54 Apa tugas perwakilan atlet pada saat perlombaan?</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Makan saat lomba, penyiar langsung, pertukaran suku cadang, cara tinggal di asrama, cara menjadi pembalap perahu, dll. Saya membuat video tentang pertanyaan-pertanyaan tentang balap perahu yang sulit dipahami dan tidak memiliki ringkasan. sendok perahu.
+Segala macam informasi tentang orang-orang yang terlibat dalam balap perahu, serta penjelasan teknik balapan yang belum diketahui secara mengejutkan!
+Kami akan mengklarifikasi secara menyeluruh!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p54/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261218135000 +0000" stop="20261218151500 +0000" catchup-id="8frzKT9q4WEaxo">
@@ -3553,25 +3533,25 @@ Menungguku ketika aku tiba adalah seorang gadis bernama Tina yang tidak bisa men
 </programme>
 <programme channel="boatrace" start="20261218140000 +0000" stop="20261219060000 +0000" catchup-id="8conR89dQhbH3V">
   <title>Program ditangguhkan</title>
-  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
-クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
-スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+  <desc>Program Unggulan 1 Tokimeki Fanfare KEDUA (setiap hari Jumat mulai jam 7 malam)
+Kuro-chan, Reina Tanaka, dan Rin Okabe akan memimpin para idola dan membentuk sebuah tim. Bersenang-senang berkompetisi untuk mendapatkan poin dengan prediksi dan kuis lomba perahu!
+Sorotannya bukan hanya studionya, tetapi juga proyek lokasi di mana para idola melakukan tur balap perahu di seluruh negeri!
  
-あなたの推しはどのチーム!?
+Tim manakah yang menjadi favoritmu?
  
-注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
-MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
-レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+Program unggulan 2 Surami SPLASH CAFE Cabang ke-2 (setiap hari Sabtu mulai jam 7 malam)
+MC Shingo Fujimori mengerjakan berbagai proyek dengan tamu berbeda setiap kali, berlatar di kafe tempat berkumpulnya para penggemar balap perahu utama!
+Selain prediksi balapan, kami juga menghadirkan pesona balap perahu, seperti ``Tantangan 12 Detik&#x27;&#x27; yang diberi nama berdasarkan jam besar di lintasan balap perahu, dan ``Dolce Hari Ini&#x27;&#x27; yang memperkenalkan pembalap muda terbaik!
  
-毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+Jangan lewatkan anggota yang berganti setiap minggu serta pembicaraan dan proyek yang hanya dapat dilihat di sini!
  
-注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
-ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+Program Unggulan 3 Snack Ripple (Minggu malam saat diadakan Midnight Boat Race)
+Di &quot;Snack Sazanami&quot;, tempat berkumpulnya orang-orang yang menyukai lomba perahu tengah malam, Miki Nishino dan Yuka Nishizawa akan mencoba prediksi lomba perahu tengah malam, permainan papan orisinal, dan proyek karaoke dengan tamu yang pernah mengunjungi toko! Juga akan ada aspek mendalam dari para tamu yang hanya bisa dilihat di sini!
  
-他にも毎週違ったコンテンツが盛りだくさん!
-週末のボートレースはABEMAで!
+Banyak konten lain yang berubah setiap minggunya!
+Balapan perahu akhir pekan di ABEMA!
  
-【提供】BOATRACE振興会</desc>
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p3/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261218140500 +0000" stop="20261218150500 +0000" catchup-id="8fs1igwiyvsJQ7">
@@ -5484,11 +5464,11 @@ Bertempat di perairan Shizuoka, Chiba, dan Ibaraki, game ini menargetkan target 
 </programme>
 <programme channel="boatrace" start="20261219060000 +0000" stop="20261219080000 +0000" catchup-id="9B9iJFauqW1Xio">
   <title>“Surami SPLASH CAFE Cabang ke-2” #36 disiarkan ulang</title>
-  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
-ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+  <desc>MC Shingo Fujimori (Oriental Radio) akan berperan sebagai pemilik kafe, dan staf kafe seperti idola pria tampan dan aktor 2.5D akan muncul setiap minggu untuk mengerjakan berbagai proyek!
+Selain prediksi balap perahu, juga akan ada proyek VTR di mana para pria tampan memperkenalkan hot spot di sekitar jalur balap perahu, dan pengenalan Dolce dengan citra seorang pembalap!
 
-週末のボートレースはABEMAで!
-【提供】BOATRACE振興会</desc>
+Balapan perahu akhir pekan di ABEMA!
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p36/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261219060000 +0000" stop="20261219080000 +0000" catchup-id="B9BpYgX5ZjgBDh">
@@ -5759,11 +5739,11 @@ Pada musim ini, ketika ikan berpindah dari laut pedalaman ke laut lepas, kunciny
 </programme>
 <programme channel="boatrace" start="20261219080000 +0000" stop="20261219100000 +0000" catchup-id="AFJf4LhoeAF3Qb">
   <title>“Surami SPLASH CAFE Cabang ke-2” #37 disiarkan ulang</title>
-  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
-ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+  <desc>MC Shingo Fujimori (Oriental Radio) akan berperan sebagai pemilik kafe, dan staf kafe seperti idola pria tampan dan aktor 2.5D akan muncul setiap minggu untuk mengerjakan berbagai proyek!
+Selain prediksi balap perahu, juga akan ada proyek VTR di mana para pria tampan memperkenalkan hot spot di sekitar jalur balap perahu, dan pengenalan Dolce dengan citra seorang pembalap!
 
-週末のボートレースはABEMAで!
-【提供】BOATRACE振興会</desc>
+Balapan perahu akhir pekan di ABEMA!
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p37/thumb001.png" />
 </programme>
 <programme channel="family-anime-2" start="20261219080000 +0000" stop="20261219113000 +0000" catchup-id="B2fqjCJ6avMaxP">
@@ -6282,11 +6262,11 @@ Berdasarkan konsep tersebut, program ramalan cuaca ini menyiarkan informasi cuac
 </programme>
 <programme channel="boatrace" start="20261219120000 +0000" stop="20261219122000 +0000" catchup-id="9B9iHe2KSNm58B">
   <title>Pembalap perahu ini luar biasa #3 Kaori Uotani</title>
-  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
-ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
-プロならではの独自の着眼点。
-ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
-ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <desc>Sebuah program di mana pembalap perahu memperkenalkan ``pembalap luar biasa&#x27;&#x27; yang ditemukan dari sudut pandang sesama profesional.
+Pembalap dengan tikungan luar biasa, pembalap dengan start luar biasa, pembalap dengan penyesuaian motor luar biasa, dll.
+Sudut pandang unik yang unik bagi para profesional.
+Pembalap perahu bekerja keras melawan satu sama lain dan bertujuan untuk mencapai tingkat yang lebih tinggi.
+Apa arti “pikiran, keterampilan, dan tubuh” bagi seorang pembalap perahu?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p130/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261219120000 +0000" stop="20261219123000 +0000" catchup-id="8cZkqcv8tAxjSf">
@@ -6425,8 +6405,8 @@ Berdasarkan konsep tersebut, program ramalan cuaca ini menyiarkan informasi cuac
 </programme>
 <programme channel="boatrace" start="20261219122000 +0000" stop="20261219130000 +0000" catchup-id="9B9iH38ZkG29Zh">
   <title>Konten VTR spesial Timur Barat 2026</title>
-  <desc>次世代を担う若手人気男性タレントとボートレーサーが東京スカイツリーを舞台にボートレースにまつわるバラエティ企画に挑戦!
-さらに、ボートレースのピット裏にも潜入!戦いの場のリアルとは!?</desc>
+  <desc>Bakat pria muda populer dan pembalap perahu yang akan memimpin generasi berikutnya akan menghadapi tantangan berbagai proyek terkait balap perahu di Tokyo Sky Tree!
+Selanjutnya, menyelinap ke dalam lubang di belakang lomba perahu! Apa realita di medan perang?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-361_s1_p500/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261219123000 +0000" stop="20261219125700 +0000" catchup-id="8cZkqvHY1khRks">
@@ -6477,9 +6457,9 @@ Sebuah variety show bincang-bincang di mana kamu bisa mengungkapkan perasaanmu y
 </programme>
 <programme channel="boatrace" start="20261219130000 +0000" stop="20261219131000 +0000" catchup-id="A5Xfm7w8ZVTSz3">
   <title>BOAT SCOOP #43 Apa yang Anda lakukan pada hari sebelum inspeksi?</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Makan saat lomba, penyiar langsung, pertukaran suku cadang, cara tinggal di asrama, cara menjadi pembalap perahu, dll. Saya membuat video tentang pertanyaan-pertanyaan tentang balap perahu yang sulit dipahami dan tidak memiliki ringkasan. sendok perahu.
+Segala macam informasi tentang orang-orang yang terlibat dalam balap perahu, serta penjelasan teknik balapan yang belum diketahui secara mengejutkan!
+Kami akan mengklarifikasi secara menyeluruh!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p43/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261219130000 +0000" stop="20261219133000 +0000" catchup-id="8cZkntd4NUkSUP">
@@ -6573,16 +6553,16 @@ Anda dapat menonton program ini sesering yang Anda mau dengan ABEMA Premium! Int
 </programme>
 <programme channel="boatrace" start="20261219131000 +0000" stop="20261219132000 +0000" catchup-id="A5XfpTcrW6ZLrB">
   <title>BOAT SCOOP#44 Apa yang kamu makan di asrama?</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Makan saat lomba, penyiar langsung, pertukaran suku cadang, cara tinggal di asrama, cara menjadi pembalap perahu, dll. Saya membuat video tentang pertanyaan-pertanyaan tentang balap perahu yang sulit dipahami dan tidak memiliki ringkasan. sendok perahu.
+Segala macam informasi tentang orang-orang yang terlibat dalam balap perahu, serta penjelasan teknik balapan yang belum diketahui secara mengejutkan!
+Kami akan mengklarifikasi secara menyeluruh!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p44/thumb001.png" />
 </programme>
 <programme channel="boatrace" start="20261219132000 +0000" stop="20261219133000 +0000" catchup-id="9B9iKA1XRVxVdH">
   <title>BOAT SCOOP#45 Saya ingin melihat hari pertama pertandingan debut!</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Makan saat lomba, penyiar langsung, pertukaran suku cadang, cara tinggal di asrama, cara menjadi pembalap perahu, dll. Saya membuat video tentang pertanyaan-pertanyaan tentang balap perahu yang sulit dipahami dan tidak memiliki ringkasan. sendok perahu.
+Segala macam informasi tentang orang-orang yang terlibat dalam balap perahu, serta penjelasan teknik balapan yang belum diketahui secara mengejutkan!
+Kami akan mengklarifikasi secara menyeluruh!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p45/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261219132000 +0000" stop="20261219155000 +0000" catchup-id="8cZknHBPdGxgm5">
@@ -6597,9 +6577,9 @@ Anda dapat menonton program ini sesering yang Anda mau dengan ABEMA Premium! Int
 </programme>
 <programme channel="boatrace" start="20261219133000 +0000" stop="20261219134000 +0000" catchup-id="9B9iHLotXZ1ijy">
   <title>BOAT SCOOP#46 Saya ingin melihat apa yang terjadi di asrama pembalap wanita!</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Makan saat lomba, penyiar langsung, pertukaran suku cadang, cara tinggal di asrama, cara menjadi pembalap perahu, dll. Saya membuat video tentang pertanyaan-pertanyaan tentang balap perahu yang sulit dipahami dan tidak memiliki ringkasan. sendok perahu.
+Segala macam informasi tentang orang-orang yang terlibat dalam balap perahu, serta penjelasan teknik balapan yang belum diketahui secara mengejutkan!
+Kami akan mengklarifikasi secara menyeluruh!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p46/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261219133000 +0000" stop="20261219140000 +0000" catchup-id="8cZkntYaYTaqs5">
@@ -6629,9 +6609,9 @@ Anda dapat menonton program ini sesering yang Anda mau dengan ABEMA Premium! Int
 </programme>
 <programme channel="boatrace" start="20261219134000 +0000" stop="20261219135000 +0000" catchup-id="9B9iG8jx2ayeCX">
   <title>BOAT SCOOP #47 Apa sajakah alat kerja seorang pembalap perahu?</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Makan saat lomba, penyiar langsung, pertukaran suku cadang, cara tinggal di asrama, cara menjadi pembalap perahu, dll. Saya membuat video tentang pertanyaan-pertanyaan tentang balap perahu yang sulit dipahami dan tidak memiliki ringkasan. sendok perahu.
+Segala macam informasi tentang orang-orang yang terlibat dalam balap perahu, serta penjelasan teknik balapan yang belum diketahui secara mengejutkan!
+Kami akan mengklarifikasi secara menyeluruh!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p47/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261219134500 +0000" stop="20261219155000 +0000" catchup-id="8xENeLBufFpTiP">
@@ -6641,9 +6621,9 @@ Anda dapat menonton program ini sesering yang Anda mau dengan ABEMA Premium! Int
 </programme>
 <programme channel="boatrace" start="20261219135000 +0000" stop="20261219140000 +0000" catchup-id="A5XfkX3NyvFMZq">
   <title>BOAT SCOOP #48 Apa yang dimaksud dengan kemiringan 3 derajat?</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Makan saat lomba, penyiar langsung, pertukaran suku cadang, cara tinggal di asrama, cara menjadi pembalap perahu, dll. Saya membuat video tentang pertanyaan-pertanyaan tentang balap perahu yang sulit dipahami dan tidak memiliki ringkasan. sendok perahu.
+Segala macam informasi tentang orang-orang yang terlibat dalam balap perahu, serta penjelasan teknik balapan yang belum diketahui secara mengejutkan!
+Kami akan mengklarifikasi secara menyeluruh!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p48/thumb001.png" />
 </programme>
 <programme channel="anime-live2" start="20261219135000 +0000" stop="20261219195000 +0000" catchup-id="9Rg6TkSRuXEEQF">
@@ -6740,25 +6720,25 @@ Sebuah variety show bincang-bincang di mana kamu bisa mengungkapkan perasaanmu y
 </programme>
 <programme channel="boatrace" start="20261219140000 +0000" stop="20261220060000 +0000" catchup-id="8conNQ6yvKy6fq">
   <title>Program ditangguhkan</title>
-  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
-クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
-スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+  <desc>Program Unggulan 1 Tokimeki Fanfare KEDUA (setiap hari Jumat mulai jam 7 malam)
+Kuro-chan, Reina Tanaka, dan Rin Okabe akan memimpin para idola dan membentuk sebuah tim. Bersenang-senang berkompetisi untuk mendapatkan poin dengan prediksi dan kuis lomba perahu!
+Sorotannya bukan hanya studionya, tetapi juga proyek lokasi di mana para idola melakukan tur balap perahu di seluruh negeri!
  
-あなたの推しはどのチーム!?
+Tim manakah yang menjadi favoritmu?
  
-注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
-MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
-レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+Program unggulan 2 Surami SPLASH CAFE Cabang ke-2 (setiap hari Sabtu mulai jam 7 malam)
+MC Shingo Fujimori mengerjakan berbagai proyek dengan tamu berbeda setiap kali, berlatar di kafe tempat berkumpulnya para penggemar balap perahu utama!
+Selain prediksi balapan, kami juga menghadirkan pesona balap perahu, seperti ``Tantangan 12 Detik&#x27;&#x27; yang diberi nama berdasarkan jam besar di lintasan balap perahu, dan ``Dolce Hari Ini&#x27;&#x27; yang memperkenalkan pembalap muda terbaik!
  
-毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+Jangan lewatkan anggota yang berganti setiap minggu serta pembicaraan dan proyek yang hanya dapat dilihat di sini!
  
-注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
-ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+Program Unggulan 3 Snack Ripple (Minggu malam saat diadakan Midnight Boat Race)
+Di &quot;Snack Sazanami&quot;, tempat berkumpulnya orang-orang yang menyukai lomba perahu tengah malam, Miki Nishino dan Yuka Nishizawa akan mencoba prediksi lomba perahu tengah malam, permainan papan orisinal, dan proyek karaoke dengan tamu yang pernah mengunjungi toko! Juga akan ada aspek mendalam dari para tamu yang hanya bisa dilihat di sini!
  
-他にも毎週違ったコンテンツが盛りだくさん!
-週末のボートレースはABEMAで!
+Banyak konten lain yang berubah setiap minggunya!
+Balapan perahu akhir pekan di ABEMA!
  
-【提供】BOATRACE振興会</desc>
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p3/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261219140200 +0000" stop="20261219143000 +0000" catchup-id="8j5kHnHbLyo8zB">
@@ -8739,14 +8719,14 @@ Karena suhu air lebih tinggi dari biasanya, umpannya tidak terlalu dekat dengan 
 </programme>
 <programme channel="boatrace" start="20261220060000 +0000" stop="20261220080000 +0000" catchup-id="8xENhfbh2eN8yV">
   <title>“Makanan Sazanami” #63 disiarkan ulang</title>
-  <desc>ミッドナイトボートレースに熱狂する人達が集まる「スナックさざなみ」。
+  <desc>``Snack Sazanami&#x27;&#x27; adalah tempat berkumpulnya orang-orang yang menyukai Balap Perahu Tengah Malam.
 
-日曜日にミッドナイトボートレースが開催されている日だけ開店(放送)します!
-毎回新しいゲストを迎え、様々な企画で大盛りあがり!
+Kami hanya buka (siaran) pada hari Minggu saat Midnight Boat Race sedang diadakan!
+Kami menyambut tamu baru setiap saat dan bersenang-senang dengan berbagai proyek!
 
-さらに、ここでしか見れないゲストのディープな1面も!?
+Selain itu, ada juga sisi dalam dari tamu yang hanya bisa dilihat di sini!?
 
-【提供】BOATRACE振興会</desc>
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-229_s1_p64/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261220060000 +0000" stop="20261220080000 +0000" catchup-id="B9BpbiZyFThngw">
@@ -9002,14 +8982,14 @@ Telusuri “Saluran Resmi [Anime] Atashinchi” di YouTube!</desc>
 </programme>
 <programme channel="boatrace" start="20261220080000 +0000" stop="20261220100000 +0000" catchup-id="AFJf11J2ACgYis">
   <title>“Makanan Sazanami” #64 disiarkan ulang</title>
-  <desc>ミッドナイトボートレースに熱狂する人達が集まる「スナックさざなみ」。
+  <desc>``Snack Sazanami&#x27;&#x27; adalah tempat berkumpulnya orang-orang yang menyukai Balap Perahu Tengah Malam.
 
-日曜日にミッドナイトボートレースが開催されている日だけ開店(放送)します!
-毎回新しいゲストを迎え、様々な企画で大盛りあがり!
+Kami hanya buka (siaran) pada hari Minggu saat Midnight Boat Race sedang diadakan!
+Kami menyambut tamu baru setiap saat dan bersenang-senang dengan berbagai proyek!
 
-さらに、ここでしか見れないゲストのディープな1面も!?
+Selain itu, ada juga sisi dalam dari tamu yang hanya bisa dilihat di sini!?
 
-【提供】BOATRACE振興会</desc>
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-229_s1_p65/thumb001.png" />
 </programme>
 <programme channel="isekai-anime-3" start="20261220080000 +0000" stop="20261220140000 +0000" catchup-id="B9BpccpC9NYcCo">
@@ -9177,9 +9157,9 @@ Ini berisi momen-momen penuh gairah dari tur pertama yang emosional.</desc>
 </programme>
 <programme channel="boatrace" start="20261220100000 +0000" stop="20261220103000 +0000" catchup-id="A5XfoYhNJjn135">
   <title>Botto Joshi Banana Day #41 Ikumi Nishioka, Haruki Inoue, Shinshin Kashiha</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p41/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261220100000 +0000" stop="20261220110000 +0000" catchup-id="DGzvorYsWtgkCF">
@@ -9247,9 +9227,9 @@ Sebuah program yang membuat olahraga semakin menyenangkan!</desc>
 </programme>
 <programme channel="boatrace" start="20261220103000 +0000" stop="20261220110000 +0000" catchup-id="9B9iFqY27UqcVD">
   <title>Samar-samar Gadis Hari Pisang #42 Rika Takei, Honoka Sato, Rin Tagami</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p42/thumb001.png" />
 </programme>
 <programme channel="isekai-anime-4" start="20261220103000 +0000" stop="20261220170000 +0000" catchup-id="ABqrChcmyEt5vf">
@@ -9284,12 +9264,12 @@ Sebagian disediakan oleh: Pusat Promosi Olahraga Jepang, Badan Administratif Ind
 </programme>
 <programme channel="boatrace" start="20261220110000 +0000" stop="20261220113500 +0000" catchup-id="A5Xfkp4sABUsC3">
   <title>Kunci #2 [Yuki Chihara x Michihiko Ueki]</title>
-  <desc>憧れた夢を追った先が、想い描いたものであったのかどうか・・・
-それはその先を選んだ者飲みが知り得ることであり
-その先へ進んだ者のみが、答えを導き出せるのかも知れない
-ひたすらに夢を掴む努力、真っ直ぐに道を切り開く勇気
-その途中には挫折や諦め、さまざまな想いが雑然と芽生え
-その選択への鍵を紐解く</desc>
+  <desc>Saya bertanya-tanya apakah tujuan yang saya kejar setelah mimpi saya adalah apa yang saya bayangkan...
+Itu adalah sesuatu yang hanya diketahui oleh mereka yang memilih untuk melampauinya.
+Hanya mereka yang telah melampaui hal tersebut yang dapat memperoleh jawabannya.
+Upaya menggapai impian dengan sungguh-sungguh, keberanian mengukir jalan yang lurus
+Dalam perjalanannya, kemunduran, pengunduran diri, dan berbagai pemikiran muncul.
+Mengungkap kunci dari pilihan itu</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-314_s1_p2/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261220110000 +0000" stop="20261220115700 +0000" catchup-id="CtNHQBY2i3UhH9">
@@ -9436,10 +9416,10 @@ https://www.winticket.jp/keirin/ogaki/racecard/2026121844/races?index=3</desc>
 </programme>
 <programme channel="boatrace" start="20261220113500 +0000" stop="20261220115000 +0000" catchup-id="9B9iFE9PavCejZ">
   <title>TANTANGAN Pembalap Muda #1 Terunori Miyanohara vs Daiki Takeshita</title>
-  <desc>ボートレーサーに必要な”様々なスキル”が試される!?
-ヤングレーサーCHALLENGEMATCH企画はパーティーゲーム対決や料理対決、
-スポーツ対決にクイズ対決と盛りだくさん!
-ボートレース初心者からファンの方まで楽しめる、ボートレーサーの意外な魅力を発見できるコンテンツです!</desc>
+  <desc>“Berbagai keterampilan” yang diperlukan untuk pembalap perahu akan diuji!?
+Proyek Young Racer CHALLENGEMATCH mencakup pertarungan permainan pesta, pertarungan memasak,
+Banyak kompetisi olahraga, kompetisi kuis, dan banyak lagi!
+Konten ini dapat dinikmati oleh semua orang mulai dari pemula balap perahu hingga penggemar, dan memungkinkan Anda menemukan pesona tak terduga dari pembalap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-315_s1_p1/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261220113500 +0000" stop="20261220120000 +0000" catchup-id="9LvhXECiNJEUdM">
@@ -9454,10 +9434,10 @@ https://www.winticket.jp/keirin/ogaki/racecard/2026121844/races?index=3</desc>
 </programme>
 <programme channel="boatrace" start="20261220115000 +0000" stop="20261220120000 +0000" catchup-id="9B9iFXaGnAwxbq">
   <title>TANTANGAN Pembalap Muda #2 Masaya Onoe vs Motoki Kurono</title>
-  <desc>ボートレーサーに必要な”様々なスキル”が試される!?
-ヤングレーサーCHALLENGEMATCH企画はパーティーゲーム対決や料理対決、
-スポーツ対決にクイズ対決と盛りだくさん!
-ボートレース初心者からファンの方まで楽しめる、ボートレーサーの意外な魅力を発見できるコンテンツです!</desc>
+  <desc>“Berbagai keterampilan” yang diperlukan untuk pembalap perahu akan diuji!?
+Proyek Young Racer CHALLENGEMATCH mencakup pertarungan permainan pesta, pertarungan memasak,
+Banyak kompetisi olahraga, kompetisi kuis, dan banyak lagi!
+Konten ini dapat dinikmati oleh semua orang mulai dari pemula balap perahu hingga penggemar, dan memungkinkan Anda menemukan pesona tak terduga dari pembalap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-315_s1_p2/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261220115700 +0000" stop="20261220130000 +0000" catchup-id="9QBhF1DAydYghV">
@@ -9477,9 +9457,9 @@ Keajaiban peremajaan setelah menahan sakit parah! ?</desc>
 </programme>
 <programme channel="boatrace" start="20261220120000 +0000" stop="20261220123000 +0000" catchup-id="9B9iEvG7y5wmKD">
   <title>[Versi lengkap dengan adegan yang belum pernah dirilis ditambahkan] Wawancara pembalap emas Yuki Chihara SP di Okayama</title>
-  <desc>ボートレースチャンネルで放送されたグランプリ特番「SGグランプリ開幕SP MATSURIだワッショイ! -ボートレース頂上決戦-」からゴールデンレーサー茅原悠紀選手のインタビューVTRの完全版!
-MATSURIの小野寺翼と、ボートレース解説者のLLR福田が、ゴールデンレーサー茅原悠紀選手の別荘に潜入!
-こだわりの秘密基地を紹介するとともに、茅原選手のレースにかける想いを徹底インタビュー!</desc>
+  <desc>Versi lengkap wawancara VTR Pembalap Emas Yuki Chihara dari program spesial Grand Prix &quot;SG Grand Prix Pembukaan SP MATSURI da Washoi! -Boat Race Summit Showdown-&quot; disiarkan di Boat Race Channel!
+Tsubasa Onodera dari MATSURI dan komentator balap perahu LLR Fukuda menyelinap ke vila pembalap emas Yuki Chihara!
+Selain memperkenalkan markas rahasia khusus kami, kami juga melakukan wawancara menyeluruh tentang pemikiran Chihara tentang balap!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-343_s1_p601/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261220120000 +0000" stop="20261220124500 +0000" catchup-id="9B9iFq7XHLimfV">
@@ -9593,8 +9573,8 @@ Peselancar profesional top Jepang berkumpul di Sendai Shinko, Kota Sendai, Prefe
 </programme>
 <programme channel="boatrace" start="20261220123000 +0000" stop="20261220130000 +0000" catchup-id="9B9iFXri1T32Ab">
   <title>[Versi lengkap dengan adegan yang belum dirilis ditambahkan] Tur untuk menikmati balap perahu Suminoe dan jalan-jalan di Osaka</title>
-  <desc>ボートレースチャンネルで放送されたグランプリ特番「SGグランプリ開幕SP MATSURIだワッショイ! -ボートレース頂上決戦-」からボートレース住之江を満喫するツアーの完全版を放送!
-ABEMAアナウンサーの西澤由夏と、ボートレース解説者のLLR福田がボートレース住之江をはじめとした大阪の観光地を徹底リサーチ!1日で楽しめる最高の旅のプランとは!?</desc>
+  <desc>Versi lengkap tur menikmati balap perahu Suminoe akan disiarkan dari program spesial Grand Prix &quot;SG Grand Prix Opening SP MATSURI da Washoi! -Boat Race Summit Showdown-&quot; yang disiarkan di Boat Race Channel!
+Penyiar ABEMA Yuka Nishizawa dan komentator lomba perahu LLR Fukuda meneliti secara menyeluruh tempat-tempat wisata di Osaka termasuk lomba perahu Suminoe! Apa rencana perjalanan terbaik untuk dinikmati dalam satu hari?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-343_s1_p602/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261220123000 +0000" stop="20261220130000 +0000" catchup-id="AFJf3jJ9EgeULF">
@@ -9625,8 +9605,8 @@ Artis mana yang akan memenangkan Grand Prize bergengsi?</desc>
 </programme>
 <programme channel="boatrace" start="20261220130000 +0000" stop="20261220131500 +0000" catchup-id="9B9iKTdshZCvdm">
   <title>Penelitian Dua Percikan #1 Edogawa</title>
-  <desc>波乗りSPLASH CAFÉのスタッフが全国のボートレース場周辺のスポットをリサーチ!
-注目のスイーツやアクティビティー、施設などをご案内。</desc>
+  <desc>Staf Surf Riding SPLASH CAFÉ meneliti tempat-tempat di sekitar kursus balap perahu di seluruh negeri!
+Informasi tentang manisan populer, aktivitas, fasilitas, dll.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-308_s1_p501/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261220130000 +0000" stop="20261220133000 +0000" catchup-id="8cZkrESmLDLqvf">
@@ -9750,8 +9730,8 @@ Sementara itu, di wilayah Kanto, diketahui bahwa Takamori (Musashiken) Keijin-ka
 </programme>
 <programme channel="boatrace" start="20261220131500 +0000" stop="20261220133500 +0000" catchup-id="9B9iKUGE7ErqB5">
   <title>Splash Research untuk Dua #2 Tamagawa</title>
-  <desc>波乗りSPLASH CAFÉのスタッフが全国のボートレース場周辺のスポットをリサーチ!
-注目のスイーツやアクティビティー、施設などをご案内。</desc>
+  <desc>Staf Surf Riding SPLASH CAFÉ meneliti tempat-tempat di sekitar kursus balap perahu di seluruh negeri!
+Informasi tentang manisan populer, aktivitas, fasilitas, dll.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-308_s1_p502/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261220132500 +0000" stop="20261220154500 +0000" catchup-id="8frxyr2Bmbyc8X">
@@ -9795,8 +9775,8 @@ Selami topik hangat terkini di dunia HIPHOP!</desc>
 </programme>
 <programme channel="boatrace" start="20261220133500 +0000" stop="20261220140000 +0000" catchup-id="8xENfFxht3yVNF">
   <title>Penelitian Dua Percikan #3 Hari Ini</title>
-  <desc>波乗りSPLASH CAFÉのスタッフが全国のボートレース場周辺のスポットをリサーチ!
-注目のスイーツやアクティビティー、施設などをご案内。</desc>
+  <desc>Staf Surf Riding SPLASH CAFÉ meneliti tempat-tempat di sekitar kursus balap perahu di seluruh negeri!
+Informasi tentang manisan populer, aktivitas, fasilitas, dll.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-308_s1_p503/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261220134500 +0000" stop="20261221024300 +0000" catchup-id="9QBhGWZvwjFopK">
@@ -9901,25 +9881,25 @@ Lovell mendengar kabar mantan pengawalnya, Alberto, dan memutuskan untuk kembali
 </programme>
 <programme channel="boatrace" start="20261220140000 +0000" stop="20261221060000 +0000" catchup-id="8gVsyPAQWw16RV">
   <title>Program ditangguhkan</title>
-  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
-クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
-スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+  <desc>Program Unggulan 1 Tokimeki Fanfare KEDUA (setiap hari Jumat mulai jam 7 malam)
+Kuro-chan, Reina Tanaka, dan Rin Okabe akan memimpin para idola dan membentuk sebuah tim. Bersenang-senang berkompetisi untuk mendapatkan poin dengan prediksi dan kuis lomba perahu!
+Sorotannya bukan hanya studionya, tetapi juga proyek lokasi di mana para idola melakukan tur balap perahu di seluruh negeri!
  
-あなたの推しはどのチーム!?
+Tim manakah yang menjadi favoritmu?
  
-注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
-MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
-レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+Program unggulan 2 Surami SPLASH CAFE Cabang ke-2 (setiap hari Sabtu mulai jam 7 malam)
+MC Shingo Fujimori mengerjakan berbagai proyek dengan tamu berbeda setiap kali, berlatar di kafe tempat berkumpulnya para penggemar balap perahu utama!
+Selain prediksi balapan, kami juga menghadirkan pesona balap perahu, seperti ``Tantangan 12 Detik&#x27;&#x27; yang diberi nama berdasarkan jam besar di lintasan balap perahu, dan ``Dolce Hari Ini&#x27;&#x27; yang memperkenalkan pembalap muda terbaik!
  
-毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+Jangan lewatkan anggota yang berganti setiap minggu serta pembicaraan dan proyek yang hanya dapat dilihat di sini!
  
-注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
-ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+Program Unggulan 3 Snack Ripple (Minggu malam saat diadakan Midnight Boat Race)
+Di &quot;Snack Sazanami&quot;, tempat berkumpulnya orang-orang yang menyukai lomba perahu tengah malam, Miki Nishino dan Yuka Nishizawa akan mencoba prediksi lomba perahu tengah malam, permainan papan orisinal, dan proyek karaoke dengan tamu yang pernah mengunjungi toko! Juga akan ada aspek mendalam dari para tamu yang hanya bisa dilihat di sini!
  
-他にも毎週違ったコンテンツが盛りだくさん!
-週末のボートレースはABEMAで!
+Banyak konten lain yang berubah setiap minggunya!
+Balapan perahu akhir pekan di ABEMA!
  
-【提供】BOATRACE振興会</desc>
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p3/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20261220141000 +0000" stop="20261220160500 +0000" catchup-id="ABqrCQnenNUuB5">
@@ -11794,9 +11774,9 @@ Pegunungan berubah warna dan tampak seperti musim dingin. Meskipun saat ini pena
 </programme>
 <programme channel="boatrace" start="20261221060000 +0000" stop="20261221080000 +0000" catchup-id="AFJf42sXYTWmSX">
   <title>Siaran ulang “Tokimeki Fanfare SECOND” #37</title>
-  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
-準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
-ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <desc>Kuro-chan (Yasuda Dai Circus) dan idola senior Reina Tanaka dan Rin Okabe tampil sebagai MC setiap minggunya.
+Selain idola yang merupakan anggota semi-reguler, Kuro-chan, Reina Tanaka, dan Rin Okabe telah membentuk tim mereka sendiri!
+Tim bersaing dalam berbagai proyek seperti prediksi lomba perahu dan kuis lomba perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p37/thumb001.png" />
 </programme>
 <programme channel="family-anime-2" start="20261221060000 +0000" stop="20261221090000 +0000" catchup-id="8fry1fMyWA31zP">
@@ -12043,11 +12023,11 @@ Selama musim dingin ketika suhu air rendah, usahakan mencari perairan dalam deng
 </programme>
 <programme channel="boatrace" start="20261221080000 +0000" stop="20261221100000 +0000" catchup-id="AFJf1JiuTzxgjR">
   <title>“Surami SPLASH CAFE Cabang ke-2” #37 disiarkan ulang</title>
-  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
-ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+  <desc>MC Shingo Fujimori (Oriental Radio) akan berperan sebagai pemilik kafe, dan staf kafe seperti idola pria tampan dan aktor 2.5D akan muncul setiap minggu untuk mengerjakan berbagai proyek!
+Selain prediksi balap perahu, juga akan ada proyek VTR di mana para pria tampan memperkenalkan hot spot di sekitar jalur balap perahu, dan pengenalan Dolce dengan citra seorang pembalap!
 
-週末のボートレースはABEMAで!
-【提供】BOATRACE振興会</desc>
+Balapan perahu akhir pekan di ABEMA!
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p37/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261221080000 +0000" stop="20261221120000 +0000" catchup-id="A5XfkWTxiA77Ku">
@@ -12264,9 +12244,9 @@ Pertandingan kontrak 8 -58,5kg Ryudai Ishida vs. Dausayam Wohwanchai</desc>
 </programme>
 <programme channel="boatrace" start="20261221100000 +0000" stop="20261221102000 +0000" catchup-id="9B9iEvYZJuZf2F">
   <title>HARI #1 Manami Shimizu</title>
-  <desc>ボートレーサーの「ある一日」に密着!
-彼らは今何を思い、走っているのか?
-ボートレースにかける青春の苦さと輝きが織りなす感動作【A DAY】</desc>
+  <desc>Sekilas tentang ``satu hari&#x27;&#x27; seorang pembalap perahu!
+Apa yang mereka pikirkan dan jalankan sekarang?
+Film menyentuh yang memadukan kepahitan dan kecerahan masa muda dalam balap perahu [A DAY]</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-332_s1_p1/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261221100000 +0000" stop="20261221104500 +0000" catchup-id="8j5kLpgQ4HvCgw">
@@ -12345,14 +12325,6 @@ Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, 
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p613/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261221100000 +0000" stop="20261221170000 +0000" catchup-id="B2fq7S7eSB7Mk3">
-  <title>Daiwa Securities M League JETS x Furin Kazan x Klub Pertarungan Mahjong x BEAST</title>
-  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
-Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
-Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
-Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p614/thumb001.png" />
-</programme>
 <programme channel="drama-4" start="20261221100100 +0000" stop="20261221110000 +0000" catchup-id="8coo1yhEU7KaJs">
   <title>DOCTORS2 Dokter Terkuat Episode 5 [Gratis 2 hari]</title>
   <desc>Sachi (Ami Higa) bingung saat Sagara (Kazuki Sawamura) menyatakan dirinya akan menjadi direktur Rumah Sakit Umum Dojo. Saat itulah, mereka tiba-tiba mendapat kabar bahwa Tamaki (Yoko Nogiwa) pingsan. Untuk beberapa alasan, dia menerima panggilan telepon dari Profesor Matsuda (Fumiyo Kohinata) dari Rumah Sakit Universitas Saito, yang dia tidak kenal, meminta belasungkawa, dan Moriyama (Masanobu Takashima) memutuskan untuk berterima kasih padanya.
@@ -12374,11 +12346,11 @@ Tanpa mengetahui hal ini, di pesta makan malam yang diatur oleh Shoko (Saori Tak
 </programme>
 <programme channel="boatrace" start="20261221102000 +0000" stop="20261221104000 +0000" catchup-id="9B9iJYrrPcD7ew">
   <title>Pembalap perahu ini luar biasa #1 Shunsuke Morita</title>
-  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
-ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
-プロならではの独自の着眼点。
-ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
-ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <desc>Sebuah program di mana pembalap perahu memperkenalkan ``pembalap luar biasa&#x27;&#x27; yang ditemukan dari sudut pandang sesama profesional.
+Pembalap dengan tikungan luar biasa, pembalap dengan start luar biasa, pembalap dengan penyesuaian motor luar biasa, dll.
+Sudut pandang unik yang unik bagi para profesional.
+Pembalap perahu bekerja keras melawan satu sama lain dan bertujuan untuk mencapai tingkat yang lebih tinggi.
+Apa arti “pikiran, keterampilan, dan tubuh” bagi seorang pembalap perahu?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p110/thumb001.png" />
 </programme>
 <programme channel="dailylife-anime" start="20261221103000 +0000" stop="20261221163000 +0000" catchup-id="8cZkrEXFQ4ZjzX">
@@ -12393,11 +12365,11 @@ Tanpa mengetahui hal ini, di pesta makan malam yang diatur oleh Shoko (Saori Tak
 </programme>
 <programme channel="boatrace" start="20261221104000 +0000" stop="20261221110000 +0000" catchup-id="9B9iHwqepQgmtT">
   <title>Pembalap perahu ini luar biasa #6 Yukiya Harada</title>
-  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
-ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
-プロならではの独自の着眼点。
-ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
-ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <desc>Sebuah program di mana pembalap perahu memperkenalkan ``pembalap luar biasa&#x27;&#x27; yang ditemukan dari sudut pandang sesama profesional.
+Pembalap dengan tikungan luar biasa, pembalap dengan start luar biasa, pembalap dengan penyesuaian motor luar biasa, dll.
+Sudut pandang unik yang unik bagi para profesional.
+Pembalap perahu bekerja keras melawan satu sama lain dan bertujuan untuk mencapai tingkat yang lebih tinggi.
+Apa arti “pikiran, keterampilan, dan tubuh” bagi seorang pembalap perahu?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p160/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261221104500 +0000" stop="20261221112000 +0000" catchup-id="8cookRfsgCFj6w">
@@ -12412,10 +12384,10 @@ Sebuah program yang membuat olahraga semakin menyenangkan!</desc>
 </programme>
 <programme channel="boatrace" start="20261221110000 +0000" stop="20261221113000 +0000" catchup-id="9B9iFDzw9gYSUP">
   <title>BerikutnyaGanti [Kenshin Nishioka]</title>
-  <desc>ボートレーサーのインタビューと漫画で紡ぐ新感覚ドキュメンタリー番組【NextSwitch(ネクストスイッチ)】。
-ボートレーサーたちの様々な背景や、意外な過去、ボートレーサーになったきっかけなどを深堀していく。
-レーサーたちが大切にしているものは何か?勝利とは何か?どこに向かっているのか?
-ボートレースファン必見のドキュメンタリー。</desc>
+  <desc>Program dokumenter baru [NextSwitch] yang menggunakan wawancara dengan pembalap perahu dan komik.
+Kami akan mempelajari berbagai latar belakang pembalap perahu, masa lalu mereka yang mengejutkan, dan bagaimana mereka menjadi pembalap perahu.
+Apa yang dihargai oleh para pembalap? Apa itu kemenangan? Kemana tujuan mereka?
+Sebuah film dokumenter yang wajib ditonton bagi para penggemar balap perahu.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-310_s1_p160/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261221110000 +0000" stop="20261221113000 +0000" catchup-id="9LvhXXe7gnMNSK">
@@ -12547,10 +12519,10 @@ Sebuah program yang membuat olahraga semakin menyenangkan!</desc>
 </programme>
 <programme channel="boatrace" start="20261221113000 +0000" stop="20261221120000 +0000" catchup-id="9B9iHMUFbNHtpX">
   <title>BerikutnyaGanti [Makiko Yamaguchi]</title>
-  <desc>ボートレーサーのインタビューと漫画で紡ぐ新感覚ドキュメンタリー番組【NextSwitch(ネクストスイッチ)】。
-ボートレーサーたちの様々な背景や、意外な過去、ボートレーサーになったきっかけなどを深堀していく。
-レーサーたちが大切にしているものは何か?勝利とは何か?どこに向かっているのか?
-ボートレースファン必見のドキュメンタリー。</desc>
+  <desc>Program dokumenter baru [NextSwitch] yang menggunakan wawancara dengan pembalap perahu dan komik.
+Kami akan mempelajari berbagai latar belakang pembalap perahu, masa lalu mereka yang mengejutkan, dan bagaimana mereka menjadi pembalap perahu.
+Apa yang dihargai oleh para pembalap? Apa itu kemenangan? Kemana tujuan mereka?
+Sebuah film dokumenter yang wajib ditonton bagi para penggemar balap perahu.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-310_s1_p170/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261221113000 +0000" stop="20261221120000 +0000" catchup-id="9QBhFJwHazbLpo">
@@ -12655,9 +12627,9 @@ Berdasarkan konsep tersebut, program ramalan cuaca ini menyiarkan informasi cuac
 </programme>
 <programme channel="boatrace" start="20261221120000 +0000" stop="20261221124000 +0000" catchup-id="9B9iFpkiqZaKjD">
   <title>Bersinar! Speed ​​​​Queen Tournament SP Pair Boat Showdown &amp; Lokasi Close-up Pembalap</title>
-  <desc>ときめきファンファーレ 番組初となるボートレーサー養成所での「ペアボート試乗」を敢行!
-井上未都選手による操縦で、チーム対抗の実況対決!
-さらに、兵庫支部の人気女子レーサー武井莉里佳選手と登みひ果選手が、クロちゃんと共にロケへ!</desc>
+  <desc>Kemeriahan Tokimeki: Program &quot;uji coba perahu berpasangan&quot; yang pertama di sekolah pelatihan pembalap perahu!
+Pertarungan langsung antar tim, dipiloti oleh Mito Inoue!
+Selain itu, pembalap wanita populer dari cabang Hyogo, Rika Takei dan Hika Nobori, akan berada di lokasi bersama Kuro-chan!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p510/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261221120000 +0000" stop="20261221130000 +0000" catchup-id="Ah7reGdPMAw52w">
@@ -12771,11 +12743,11 @@ Program pertarungan rap baru di mana 16 tim rapper beranggotakan tiga orang yang
 </programme>
 <programme channel="boatrace" start="20261221124000 +0000" stop="20261221130000 +0000" catchup-id="9B9iKASSnAgDbM">
   <title>Pembalap perahu ini luar biasa #1 Shunsuke Morita</title>
-  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
-ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
-プロならではの独自の着眼点。
-ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
-ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <desc>Sebuah program di mana pembalap perahu memperkenalkan ``pembalap luar biasa&#x27;&#x27; yang ditemukan dari sudut pandang sesama profesional.
+Pembalap dengan tikungan luar biasa, pembalap dengan start luar biasa, pembalap dengan penyesuaian motor luar biasa, dll.
+Sudut pandang unik yang unik bagi para profesional.
+Pembalap perahu bekerja keras melawan satu sama lain dan bertujuan untuk mencapai tingkat yang lebih tinggi.
+Apa arti “pikiran, keterampilan, dan tubuh” bagi seorang pembalap perahu?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p110/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261221124000 +0000" stop="20261221135500 +0000" catchup-id="9HhwbvSZLjuMA7">
@@ -12792,9 +12764,9 @@ Di sisi lain, Sung-yeon ingin menemukan cara untuk menyelesaikan masalah ini...<
 </programme>
 <programme channel="boatrace" start="20261221130000 +0000" stop="20261221133000 +0000" catchup-id="9B9iJZXCSXhpT1">
   <title>HARI #3 Wanibe Taikukai</title>
-  <desc>ボートレーサーの「ある一日」に密着!
-彼らは今何を思い、走っているのか?
-ボートレースにかける青春の苦さと輝きが織りなす感動作【A DAY】</desc>
+  <desc>Sekilas tentang ``satu hari&#x27;&#x27; seorang pembalap perahu!
+Apa yang mereka pikirkan dan jalankan sekarang?
+Film menyentuh yang memadukan kepahitan dan kecerahan masa muda dalam balap perahu [A DAY]</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-332_s1_p3/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261221130000 +0000" stop="20261221140000 +0000" catchup-id="DjHS49jovTQz63">
@@ -12900,10 +12872,10 @@ Jangan lewatkan momen unik ini, &quot;Waktu Super Nobishiro&quot;!</desc>
 </programme>
 <programme channel="boatrace" start="20261221133000 +0000" stop="20261221140000 +0000" catchup-id="A5XfoXwZntH21D">
   <title>BerikutnyaSaklar #4 [Dia adalah Miyu Sanamori!!]</title>
-  <desc>ボートレーサーのインタビューと漫画で紡ぐ新感覚ドキュメンタリー番組【NextSwitch(ネクストスイッチ)】。
-ボートレーサーたちの様々な背景や、意外な過去、ボートレーサーになったきっかけなどを深堀していく。
-レーサーたちが大切にしているものは何か?勝利とは何か?どこに向かっているのか?
-ボートレースファン必見のドキュメンタリー。</desc>
+  <desc>Program dokumenter baru [NextSwitch] yang menggunakan wawancara dengan pembalap perahu dan komik.
+Kami akan mempelajari berbagai latar belakang pembalap perahu, masa lalu mereka yang mengejutkan, dan bagaimana mereka menjadi pembalap perahu.
+Apa yang dihargai oleh para pembalap? Apa itu kemenangan? Kemana tujuan mereka?
+Sebuah film dokumenter yang wajib ditonton bagi para penggemar balap perahu.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-310_s1_p140/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261221135500 +0000" stop="20261221145500 +0000" catchup-id="9LvhV6pwb1dG9u">
@@ -12945,25 +12917,25 @@ Dorado terus meledak dari jeram hingga ke puncak. Dengan keganasan seperti itu, 
 </programme>
 <programme channel="boatrace" start="20261221140000 +0000" stop="20261221160000 +0000" catchup-id="8conNhEw7g5gb1">
   <title>Program ditangguhkan</title>
-  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
-クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
-スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+  <desc>Program Unggulan 1 Tokimeki Fanfare KEDUA (setiap hari Jumat mulai jam 7 malam)
+Kuro-chan, Reina Tanaka, dan Rin Okabe akan memimpin para idola dan membentuk sebuah tim. Bersenang-senang berkompetisi untuk mendapatkan poin dengan prediksi dan kuis lomba perahu!
+Sorotannya bukan hanya studionya, tetapi juga proyek lokasi di mana para idola melakukan tur balap perahu di seluruh negeri!
  
-あなたの推しはどのチーム!?
+Tim manakah yang menjadi favoritmu?
  
-注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
-MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
-レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+Program unggulan 2 Surami SPLASH CAFE Cabang ke-2 (setiap hari Sabtu mulai jam 7 malam)
+MC Shingo Fujimori mengerjakan berbagai proyek dengan tamu berbeda setiap kali, berlatar di kafe tempat berkumpulnya para penggemar balap perahu utama!
+Selain prediksi balapan, kami juga menghadirkan pesona balap perahu, seperti ``Tantangan 12 Detik&#x27;&#x27; yang diberi nama berdasarkan jam besar di lintasan balap perahu, dan ``Dolce Hari Ini&#x27;&#x27; yang memperkenalkan pembalap muda terbaik!
  
-毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+Jangan lewatkan anggota yang berganti setiap minggu serta pembicaraan dan proyek yang hanya dapat dilihat di sini!
  
-注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
-ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+Program Unggulan 3 Snack Ripple (Minggu malam saat diadakan Midnight Boat Race)
+Di &quot;Snack Sazanami&quot;, tempat berkumpulnya orang-orang yang menyukai lomba perahu tengah malam, Miki Nishino dan Yuka Nishizawa akan mencoba prediksi lomba perahu tengah malam, permainan papan orisinal, dan proyek karaoke dengan tamu yang pernah mengunjungi toko! Juga akan ada aspek mendalam dari para tamu yang hanya bisa dilihat di sini!
  
-他にも毎週違ったコンテンツが盛りだくさん!
-週末のボートレースはABEMAで!
+Banyak konten lain yang berubah setiap minggunya!
+Balapan perahu akhir pekan di ABEMA!
  
-【提供】BOATRACE振興会</desc>
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p4/thumb001.png" />
 </programme>
 <programme channel="abema-anime-3" start="20261221140000 +0000" stop="20261221193000 +0000" catchup-id="9HhvECXHVUeMrX">
@@ -15253,14 +15225,6 @@ Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, 
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p615/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261222100000 +0000" stop="20261222170000 +0000" catchup-id="9Rg58jd3drHXAo">
-  <title>Klub Pertarungan Mahjong Liga M Daiwa Securities x ABEMAS x BEAST x Bajak Laut</title>
-  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
-Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
-Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
-Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p616/thumb001.png" />
-</programme>
 <programme channel="special-plus-7" start="20261222100000 +0000" stop="20261222220000 +0000" catchup-id="9HhvF6aTLCpweX">
   <title>Tokyo Ghoul:re #1~24 [1 minggu video gratis]</title>
   <desc>Ghoul adalah makhluk yang terlihat seperti manusia tetapi hanya bisa bertahan hidup dengan memakan daging manusia. Di CCG (Biro Penanggulangan Ghoul), yang didirikan untuk melindungi orang-orang dari ancaman tersebut, sebuah tim bernama Quinx dibentuk. Mereka terdiri dari manusia yang memperoleh kemampuan hantu melalui perlakuan khusus, dan Haise Sasaki, yang memimpin tim sebagai mentor, tidak ingat apa yang terjadi dua tahun lalu. Dia juga memiliki rahasia yang terkenal di kalangan CCG.
@@ -17417,11 +17381,6 @@ Mayat seorang pemuda yang cacat ditemukan di padang pasir, beberapa hari setelah
   <title>Atashinchi #365-416 [Video gratis selama 1 minggu]</title>
   <desc>Mizushima-san dan ibunya pergi berbelanja bersama. Saya melihat sebuah toko bebas di dekat pintu masuk supermarket dan bergegas melewatinya. “Setelah kamu melihatnya, kamu menginginkannya,” kata ibuku. ``Orang-orang membelinya hanya karena mereka pikir itu nyaman,&#x27;&#x27; jawab Mizushima, dan mereka berdua berkata, ``Pada akhirnya, itu sia-sia, bukan?&#x27;&#x27; Selanjutnya, mereka berdua datang ke bagian sayuran, melihat kubis, dan berbicara tentang betapa membeli satu kubis akan terlalu mahal. Dan kemudian ibuku bertanya pada Mizushima-san apakah dia boleh memberinya setengah dari sayurannya. Saat saya usulkan, Pak Mizushima menjawab akan lebih hemat. Keduanya mulai berbelanja sambil berkata, &quot;Setengahnya.&quot;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-34_s1_p365/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261223030000 +0000" stop="20261223145000 +0000" catchup-id="B9BpYgrYMmn3d9">
-  <title>Pertandingan peringkat tertinggi ke-51 Putaran 4 [ABEMA Select]</title>
-  <desc>Pertarungan untuk menentukan peringkat tertinggi organisasi profesional peringkat tertinggi di dunia mahjong, Asosiasi Mahjong Profesional Jepang.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/630-11_s10004_p4/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261223032000 +0000" stop="20261223044000 +0000" catchup-id="8xENhNZfJVD63R">
   <title>Tiga Kali Makan Yamamura Edisi #8</title>
@@ -21502,14 +21461,6 @@ Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, 
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p617/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261224100000 +0000" stop="20261224170000 +0000" catchup-id="B2fq6DCxdRrJjq">
-  <title>Daiwa Securities M League JETS x Klub Pertarungan Mahjong x BEAST x Bajak Laut</title>
-  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
-Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
-Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
-Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p618/thumb001.png" />
-</programme>
 <programme channel="asia-drama-2" start="20261224101500 +0000" stop="20261224110500 +0000" catchup-id="9HhvCg1ADpRKzX">
   <title>Oh Ja Ryung Pergi Episode 27</title>
   <desc>Mari tiba-tiba menyerbu masuk ke rumah Yeon-seok. Ma-ri bertemu Gi-ja dan Ki-young dan mengonfrontasi Yeon-seok tentang sudah berapa lama dia berbohong padanya. Gi-ja terkejut mendengar apa yang keduanya bicarakan, tapi dengan cepat pulih dan mengatakan bahwa dia tidak tahu apakah bayi di perutnya adalah bayi Yeon-seok. Mari menjadi marah ketika dia mendengar kata-kata itu. Yeon-seok, yang menyaksikan percakapan keduanya, mau tidak mau menyeret Mari keluar. Ma-ri mengatakan bahwa dia tidak akan pernah membiarkan dia meninggalkan dia dan anaknya untuk menikahi gadis kaya, tapi Yeon-seok pergi, mengatakan bahwa meskipun mereka tidak bisa menikah, dia tidak akan kembali bersama Ma-ri dan bahwa dia akan membayar tunjangan anak selama sisa hidupnya. Terinspirasi oleh camilan larut malam Jae-ryeong, Jae-ryeong mulai menjual tteokbokki di taman, namun penjualannya tidak berjalan sesuai harapannya dan dia pusing. Jae-ryeong kebetulan melihat Ja-ryeong dan mengetahui bahwa dia telah dipecat dari toko.</desc>
@@ -23980,9 +23931,9 @@ Meskipun merupakan tempat memancing batu kelas atas, permainan batu ini masih be
 </programme>
 <programme channel="boatrace" start="20261225060000 +0000" stop="20261225080000 +0000" catchup-id="AkdckmWqVz2Z4T">
   <title>Siaran ulang “Tokimeki Fanfare SECOND” #37</title>
-  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
-準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
-ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <desc>Kuro-chan (Yasuda Dai Circus) dan idola senior Reina Tanaka dan Rin Okabe tampil sebagai MC setiap minggunya.
+Selain idola yang merupakan anggota semi-reguler, Kuro-chan, Reina Tanaka, dan Rin Okabe telah membentuk tim mereka sendiri!
+Tim bersaing dalam berbagai proyek seperti prediksi lomba perahu dan kuis lomba perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p37/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261225060000 +0000" stop="20261225080000 +0000" catchup-id="8cookRPv8cgUdd">
@@ -24225,9 +24176,9 @@ Sementara itu, &quot;Siswa SMP Shoko&quot; ternyata menderita penyakit serius, d
 </programme>
 <programme channel="boatrace" start="20261225080000 +0000" stop="20261225100000 +0000" catchup-id="AkdcnHf1NEcq4j">
   <title>Siaran ulang “Tokimeki Fanfare SECOND” #38</title>
-  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
-準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
-ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <desc>Kuro-chan (Yasuda Dai Circus) dan idola senior Reina Tanaka dan Rin Okabe tampil sebagai MC setiap minggunya.
+Selain idola yang merupakan anggota semi-reguler, Kuro-chan, Reina Tanaka, dan Rin Okabe telah membentuk tim mereka sendiri!
+Tim bersaing dalam berbagai proyek seperti prediksi lomba perahu dan kuis lomba perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p38/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261225080000 +0000" stop="20261225110000 +0000" catchup-id="9HhvCg8ndGtPWo">
@@ -24567,14 +24518,6 @@ Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, 
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p619/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261225100000 +0000" stop="20261225170000 +0000" catchup-id="B2fq4hXjZnKqEo">
-  <title>Liga M Daiwa Securities JETS×ABEMAS×Phoenix×Raiden</title>
-  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
-Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
-Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
-Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p620/thumb001.png" />
-</programme>
 <programme channel="asia-drama" start="20261225100500 +0000" stop="20261225113500 +0000" catchup-id="9HhvCgK66cjs99">
   <title>Tidak Ada yang Tahu Episode 1-2</title>
   <desc>Cha Young-jin kehilangan sahabatnya Choi Soo-jung dalam insiden stigmata. Young-jin, yang menyesal tidak menjawab panggilan telepon Soo-jung, menerima telepon dari penjahat. 19 tahun kemudian, Young-jin, yang menjadi detektif untuk menangkap penjahat, terus mengejar kasus tersebut.</desc>
@@ -24825,8 +24768,8 @@ Semua penampilan artis tersedia gratis di ABEMA!</desc>
 </programme>
 <programme channel="boatrace" start="20261225120000 +0000" stop="20261225123500 +0000" catchup-id="9xmejm2Eukzh7m">
   <title>Konten VTR SP Klimaks Ratu</title>
-  <desc>土屋南選手と實森美祐選手がクロちゃん・クルーちゃんと共に様々な企画に挑戦!
-ガチンコ対決を制するのはどのチーム?</desc>
+  <desc>Minami Tsuchiya dan Miyu Sanamori mengerjakan berbagai proyek bersama Kuro-chan dan Crew-chan!
+Tim mana yang akan memenangkan pertarungan Gachinko?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p500/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261225120000 +0000" stop="20261225130000 +0000" catchup-id="9HhvCyidb7Vijy">
@@ -24936,19 +24879,19 @@ Semua penampilan artis tersedia gratis di ABEMA!</desc>
 </programme>
 <programme channel="boatrace" start="20261225123500 +0000" stop="20261225125500 +0000" catchup-id="AkdcnHF82ngh1R">
   <title>Pembalap perahu ini luar biasa #3 Kaori Uotani</title>
-  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
-ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
-プロならではの独自の着眼点。
-ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
-ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <desc>Sebuah program di mana pembalap perahu memperkenalkan ``pembalap luar biasa&#x27;&#x27; yang ditemukan dari sudut pandang sesama profesional.
+Pembalap dengan tikungan luar biasa, pembalap dengan start luar biasa, pembalap dengan penyesuaian motor luar biasa, dll.
+Sudut pandang unik yang unik bagi para profesional.
+Pembalap perahu bekerja keras melawan satu sama lain dan bertujuan untuk mencapai tingkat yang lebih tinggi.
+Apa arti “pikiran, keterampilan, dan tubuh” bagi seorang pembalap perahu?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p130/thumb001.png" />
 </programme>
 <programme channel="boatrace" start="20261225125500 +0000" stop="20261225132500 +0000" catchup-id="9xmekgDfnrP6Pq">
   <title>BerikutnyaSaklar #2 [Kotone Kamisato, gadis pemanjat pohon di Okinawa menjadi pembalap perahu]</title>
-  <desc>ボートレーサーのインタビューと漫画で紡ぐ新感覚ドキュメンタリー番組【NextSwitch(ネクストスイッチ)】。
-ボートレーサーたちの様々な背景や、意外な過去、ボートレーサーになったきっかけなどを深堀していく。
-レーサーたちが大切にしているものは何か?勝利とは何か?どこに向かっているのか?
-ボートレースファン必見のドキュメンタリー。</desc>
+  <desc>Program dokumenter baru [NextSwitch] yang menggunakan wawancara dengan pembalap perahu dan komik.
+Kami akan mempelajari berbagai latar belakang pembalap perahu, masa lalu mereka yang mengejutkan, dan bagaimana mereka menjadi pembalap perahu.
+Apa yang dihargai oleh para pembalap? Apa itu kemenangan? Kemana tujuan mereka?
+Sebuah film dokumenter yang wajib ditonton bagi para penggemar balap perahu.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-310_s1_p120/thumb001.png" />
 </programme>
 <programme channel="anime-special-2" start="20261225125800 +0000" stop="20261225130000 +0000" catchup-id="9HnM8iWYKjQAP9">
@@ -25061,10 +25004,10 @@ Ini adalah hiburan interaktif di mana Anda tidak hanya menonton, Anda juga berpa
 </programme>
 <programme channel="boatrace" start="20261225132500 +0000" stop="20261225140000 +0000" catchup-id="AkdcnaZXknRc1d">
   <title>BerikutnyaGanti [Makiko Yamaguchi]</title>
-  <desc>ボートレーサーのインタビューと漫画で紡ぐ新感覚ドキュメンタリー番組【NextSwitch(ネクストスイッチ)】。
-ボートレーサーたちの様々な背景や、意外な過去、ボートレーサーになったきっかけなどを深堀していく。
-レーサーたちが大切にしているものは何か?勝利とは何か?どこに向かっているのか?
-ボートレースファン必見のドキュメンタリー。</desc>
+  <desc>Program dokumenter baru [NextSwitch] yang menggunakan wawancara dengan pembalap perahu dan komik.
+Kami akan mempelajari berbagai latar belakang pembalap perahu, masa lalu mereka yang mengejutkan, dan bagaimana mereka menjadi pembalap perahu.
+Apa yang dihargai oleh para pembalap? Apa itu kemenangan? Kemana tujuan mereka?
+Sebuah film dokumenter yang wajib ditonton bagi para penggemar balap perahu.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-310_s1_p170/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261225133000 +0000" stop="20261225140000 +0000" catchup-id="9LvhWcRBbFD78K">
@@ -27050,11 +26993,11 @@ Misi yang terungkap dalam waktu 5 detik setelah dimulainya adalah pratinjau kurs
 </programme>
 <programme channel="boatrace" start="20261226060000 +0000" stop="20261226080000 +0000" catchup-id="9xmejTzGe8QVxs">
   <title>“Surami SPLASH CAFE Cabang ke-2” #37 disiarkan ulang</title>
-  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
-ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+  <desc>MC Shingo Fujimori (Oriental Radio) akan berperan sebagai pemilik kafe, dan staf kafe seperti idola pria tampan dan aktor 2.5D akan muncul setiap minggu untuk mengerjakan berbagai proyek!
+Selain prediksi balap perahu, juga akan ada proyek VTR di mana para pria tampan memperkenalkan hot spot di sekitar jalur balap perahu, dan pengenalan Dolce dengan citra seorang pembalap!
 
-週末のボートレースはABEMAで!
-【提供】BOATRACE振興会</desc>
+Balapan perahu akhir pekan di ABEMA!
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p37/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261226060000 +0000" stop="20261226080000 +0000" catchup-id="8coo2tTm7yJZ3d">
@@ -27268,11 +27211,11 @@ Akhir musim gugur ketika ikan besar yang belum bertelur menuju ke perairan dangk
 </programme>
 <programme channel="boatrace" start="20261226080000 +0000" stop="20261226100000 +0000" catchup-id="Akdcie23mJRaqm">
   <title>“Surami SPLASH CAFE Cabang ke-2” #38 disiarkan ulang</title>
-  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
-ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+  <desc>MC Shingo Fujimori (Oriental Radio) akan berperan sebagai pemilik kafe, dan staf kafe seperti idola pria tampan dan aktor 2.5D akan muncul setiap minggu untuk mengerjakan berbagai proyek!
+Selain prediksi balap perahu, juga akan ada proyek VTR di mana para pria tampan memperkenalkan hot spot di sekitar jalur balap perahu, dan pengenalan Dolce dengan citra seorang pembalap!
 
-週末のボートレースはABEMAで!
-【提供】BOATRACE振興会</desc>
+Balapan perahu akhir pekan di ABEMA!
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p38/thumb001.png" />
 </programme>
 <programme channel="tenipuri" start="20261226080000 +0000" stop="20261226110000 +0000" catchup-id="9QBhH863qCxWWK">
@@ -27781,9 +27724,9 @@ https://www.winticket.jp/keirin/matsusaka/racecard/2026122447/races?index=3</des
 </programme>
 <programme channel="boatrace" start="20261226120000 +0000" stop="20261226124000 +0000" catchup-id="9xmejTQv6CshJf">
   <title>Bersinar! Speed ​​​​Queen Tournament SP Pair Boat Showdown &amp; Lokasi Close-up Pembalap</title>
-  <desc>ときめきファンファーレ 番組初となるボートレーサー養成所での「ペアボート試乗」を敢行!
-井上未都選手による操縦で、チーム対抗の実況対決!
-さらに、兵庫支部の人気女子レーサー武井莉里佳選手と登みひ果選手が、クロちゃんと共にロケへ!</desc>
+  <desc>Kemeriahan Tokimeki: Program &quot;uji coba perahu berpasangan&quot; yang pertama di sekolah pelatihan pembalap perahu!
+Pertarungan langsung antar tim, dipiloti oleh Mito Inoue!
+Selain itu, pembalap wanita populer dari cabang Hyogo, Rika Takei dan Hika Nobori, akan berada di lokasi bersama Kuro-chan!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p510/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261226120000 +0000" stop="20261226125500 +0000" catchup-id="9QBhEzoYuSc2xX">
@@ -27882,9 +27825,9 @@ Fantasi pertarungan kemampuan bertopeng dimulai!</desc>
 </programme>
 <programme channel="boatrace" start="20261226124000 +0000" stop="20261226130000 +0000" catchup-id="AkdcnaKbjBSp5u">
   <title>HARI #1 Manami Shimizu</title>
-  <desc>ボートレーサーの「ある一日」に密着!
-彼らは今何を思い、走っているのか?
-ボートレースにかける青春の苦さと輝きが織りなす感動作【A DAY】</desc>
+  <desc>Sekilas tentang ``satu hari&#x27;&#x27; seorang pembalap perahu!
+Apa yang mereka pikirkan dan jalankan sekarang?
+Film menyentuh yang memadukan kepahitan dan kecerahan masa muda dalam balap perahu [A DAY]</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-332_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261226125700 +0000" stop="20261226130000 +0000" catchup-id="9LviBjDMjiMhVR">
@@ -27918,8 +27861,8 @@ Sebuah variety show bincang-bincang di mana kamu bisa mengungkapkan perasaanmu y
 </programme>
 <programme channel="boatrace" start="20261226130000 +0000" stop="20261226133500 +0000" catchup-id="AkdcmgPNfAyYZM">
   <title>Konten VTR SP Klimaks Ratu</title>
-  <desc>土屋南選手と實森美祐選手がクロちゃん・クルーちゃんと共に様々な企画に挑戦!
-ガチンコ対決を制するのはどのチーム?</desc>
+  <desc>Minami Tsuchiya dan Miyu Sanamori mengerjakan berbagai proyek bersama Kuro-chan dan Crew-chan!
+Tim mana yang akan memenangkan pertarungan Gachinko?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p500/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261226130000 +0000" stop="20261226140000 +0000" catchup-id="A24ry8e6JyGK6X">
@@ -28057,9 +28000,9 @@ Di Kyoto pada musim panas Tensho 16, Kanetsugu diminta untuk mengawasi pemukulan
 </programme>
 <programme channel="boatrace" start="20261226133500 +0000" stop="20261226141000 +0000" catchup-id="Akdcm4hK2SZi3R">
   <title>Botto Joshi Banana Day #56 Momoyo Magosaki, Sena Nakajima, Sena Izawa</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p56/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261226135400 +0000" stop="20261226233000 +0000" catchup-id="9HnMAXGgW2xaUw">
@@ -29926,14 +29869,14 @@ Tersangka tidak dapat diidentifikasi dari sidik jari yang terdeteksi. Sarah mene
 </programme>
 <programme channel="boatrace" start="20261227060000 +0000" stop="20261227080000 +0000" catchup-id="AkdciwZRZFVazs">
   <title>“Makanan Sazanami” #67 disiarkan ulang</title>
-  <desc>ミッドナイトボートレースに熱狂する人達が集まる「スナックさざなみ」。
+  <desc>``Snack Sazanami&#x27;&#x27; adalah tempat berkumpulnya orang-orang yang menyukai Balap Perahu Tengah Malam.
 
-日曜日にミッドナイトボートレースが開催されている日だけ開店(放送)します!
-毎回新しいゲストを迎え、様々な企画で大盛りあがり!
+Kami hanya buka (siaran) pada hari Minggu saat Midnight Boat Race sedang diadakan!
+Kami menyambut tamu baru setiap saat dan bersenang-senang dengan berbagai proyek!
 
-さらに、ここでしか見れないゲストのディープな1面も!?
+Selain itu, ada juga sisi dalam dari tamu yang hanya bisa dilihat di sini!?
 
-【提供】BOATRACE振興会</desc>
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-229_s1_p68/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261227060000 +0000" stop="20261227080000 +0000" catchup-id="8coo51YfrqZsdq">
@@ -30138,14 +30081,14 @@ Jika memikirkan jigging, Anda mungkin menganggapnya sebagai memancing yang agak 
 </programme>
 <programme channel="boatrace" start="20261227080000 +0000" stop="20261227100000 +0000" catchup-id="Akdci3MmvfLt71">
   <title>“Makanan Sazanami” #68 disiarkan ulang</title>
-  <desc>ミッドナイトボートレースに熱狂する人達が集まる「スナックさざなみ」。
+  <desc>``Snack Sazanami&#x27;&#x27; adalah tempat berkumpulnya orang-orang yang menyukai Balap Perahu Tengah Malam.
 
-日曜日にミッドナイトボートレースが開催されている日だけ開店(放送)します!
-毎回新しいゲストを迎え、様々な企画で大盛りあがり!
+Kami hanya buka (siaran) pada hari Minggu saat Midnight Boat Race sedang diadakan!
+Kami menyambut tamu baru setiap saat dan bersenang-senang dengan berbagai proyek!
 
-さらに、ここでしか見れないゲストのディープな1面も!?
+Selain itu, ada juga sisi dalam dari tamu yang hanya bisa dilihat di sini!?
 
-【提供】BOATRACE振興会</desc>
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-229_s1_p69/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261227080000 +0000" stop="20261227131200 +0000" catchup-id="9QBhJeZEsGYxzK">
@@ -30363,9 +30306,9 @@ Sebuah film dokumenter eksklusif yang mengikuti Ryo Miyaichi selama musim 2026-2
 </programme>
 <programme channel="boatrace" start="20261227100000 +0000" stop="20261227103100 +0000" catchup-id="AkdcjYd9oC2zFy">
   <title>Botto Joshi Banana Day #46 Nami Nishihashi, Minami Tsuchiya, Izumi Fukuoka</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p46/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261227100000 +0000" stop="20261227110000 +0000" catchup-id="9xmemHGw47tUP1">
@@ -30481,9 +30424,9 @@ Sekitar waktu itu, Sanada menerima pesan dari Pelatih Mifune. Para pemain terkua
 </programme>
 <programme channel="boatrace" start="20261227103100 +0000" stop="20261227110000 +0000" catchup-id="AkdcmfY718HJS3">
   <title>Hari liburan untuk perempuan #40 Rurika Koashi, Motoko Kagawa, Yumi Harada</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p40/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261227104500 +0000" stop="20261227142500 +0000" catchup-id="9HhvFhh9BsnmiX">
@@ -30513,9 +30456,9 @@ Sebuah program yang membuat olahraga semakin menyenangkan!</desc>
 </programme>
 <programme channel="boatrace" start="20261227110000 +0000" stop="20261227113600 +0000" catchup-id="AkdckA3HRT2kAb">
   <title>Hari liburan untuk perempuan #53 Ayaka Noda, Noe Yonemaru, Arisa Gyobe</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p53/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261227110000 +0000" stop="20261227115300 +0000" catchup-id="CtNHNyE9WDGqxK">
@@ -30660,9 +30603,9 @@ Sebuah program yang membuat olahraga semakin menyenangkan!</desc>
 </programme>
 <programme channel="boatrace" start="20261227113600 +0000" stop="20261227121200 +0000" catchup-id="AkdcmyvkuJAsHZ">
   <title>Botto Joshi Banana Day #54 Momoka Nakamura, Rio Yamada, Shiori Kadota</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p54/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261227115300 +0000" stop="20261227130000 +0000" catchup-id="9xmemHPRKBcgF1">
@@ -30736,9 +30679,9 @@ Peselancar profesional top Jepang berkumpul di Sendai Shinko, Kota Sendai, Prefe
 </programme>
 <programme channel="boatrace" start="20261227121200 +0000" stop="20261227124600 +0000" catchup-id="AkdcjYYg5iQDnw">
   <title>Botto Joshi Banana Day #56 Momoyo Magosaki, Sena Nakajima, Sena Izawa</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p56/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261227121500 +0000" stop="20261227142000 +0000" catchup-id="8fwPvUqKEXx33m">
@@ -30784,10 +30727,10 @@ Para pembunuh yang dilepaskan pada mereka berdua menyerang dari udara!</desc>
 </programme>
 <programme channel="boatrace" start="20261227124700 +0000" stop="20261227130300 +0000" catchup-id="AkdcmyrmxT5mCs">
   <title>Vlog Cara menghabiskan liburan Anda #1 Bagaimana Arisa Gyobe menghabiskan liburannya</title>
-  <desc>ボートレーサーが自撮り動画で休日の過ごし方を紹介!
-普段は見せないプライベートな一面からアスリートとしての一面まで
-自撮り動画で紹介します!
-ボートレーサー同士での旅行や、勉強会、支部での素顔など!</desc>
+  <desc>Pembalap perahu memperkenalkan bagaimana dia menghabiskan hari liburnya dengan video selfie!
+Dari sisi pribadinya yang tak biasa ia tunjukkan sisi dirinya sebagai seorang atlet.
+Saya akan memperkenalkannya dengan video potret diri!
+Perjalanan antar pembalap perahu, sesi belajar, wajah asli di cabang, dll.!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-327_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261227130000 +0000" stop="20261227133000 +0000" catchup-id="9LvhZLfnFnh6As">
@@ -30880,9 +30823,9 @@ Tekstur unik dan lemak lembut yang dihasilkan oleh otot kuat memang unik. Menggu
 </programme>
 <programme channel="boatrace" start="20261227130300 +0000" stop="20261227133200 +0000" catchup-id="AkdciwH1gVnV9R">
   <title>Botto Joshi Banana Day #41 Ikumi Nishioka, Haruki Inoue, Shinshin Kashiha</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p41/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261227131200 +0000" stop="20261227224800 +0000" catchup-id="9xmejkmpu9p8qD">
@@ -30927,9 +30870,9 @@ Yang muncul adalah sosok &lt;Iblis Kehancuran&gt; Dadenyuf.
 </programme>
 <programme channel="boatrace" start="20261227133200 +0000" stop="20261227140200 +0000" catchup-id="8g5Wuh4WY4KDPu">
   <title>Samar-samar Gadis Hari Pisang #42 Rika Takei, Honoka Sato, Rin Tagami</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p42/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261227134000 +0000" stop="20261227175500 +0000" catchup-id="9QBhE6CAMd8gXZ">
@@ -32563,9 +32506,9 @@ Sebuah film dokumenter eksklusif yang mengikuti Ryo Miyaichi selama musim 2026-2
 </programme>
 <programme channel="boatrace" start="20261228060000 +0000" stop="20261228064000 +0000" catchup-id="8g5Wxj5opaxzZu">
   <title>Bersinar! Speed ​​​​Queen Tournament SP Pair Boat Showdown &amp; Lokasi Close-up Pembalap</title>
-  <desc>ときめきファンファーレ 番組初となるボートレーサー養成所での「ペアボート試乗」を敢行!
-井上未都選手による操縦で、チーム対抗の実況対決!
-さらに、兵庫支部の人気女子レーサー武井莉里佳選手と登みひ果選手が、クロちゃんと共にロケへ!</desc>
+  <desc>Kemeriahan Tokimeki: Program &quot;uji coba perahu berpasangan&quot; yang pertama di sekolah pelatihan pembalap perahu!
+Pertarungan langsung antar tim, dipiloti oleh Mito Inoue!
+Selain itu, pembalap wanita populer dari cabang Hyogo, Rika Takei dan Hika Nobori, akan berada di lokasi bersama Kuro-chan!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p510/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228060000 +0000" stop="20261228070000 +0000" catchup-id="9HhvGccoCWL1BM">
@@ -32627,9 +32570,9 @@ Akankah dia bisa mendapatkan tiketnya ke NBA lagi?</desc>
 </programme>
 <programme channel="boatrace" start="20261228064000 +0000" stop="20261228070000 +0000" catchup-id="8g5WwWXz2S8Cby">
   <title>HARI #1 Manami Shimizu</title>
-  <desc>ボートレーサーの「ある一日」に密着!
-彼らは今何を思い、走っているのか?
-ボートレースにかける青春の苦さと輝きが織りなす感動作【A DAY】</desc>
+  <desc>Sekilas tentang ``satu hari&#x27;&#x27; seorang pembalap perahu!
+Apa yang mereka pikirkan dan jalankan sekarang?
+Film menyentuh yang memadukan kepahitan dan kecerahan masa muda dalam balap perahu [A DAY]</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-332_s1_p1/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261228065000 +0000" stop="20261228085500 +0000" catchup-id="8coo3CN8DNYJfR">
@@ -32878,9 +32821,9 @@ Dapatkan di balik layar tim &quot;promosi pertama&quot; J1 &quot;FC Machida Zelv
 </programme>
 <programme channel="boatrace" start="20261228090000 +0000" stop="20261228092900 +0000" catchup-id="8g5WvuGKdDWTxT">
   <title>Hari liburan untuk perempuan #40 Rurika Koashi, Motoko Kagawa, Yumi Harada</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p40/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228090000 +0000" stop="20261228100000 +0000" catchup-id="9HhvG1utGAQv6b">
@@ -32937,9 +32880,9 @@ Di kota dimana impianmu untuk menjadi seseorang dimanfaatkan oleh seseorang. Unt
 </programme>
 <programme channel="boatrace" start="20261228092900 +0000" stop="20261228095900 +0000" catchup-id="8g5Wxj2LtMGgSb">
   <title>Botto Joshi Banana Day #41 Ikumi Nishioka, Haruki Inoue, Shinshin Kashiha</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p41/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261228094500 +0000" stop="20261228102000 +0000" catchup-id="8coo2tnHFXvySF">
@@ -32959,9 +32902,9 @@ Sebuah program yang membuat olahraga semakin menyenangkan!</desc>
 </programme>
 <programme channel="boatrace" start="20261228100000 +0000" stop="20261228103000 +0000" catchup-id="8g5WxQkAZyvLbR">
   <title>Samar-samar Gadis Hari Pisang #42 Rika Takei, Honoka Sato, Rin Tagami</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p42/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228100000 +0000" stop="20261228110000 +0000" catchup-id="9HhvFiPUtGUAJT">
@@ -33008,9 +32951,9 @@ Sebuah program yang membuat olahraga semakin menyenangkan!</desc>
 </programme>
 <programme channel="boatrace" start="20261228103000 +0000" stop="20261228110000 +0000" catchup-id="8g5WvuDrLnSJk7">
   <title>Hari liburan untuk perempuan #39 Yoshimi Iwasaki, Nana Hirataka, Narumi Nishioka</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p39/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261228105500 +0000" stop="20261228113000 +0000" catchup-id="8coo3VwyBD9dtb">
@@ -33025,9 +32968,9 @@ Sebuah program yang membuat olahraga semakin menyenangkan!</desc>
 </programme>
 <programme channel="boatrace" start="20261228110000 +0000" stop="20261228113000 +0000" catchup-id="8g5WyvgPG4eovo">
   <title>Botto Joshi Banana Day #45 Manami Fukagawa, Hikari Nishizawa, Noe Yonemaru</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p45/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261228110000 +0000" stop="20261228113000 +0000" catchup-id="AkdcjFWEA2B66j">
@@ -33104,9 +33047,9 @@ Penjelajah waktu adalah Ken Tokioka (Shinya Kote), seorang investor individu. Di
 </programme>
 <programme channel="boatrace" start="20261228113000 +0000" stop="20261228120100 +0000" catchup-id="8g5WuzTpge4egF">
   <title>Botto Joshi Banana Day #46 Nami Nishihashi, Minami Tsuchiya, Izumi Fukuoka</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Hewan, olah raga, mantan atlet, sepeda...pembalap wanita berkumpul di sekitar satu tema setiap kali! Saksikan acara malam cewek online!!
+Episode berharga yang memberi Anda gambaran sekilas tentang kehidupan pribadi pembalap wanita tak dikenal!
+Program ini penuh dengan pesona balap perahu dan dapat dinikmati baik oleh penggemar balap perahu maupun non-balap perahu!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p46/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228113000 +0000" stop="20261228130000 +0000" catchup-id="AFJf439mxZseab">
@@ -33218,8 +33161,8 @@ Banyak cover lagu yang jadi hot topik di tahun 2026!</desc>
 </programme>
 <programme channel="boatrace" start="20261228120100 +0000" stop="20261228124100 +0000" catchup-id="9xmeky2ft35LpF">
   <title>Konten VTR SP Klimaks Ratu</title>
-  <desc>土屋南選手と實森美祐選手がクロちゃん・クルーちゃんと共に様々な企画に挑戦!
-ガチンコ対決を制するのはどのチーム?</desc>
+  <desc>Minami Tsuchiya dan Miyu Sanamori mengerjakan berbagai proyek bersama Kuro-chan dan Crew-chan!
+Tim mana yang akan memenangkan pertarungan Gachinko?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p500/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261228123000 +0000" stop="20261228143500 +0000" catchup-id="9QBhxqrTWQ7LX9">
@@ -33229,11 +33172,11 @@ Banyak cover lagu yang jadi hot topik di tahun 2026!</desc>
 </programme>
 <programme channel="boatrace" start="20261228124100 +0000" stop="20261228130500 +0000" catchup-id="8g5WzF72oUPB35">
   <title>Pembalap perahu ini luar biasa #3 Kaori Uotani</title>
-  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
-ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
-プロならではの独自の着眼点。
-ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
-ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <desc>Sebuah program di mana pembalap perahu memperkenalkan ``pembalap luar biasa&#x27;&#x27; yang ditemukan dari sudut pandang sesama profesional.
+Pembalap dengan tikungan luar biasa, pembalap dengan start luar biasa, pembalap dengan penyesuaian motor luar biasa, dll.
+Sudut pandang unik yang unik bagi para profesional.
+Pembalap perahu bekerja keras melawan satu sama lain dan bertujuan untuk mencapai tingkat yang lebih tinggi.
+Apa arti “pikiran, keterampilan, dan tubuh” bagi seorang pembalap perahu?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p130/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261228130000 +0000" stop="20261228140000 +0000" catchup-id="DGzwUxrGMXVz5M">
@@ -33296,12 +33239,12 @@ Ketika Kosuke Sagara (Kazuki Sawamura), yang pergi ke Bhutan untuk membantu memb
 </programme>
 <programme channel="boatrace" start="20261228130500 +0000" stop="20261228134000 +0000" catchup-id="8g5Wvu1uWFAzW3">
   <title>Kunci #1 [Arisa Hamada x Michihiko Ueki]</title>
-  <desc>憧れた夢を追った先が、想い描いたものであったのかどうか・・・
-それはその先を選んだ者飲みが知り得ることであり
-その先へ進んだ者のみが、答えを導き出せるのかも知れない
-ひたすらに夢を掴む努力、真っ直ぐに道を切り開く勇気
-その途中には挫折や諦め、さまざまな想いが雑然と芽生え
-その選択への鍵を紐解く</desc>
+  <desc>Saya bertanya-tanya apakah tujuan yang saya kejar setelah mimpi saya adalah apa yang saya bayangkan...
+Itu adalah sesuatu yang hanya diketahui oleh mereka yang memilih untuk melampauinya.
+Hanya mereka yang telah melampaui hal tersebut yang dapat memperoleh jawabannya.
+Upaya menggapai impian dengan sungguh-sungguh, keberanian mengukir jalan yang lurus
+Dalam perjalanannya, kemunduran, pengunduran diri, dan berbagai pemikiran muncul.
+Mengungkap kunci dari pilihan itu</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-314_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261228131000 +0000" stop="20261228142700 +0000" catchup-id="9xmeh393HBhHwd">
@@ -33339,11 +33282,11 @@ Jangan lewatkan momen unik ini, &quot;Waktu Super Nobishiro&quot;!</desc>
 </programme>
 <programme channel="boatrace" start="20261228134000 +0000" stop="20261228140000 +0000" catchup-id="8g5WvJE8QDMyH1">
   <title>Pembalap perahu ini luar biasa #1 Shunsuke Morita</title>
-  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
-ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
-プロならではの独自の着眼点。
-ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
-ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <desc>Sebuah program di mana pembalap perahu memperkenalkan ``pembalap luar biasa&#x27;&#x27; yang ditemukan dari sudut pandang sesama profesional.
+Pembalap dengan tikungan luar biasa, pembalap dengan start luar biasa, pembalap dengan penyesuaian motor luar biasa, dll.
+Sudut pandang unik yang unik bagi para profesional.
+Pembalap perahu bekerja keras melawan satu sama lain dan bertujuan untuk mencapai tingkat yang lebih tinggi.
+Apa arti “pikiran, keterampilan, dan tubuh” bagi seorang pembalap perahu?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p110/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261228140000 +0000" stop="20261228143000 +0000" catchup-id="8fwPvVCTbxSen3">
@@ -33374,25 +33317,25 @@ Cara mengencangkan dan menyimpan Uekatsu yang penting untuk santapan lezat. Kami
 </programme>
 <programme channel="boatrace" start="20261228140000 +0000" stop="20261228160000 +0000" catchup-id="9B9iKAGtwQHX99">
   <title>Program ditangguhkan</title>
-  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
-クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
-スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+  <desc>Program Unggulan 1 Tokimeki Fanfare KEDUA (setiap hari Jumat mulai jam 7 malam)
+Kuro-chan, Reina Tanaka, dan Rin Okabe akan memimpin para idola dan membentuk sebuah tim. Bersenang-senang berkompetisi untuk mendapatkan poin dengan prediksi dan kuis lomba perahu!
+Sorotannya bukan hanya studionya, tetapi juga proyek lokasi di mana para idola melakukan tur balap perahu di seluruh negeri!
  
-あなたの推しはどのチーム!?
+Tim manakah yang menjadi favoritmu?
  
-注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
-MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
-レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+Program unggulan 2 Surami SPLASH CAFE Cabang ke-2 (setiap hari Sabtu mulai jam 7 malam)
+MC Shingo Fujimori mengerjakan berbagai proyek dengan tamu berbeda setiap kali, berlatar di kafe tempat berkumpulnya para penggemar balap perahu utama!
+Selain prediksi balapan, kami juga menghadirkan pesona balap perahu, seperti ``Tantangan 12 Detik&#x27;&#x27; yang diberi nama berdasarkan jam besar di lintasan balap perahu, dan ``Dolce Hari Ini&#x27;&#x27; yang memperkenalkan pembalap muda terbaik!
  
-毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+Jangan lewatkan anggota yang berganti setiap minggu serta pembicaraan dan proyek yang hanya dapat dilihat di sini!
  
-注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
-ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+Program Unggulan 3 Snack Ripple (Minggu malam saat diadakan Midnight Boat Race)
+Di &quot;Snack Sazanami&quot;, tempat berkumpulnya orang-orang yang menyukai lomba perahu tengah malam, Miki Nishino dan Yuka Nishizawa akan mencoba prediksi lomba perahu tengah malam, permainan papan orisinal, dan proyek karaoke dengan tamu yang pernah mengunjungi toko! Juga akan ada aspek mendalam dari para tamu yang hanya bisa dilihat di sini!
  
-他にも毎週違ったコンテンツが盛りだくさん!
-週末のボートレースはABEMAで!
+Banyak konten lain yang berubah setiap minggunya!
+Balapan perahu akhir pekan di ABEMA!
  
-【提供】BOATRACE振興会</desc>
+[Disediakan oleh] Asosiasi Promosi BOATRACE</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p4/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261228140000 +0000" stop="20261228170000 +0000" catchup-id="Ae7dDk96189EnB">

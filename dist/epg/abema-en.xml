@@ -200,10 +200,6 @@
   <display-name>麻雀チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong/logo.png" />
 </channel>
-<channel id="mahjong-2">
-  <display-name>麻雀チャンネル2</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong-2/logo.png" />
-</channel>
 <channel id="monogatari">
   <display-name>物語シリーズチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/monogatari/logo.png" />
@@ -305,14 +301,6 @@ The National League is open to only a handful of top professionals out of the va
 Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
 In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p609/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261217100000 +0000" stop="20261217170000 +0000" catchup-id="Ah7radiBMButaT">
-  <title>Daiwa Securities M League Furin Kazan x Mahjong Fighting Club x Phoenix x Raiden</title>
-  <desc>&quot;Take this enthusiasm outside&quot;
-The National League is open to only a handful of top professionals out of the vast number of mahjong players.
-Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
-In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p610/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20261217110000 +0000" stop="20261217151500 +0000" catchup-id="8cZ2hCo8aASasq">
   <title>My deadline is 49 days Episodes 17-19</title>
@@ -750,25 +738,25 @@ In this episode, STACK THE PINK talks about the lyrics (LYRIC) of &quot;Gifu Cit
 </programme>
 <programme channel="boatrace" start="20261217160000 +0000" stop="20261218060000 +0000" catchup-id="8conNhAwwjvvDm">
   <title>Program suspended</title>
-  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
-クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
-スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+  <desc>Featured Program 1 Tokimeki Fanfare SECOND (every Friday from 7pm)
+Kuro-chan, Reina Tanaka, and Rin Okabe will lead the idols and form a team. Have fun competing for points with boat race predictions and quizzes!
+The highlight is not only the studio, but also the location project where the idols tour boat race tracks all over the country!
  
-あなたの推しはどのチーム!?
+Which team is your favorite?
  
-注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
-MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
-レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+Featured program 2 Surami SPLASH CAFE 2nd branch (every Saturday from 7pm)
+MC Shingo Fujimori takes on various projects with different guests each time, set in a cafe where master boat race enthusiasts gather!
+In addition to race predictions, we also deliver the charm of boat racing, such as the ``12 Second Challenge&#x27;&#x27; named after the big clock at the boat race track, and ``Today&#x27;s Dolce&#x27;&#x27; introducing the best young racers!
  
-毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+Don&#x27;t miss the members who change every week and the talks and projects that can only be seen here!
  
-注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
-ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+Featured Program 3 Snack Ripple (Sunday night when Midnight Boat Race is held)
+At &quot;Snack Sazanami&quot;, where people who love midnight boat races gather, Miki Nishino and Yuka Nishizawa will try their hand at midnight boat race predictions, original board games, and karaoke projects with guests who have visited the store! There will also be deep aspects of the guests that can only be seen here!
  
-他にも毎週違ったコンテンツが盛りだくさん!
-週末のボートレースはABEMAで!
+Lots of other content that changes every week!
+Weekend boat race at ABEMA!
  
-【提供】BOATRACE振興会</desc>
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p3/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20261217160500 +0000" stop="20261217180000 +0000" catchup-id="9HhvG1vNTZeg8f">
@@ -2357,9 +2345,9 @@ At this time of year, sea bass begin to descend to the sea to spawn. Aim at the 
 </programme>
 <programme channel="boatrace" start="20261218060000 +0000" stop="20261218080000 +0000" catchup-id="8xENfFZmpzW5E7">
   <title>“Tokimeki Fanfare SECOND” #36 rebroadcast</title>
-  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
-準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
-ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <desc>Kuro-chan (Yasuda Dai Circus) and senior idols Reina Tanaka and Rin Okabe appear as MCs every week.
+In addition to idols who are semi-regular members, Kuro-chan, Reina Tanaka, and Rin Okabe have formed their own teams!
+Teams compete in various projects such as boat race predictions and boat race quizzes!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p36/thumb001.png" />
 </programme>
 <programme channel="family-anime-2" start="20261218060000 +0000" stop="20261218090000 +0000" catchup-id="B2fqnXhtHxyjvf">
@@ -2637,9 +2625,9 @@ Under a strict examination by a prestigious panel of judges, the winner who make
 </programme>
 <programme channel="boatrace" start="20261218080000 +0000" stop="20261218100000 +0000" catchup-id="AFJf3Run7gxvoR">
   <title>“Tokimeki Fanfare SECOND” #37 rebroadcast</title>
-  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
-準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
-ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <desc>Kuro-chan (Yasuda Dai Circus) and senior idols Reina Tanaka and Rin Okabe appear as MCs every week.
+In addition to idols who are semi-regular members, Kuro-chan, Reina Tanaka, and Rin Okabe have formed their own teams!
+Teams compete in various projects such as boat race predictions and boat race quizzes!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p37/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261218080000 +0000" stop="20261218120000 +0000" catchup-id="91MzDwkbiM2e8o">
@@ -2913,14 +2901,6 @@ Players will compete for the prize of 70 million yen and the prestige of their t
 In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p611/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261218100000 +0000" stop="20261218170000 +0000" catchup-id="Ah7rdMUUM7msNw">
-  <title>Daiwa Securities M League Furin Kazan x ABEMAS x Raiden x Pirates</title>
-  <desc>&quot;Take this enthusiasm outside&quot;
-The National League is open to only a handful of top professionals out of the vast number of mahjong players.
-Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
-In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p612/thumb001.png" />
-</programme>
 <programme channel="asia-drama" start="20261218100500 +0000" stop="20261218120000 +0000" catchup-id="8cZmWRHEZbZGoR">
   <title>Connection Episodes 15-17 [Starring Ji Sung]</title>
   <desc>Jae-kyung hears from Sang-wi the story of the day Jun-seo died. Sang-wi says that while she was in the elevator with Tae-jin, Jong-su, and Ji-hyun, she saw Jun-seo falling. Jae-kyung thinks that Sang-wi is working on an alibi.</desc>
@@ -3154,9 +3134,9 @@ https://www.winticket.jp/keirin/ogaki/racecard/2026121844/races?index=1</desc>
 </programme>
 <programme channel="boatrace" start="20261218120000 +0000" stop="20261218122000 +0000" catchup-id="9B9iG8V17CXZno">
   <title>A DAY #1 Manami Shimizu</title>
-  <desc>ボートレーサーの「ある一日」に密着!
-彼らは今何を思い、走っているのか?
-ボートレースにかける青春の苦さと輝きが織りなす感動作【A DAY】</desc>
+  <desc>A close look at a boat racer&#x27;s ``one day&#x27;&#x27;!
+What are they thinking and running now?
+A touching movie that combines the bitterness and brightness of youth in boat racing [A DAY]</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-332_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261218120000 +0000" stop="20261218123000 +0000" catchup-id="8conMUs3opfc5D">
@@ -3254,12 +3234,12 @@ A former boxing world champion talks about Naoya Inoue on all fours!?</desc>
 </programme>
 <programme channel="boatrace" start="20261218122000 +0000" stop="20261218130000 +0000" catchup-id="9B9iJZSgop2wZH">
   <title>theKeys #3 [Makoto Busujima x Michihiko Ueki]</title>
-  <desc>憧れた夢を追った先が、想い描いたものであったのかどうか・・・
-それはその先を選んだ者飲みが知り得ることであり
-その先へ進んだ者のみが、答えを導き出せるのかも知れない
-ひたすらに夢を掴む努力、真っ直ぐに道を切り開く勇気
-その途中には挫折や諦め、さまざまな想いが雑然と芽生え
-その選択への鍵を紐解く</desc>
+  <desc>I wonder if the destination I pursued after my dream was what I envisioned...
+That is something that only those who choose to go beyond that can know.
+Only those who have gone beyond that may be able to derive the answer.
+Efforts to grasp dreams earnestly, courage to carve a straight path
+Along the way, setbacks, resignation, and a variety of thoughts arise.
+Unraveling the key to that choice</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-314_s1_p3/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261218123000 +0000" stop="20261218130000 +0000" catchup-id="AFJf4eSZK1URH9">
@@ -3281,9 +3261,9 @@ It contains the passionate moments of the emotional first tour.</desc>
 </programme>
 <programme channel="boatrace" start="20261218130000 +0000" stop="20261218131000 +0000" catchup-id="9B9iFXtgJAVri3">
   <title>BOAT SCOOP #49 What kind of training do boat racers do?</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Meals during the race, live announcers, parts exchange, how to stay in the dorms, how to become a boat racer, etc. I made a video about questions about boat racing that are difficult to understand and don&#x27;t have a summary. boat scoop.
+All kinds of information about the people involved in boat racing, as well as explanations of race techniques that are surprisingly unknown!
+We will thoroughly clarify!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p49/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261218130000 +0000" stop="20261218133000 +0000" catchup-id="8fry45QgAD5vdd">
@@ -3388,16 +3368,16 @@ Meanwhile, the day when the usurer that Tess and the others are watching, who ch
 </programme>
 <programme channel="boatrace" start="20261218131000 +0000" stop="20261218132000 +0000" catchup-id="9B9iHwjdQjU7z7">
   <title>BOAT SCOOP #51 What is the golden helmet?</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Meals during the race, live announcers, parts exchange, how to stay in the dorms, how to become a boat racer, etc. I made a video about questions about boat racing that are difficult to understand and don&#x27;t have a summary. boat scoop.
+All kinds of information about the people involved in boat racing, as well as explanations of race techniques that are surprisingly unknown!
+We will thoroughly clarify!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p51/thumb001.png" />
 </programme>
 <programme channel="boatrace" start="20261218132000 +0000" stop="20261218133500 +0000" catchup-id="9B9iFpvA2Fc3m9">
   <title>BOAT SCOOP#52 I want to see what happens in the female racer&#x27;s dormitory! 2 first part</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Meals during the race, live announcers, parts exchange, how to stay in the dorms, how to become a boat racer, etc. I made a video about questions about boat racing that are difficult to understand and don&#x27;t have a summary. boat scoop.
+All kinds of information about the people involved in boat racing, as well as explanations of race techniques that are surprisingly unknown!
+We will thoroughly clarify!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p52/thumb001.png" />
 </programme>
 <programme channel="abema-anime-3" start="20261218132800 +0000" stop="20261218133000 +0000" catchup-id="8frxz9BjvH2TaP">
@@ -3422,9 +3402,9 @@ Meanwhile, the day when the usurer that Tess and the others are watching, who ch
 </programme>
 <programme channel="boatrace" start="20261218133500 +0000" stop="20261218135000 +0000" catchup-id="9B9iGSRmEsvPLK">
   <title>BOAT SCOOP#53 I want to see what happens in the female racer&#x27;s dormitory! 2nd part</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Meals during the race, live announcers, parts exchange, how to stay in the dorms, how to become a boat racer, etc. I made a video about questions about boat racing that are difficult to understand and don&#x27;t have a summary. boat scoop.
+All kinds of information about the people involved in boat racing, as well as explanations of race techniques that are surprisingly unknown!
+We will thoroughly clarify!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p53/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20261218133500 +0000" stop="20261218150000 +0000" catchup-id="8cZ4hvT9DpyDKD">
@@ -3462,9 +3442,9 @@ A talk variety show where you can express your feelings that you can&#x27;t usua
 </programme>
 <programme channel="boatrace" start="20261218135000 +0000" stop="20261218140000 +0000" catchup-id="A5Xfn35ZounQfZ">
   <title>BOAT SCOOP #54 What is the job of the athlete representative during the race?</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Meals during the race, live announcers, parts exchange, how to stay in the dorms, how to become a boat racer, etc. I made a video about questions about boat racing that are difficult to understand and don&#x27;t have a summary. boat scoop.
+All kinds of information about the people involved in boat racing, as well as explanations of race techniques that are surprisingly unknown!
+We will thoroughly clarify!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p54/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261218135000 +0000" stop="20261218151500 +0000" catchup-id="8frzKT9q4WEaxo">
@@ -3553,25 +3533,25 @@ Waiting for me when I arrived was a girl named Tina who couldn&#x27;t use magic 
 </programme>
 <programme channel="boatrace" start="20261218140000 +0000" stop="20261219060000 +0000" catchup-id="8conR89dQhbH3V">
   <title>Program suspended</title>
-  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
-クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
-スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+  <desc>Featured Program 1 Tokimeki Fanfare SECOND (every Friday from 7pm)
+Kuro-chan, Reina Tanaka, and Rin Okabe will lead the idols and form a team. Have fun competing for points with boat race predictions and quizzes!
+The highlight is not only the studio, but also the location project where the idols tour boat race tracks all over the country!
  
-あなたの推しはどのチーム!?
+Which team is your favorite?
  
-注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
-MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
-レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+Featured program 2 Surami SPLASH CAFE 2nd branch (every Saturday from 7pm)
+MC Shingo Fujimori takes on various projects with different guests each time, set in a cafe where master boat race enthusiasts gather!
+In addition to race predictions, we also deliver the charm of boat racing, such as the ``12 Second Challenge&#x27;&#x27; named after the big clock at the boat race track, and ``Today&#x27;s Dolce&#x27;&#x27; introducing the best young racers!
  
-毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+Don&#x27;t miss the members who change every week and the talks and projects that can only be seen here!
  
-注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
-ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+Featured Program 3 Snack Ripple (Sunday night when Midnight Boat Race is held)
+At &quot;Snack Sazanami&quot;, where people who love midnight boat races gather, Miki Nishino and Yuka Nishizawa will try their hand at midnight boat race predictions, original board games, and karaoke projects with guests who have visited the store! There will also be deep aspects of the guests that can only be seen here!
  
-他にも毎週違ったコンテンツが盛りだくさん!
-週末のボートレースはABEMAで!
+Lots of other content that changes every week!
+Weekend boat race at ABEMA!
  
-【提供】BOATRACE振興会</desc>
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p3/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261218140500 +0000" stop="20261218150500 +0000" catchup-id="8fs1igwiyvsJQ7">
@@ -5484,11 +5464,11 @@ Set in the surf of Shizuoka, Chiba, and Ibaraki, the game targets popular target
 </programme>
 <programme channel="boatrace" start="20261219060000 +0000" stop="20261219080000 +0000" catchup-id="9B9iJFauqW1Xio">
   <title>“Surami SPLASH CAFE 2nd branch” #36 rebroadcast</title>
-  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
-ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+  <desc>MC Shingo Fujimori (Oriental Radio) will play the role of a cafe owner, and cafe staff such as handsome male idols and 2.5D actors will appear every week to take on various projects!
+In addition to boat race predictions, there will also be a VTR project in which handsome men introduce hot spots around the boat race course, and an introduction to Dolce with the image of a racer!
 
-週末のボートレースはABEMAで!
-【提供】BOATRACE振興会</desc>
+Weekend boat race at ABEMA!
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p36/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261219060000 +0000" stop="20261219080000 +0000" catchup-id="B9BpYgX5ZjgBDh">
@@ -5759,11 +5739,11 @@ In this season, when the fish move from the inland sea to the open sea, the key 
 </programme>
 <programme channel="boatrace" start="20261219080000 +0000" stop="20261219100000 +0000" catchup-id="AFJf4LhoeAF3Qb">
   <title>“Surami SPLASH CAFE 2nd branch” #37 rebroadcast</title>
-  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
-ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+  <desc>MC Shingo Fujimori (Oriental Radio) will play the role of a cafe owner, and cafe staff such as handsome male idols and 2.5D actors will appear every week to take on various projects!
+In addition to boat race predictions, there will also be a VTR project in which handsome men introduce hot spots around the boat race course, and an introduction to Dolce with the image of a racer!
 
-週末のボートレースはABEMAで!
-【提供】BOATRACE振興会</desc>
+Weekend boat race at ABEMA!
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p37/thumb001.png" />
 </programme>
 <programme channel="family-anime-2" start="20261219080000 +0000" stop="20261219113000 +0000" catchup-id="B2fqjCJ6avMaxP">
@@ -6282,11 +6262,11 @@ Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s 
 </programme>
 <programme channel="boatrace" start="20261219120000 +0000" stop="20261219122000 +0000" catchup-id="9B9iHe2KSNm58B">
   <title>This boat racer is amazing #3 Kaori Uotani</title>
-  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
-ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
-プロならではの独自の着眼点。
-ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
-ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <desc>A program where boat racers introduce ``amazing racers&#x27;&#x27; discovered from the perspective of fellow professionals.
+Racers with amazing turns, racers with amazing starts, racers with amazing motor adjustments, etc.
+Unique points of view unique to professionals.
+Boat racers work hard against each other and aim for even greater heights.
+What does “mind, skill, and body” mean to a boat racer?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p130/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261219120000 +0000" stop="20261219123000 +0000" catchup-id="8cZkqcv8tAxjSf">
@@ -6425,8 +6405,8 @@ Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s 
 </programme>
 <programme channel="boatrace" start="20261219122000 +0000" stop="20261219130000 +0000" catchup-id="9B9iH38ZkG29Zh">
   <title>2026 Eastern Western special VTR content</title>
-  <desc>次世代を担う若手人気男性タレントとボートレーサーが東京スカイツリーを舞台にボートレースにまつわるバラエティ企画に挑戦!
-さらに、ボートレースのピット裏にも潜入!戦いの場のリアルとは!?</desc>
+  <desc>Young popular male talents and boat racers who will lead the next generation will take on the challenge of a variety project related to boat racing at the Tokyo Sky Tree!
+Furthermore, sneak into the pit behind the boat race! What is the reality of the battle field?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-361_s1_p500/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261219123000 +0000" stop="20261219125700 +0000" catchup-id="8cZkqvHY1khRks">
@@ -6477,9 +6457,9 @@ A talk variety show where you can express your feelings that you can&#x27;t usua
 </programme>
 <programme channel="boatrace" start="20261219130000 +0000" stop="20261219131000 +0000" catchup-id="A5Xfm7w8ZVTSz3">
   <title>BOAT SCOOP #43 What do you do on the pre-inspection day?</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Meals during the race, live announcers, parts exchange, how to stay in the dorms, how to become a boat racer, etc. I made a video about questions about boat racing that are difficult to understand and don&#x27;t have a summary. boat scoop.
+All kinds of information about the people involved in boat racing, as well as explanations of race techniques that are surprisingly unknown!
+We will thoroughly clarify!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p43/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261219130000 +0000" stop="20261219133000 +0000" catchup-id="8cZkntd4NUkSUP">
@@ -6573,16 +6553,16 @@ You can watch this program as many times as you want with ABEMA Premium! Free di
 </programme>
 <programme channel="boatrace" start="20261219131000 +0000" stop="20261219132000 +0000" catchup-id="A5XfpTcrW6ZLrB">
   <title>BOAT SCOOP#44 What do you eat at the dormitory?</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Meals during the race, live announcers, parts exchange, how to stay in the dorms, how to become a boat racer, etc. I made a video about questions about boat racing that are difficult to understand and don&#x27;t have a summary. boat scoop.
+All kinds of information about the people involved in boat racing, as well as explanations of race techniques that are surprisingly unknown!
+We will thoroughly clarify!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p44/thumb001.png" />
 </programme>
 <programme channel="boatrace" start="20261219132000 +0000" stop="20261219133000 +0000" catchup-id="9B9iKA1XRVxVdH">
   <title>BOAT SCOOP#45 I want to see the first day of the debut match!</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Meals during the race, live announcers, parts exchange, how to stay in the dorms, how to become a boat racer, etc. I made a video about questions about boat racing that are difficult to understand and don&#x27;t have a summary. boat scoop.
+All kinds of information about the people involved in boat racing, as well as explanations of race techniques that are surprisingly unknown!
+We will thoroughly clarify!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p45/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261219132000 +0000" stop="20261219155000 +0000" catchup-id="8cZknHBPdGxgm5">
@@ -6597,9 +6577,9 @@ You can watch this program as many times as you want with ABEMA Premium! Free di
 </programme>
 <programme channel="boatrace" start="20261219133000 +0000" stop="20261219134000 +0000" catchup-id="9B9iHLotXZ1ijy">
   <title>BOAT SCOOP#46 I want to see what happens in the female racer&#x27;s dormitory!</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Meals during the race, live announcers, parts exchange, how to stay in the dorms, how to become a boat racer, etc. I made a video about questions about boat racing that are difficult to understand and don&#x27;t have a summary. boat scoop.
+All kinds of information about the people involved in boat racing, as well as explanations of race techniques that are surprisingly unknown!
+We will thoroughly clarify!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p46/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261219133000 +0000" stop="20261219140000 +0000" catchup-id="8cZkntYaYTaqs5">
@@ -6629,9 +6609,9 @@ You can watch this program as many times as you want with ABEMA Premium! Free di
 </programme>
 <programme channel="boatrace" start="20261219134000 +0000" stop="20261219135000 +0000" catchup-id="9B9iG8jx2ayeCX">
   <title>BOAT SCOOP #47 What are the work tools of a boat racer?</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Meals during the race, live announcers, parts exchange, how to stay in the dorms, how to become a boat racer, etc. I made a video about questions about boat racing that are difficult to understand and don&#x27;t have a summary. boat scoop.
+All kinds of information about the people involved in boat racing, as well as explanations of race techniques that are surprisingly unknown!
+We will thoroughly clarify!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p47/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261219134500 +0000" stop="20261219155000 +0000" catchup-id="8xENeLBufFpTiP">
@@ -6641,9 +6621,9 @@ You can watch this program as many times as you want with ABEMA Premium! Free di
 </programme>
 <programme channel="boatrace" start="20261219135000 +0000" stop="20261219140000 +0000" catchup-id="A5XfkX3NyvFMZq">
   <title>BOAT SCOOP #48 What is tilt 3 degrees?</title>
-  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
-ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
-徹底解明していきます!</desc>
+  <desc>Meals during the race, live announcers, parts exchange, how to stay in the dorms, how to become a boat racer, etc. I made a video about questions about boat racing that are difficult to understand and don&#x27;t have a summary. boat scoop.
+All kinds of information about the people involved in boat racing, as well as explanations of race techniques that are surprisingly unknown!
+We will thoroughly clarify!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p48/thumb001.png" />
 </programme>
 <programme channel="anime-live2" start="20261219135000 +0000" stop="20261219195000 +0000" catchup-id="9Rg6TkSRuXEEQF">
@@ -6740,25 +6720,25 @@ A talk variety show where you can express your feelings that you can&#x27;t usua
 </programme>
 <programme channel="boatrace" start="20261219140000 +0000" stop="20261220060000 +0000" catchup-id="8conNQ6yvKy6fq">
   <title>Program suspended</title>
-  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
-クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
-スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+  <desc>Featured Program 1 Tokimeki Fanfare SECOND (every Friday from 7pm)
+Kuro-chan, Reina Tanaka, and Rin Okabe will lead the idols and form a team. Have fun competing for points with boat race predictions and quizzes!
+The highlight is not only the studio, but also the location project where the idols tour boat race tracks all over the country!
  
-あなたの推しはどのチーム!?
+Which team is your favorite?
  
-注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
-MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
-レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+Featured program 2 Surami SPLASH CAFE 2nd branch (every Saturday from 7pm)
+MC Shingo Fujimori takes on various projects with different guests each time, set in a cafe where master boat race enthusiasts gather!
+In addition to race predictions, we also deliver the charm of boat racing, such as the ``12 Second Challenge&#x27;&#x27; named after the big clock at the boat race track, and ``Today&#x27;s Dolce&#x27;&#x27; introducing the best young racers!
  
-毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+Don&#x27;t miss the members who change every week and the talks and projects that can only be seen here!
  
-注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
-ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+Featured Program 3 Snack Ripple (Sunday night when Midnight Boat Race is held)
+At &quot;Snack Sazanami&quot;, where people who love midnight boat races gather, Miki Nishino and Yuka Nishizawa will try their hand at midnight boat race predictions, original board games, and karaoke projects with guests who have visited the store! There will also be deep aspects of the guests that can only be seen here!
  
-他にも毎週違ったコンテンツが盛りだくさん!
-週末のボートレースはABEMAで!
+Lots of other content that changes every week!
+Weekend boat race at ABEMA!
  
-【提供】BOATRACE振興会</desc>
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p3/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261219140200 +0000" stop="20261219143000 +0000" catchup-id="8j5kHnHbLyo8zB">
@@ -8739,14 +8719,14 @@ Due to the water temperature being higher than usual, the bait is not very close
 </programme>
 <programme channel="boatrace" start="20261220060000 +0000" stop="20261220080000 +0000" catchup-id="8xENhfbh2eN8yV">
   <title>“Snack Sazanami” #63 rebroadcast</title>
-  <desc>ミッドナイトボートレースに熱狂する人達が集まる「スナックさざなみ」。
+  <desc>``Snack Sazanami&#x27;&#x27; is a place where people who are passionate about the Midnight Boat Race gather.
 
-日曜日にミッドナイトボートレースが開催されている日だけ開店(放送)します!
-毎回新しいゲストを迎え、様々な企画で大盛りあがり!
+We are only open (broadcast) on Sundays when the Midnight Boat Race is being held!
+We welcome new guests every time and have a lot of fun with various projects!
 
-さらに、ここでしか見れないゲストのディープな1面も!?
+Furthermore, there is also a deep side of the guest that can only be seen here!?
 
-【提供】BOATRACE振興会</desc>
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-229_s1_p64/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261220060000 +0000" stop="20261220080000 +0000" catchup-id="B9BpbiZyFThngw">
@@ -9002,14 +8982,14 @@ Search for “[Anime] Atashinchi Official Channel” on YouTube!</desc>
 </programme>
 <programme channel="boatrace" start="20261220080000 +0000" stop="20261220100000 +0000" catchup-id="AFJf11J2ACgYis">
   <title>“Snack Sazanami” #64 rebroadcast</title>
-  <desc>ミッドナイトボートレースに熱狂する人達が集まる「スナックさざなみ」。
+  <desc>``Snack Sazanami&#x27;&#x27; is a place where people who are passionate about the Midnight Boat Race gather.
 
-日曜日にミッドナイトボートレースが開催されている日だけ開店(放送)します!
-毎回新しいゲストを迎え、様々な企画で大盛りあがり!
+We are only open (broadcast) on Sundays when the Midnight Boat Race is being held!
+We welcome new guests every time and have a lot of fun with various projects!
 
-さらに、ここでしか見れないゲストのディープな1面も!?
+Furthermore, there is also a deep side of the guest that can only be seen here!?
 
-【提供】BOATRACE振興会</desc>
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-229_s1_p65/thumb001.png" />
 </programme>
 <programme channel="isekai-anime-3" start="20261220080000 +0000" stop="20261220140000 +0000" catchup-id="B9BpccpC9NYcCo">
@@ -9177,9 +9157,9 @@ It contains the passionate moments of the emotional first tour.</desc>
 </programme>
 <programme channel="boatrace" start="20261220100000 +0000" stop="20261220103000 +0000" catchup-id="A5XfoYhNJjn135">
   <title>Botto Joshi Banana Day #41 Ikumi Nishioka, Haruki Inoue, Shinshin Kashiha</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p41/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261220100000 +0000" stop="20261220110000 +0000" catchup-id="DGzvorYsWtgkCF">
@@ -9247,9 +9227,9 @@ A program that makes sports even more fun!</desc>
 </programme>
 <programme channel="boatrace" start="20261220103000 +0000" stop="20261220110000 +0000" catchup-id="9B9iFqY27UqcVD">
   <title>Vaguely Girls Banana Day #42 Rika Takei, Honoka Sato, Rin Tagami</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p42/thumb001.png" />
 </programme>
 <programme channel="isekai-anime-4" start="20261220103000 +0000" stop="20261220170000 +0000" catchup-id="ABqrChcmyEt5vf">
@@ -9284,12 +9264,12 @@ Partially provided by: Japan Sports Promotion Center, Independent Administrative
 </programme>
 <programme channel="boatrace" start="20261220110000 +0000" stop="20261220113500 +0000" catchup-id="A5Xfkp4sABUsC3">
   <title>theKeys #2 [Yuki Chihara x Michihiko Ueki]</title>
-  <desc>憧れた夢を追った先が、想い描いたものであったのかどうか・・・
-それはその先を選んだ者飲みが知り得ることであり
-その先へ進んだ者のみが、答えを導き出せるのかも知れない
-ひたすらに夢を掴む努力、真っ直ぐに道を切り開く勇気
-その途中には挫折や諦め、さまざまな想いが雑然と芽生え
-その選択への鍵を紐解く</desc>
+  <desc>I wonder if the destination I pursued after my dream was what I envisioned...
+That is something that only those who choose to go beyond that can know.
+Only those who have gone beyond that may be able to derive the answer.
+Efforts to grasp dreams earnestly, courage to carve a straight path
+Along the way, setbacks, resignation, and a variety of thoughts arise.
+Unraveling the key to that choice</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-314_s1_p2/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261220110000 +0000" stop="20261220115700 +0000" catchup-id="CtNHQBY2i3UhH9">
@@ -9436,10 +9416,10 @@ https://www.winticket.jp/keirin/ogaki/racecard/2026121844/races?index=3</desc>
 </programme>
 <programme channel="boatrace" start="20261220113500 +0000" stop="20261220115000 +0000" catchup-id="9B9iFE9PavCejZ">
   <title>Young Racer CHALLENGEMATCH #1 Terunori Miyanohara vs Daiki Takeshita</title>
-  <desc>ボートレーサーに必要な”様々なスキル”が試される!?
-ヤングレーサーCHALLENGEMATCH企画はパーティーゲーム対決や料理対決、
-スポーツ対決にクイズ対決と盛りだくさん!
-ボートレース初心者からファンの方まで楽しめる、ボートレーサーの意外な魅力を発見できるコンテンツです!</desc>
+  <desc>“Various skills” required for boat racers will be tested!?
+The Young Racer CHALLENGEMATCH project includes party game showdowns, cooking showdowns,
+Lots of sports competitions, quiz competitions, and more!
+This content can be enjoyed by everyone from boat racing beginners to fans, and allows you to discover the unexpected charms of boat racers!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-315_s1_p1/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261220113500 +0000" stop="20261220120000 +0000" catchup-id="9LvhXECiNJEUdM">
@@ -9454,10 +9434,10 @@ https://www.winticket.jp/keirin/ogaki/racecard/2026121844/races?index=3</desc>
 </programme>
 <programme channel="boatrace" start="20261220115000 +0000" stop="20261220120000 +0000" catchup-id="9B9iFXaGnAwxbq">
   <title>Young Racer CHALLENGEMATCH #2 Masaya Onoe vs Motoki Kurono</title>
-  <desc>ボートレーサーに必要な”様々なスキル”が試される!?
-ヤングレーサーCHALLENGEMATCH企画はパーティーゲーム対決や料理対決、
-スポーツ対決にクイズ対決と盛りだくさん!
-ボートレース初心者からファンの方まで楽しめる、ボートレーサーの意外な魅力を発見できるコンテンツです!</desc>
+  <desc>“Various skills” required for boat racers will be tested!?
+The Young Racer CHALLENGEMATCH project includes party game showdowns, cooking showdowns,
+Lots of sports competitions, quiz competitions, and more!
+This content can be enjoyed by everyone from boat racing beginners to fans, and allows you to discover the unexpected charms of boat racers!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-315_s1_p2/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261220115700 +0000" stop="20261220130000 +0000" catchup-id="9QBhF1DAydYghV">
@@ -9477,9 +9457,9 @@ The miracle of rejuvenation after enduring severe pain! ?</desc>
 </programme>
 <programme channel="boatrace" start="20261220120000 +0000" stop="20261220123000 +0000" catchup-id="9B9iEvG7y5wmKD">
   <title>[Complete version with unreleased scenes added] Golden racer Yuki Chihara SP interview in Okayama</title>
-  <desc>ボートレースチャンネルで放送されたグランプリ特番「SGグランプリ開幕SP MATSURIだワッショイ! -ボートレース頂上決戦-」からゴールデンレーサー茅原悠紀選手のインタビューVTRの完全版!
-MATSURIの小野寺翼と、ボートレース解説者のLLR福田が、ゴールデンレーサー茅原悠紀選手の別荘に潜入!
-こだわりの秘密基地を紹介するとともに、茅原選手のレースにかける想いを徹底インタビュー!</desc>
+  <desc>A complete version of the interview VTR of Golden Racer Yuki Chihara from the Grand Prix special program &quot;SG Grand Prix Opening SP MATSURI da Washoi! -Boat Race Summit Showdown-&quot; broadcast on Boat Race Channel!
+MATSURI&#x27;s Tsubasa Onodera and boat race commentator LLR Fukuda sneak into golden racer Yuki Chihara&#x27;s villa!
+In addition to introducing our special secret base, we also have a thorough interview about Chihara&#x27;s thoughts on racing!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-343_s1_p601/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261220120000 +0000" stop="20261220124500 +0000" catchup-id="9B9iFq7XHLimfV">
@@ -9593,8 +9573,8 @@ Japan&#x27;s top professional surfers gather at Sendai Shinko, Sendai City, Miya
 </programme>
 <programme channel="boatrace" start="20261220123000 +0000" stop="20261220130000 +0000" catchup-id="9B9iFXri1T32Ab">
   <title>[Complete version with unreleased scenes added] Tour to fully enjoy boat race Suminoe and sightseeing in Osaka</title>
-  <desc>ボートレースチャンネルで放送されたグランプリ特番「SGグランプリ開幕SP MATSURIだワッショイ! -ボートレース頂上決戦-」からボートレース住之江を満喫するツアーの完全版を放送!
-ABEMAアナウンサーの西澤由夏と、ボートレース解説者のLLR福田がボートレース住之江をはじめとした大阪の観光地を徹底リサーチ!1日で楽しめる最高の旅のプランとは!?</desc>
+  <desc>The complete version of the tour to enjoy the boat race Suminoe will be broadcast from the Grand Prix special program &quot;SG Grand Prix Opening SP MATSURI da Washoi! -Boat Race Summit Showdown-&quot; broadcast on Boat Race Channel!
+ABEMA announcer Yuka Nishizawa and boat race commentator LLR Fukuda thoroughly research tourist spots in Osaka including the boat race Suminoe! What is the best itinerary to enjoy in one day?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-343_s1_p602/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261220123000 +0000" stop="20261220130000 +0000" catchup-id="AFJf3jJ9EgeULF">
@@ -9625,8 +9605,8 @@ Which artist will win the prestigious Grand Prize?</desc>
 </programme>
 <programme channel="boatrace" start="20261220130000 +0000" stop="20261220131500 +0000" catchup-id="9B9iKTdshZCvdm">
   <title>Two Splash Research #1 Edogawa</title>
-  <desc>波乗りSPLASH CAFÉのスタッフが全国のボートレース場周辺のスポットをリサーチ!
-注目のスイーツやアクティビティー、施設などをご案内。</desc>
+  <desc>Surf Riding SPLASH CAFÉ staff researches spots around boat racing courses across the country!
+Information on popular sweets, activities, facilities, etc.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-308_s1_p501/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261220130000 +0000" stop="20261220133000 +0000" catchup-id="8cZkrESmLDLqvf">
@@ -9750,8 +9730,8 @@ Meanwhile, in the Kanto region, it was discovered that Keijin-kai&#x27;s Takamor
 </programme>
 <programme channel="boatrace" start="20261220131500 +0000" stop="20261220133500 +0000" catchup-id="9B9iKUGE7ErqB5">
   <title>Splash Research for Two #2 Tamagawa</title>
-  <desc>波乗りSPLASH CAFÉのスタッフが全国のボートレース場周辺のスポットをリサーチ!
-注目のスイーツやアクティビティー、施設などをご案内。</desc>
+  <desc>Surf Riding SPLASH CAFÉ staff researches spots around boat racing courses across the country!
+Information on popular sweets, activities, facilities, etc.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-308_s1_p502/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261220132500 +0000" stop="20261220154500 +0000" catchup-id="8frxyr2Bmbyc8X">
@@ -9795,8 +9775,8 @@ A deep dive into the current hot topics in the HIPHOP world!</desc>
 </programme>
 <programme channel="boatrace" start="20261220133500 +0000" stop="20261220140000 +0000" catchup-id="8xENfFxht3yVNF">
   <title>Two Splash Research #3 Toda</title>
-  <desc>波乗りSPLASH CAFÉのスタッフが全国のボートレース場周辺のスポットをリサーチ!
-注目のスイーツやアクティビティー、施設などをご案内。</desc>
+  <desc>Surf Riding SPLASH CAFÉ staff researches spots around boat racing courses across the country!
+Information on popular sweets, activities, facilities, etc.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-308_s1_p503/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261220134500 +0000" stop="20261221024300 +0000" catchup-id="9QBhGWZvwjFopK">
@@ -9901,25 +9881,25 @@ Lovell hears from his former bodyguard, Alberto, and decides to return to his pa
 </programme>
 <programme channel="boatrace" start="20261220140000 +0000" stop="20261221060000 +0000" catchup-id="8gVsyPAQWw16RV">
   <title>Program suspended</title>
-  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
-クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
-スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+  <desc>Featured Program 1 Tokimeki Fanfare SECOND (every Friday from 7pm)
+Kuro-chan, Reina Tanaka, and Rin Okabe will lead the idols and form a team. Have fun competing for points with boat race predictions and quizzes!
+The highlight is not only the studio, but also the location project where the idols tour boat race tracks all over the country!
  
-あなたの推しはどのチーム!?
+Which team is your favorite?
  
-注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
-MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
-レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+Featured program 2 Surami SPLASH CAFE 2nd branch (every Saturday from 7pm)
+MC Shingo Fujimori takes on various projects with different guests each time, set in a cafe where master boat race enthusiasts gather!
+In addition to race predictions, we also deliver the charm of boat racing, such as the ``12 Second Challenge&#x27;&#x27; named after the big clock at the boat race track, and ``Today&#x27;s Dolce&#x27;&#x27; introducing the best young racers!
  
-毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+Don&#x27;t miss the members who change every week and the talks and projects that can only be seen here!
  
-注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
-ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+Featured Program 3 Snack Ripple (Sunday night when Midnight Boat Race is held)
+At &quot;Snack Sazanami&quot;, where people who love midnight boat races gather, Miki Nishino and Yuka Nishizawa will try their hand at midnight boat race predictions, original board games, and karaoke projects with guests who have visited the store! There will also be deep aspects of the guests that can only be seen here!
  
-他にも毎週違ったコンテンツが盛りだくさん!
-週末のボートレースはABEMAで!
+Lots of other content that changes every week!
+Weekend boat race at ABEMA!
  
-【提供】BOATRACE振興会</desc>
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p3/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20261220141000 +0000" stop="20261220160500 +0000" catchup-id="ABqrCQnenNUuB5">
@@ -11794,9 +11774,9 @@ The mountains are changing color and taking on the appearance of winter. Althoug
 </programme>
 <programme channel="boatrace" start="20261221060000 +0000" stop="20261221080000 +0000" catchup-id="AFJf42sXYTWmSX">
   <title>“Tokimeki Fanfare SECOND” #37 rebroadcast</title>
-  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
-準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
-ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <desc>Kuro-chan (Yasuda Dai Circus) and senior idols Reina Tanaka and Rin Okabe appear as MCs every week.
+In addition to idols who are semi-regular members, Kuro-chan, Reina Tanaka, and Rin Okabe have formed their own teams!
+Teams compete in various projects such as boat race predictions and boat race quizzes!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p37/thumb001.png" />
 </programme>
 <programme channel="family-anime-2" start="20261221060000 +0000" stop="20261221090000 +0000" catchup-id="8fry1fMyWA31zP">
@@ -12043,11 +12023,11 @@ During the winter season when the water temperature is low, aim for deep water a
 </programme>
 <programme channel="boatrace" start="20261221080000 +0000" stop="20261221100000 +0000" catchup-id="AFJf1JiuTzxgjR">
   <title>“Surami SPLASH CAFE 2nd branch” #37 rebroadcast</title>
-  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
-ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+  <desc>MC Shingo Fujimori (Oriental Radio) will play the role of a cafe owner, and cafe staff such as handsome male idols and 2.5D actors will appear every week to take on various projects!
+In addition to boat race predictions, there will also be a VTR project in which handsome men introduce hot spots around the boat race course, and an introduction to Dolce with the image of a racer!
 
-週末のボートレースはABEMAで!
-【提供】BOATRACE振興会</desc>
+Weekend boat race at ABEMA!
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p37/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261221080000 +0000" stop="20261221120000 +0000" catchup-id="A5XfkWTxiA77Ku">
@@ -12264,9 +12244,9 @@ Match 8 -58.5kg contract Ryudai Ishida vs. Dausayam Wohwanchai</desc>
 </programme>
 <programme channel="boatrace" start="20261221100000 +0000" stop="20261221102000 +0000" catchup-id="9B9iEvYZJuZf2F">
   <title>A DAY #1 Manami Shimizu</title>
-  <desc>ボートレーサーの「ある一日」に密着!
-彼らは今何を思い、走っているのか?
-ボートレースにかける青春の苦さと輝きが織りなす感動作【A DAY】</desc>
+  <desc>A close look at a boat racer&#x27;s ``one day&#x27;&#x27;!
+What are they thinking and running now?
+A touching movie that combines the bitterness and brightness of youth in boat racing [A DAY]</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-332_s1_p1/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261221100000 +0000" stop="20261221104500 +0000" catchup-id="8j5kLpgQ4HvCgw">
@@ -12345,14 +12325,6 @@ Players will compete for the prize of 70 million yen and the prestige of their t
 In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p613/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261221100000 +0000" stop="20261221170000 +0000" catchup-id="B2fq7S7eSB7Mk3">
-  <title>Daiwa Securities M League JETS x Furin Kazan x Mahjong Fighting Club x BEAST</title>
-  <desc>&quot;Take this enthusiasm outside&quot;
-The National League is open to only a handful of top professionals out of the vast number of mahjong players.
-Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
-In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p614/thumb001.png" />
-</programme>
 <programme channel="drama-4" start="20261221100100 +0000" stop="20261221110000 +0000" catchup-id="8coo1yhEU7KaJs">
   <title>DOCTORS2 The Strongest Doctor Episode 5 [Free 2 days]</title>
   <desc>Sachi (Ami Higa) is confused when Sagara (Kazuki Sawamura) declares that he will become the director of Dojo General Hospital. At that moment, they suddenly receive news that Tamaki (Yoko Nogiwa) has collapsed. For some reason, he receives a phone call from Professor Matsuda (Fumiyo Kohinata) of Saito University Hospital, whom he doesn&#x27;t know, asking for his condolences, and Moriyama (Masanobu Takashima) decides to thank him.
@@ -12374,11 +12346,11 @@ Not knowing this, at a dinner party arranged by Shoko (Saori Takizawa) with Mats
 </programme>
 <programme channel="boatrace" start="20261221102000 +0000" stop="20261221104000 +0000" catchup-id="9B9iJYrrPcD7ew">
   <title>This boat racer is amazing #1 Shunsuke Morita</title>
-  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
-ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
-プロならではの独自の着眼点。
-ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
-ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <desc>A program where boat racers introduce ``amazing racers&#x27;&#x27; discovered from the perspective of fellow professionals.
+Racers with amazing turns, racers with amazing starts, racers with amazing motor adjustments, etc.
+Unique points of view unique to professionals.
+Boat racers work hard against each other and aim for even greater heights.
+What does “mind, skill, and body” mean to a boat racer?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p110/thumb001.png" />
 </programme>
 <programme channel="dailylife-anime" start="20261221103000 +0000" stop="20261221163000 +0000" catchup-id="8cZkrEXFQ4ZjzX">
@@ -12393,11 +12365,11 @@ Not knowing this, at a dinner party arranged by Shoko (Saori Takizawa) with Mats
 </programme>
 <programme channel="boatrace" start="20261221104000 +0000" stop="20261221110000 +0000" catchup-id="9B9iHwqepQgmtT">
   <title>This boat racer is amazing #6 Yukiya Harada</title>
-  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
-ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
-プロならではの独自の着眼点。
-ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
-ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <desc>A program where boat racers introduce ``amazing racers&#x27;&#x27; discovered from the perspective of fellow professionals.
+Racers with amazing turns, racers with amazing starts, racers with amazing motor adjustments, etc.
+Unique points of view unique to professionals.
+Boat racers work hard against each other and aim for even greater heights.
+What does “mind, skill, and body” mean to a boat racer?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p160/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261221104500 +0000" stop="20261221112000 +0000" catchup-id="8cookRfsgCFj6w">
@@ -12412,10 +12384,10 @@ A program that makes sports even more fun!</desc>
 </programme>
 <programme channel="boatrace" start="20261221110000 +0000" stop="20261221113000 +0000" catchup-id="9B9iFDzw9gYSUP">
   <title>NextSwitch [Kenshin Nishioka]</title>
-  <desc>ボートレーサーのインタビューと漫画で紡ぐ新感覚ドキュメンタリー番組【NextSwitch(ネクストスイッチ)】。
-ボートレーサーたちの様々な背景や、意外な過去、ボートレーサーになったきっかけなどを深堀していく。
-レーサーたちが大切にしているものは何か?勝利とは何か?どこに向かっているのか?
-ボートレースファン必見のドキュメンタリー。</desc>
+  <desc>A new documentary program [NextSwitch] that uses interviews with boat racers and comics.
+We will delve into the various backgrounds of boat racers, their surprising pasts, and how they became boat racers.
+What do racers value? What is victory? Where are they headed?
+A must-see documentary for boat racing fans.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-310_s1_p160/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261221110000 +0000" stop="20261221113000 +0000" catchup-id="9LvhXXe7gnMNSK">
@@ -12547,10 +12519,10 @@ A program that makes sports even more fun!</desc>
 </programme>
 <programme channel="boatrace" start="20261221113000 +0000" stop="20261221120000 +0000" catchup-id="9B9iHMUFbNHtpX">
   <title>NextSwitch [Makiko Yamaguchi]</title>
-  <desc>ボートレーサーのインタビューと漫画で紡ぐ新感覚ドキュメンタリー番組【NextSwitch(ネクストスイッチ)】。
-ボートレーサーたちの様々な背景や、意外な過去、ボートレーサーになったきっかけなどを深堀していく。
-レーサーたちが大切にしているものは何か?勝利とは何か?どこに向かっているのか?
-ボートレースファン必見のドキュメンタリー。</desc>
+  <desc>A new documentary program [NextSwitch] that uses interviews with boat racers and comics.
+We will delve into the various backgrounds of boat racers, their surprising pasts, and how they became boat racers.
+What do racers value? What is victory? Where are they headed?
+A must-see documentary for boat racing fans.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-310_s1_p170/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261221113000 +0000" stop="20261221120000 +0000" catchup-id="9QBhFJwHazbLpo">
@@ -12655,9 +12627,9 @@ Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s 
 </programme>
 <programme channel="boatrace" start="20261221120000 +0000" stop="20261221124000 +0000" catchup-id="9B9iFpkiqZaKjD">
   <title>Shine! Speed ​​Queen Tournament SP Pair Boat Showdown &amp; Racer Close-up Location</title>
-  <desc>ときめきファンファーレ 番組初となるボートレーサー養成所での「ペアボート試乗」を敢行!
-井上未都選手による操縦で、チーム対抗の実況対決!
-さらに、兵庫支部の人気女子レーサー武井莉里佳選手と登みひ果選手が、クロちゃんと共にロケへ!</desc>
+  <desc>Tokimeki Fanfare: The program&#x27;s first &quot;pair boat test ride&quot; at the boat racer training school!
+A live showdown between teams, piloted by Mito Inoue!
+In addition, popular female racers from the Hyogo branch, Rika Takei and Hika Nobori, will be on location with Kuro-chan!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p510/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261221120000 +0000" stop="20261221130000 +0000" catchup-id="Ah7reGdPMAw52w">
@@ -12771,11 +12743,11 @@ A new rap battle program in which 16 teams of three-person rappers who carry the
 </programme>
 <programme channel="boatrace" start="20261221124000 +0000" stop="20261221130000 +0000" catchup-id="9B9iKASSnAgDbM">
   <title>This boat racer is amazing #1 Shunsuke Morita</title>
-  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
-ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
-プロならではの独自の着眼点。
-ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
-ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <desc>A program where boat racers introduce ``amazing racers&#x27;&#x27; discovered from the perspective of fellow professionals.
+Racers with amazing turns, racers with amazing starts, racers with amazing motor adjustments, etc.
+Unique points of view unique to professionals.
+Boat racers work hard against each other and aim for even greater heights.
+What does “mind, skill, and body” mean to a boat racer?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p110/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261221124000 +0000" stop="20261221135500 +0000" catchup-id="9HhwbvSZLjuMA7">
@@ -12792,9 +12764,9 @@ On the other hand, Sung-yeon wants to find a way to solve this problem somehow..
 </programme>
 <programme channel="boatrace" start="20261221130000 +0000" stop="20261221133000 +0000" catchup-id="9B9iJZXCSXhpT1">
   <title>A DAY #3 Wanibe Taikukai</title>
-  <desc>ボートレーサーの「ある一日」に密着!
-彼らは今何を思い、走っているのか?
-ボートレースにかける青春の苦さと輝きが織りなす感動作【A DAY】</desc>
+  <desc>A close look at a boat racer&#x27;s ``one day&#x27;&#x27;!
+What are they thinking and running now?
+A touching movie that combines the bitterness and brightness of youth in boat racing [A DAY]</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-332_s1_p3/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261221130000 +0000" stop="20261221140000 +0000" catchup-id="DjHS49jovTQz63">
@@ -12900,10 +12872,10 @@ Don&#x27;t miss out on this unique moment, &quot;Super Nobishiro Time&quot;!</de
 </programme>
 <programme channel="boatrace" start="20261221133000 +0000" stop="20261221140000 +0000" catchup-id="A5XfoXwZntH21D">
   <title>NextSwitch #4 [She is Miyu Sanamori!!]</title>
-  <desc>ボートレーサーのインタビューと漫画で紡ぐ新感覚ドキュメンタリー番組【NextSwitch(ネクストスイッチ)】。
-ボートレーサーたちの様々な背景や、意外な過去、ボートレーサーになったきっかけなどを深堀していく。
-レーサーたちが大切にしているものは何か?勝利とは何か?どこに向かっているのか?
-ボートレースファン必見のドキュメンタリー。</desc>
+  <desc>A new documentary program [NextSwitch] that uses interviews with boat racers and comics.
+We will delve into the various backgrounds of boat racers, their surprising pasts, and how they became boat racers.
+What do racers value? What is victory? Where are they headed?
+A must-see documentary for boat racing fans.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-310_s1_p140/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261221135500 +0000" stop="20261221145500 +0000" catchup-id="9LvhV6pwb1dG9u">
@@ -12945,25 +12917,25 @@ Dorado keeps exploding from the rapids to the top. With such ferocity, the line 
 </programme>
 <programme channel="boatrace" start="20261221140000 +0000" stop="20261221160000 +0000" catchup-id="8conNhEw7g5gb1">
   <title>Program suspended</title>
-  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
-クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
-スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+  <desc>Featured Program 1 Tokimeki Fanfare SECOND (every Friday from 7pm)
+Kuro-chan, Reina Tanaka, and Rin Okabe will lead the idols and form a team. Have fun competing for points with boat race predictions and quizzes!
+The highlight is not only the studio, but also the location project where the idols tour boat race tracks all over the country!
  
-あなたの推しはどのチーム!?
+Which team is your favorite?
  
-注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
-MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
-レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+Featured program 2 Surami SPLASH CAFE 2nd branch (every Saturday from 7pm)
+MC Shingo Fujimori takes on various projects with different guests each time, set in a cafe where master boat race enthusiasts gather!
+In addition to race predictions, we also deliver the charm of boat racing, such as the ``12 Second Challenge&#x27;&#x27; named after the big clock at the boat race track, and ``Today&#x27;s Dolce&#x27;&#x27; introducing the best young racers!
  
-毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+Don&#x27;t miss the members who change every week and the talks and projects that can only be seen here!
  
-注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
-ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+Featured Program 3 Snack Ripple (Sunday night when Midnight Boat Race is held)
+At &quot;Snack Sazanami&quot;, where people who love midnight boat races gather, Miki Nishino and Yuka Nishizawa will try their hand at midnight boat race predictions, original board games, and karaoke projects with guests who have visited the store! There will also be deep aspects of the guests that can only be seen here!
  
-他にも毎週違ったコンテンツが盛りだくさん!
-週末のボートレースはABEMAで!
+Lots of other content that changes every week!
+Weekend boat race at ABEMA!
  
-【提供】BOATRACE振興会</desc>
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p4/thumb001.png" />
 </programme>
 <programme channel="abema-anime-3" start="20261221140000 +0000" stop="20261221193000 +0000" catchup-id="9HhvECXHVUeMrX">
@@ -15253,14 +15225,6 @@ Players will compete for the prize of 70 million yen and the prestige of their t
 In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p615/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261222100000 +0000" stop="20261222170000 +0000" catchup-id="9Rg58jd3drHXAo">
-  <title>Daiwa Securities M League Mahjong Fighting Club x ABEMAS x BEAST x Pirates</title>
-  <desc>&quot;Take this enthusiasm outside&quot;
-The National League is open to only a handful of top professionals out of the vast number of mahjong players.
-Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
-In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p616/thumb001.png" />
-</programme>
 <programme channel="special-plus-7" start="20261222100000 +0000" stop="20261222220000 +0000" catchup-id="9HhvF6aTLCpweX">
   <title>Tokyo Ghoul:re #1~24 [1 week of free video]</title>
   <desc>A ghoul is a being that looks just like a human but can only survive by eating human flesh. In the CCG (Ghoul Countermeasures Bureau), which was established to protect people from these threats, a team called the Quinx was formed. They are made up of humans who have acquired ghoul abilities through a special treatment, and Haise Sasaki, who leads the team as a mentor, has no memory of what happened two years ago. He also has a secret that is well known within the CCG.
@@ -17417,11 +17381,6 @@ The deformed corpse of a young man was found in the desert, several days after h
   <title>Atashinchi #365-416 [Free video for 1 week]</title>
   <desc>Mizushima-san and her mother go shopping together. I noticed an over-the-counter shop near the entrance of the supermarket and rushed past it. “Once you see it, you want it,” my mother said. ``People just buy it because they think it&#x27;s convenient,&#x27;&#x27; Mizushima replied, and the two of them said, ``In the end, it&#x27;s a waste, isn&#x27;t it?&#x27;&#x27; Next, the two of them come to the vegetable section, look at the cabbage, and talk about how buying one cabbage would be too much. And then my mother asked Mizushima-san if she could give him half and half of the vegetables. When I suggested that, Mr. Mizushima replied that it would be more economical. The two of them start shopping while saying, &quot;Half of it.&quot;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-34_s1_p365/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261223030000 +0000" stop="20261223145000 +0000" catchup-id="B9BpYgrYMmn3d9">
-  <title>51st highest ranking match Round 4 [ABEMA Select]</title>
-  <desc>A battle to determine the highest ranking of the highest ranking professional organization in the mahjong world, the Japan Professional Mahjong Association.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/630-11_s10004_p4/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261223032000 +0000" stop="20261223044000 +0000" catchup-id="8xENhNZfJVD63R">
   <title>Three Meals of Meal Yamamura Edition #8</title>
@@ -21502,14 +21461,6 @@ Players will compete for the prize of 70 million yen and the prestige of their t
 In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p617/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261224100000 +0000" stop="20261224170000 +0000" catchup-id="B2fq6DCxdRrJjq">
-  <title>Daiwa Securities M League JETS x Mahjong Fighting Club x BEAST x Pirates</title>
-  <desc>&quot;Take this enthusiasm outside&quot;
-The National League is open to only a handful of top professionals out of the vast number of mahjong players.
-Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
-In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p618/thumb001.png" />
-</programme>
 <programme channel="asia-drama-2" start="20261224101500 +0000" stop="20261224110500 +0000" catchup-id="9HhvCg1ADpRKzX">
   <title>Oh Ja Ryung Goes Episode 27</title>
   <desc>Mari suddenly bursts into Yeon-seok&#x27;s house. Ma-ri meets Gi-ja and Ki-young and confronts Yeon-seok about how long he&#x27;s been lying to her. Gi-ja is surprised to hear what the two are talking about, but quickly recovers and says that she doesn&#x27;t know if the baby in her stomach is Yeon-seok&#x27;s. Mari gets furious when she hears those words. Yeon-seok, who was watching the exchange between the two, couldn&#x27;t help but drag Mari out. Ma-ri says that she will never let him abandon her and her child to marry a rich girl, but Yeon-seok leaves, saying that even if they can&#x27;t get married, he won&#x27;t get back together with Ma-ri and that he will pay child support for the rest of his life. Inspired by Jae-ryeong&#x27;s late-night snack, Jae-ryeong starts selling tteokbokki at the park, but the sales don&#x27;t go as well as he had hoped and he gets a headache. Jae-ryeong happens to see Ja-ryeong and learns that he has been fired from the store.</desc>
@@ -23980,9 +23931,9 @@ Although it is a top-class point for rock fishing, the rock game is still unknow
 </programme>
 <programme channel="boatrace" start="20261225060000 +0000" stop="20261225080000 +0000" catchup-id="AkdckmWqVz2Z4T">
   <title>“Tokimeki Fanfare SECOND” #37 rebroadcast</title>
-  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
-準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
-ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <desc>Kuro-chan (Yasuda Dai Circus) and senior idols Reina Tanaka and Rin Okabe appear as MCs every week.
+In addition to idols who are semi-regular members, Kuro-chan, Reina Tanaka, and Rin Okabe have formed their own teams!
+Teams compete in various projects such as boat race predictions and boat race quizzes!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p37/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261225060000 +0000" stop="20261225080000 +0000" catchup-id="8cookRPv8cgUdd">
@@ -24225,9 +24176,9 @@ Meanwhile, it turns out that &quot;junior high school student Shoko&quot; is suf
 </programme>
 <programme channel="boatrace" start="20261225080000 +0000" stop="20261225100000 +0000" catchup-id="AkdcnHf1NEcq4j">
   <title>“Tokimeki Fanfare SECOND” #38 rebroadcast</title>
-  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
-準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
-ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <desc>Kuro-chan (Yasuda Dai Circus) and senior idols Reina Tanaka and Rin Okabe appear as MCs every week.
+In addition to idols who are semi-regular members, Kuro-chan, Reina Tanaka, and Rin Okabe have formed their own teams!
+Teams compete in various projects such as boat race predictions and boat race quizzes!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p38/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261225080000 +0000" stop="20261225110000 +0000" catchup-id="9HhvCg8ndGtPWo">
@@ -24567,14 +24518,6 @@ Players will compete for the prize of 70 million yen and the prestige of their t
 In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p619/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261225100000 +0000" stop="20261225170000 +0000" catchup-id="B2fq4hXjZnKqEo">
-  <title>Daiwa Securities M League JETS×ABEMAS×Phoenix×Raiden</title>
-  <desc>&quot;Take this enthusiasm outside&quot;
-The National League is open to only a handful of top professionals out of the vast number of mahjong players.
-Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
-In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p620/thumb001.png" />
-</programme>
 <programme channel="asia-drama" start="20261225100500 +0000" stop="20261225113500 +0000" catchup-id="9HhvCgK66cjs99">
   <title>Nobody Knows Episodes 1-2</title>
   <desc>Cha Young-jin lost his best friend Choi Soo-jung in the stigmata incident. Young-jin, who regrets not answering Soo-jung&#x27;s phone call, receives a call from the criminal. 19 years later, Young-jin, who has become a detective in order to catch the criminal, continues to pursue the case.</desc>
@@ -24825,8 +24768,8 @@ All artists&#x27; performances are available for free on ABEMA!</desc>
 </programme>
 <programme channel="boatrace" start="20261225120000 +0000" stop="20261225123500 +0000" catchup-id="9xmejm2Eukzh7m">
   <title>Queen&#x27;s Climax SP VTR Content</title>
-  <desc>土屋南選手と實森美祐選手がクロちゃん・クルーちゃんと共に様々な企画に挑戦!
-ガチンコ対決を制するのはどのチーム?</desc>
+  <desc>Minami Tsuchiya and Miyu Sanamori take on various projects with Kuro-chan and Crew-chan!
+Which team will win the Gachinko showdown?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p500/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261225120000 +0000" stop="20261225130000 +0000" catchup-id="9HhvCyidb7Vijy">
@@ -24936,19 +24879,19 @@ All artists&#x27; performances are available for free on ABEMA!</desc>
 </programme>
 <programme channel="boatrace" start="20261225123500 +0000" stop="20261225125500 +0000" catchup-id="AkdcnHF82ngh1R">
   <title>This boat racer is amazing #3 Kaori Uotani</title>
-  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
-ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
-プロならではの独自の着眼点。
-ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
-ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <desc>A program where boat racers introduce ``amazing racers&#x27;&#x27; discovered from the perspective of fellow professionals.
+Racers with amazing turns, racers with amazing starts, racers with amazing motor adjustments, etc.
+Unique points of view unique to professionals.
+Boat racers work hard against each other and aim for even greater heights.
+What does “mind, skill, and body” mean to a boat racer?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p130/thumb001.png" />
 </programme>
 <programme channel="boatrace" start="20261225125500 +0000" stop="20261225132500 +0000" catchup-id="9xmekgDfnrP6Pq">
   <title>NextSwitch #2 [Kotone Kamisato, Okinawa&#x27;s tree-climbing girl becomes a boat racer]</title>
-  <desc>ボートレーサーのインタビューと漫画で紡ぐ新感覚ドキュメンタリー番組【NextSwitch(ネクストスイッチ)】。
-ボートレーサーたちの様々な背景や、意外な過去、ボートレーサーになったきっかけなどを深堀していく。
-レーサーたちが大切にしているものは何か?勝利とは何か?どこに向かっているのか?
-ボートレースファン必見のドキュメンタリー。</desc>
+  <desc>A new documentary program [NextSwitch] that uses interviews with boat racers and comics.
+We will delve into the various backgrounds of boat racers, their surprising pasts, and how they became boat racers.
+What do racers value? What is victory? Where are they headed?
+A must-see documentary for boat racing fans.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-310_s1_p120/thumb001.png" />
 </programme>
 <programme channel="anime-special-2" start="20261225125800 +0000" stop="20261225130000 +0000" catchup-id="9HnM8iWYKjQAP9">
@@ -25061,10 +25004,10 @@ It&#x27;s an interactive entertainment where you don&#x27;t just watch, you also
 </programme>
 <programme channel="boatrace" start="20261225132500 +0000" stop="20261225140000 +0000" catchup-id="AkdcnaZXknRc1d">
   <title>NextSwitch [Makiko Yamaguchi]</title>
-  <desc>ボートレーサーのインタビューと漫画で紡ぐ新感覚ドキュメンタリー番組【NextSwitch(ネクストスイッチ)】。
-ボートレーサーたちの様々な背景や、意外な過去、ボートレーサーになったきっかけなどを深堀していく。
-レーサーたちが大切にしているものは何か?勝利とは何か?どこに向かっているのか?
-ボートレースファン必見のドキュメンタリー。</desc>
+  <desc>A new documentary program [NextSwitch] that uses interviews with boat racers and comics.
+We will delve into the various backgrounds of boat racers, their surprising pasts, and how they became boat racers.
+What do racers value? What is victory? Where are they headed?
+A must-see documentary for boat racing fans.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-310_s1_p170/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261225133000 +0000" stop="20261225140000 +0000" catchup-id="9LvhWcRBbFD78K">
@@ -27050,11 +26993,11 @@ The mission that was revealed within 5 seconds of starting was a preview of the 
 </programme>
 <programme channel="boatrace" start="20261226060000 +0000" stop="20261226080000 +0000" catchup-id="9xmejTzGe8QVxs">
   <title>“Surami SPLASH CAFE 2nd branch” #37 rebroadcast</title>
-  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
-ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+  <desc>MC Shingo Fujimori (Oriental Radio) will play the role of a cafe owner, and cafe staff such as handsome male idols and 2.5D actors will appear every week to take on various projects!
+In addition to boat race predictions, there will also be a VTR project in which handsome men introduce hot spots around the boat race course, and an introduction to Dolce with the image of a racer!
 
-週末のボートレースはABEMAで!
-【提供】BOATRACE振興会</desc>
+Weekend boat race at ABEMA!
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p37/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261226060000 +0000" stop="20261226080000 +0000" catchup-id="8coo2tTm7yJZ3d">
@@ -27268,11 +27211,11 @@ Late autumn when large pre-spawn fish head into the shallows. We walked along th
 </programme>
 <programme channel="boatrace" start="20261226080000 +0000" stop="20261226100000 +0000" catchup-id="Akdcie23mJRaqm">
   <title>“Surami SPLASH CAFE 2nd branch” #38 rebroadcast</title>
-  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
-ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+  <desc>MC Shingo Fujimori (Oriental Radio) will play the role of a cafe owner, and cafe staff such as handsome male idols and 2.5D actors will appear every week to take on various projects!
+In addition to boat race predictions, there will also be a VTR project in which handsome men introduce hot spots around the boat race course, and an introduction to Dolce with the image of a racer!
 
-週末のボートレースはABEMAで!
-【提供】BOATRACE振興会</desc>
+Weekend boat race at ABEMA!
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p38/thumb001.png" />
 </programme>
 <programme channel="tenipuri" start="20261226080000 +0000" stop="20261226110000 +0000" catchup-id="9QBhH863qCxWWK">
@@ -27781,9 +27724,9 @@ https://www.winticket.jp/keirin/matsusaka/racecard/2026122447/races?index=3</des
 </programme>
 <programme channel="boatrace" start="20261226120000 +0000" stop="20261226124000 +0000" catchup-id="9xmejTQv6CshJf">
   <title>Shine! Speed ​​Queen Tournament SP Pair Boat Showdown &amp; Racer Close-up Location</title>
-  <desc>ときめきファンファーレ 番組初となるボートレーサー養成所での「ペアボート試乗」を敢行!
-井上未都選手による操縦で、チーム対抗の実況対決!
-さらに、兵庫支部の人気女子レーサー武井莉里佳選手と登みひ果選手が、クロちゃんと共にロケへ!</desc>
+  <desc>Tokimeki Fanfare: The program&#x27;s first &quot;pair boat test ride&quot; at the boat racer training school!
+A live showdown between teams, piloted by Mito Inoue!
+In addition, popular female racers from the Hyogo branch, Rika Takei and Hika Nobori, will be on location with Kuro-chan!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p510/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261226120000 +0000" stop="20261226125500 +0000" catchup-id="9QBhEzoYuSc2xX">
@@ -27882,9 +27825,9 @@ Masked ability battle fantasy begins!</desc>
 </programme>
 <programme channel="boatrace" start="20261226124000 +0000" stop="20261226130000 +0000" catchup-id="AkdcnaKbjBSp5u">
   <title>A DAY #1 Manami Shimizu</title>
-  <desc>ボートレーサーの「ある一日」に密着!
-彼らは今何を思い、走っているのか?
-ボートレースにかける青春の苦さと輝きが織りなす感動作【A DAY】</desc>
+  <desc>A close look at a boat racer&#x27;s ``one day&#x27;&#x27;!
+What are they thinking and running now?
+A touching movie that combines the bitterness and brightness of youth in boat racing [A DAY]</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-332_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261226125700 +0000" stop="20261226130000 +0000" catchup-id="9LviBjDMjiMhVR">
@@ -27918,8 +27861,8 @@ A talk variety show where you can express your feelings that you can&#x27;t usua
 </programme>
 <programme channel="boatrace" start="20261226130000 +0000" stop="20261226133500 +0000" catchup-id="AkdcmgPNfAyYZM">
   <title>Queen&#x27;s Climax SP VTR Content</title>
-  <desc>土屋南選手と實森美祐選手がクロちゃん・クルーちゃんと共に様々な企画に挑戦!
-ガチンコ対決を制するのはどのチーム?</desc>
+  <desc>Minami Tsuchiya and Miyu Sanamori take on various projects with Kuro-chan and Crew-chan!
+Which team will win the Gachinko showdown?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p500/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261226130000 +0000" stop="20261226140000 +0000" catchup-id="A24ry8e6JyGK6X">
@@ -28057,9 +28000,9 @@ In Kyoto in the summer of Tensho 16, Kanetsugu is asked to oversee the beating o
 </programme>
 <programme channel="boatrace" start="20261226133500 +0000" stop="20261226141000 +0000" catchup-id="Akdcm4hK2SZi3R">
   <title>Botto Joshi Banana Day #56 Momoyo Magosaki, Sena Nakajima, Sena Izawa</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p56/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261226135400 +0000" stop="20261226233000 +0000" catchup-id="9HnMAXGgW2xaUw">
@@ -29926,14 +29869,14 @@ The suspect cannot be identified from the detected fingerprints. Sarah finds ita
 </programme>
 <programme channel="boatrace" start="20261227060000 +0000" stop="20261227080000 +0000" catchup-id="AkdciwZRZFVazs">
   <title>“Snack Sazanami” #67 rebroadcast</title>
-  <desc>ミッドナイトボートレースに熱狂する人達が集まる「スナックさざなみ」。
+  <desc>``Snack Sazanami&#x27;&#x27; is a place where people who are passionate about the Midnight Boat Race gather.
 
-日曜日にミッドナイトボートレースが開催されている日だけ開店(放送)します!
-毎回新しいゲストを迎え、様々な企画で大盛りあがり!
+We are only open (broadcast) on Sundays when the Midnight Boat Race is being held!
+We welcome new guests every time and have a lot of fun with various projects!
 
-さらに、ここでしか見れないゲストのディープな1面も!?
+Furthermore, there is also a deep side of the guest that can only be seen here!?
 
-【提供】BOATRACE振興会</desc>
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-229_s1_p68/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261227060000 +0000" stop="20261227080000 +0000" catchup-id="8coo51YfrqZsdq">
@@ -30138,14 +30081,14 @@ When you think of jigging, you may think of it as fishing that is a bit difficul
 </programme>
 <programme channel="boatrace" start="20261227080000 +0000" stop="20261227100000 +0000" catchup-id="Akdci3MmvfLt71">
   <title>“Snack Sazanami” #68 rebroadcast</title>
-  <desc>ミッドナイトボートレースに熱狂する人達が集まる「スナックさざなみ」。
+  <desc>``Snack Sazanami&#x27;&#x27; is a place where people who are passionate about the Midnight Boat Race gather.
 
-日曜日にミッドナイトボートレースが開催されている日だけ開店(放送)します!
-毎回新しいゲストを迎え、様々な企画で大盛りあがり!
+We are only open (broadcast) on Sundays when the Midnight Boat Race is being held!
+We welcome new guests every time and have a lot of fun with various projects!
 
-さらに、ここでしか見れないゲストのディープな1面も!?
+Furthermore, there is also a deep side of the guest that can only be seen here!?
 
-【提供】BOATRACE振興会</desc>
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-229_s1_p69/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261227080000 +0000" stop="20261227131200 +0000" catchup-id="9QBhJeZEsGYxzK">
@@ -30363,9 +30306,9 @@ A completely exclusive documentary that follows Ryo Miyaichi during the 2026-27 
 </programme>
 <programme channel="boatrace" start="20261227100000 +0000" stop="20261227103100 +0000" catchup-id="AkdcjYd9oC2zFy">
   <title>Botto Joshi Banana Day #46 Nami Nishihashi, Minami Tsuchiya, Izumi Fukuoka</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p46/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261227100000 +0000" stop="20261227110000 +0000" catchup-id="9xmemHGw47tUP1">
@@ -30481,9 +30424,9 @@ Around that time, Sanada received a message from Coach Mifune. The strongest pla
 </programme>
 <programme channel="boatrace" start="20261227103100 +0000" stop="20261227110000 +0000" catchup-id="AkdcmfY718HJS3">
   <title>Vacation day for girls #40 Rurika Koashi, Motoko Kagawa, Yumi Harada</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p40/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261227104500 +0000" stop="20261227142500 +0000" catchup-id="9HhvFhh9BsnmiX">
@@ -30513,9 +30456,9 @@ A program that makes sports even more fun!</desc>
 </programme>
 <programme channel="boatrace" start="20261227110000 +0000" stop="20261227113600 +0000" catchup-id="AkdckA3HRT2kAb">
   <title>Vacation day for girls #53 Ayaka Noda, Noe Yonemaru, Arisa Gyobe</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p53/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261227110000 +0000" stop="20261227115300 +0000" catchup-id="CtNHNyE9WDGqxK">
@@ -30660,9 +30603,9 @@ A program that makes sports even more fun!</desc>
 </programme>
 <programme channel="boatrace" start="20261227113600 +0000" stop="20261227121200 +0000" catchup-id="AkdcmyvkuJAsHZ">
   <title>Botto Joshi Banana Day #54 Momoka Nakamura, Rio Yamada, Shiori Kadota</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p54/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261227115300 +0000" stop="20261227130000 +0000" catchup-id="9xmemHPRKBcgF1">
@@ -30736,9 +30679,9 @@ Japan&#x27;s top professional surfers gather at Sendai Shinko, Sendai City, Miya
 </programme>
 <programme channel="boatrace" start="20261227121200 +0000" stop="20261227124600 +0000" catchup-id="AkdcjYYg5iQDnw">
   <title>Botto Joshi Banana Day #56 Momoyo Magosaki, Sena Nakajima, Sena Izawa</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p56/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261227121500 +0000" stop="20261227142000 +0000" catchup-id="8fwPvUqKEXx33m">
@@ -30784,10 +30727,10 @@ The assassins released at the two of them attack from the air!</desc>
 </programme>
 <programme channel="boatrace" start="20261227124700 +0000" stop="20261227130300 +0000" catchup-id="AkdcmyrmxT5mCs">
   <title>Vlog How to spend your holidays #1 How Arisa Gyobe spends her holidays</title>
-  <desc>ボートレーサーが自撮り動画で休日の過ごし方を紹介!
-普段は見せないプライベートな一面からアスリートとしての一面まで
-自撮り動画で紹介します!
-ボートレーサー同士での旅行や、勉強会、支部での素顔など!</desc>
+  <desc>Boat racer introduces how he spends his days off with a selfie video!
+From his private side that he doesn&#x27;t usually show to his side as an athlete.
+I will introduce it with a self-portrait video!
+Trips between boat racers, study sessions, real faces at the branch, etc.!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-327_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261227130000 +0000" stop="20261227133000 +0000" catchup-id="9LvhZLfnFnh6As">
@@ -30880,9 +30823,9 @@ The unique texture and mellow fat produced by strong muscles are unique.ウエ�
 </programme>
 <programme channel="boatrace" start="20261227130300 +0000" stop="20261227133200 +0000" catchup-id="AkdciwH1gVnV9R">
   <title>Botto Joshi Banana Day #41 Ikumi Nishioka, Haruki Inoue, Shinshin Kashiha</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p41/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261227131200 +0000" stop="20261227224800 +0000" catchup-id="9xmejkmpu9p8qD">
@@ -30927,9 +30870,9 @@ Desir&#x27;s next &quot;struggle&quot; begins!</desc>
 </programme>
 <programme channel="boatrace" start="20261227133200 +0000" stop="20261227140200 +0000" catchup-id="8g5Wuh4WY4KDPu">
   <title>Vaguely Girls Banana Day #42 Rika Takei, Honoka Sato, Rin Tagami</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p42/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261227134000 +0000" stop="20261227175500 +0000" catchup-id="9QBhE6CAMd8gXZ">
@@ -32563,9 +32506,9 @@ A completely exclusive documentary that follows Ryo Miyaichi during the 2026-27 
 </programme>
 <programme channel="boatrace" start="20261228060000 +0000" stop="20261228064000 +0000" catchup-id="8g5Wxj5opaxzZu">
   <title>Shine! Speed ​​Queen Tournament SP Pair Boat Showdown &amp; Racer Close-up Location</title>
-  <desc>ときめきファンファーレ 番組初となるボートレーサー養成所での「ペアボート試乗」を敢行!
-井上未都選手による操縦で、チーム対抗の実況対決!
-さらに、兵庫支部の人気女子レーサー武井莉里佳選手と登みひ果選手が、クロちゃんと共にロケへ!</desc>
+  <desc>Tokimeki Fanfare: The program&#x27;s first &quot;pair boat test ride&quot; at the boat racer training school!
+A live showdown between teams, piloted by Mito Inoue!
+In addition, popular female racers from the Hyogo branch, Rika Takei and Hika Nobori, will be on location with Kuro-chan!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p510/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228060000 +0000" stop="20261228070000 +0000" catchup-id="9HhvGccoCWL1BM">
@@ -32627,9 +32570,9 @@ Will he be able to grab his ticket to the NBA again?</desc>
 </programme>
 <programme channel="boatrace" start="20261228064000 +0000" stop="20261228070000 +0000" catchup-id="8g5WwWXz2S8Cby">
   <title>A DAY #1 Manami Shimizu</title>
-  <desc>ボートレーサーの「ある一日」に密着!
-彼らは今何を思い、走っているのか?
-ボートレースにかける青春の苦さと輝きが織りなす感動作【A DAY】</desc>
+  <desc>A close look at a boat racer&#x27;s ``one day&#x27;&#x27;!
+What are they thinking and running now?
+A touching movie that combines the bitterness and brightness of youth in boat racing [A DAY]</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-332_s1_p1/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261228065000 +0000" stop="20261228085500 +0000" catchup-id="8coo3CN8DNYJfR">
@@ -32878,9 +32821,9 @@ Get behind the scenes of J1&#x27;s &quot;first promotion&quot; team &quot;FC Mac
 </programme>
 <programme channel="boatrace" start="20261228090000 +0000" stop="20261228092900 +0000" catchup-id="8g5WvuGKdDWTxT">
   <title>Vacation day for girls #40 Rurika Koashi, Motoko Kagawa, Yumi Harada</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p40/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228090000 +0000" stop="20261228100000 +0000" catchup-id="9HhvG1utGAQv6b">
@@ -32937,9 +32880,9 @@ In a city where even your dreams of becoming someone are being used by someone. 
 </programme>
 <programme channel="boatrace" start="20261228092900 +0000" stop="20261228095900 +0000" catchup-id="8g5Wxj2LtMGgSb">
   <title>Botto Joshi Banana Day #41 Ikumi Nishioka, Haruki Inoue, Shinshin Kashiha</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p41/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261228094500 +0000" stop="20261228102000 +0000" catchup-id="8coo2tnHFXvySF">
@@ -32959,9 +32902,9 @@ A program that makes sports even more fun!</desc>
 </programme>
 <programme channel="boatrace" start="20261228100000 +0000" stop="20261228103000 +0000" catchup-id="8g5WxQkAZyvLbR">
   <title>Vaguely Girls Banana Day #42 Rika Takei, Honoka Sato, Rin Tagami</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p42/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228100000 +0000" stop="20261228110000 +0000" catchup-id="9HhvFiPUtGUAJT">
@@ -33008,9 +32951,9 @@ A program that makes sports even more fun!</desc>
 </programme>
 <programme channel="boatrace" start="20261228103000 +0000" stop="20261228110000 +0000" catchup-id="8g5WvuDrLnSJk7">
   <title>Vacation day for girls #39 Yoshimi Iwasaki, Nana Hirataka, Narumi Nishioka</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p39/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261228105500 +0000" stop="20261228113000 +0000" catchup-id="8coo3VwyBD9dtb">
@@ -33025,9 +32968,9 @@ A program that makes sports even more fun!</desc>
 </programme>
 <programme channel="boatrace" start="20261228110000 +0000" stop="20261228113000 +0000" catchup-id="8g5WyvgPG4eovo">
   <title>Botto Joshi Banana Day #45 Manami Fukagawa, Hikari Nishizawa, Noe Yonemaru</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p45/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261228110000 +0000" stop="20261228113000 +0000" catchup-id="AkdcjFWEA2B66j">
@@ -33104,9 +33047,9 @@ The time traveler is Ken Tokioka (Shinya Kote), an individual investor. He was s
 </programme>
 <programme channel="boatrace" start="20261228113000 +0000" stop="20261228120100 +0000" catchup-id="8g5WuzTpge4egF">
   <title>Botto Joshi Banana Day #46 Nami Nishihashi, Minami Tsuchiya, Izumi Fukuoka</title>
-  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
-知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
-ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <desc>Animals, sports, former athletes, bikes...female racers gather around one theme each time! Check out the online girls&#x27; night out!!
+Valuable episodes that give you a glimpse into the private lives of unknown female racers!
+This program is full of the charm of boat racing and can be enjoyed by both boat racing fans and non-boat racing fans!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p46/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228113000 +0000" stop="20261228130000 +0000" catchup-id="AFJf439mxZseab">
@@ -33218,8 +33161,8 @@ Covering many songs that became a hot topic in 2026!</desc>
 </programme>
 <programme channel="boatrace" start="20261228120100 +0000" stop="20261228124100 +0000" catchup-id="9xmeky2ft35LpF">
   <title>Queen&#x27;s Climax SP VTR Content</title>
-  <desc>土屋南選手と實森美祐選手がクロちゃん・クルーちゃんと共に様々な企画に挑戦!
-ガチンコ対決を制するのはどのチーム?</desc>
+  <desc>Minami Tsuchiya and Miyu Sanamori take on various projects with Kuro-chan and Crew-chan!
+Which team will win the Gachinko showdown?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p500/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261228123000 +0000" stop="20261228143500 +0000" catchup-id="9QBhxqrTWQ7LX9">
@@ -33229,11 +33172,11 @@ Covering many songs that became a hot topic in 2026!</desc>
 </programme>
 <programme channel="boatrace" start="20261228124100 +0000" stop="20261228130500 +0000" catchup-id="8g5WzF72oUPB35">
   <title>This boat racer is amazing #3 Kaori Uotani</title>
-  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
-ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
-プロならではの独自の着眼点。
-ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
-ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <desc>A program where boat racers introduce ``amazing racers&#x27;&#x27; discovered from the perspective of fellow professionals.
+Racers with amazing turns, racers with amazing starts, racers with amazing motor adjustments, etc.
+Unique points of view unique to professionals.
+Boat racers work hard against each other and aim for even greater heights.
+What does “mind, skill, and body” mean to a boat racer?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p130/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261228130000 +0000" stop="20261228140000 +0000" catchup-id="DGzwUxrGMXVz5M">
@@ -33296,12 +33239,12 @@ When Kosuke Sagara (Kazuki Sawamura), who had gone to Bhutan to help open a clin
 </programme>
 <programme channel="boatrace" start="20261228130500 +0000" stop="20261228134000 +0000" catchup-id="8g5Wvu1uWFAzW3">
   <title>theKeys #1 [Arisa Hamada x Michihiko Ueki]</title>
-  <desc>憧れた夢を追った先が、想い描いたものであったのかどうか・・・
-それはその先を選んだ者飲みが知り得ることであり
-その先へ進んだ者のみが、答えを導き出せるのかも知れない
-ひたすらに夢を掴む努力、真っ直ぐに道を切り開く勇気
-その途中には挫折や諦め、さまざまな想いが雑然と芽生え
-その選択への鍵を紐解く</desc>
+  <desc>I wonder if the destination I pursued after my dream was what I envisioned...
+That is something that only those who choose to go beyond that can know.
+Only those who have gone beyond that may be able to derive the answer.
+Efforts to grasp dreams earnestly, courage to carve a straight path
+Along the way, setbacks, resignation, and a variety of thoughts arise.
+Unraveling the key to that choice</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-314_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261228131000 +0000" stop="20261228142700 +0000" catchup-id="9xmeh393HBhHwd">
@@ -33339,11 +33282,11 @@ Don&#x27;t miss out on this unique moment, &quot;Super Nobishiro Time&quot;!</de
 </programme>
 <programme channel="boatrace" start="20261228134000 +0000" stop="20261228140000 +0000" catchup-id="8g5WvJE8QDMyH1">
   <title>This boat racer is amazing #1 Shunsuke Morita</title>
-  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
-ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
-プロならではの独自の着眼点。
-ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
-ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <desc>A program where boat racers introduce ``amazing racers&#x27;&#x27; discovered from the perspective of fellow professionals.
+Racers with amazing turns, racers with amazing starts, racers with amazing motor adjustments, etc.
+Unique points of view unique to professionals.
+Boat racers work hard against each other and aim for even greater heights.
+What does “mind, skill, and body” mean to a boat racer?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p110/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261228140000 +0000" stop="20261228143000 +0000" catchup-id="8fwPvVCTbxSen3">
@@ -33374,25 +33317,25 @@ How to tighten and store Uekatsu, which is essential for delicious eating. We wi
 </programme>
 <programme channel="boatrace" start="20261228140000 +0000" stop="20261228160000 +0000" catchup-id="9B9iKAGtwQHX99">
   <title>Program suspended</title>
-  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
-クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
-スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+  <desc>Featured Program 1 Tokimeki Fanfare SECOND (every Friday from 7pm)
+Kuro-chan, Reina Tanaka, and Rin Okabe will lead the idols and form a team. Have fun competing for points with boat race predictions and quizzes!
+The highlight is not only the studio, but also the location project where the idols tour boat race tracks all over the country!
  
-あなたの推しはどのチーム!?
+Which team is your favorite?
  
-注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
-MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
-レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+Featured program 2 Surami SPLASH CAFE 2nd branch (every Saturday from 7pm)
+MC Shingo Fujimori takes on various projects with different guests each time, set in a cafe where master boat race enthusiasts gather!
+In addition to race predictions, we also deliver the charm of boat racing, such as the ``12 Second Challenge&#x27;&#x27; named after the big clock at the boat race track, and ``Today&#x27;s Dolce&#x27;&#x27; introducing the best young racers!
  
-毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+Don&#x27;t miss the members who change every week and the talks and projects that can only be seen here!
  
-注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
-ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+Featured Program 3 Snack Ripple (Sunday night when Midnight Boat Race is held)
+At &quot;Snack Sazanami&quot;, where people who love midnight boat races gather, Miki Nishino and Yuka Nishizawa will try their hand at midnight boat race predictions, original board games, and karaoke projects with guests who have visited the store! There will also be deep aspects of the guests that can only be seen here!
  
-他にも毎週違ったコンテンツが盛りだくさん!
-週末のボートレースはABEMAで!
+Lots of other content that changes every week!
+Weekend boat race at ABEMA!
  
-【提供】BOATRACE振興会</desc>
+[Provided by] BOATRACE Promotion Association</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p4/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261228140000 +0000" stop="20261228170000 +0000" catchup-id="Ae7dDk96189EnB">
