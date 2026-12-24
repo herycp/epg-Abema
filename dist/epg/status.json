@@ -1,50 +1,50 @@
 {
-  "generated_at_utc": "2026-12-24T10:01:21.547116+00:00",
+  "generated_at_utc": "2026-12-24T11:02:18.731438+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
-  "channels": 63,
+  "channels": 64,
   "catchup_slots": {
     "file": "catchup_slots.json",
     "updated": true,
-    "slots_count": 6192,
-    "channels_count": 61,
-    "slots_hash": "6061e56b51c6c896c4788aba285759e64659e8c04b3d76cdf9d6285cbc1c03b2"
+    "slots_count": 6217,
+    "channels_count": 62,
+    "slots_hash": "19851305791106f8ad578690853f12baa674f98bc202bba26a80a1231131849f"
   },
   "languages": {
     "ja": {
       "file": "abema.xml",
-      "slots": 6192,
+      "slots": 6217,
       "mode": "full"
     },
     "en": {
       "file": "abema-en.xml",
-      "slots": 6192,
-      "raw_total": 12384,
-      "unique_after_dedup": 5881,
-      "dedup_removed": 6503,
+      "slots": 6217,
+      "raw_total": 12434,
+      "unique_after_dedup": 5906,
+      "dedup_removed": 6528,
       "dedup_percent": 52.5,
-      "total_unique": 5881,
-      "cached_before": 5862,
-      "batch_budget": 19,
-      "translated_now": 0,
-      "remaining_after_run": 19,
-      "coverage_pct": 99.7,
-      "elapsed_sec": 8.5
+      "total_unique": 5906,
+      "cached_before": 5857,
+      "batch_budget": 49,
+      "translated_now": 49,
+      "remaining_after_run": 0,
+      "coverage_pct": 100.0,
+      "elapsed_sec": 27.4
     },
     "id": {
       "file": "abema-id.xml",
-      "slots": 6192,
-      "raw_total": 12384,
-      "unique_after_dedup": 5881,
-      "dedup_removed": 6503,
+      "slots": 6217,
+      "raw_total": 12434,
+      "unique_after_dedup": 5906,
+      "dedup_removed": 6528,
       "dedup_percent": 52.5,
-      "total_unique": 5881,
-      "cached_before": 5862,
-      "batch_budget": 19,
-      "translated_now": 0,
-      "remaining_after_run": 19,
-      "coverage_pct": 99.7,
-      "elapsed_sec": 8.8
+      "total_unique": 5906,
+      "cached_before": 5857,
+      "batch_budget": 49,
+      "translated_now": 49,
+      "remaining_after_run": 0,
+      "coverage_pct": 100.0,
+      "elapsed_sec": 60.8
     }
   }
 }

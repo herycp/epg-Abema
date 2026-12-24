@@ -200,6 +200,10 @@
   <display-name>麻雀チャンネル2</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong-2/logo.png" />
 </channel>
+<channel id="monogatari">
+  <display-name>物語シリーズチャンネル</display-name>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/monogatari/logo.png" />
+</channel>
 <channel id="news-plus">
   <display-name>ABEMA NEWS会見チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/news-plus/logo.png" />
@@ -24118,6 +24122,12 @@ In the game against the Browns, in which Goro starts the game in hopes of escapi
   <desc>Lux, the prince of the former Empire of Acadia, which was destroyed by a coup d&#x27;état five years ago, works hard at various jobs every day under the contract of taking on the menial chores of the people as a sinner in the new kingdom of Atismata. One day, unfortunately, the roof collapses and Lux ​​falls into the bathhouse of a school attended by girls who aspire to become Dragon Knights. Lux catches the attention of Risha, also known as Liesharte, the princess of the New Kingdom.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-32_s1_p1/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261224110000 +0000" stop="20261224183000 +0000" catchup-id="9QBhFutbPgwREF">
+  <title>Bakemonogatari #1-15 [1 week of free videos]</title>
+  <desc>One day in his third year of high school, Koyomi Araragi saves his classmate Hitagi Senjogahara, who has fallen down the stairs.
+Koyomi learns of her unexpected secret through such a casual act, and Hitagi strongly restrains him from revealing her secret. Koyomi receives one-sided abuse and attacks, but he offers to help Hitagi solve her problems. In fact, just like Hitagi, he was hiding a big secret that he couldn&#x27;t tell anyone.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-2mzbynr-cph_s1_p1/thumb001.png" />
+</programme>
 <programme channel="atashinchi" start="20261224110000 +0000" stop="20261224190000 +0000" catchup-id="EoYHJAW4JTa1ZR">
   <title>Atashinchi #417-468 [Free video for 1 week]</title>
   <desc>Fantasy land of magic. In this country, people&#x27;s lives are supported by wizards. A wizard, Mamma Tachibana, lives on a mountain on the outskirts of the country. Although Mamma Tachibana is a wizard, she is not good at magic, so no customers come to her shop. However, even she has one thing that she is proud of. That was the genius of sweets... Then, Mamma receives news that a big sweets competition will be held at the castle...</desc>
@@ -24249,7 +24259,7 @@ Lost and hungry, Ryotsu wanders the town, and by chance meets Yopparai, who call
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s200_p24/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261224120000 +0000" stop="20261224130000 +0000" catchup-id="DjHS4AYckFAPa7">
-  <title>#アベプラ ①EXIT×田母神俊雄｢自衛隊ってどんな組織？｣</title>
+  <title>#Abepla ①EXIT×Toshio Tamogami “What kind of organization is the Self-Defense Forces?”</title>
   <desc>The catchphrase is ``News is more interesting when everyone talks about it.&#x27;&#x27; As conventional common sense and values ​​change dramatically, we will take on the challenge of creating new online discourse that is appropriate for the current era. There are 70 regular members. We will deliver a variety of new discussions with debaters from various backgrounds. The theme song is &quot;Expert&quot; by KREVA. (MC) EXIT, Ranmaru Kishitani, Midnight Princess, Taiyu Shoinji, Jun Tamura, Hiroyuki, Tsubasa Masuwaka (Commentators) Aochanpe, Mr. Allen, Toshiki Abe, Miki Ando, Ayaka Ikezawa, Naomi Iwasawa, Atsushi Iwata, Minori Usami Ya, Sako Usubi, Nana Otsuki, Kensuke Ozawa, Brass Ohara, Taku Kamataku, Tamaki Kawasaki, Hasen Kuniyama, Hirokatsu Goto, Toshihisa Sasaki, Aya Shibata, Ryomi Suzuki, Tatsuhiro Mago, Nana Takamatsu, Heizo Takenaka, Aki Takei, Shintaro Tabata, Nobuhiro Tsuji, Thiesaki Raw, Toma Rose, Tehu, Junichiro Nakagawa, Mira Hasegawa, Go Natsuno, Shuzo Narita, Issei Nishioka, Nelson Babinkoi, Hamashaka, Pakkun, Kenro Hayami, Jun Hori, Kiyoshi Matsuo, Kazuyuki Minami, Yuzuki Muroi, Kenichiro Mogi, Tousei Moriwaki, Yama Topanx, Kuniko Yamada, Toshihiro Yamada, Mao Yamada, Moe Yamauchi, Masako Yamamoto, Koji Yamamoto, Yuna, Yoppi, Ryofu Karma, Yuzumi Wakashin (proceeding) Naoyuki Hiraishi, Yasushi Komatsu (narrator) Satomi Arai, Atsuko Enomoto, Minami Shinoda, Azusa Tadokoro</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-6umtaxzfzfx_s0_p7269/thumb001.png" />
 </programme>
@@ -25267,6 +25277,12 @@ Today, Goblin Slayer heads out to exterminate goblins with the priestess, fairy 
   <desc>After being summoned to another world, I was quickly banished. Well, it&#x27;s camping even in another world! As I was casting my fishing line in the lake, a demon was washed away from the nearby river...Isn&#x27;t that a peach?! In any case, now that I&#x27;ve had a memorable close encounter with another worlder, there&#x27;s only one thing to do! Yes, it&#x27;s time for dinner!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/169-156_s1_p1/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261224200000 +0000" stop="20261225033000 +0000" catchup-id="AFJf2DKqb56tM5">
+  <title>Bakemonogatari #1-15 [1 week of free videos]</title>
+  <desc>One day in his third year of high school, Koyomi Araragi saves his classmate Hitagi Senjogahara, who has fallen down the stairs.
+Koyomi learns of her unexpected secret through such a casual act, and Hitagi strongly restrains him from revealing her secret. Koyomi receives one-sided abuse and attacks, but he offers to help Hitagi solve her problems. In fact, just like Hitagi, he was hiding a big secret that he couldn&#x27;t tell anyone.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-2mzbynr-cph_s1_p1/thumb001.png" />
+</programme>
 <programme channel="mahjong" start="20261224200100 +0000" stop="20261224213200 +0000" catchup-id="A5XgVGA5gG6ysu">
   <title>12th Women&#x27;s Mondo Cup #13</title>
   <desc>12 female professionals who are both popular and skilled will each hit four rounds in the preliminary rounds (12 qualifying rounds in total), and the top 8 with overall points will advance to the semi-final table (4 players lost in the preliminary rounds). In the semi-finals, scores are carried over and each player plays once (two semi-finals), with the top four overall scores advancing to the finals. The final score will not be carried over from the qualifying round and will be reset. Two rounds will be held to determine the winner. The winner will be given the right to participate in the Mahjong Pro League&#x27;s highest title match, the Championship Match.
@@ -26198,6 +26214,12 @@ Founded in 1973, this is the world&#x27;s premier sprint rally with a history of
   <desc>Labyrinth city Orario. The roar of a demonic beast echoes through the ``Dungeon,&#x27;&#x27; which is the symbol of the city.The novice adventurer Bell Cranel is on the brink of a desperate situation. He became the only follower of the slightly disappointing god Hestia, and now he&#x27;s only half a month old. In front of me was a high-level monster that was not expected to be encountered on the 5th floor. Her legs tremble, her body trembles... A swordsman descends in front of Bell, who is dominated by fear and despair... Swords, magic, monsters, and gods. The adventure story of Bell Cranel, a member of Orario&#x27;s small family, begins here.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-3_s0_p1/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261225033000 +0000" stop="20261225110000 +0000" catchup-id="AFJf1uiW6FnugK">
+  <title>Bakemonogatari #1-15 [1 week of free videos]</title>
+  <desc>One day in his third year of high school, Koyomi Araragi saves his classmate Hitagi Senjogahara, who has fallen down the stairs.
+Koyomi learns of her unexpected secret through such a casual act, and Hitagi strongly restrains him from revealing her secret. Koyomi receives one-sided abuse and attacks, but he offers to help Hitagi solve her problems. In fact, just like Hitagi, he was hiding a big secret that he couldn&#x27;t tell anyone.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-2mzbynr-cph_s1_p1/thumb001.png" />
+</programme>
 <programme channel="k-world" start="20261225034000 +0000" stop="20261225051000 +0000" catchup-id="8xENewvu8UeQLX">
   <title>Three Meals of Meal Yamamura Edition #10</title>
   <desc>After Seo-joon tries the double jump and wins 10,000 won, Jung-ah tries the front jump. However, the result was a failure in the 8th inning. The next day, he decides to try again to get back the money he lost. The lunch menu is kimchi somen. Seo-joon stands next to So-dam, who is starting a fire, and takes shelter from the sun. Thanks to Seo-joon&#x27;s kindness, the preparations for lunch are also speedy. For dinner, Seojun brought steak and mentaiko pasta. Seojun, who was a cooking assistant at Yoon Shokudo, will be the main chef.</desc>
@@ -27122,6 +27144,11 @@ A bombing occurred in the lobby of an office building. Grissom, Sarah, Katherine
   <desc>The land of the samurai - that&#x27;s what it was called in the past. In the skies of Edo, where samurai once looked up and dreamed of dreams, the ships of the ``Celestials&#x27;&#x27; suddenly descended and appeared, flying around, and the Celestials walk around the city on their haunches. The samurai lost his sword, his status, and his pride... A client, Takeru Kato, appears in front of Gintoki Sakata, who runs a shop in Edo. I want to get back what I lost. It is said that about 30 million yen will be needed for this purpose. Yorozuya has no choice but to cooperate with Kato, who talks about the misfortunes that have followed him. Meanwhile, in a corner of Edo, the Tenjin Kariya and his gang are plotting to seize control of Edo...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-20xc-mkyminy_s0_p1/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261225110000 +0000" stop="20261225163000 +0000" catchup-id="AFJezh5CbC6huZ">
+  <title>Nisemonogatari #1-11 [1 week of free videos]</title>
+  <desc>Koyomi Araragi, a third-year high school student, meets five girls possessed by &quot;mysteries&quot; and solves their problems. About a month after that encounter, during summer vacation, Koyomi woke up in the ruins of a cram school...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-6_s2_p1/thumb001.png" />
+</programme>
 <programme channel="conan" start="20261225110000 +0000" stop="20261225170000 +0000" catchup-id="91N1YLHMjrrsEF">
   <title>Detective Conan season20 #782-797 [Free video until 12/31]</title>
   <desc>Convinced that Akai is alive, Amuro visits Okiya at the Kudo residence. A man was shot in the head with a handgun and his car was burned down at Kuruha Pass. Amuro thinks that Kuruhatoge&#x27;s body is Kusuda. At that time, Jody was thinking the same thing as Amuro in the car driven by Camel. Amuro, who was definitely thinking that Okiya was Akai, asked Okiya to take off his mask...</desc>
@@ -27371,7 +27398,7 @@ It&#x27;s an interactive entertainment where you don&#x27;t just watch, you also
 <programme channel="abema-anime" start="20261225130000 +0000" stop="20261225133000 +0000" catchup-id="9LviB7XPrgaCyD">
   <title>BEYBLADE X #146 [Latest episode]</title>
   <desc>Team Persona stopped the Kurosu clan from destroying and regenerating the Beyblade, and literally took control of the future. However, they had only touched a small part of &quot;X&quot;. They were invited to a kingdom where everything is decided by Beyblade - &quot;Bakingdom&quot;. Persona participates as a substitute in the ``Spin Crown War,&#x27;&#x27; where 99 princes compete to become the king&#x27;s successor. However, this country has a connection with an unknown Persona. Shatter the present and open the door. X exceeds the limit.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p138/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/190-32_s4_p146/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261225130000 +0000" stop="20261225134900 +0000" catchup-id="B9BpYyd911UMgb">
   <title>#7: Big search for the sexy actress who took care of me &amp; beautiful gym is heaven or hell</title>
@@ -27467,7 +27494,7 @@ One day in October, Sakuta receives advice from Mai&#x27;s younger sister, Nodok
 </programme>
 <programme channel="abema-anime" start="20261225133000 +0000" stop="20261225140000 +0000" catchup-id="9LvhWcRBbFD78K">
   <title>Yozakura Family&#x27;s Great Strategy Season 2 #50 [Latest Episode]</title>
-  <desc>ある日夜桜屋敷を訪れたのは、夜桜家初代当主で一連の事件の中心にいる人物・つぼみだった。玄関で倒れ込んだつぼみは、身体のいたるところがひび割れ、呼吸もままならないほど弱りきっている状態。七悪が容態を観察する中、百や零の心臓と共に管理されていた研究室からどういうわけか逃げ出してきたことが判明する。さらに四怨が解析を進めるうちに、つぼみに関する今までの事件には、兄妹たちも深い関りがあることが分かり…!?</desc>
+  <desc>One day, Tsubomi, the first head of the Yozakura family and the person at the center of a series of incidents, visited the Sakura mansion at night. Tsubomi collapsed at the entrance, her body cracked all over, and she was so weak that she could barely breathe. As the Seven Evils monitor his condition, it turns out that he somehow escaped from the laboratory where he was being kept along with the hearts of Hyaku and Zero. Furthermore, as the Four Ons proceed with their analysis, they discover that the siblings are also deeply involved in the past incidents involving Tsubomi...!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-60_s2_p50/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261225134500 +0000" stop="20261225150500 +0000" catchup-id="9LvhUoiJfCKmyZ">
@@ -27818,7 +27845,7 @@ You can&#x27;t help but see your true nature! ? Free talk is also a must-see.</d
 </programme>
 <programme channel="abema-anime" start="20261225153000 +0000" stop="20261225160000 +0000" catchup-id="8fwPxuriRVEp4o">
   <title>Yozakura Family&#x27;s Great Strategy Season 2 #50/Missed Broadcast</title>
-  <desc>ある日夜桜屋敷を訪れたのは、夜桜家初代当主で一連の事件の中心にいる人物・つぼみだった。玄関で倒れ込んだつぼみは、身体のいたるところがひび割れ、呼吸もままならないほど弱りきっている状態。七悪が容態を観察する中、百や零の心臓と共に管理されていた研究室からどういうわけか逃げ出してきたことが判明する。さらに四怨が解析を進めるうちに、つぼみに関する今までの事件には、兄妹たちも深い関りがあることが分かり…!?</desc>
+  <desc>One day, Tsubomi, the first head of the Yozakura family and the person at the center of a series of incidents, visited the Sakura mansion at night. Tsubomi collapsed at the entrance, her body cracked all over, and she was so weak that she could barely breathe. As the Seven Evils monitor his condition, it turns out that he somehow escaped from the laboratory where he was being kept along with the hearts of Hyaku and Zero. Furthermore, as the Four Ons proceed with their analysis, they discover that the siblings are also deeply involved in the past incidents involving Tsubomi...!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-60_s2_p50/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261225153000 +0000" stop="20261225160000 +0000" catchup-id="8frxzSN2jvzMJX">
@@ -27972,21 +27999,8 @@ East Bukuro Alicon summons that M-1 warrior through DJ KOO!?</desc>
 </programme>
 <programme channel="abema-anime" start="20261225163000 +0000" stop="20261225170000 +0000" catchup-id="9LviBih5nMnsRZ">
   <title>Hotaru&#x27;s Marriage #12 [Latest Episode]</title>
-  <desc>A crazy love story between a killer who loves too much and a young lady who has little time left to live.
-A time when women were considered the property of the family.
-  
-Satoko Kirigaya, the daughter of a count, is born into a prestigious family and blessed with good looks, but is said to have only a short time to live. 
-Her dream is to marry into a famous family and make her father proud. 
-However, one night, he is taken away by someone&#x27;s plan. 
-  
-To the assassin Shinpei Goto, who was in a desperate situation.
-&quot;Let&#x27;s get married. With me, you can have everything.&quot;
-Satoko immediately tells a lie. 
-  
-Shinpei is madly in love with Satoko and says, “We are destined to be together.”
-Satoko wavers between her mission and her feelings for Shinpei.
-A form of love that is devoted and unforgivable.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p139/thumb001.png" />
+  <desc>A crazy love story between a hitman who loves too much and a young lady with only a short time left to live.In an era when women were regarded as family property--Satsuko Kirigaya, the daughter of an earl, was born into a prestigious family and blessed with beauty, but is said to have only a short time left to live. Her dream is to marry into a famous family and make her father proud. However, one night, he is taken away by someone&#x27;s plan. Satoko immediately lies to Shinpei Goto, an assassin who was present in a desperate situation, saying, ``Let&#x27;s get married. If you&#x27;re with me, you can have everything.&#x27;&#x27;   Shinpei is madly in love with Satoko, saying that she is his ``destined partner,&#x27;&#x27; and Satoko is torn between her own mission and her feelings for Shinpei, and the form of a single-minded and unforgivable love.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-300_s1_p12/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261225163000 +0000" stop="20261225170000 +0000" catchup-id="8frzL3k9CUwDSf">
   <title>Chiaki Kobayashi&#x27;s PARTY×PARTY #90</title>
@@ -28055,24 +28069,8 @@ Tenshin Nasukawa vs Suakim PK Saenchai Muay Thai Gym</desc>
 </programme>
 <programme channel="abema-anime" start="20261225170000 +0000" stop="20261225173000 +0000" catchup-id="9LvhXDasWvRmaf">
   <title>Bearish MAX Lady #12 [Latest Episode]</title>
-  <desc>Pia was reincarnated from an ordinary graduate student to a mob villainess in an otome game.
-
-What awaits you at the climax of the game
-Condemnation event at the graduation party
-Pia&#x27;s fate is that she is sentenced to break off the engagement and be deported!
-
-&quot;I&#x27;d rather have the person I love hate me...&quot;
-Pia, completely weakened, asks Rufus, the prime minister&#x27;s son, to cancel the engagement.
-However, on the contrary, Rufus&#x27; pride was ignited!
-
-“Would you like to bet that I will actually break off the engagement?”
-
-The expulsion flag in the path of the peer
-Rufus keeps breaking down! ! ?
-
-The weakest villainess x the strongest fiance
-What is the ending of the “bet of fate”?</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p140/thumb001.png" />
+  <desc>At the climax of the peer game, where she was reincarnated from an ordinary graduate student to a mob villainess in an otome game, a condemnation event awaits her at the graduation party.Pia&#x27;s fate is that she is sentenced to break off her engagement and be deported from the country! ``I&#x27;d rather be hated by the person I love...&#x27;&#x27; Pia, who had become completely weak, asked Rufus, the prime minister&#x27;s son, to cancel the engagement, but instead, Rufus&#x27; pride was ignited! ``Shall I bet that I will actually break off the engagement?&#x27;&#x27; Rufus keeps breaking the expulsion flags that are in Pia&#x27;s way! ! ? What is the ending of the “bet of fate” between the weakest villainess and the strongest fiance?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-126_s1_p12/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261225170000 +0000" stop="20261225180000 +0000" catchup-id="DGzxA57ffU1Fqy">
   <title>CM</title>
@@ -28163,14 +28161,8 @@ Top student swimmers gather!!</desc>
 </programme>
 <programme channel="abema-anime" start="20261225173000 +0000" stop="20261225180000 +0000" catchup-id="9LvhXXAiUm36oq">
   <title>From Beyond #12 [Latest Episode]</title>
-  <desc>High school girl Noriko Tachiki (Tachiki Noriko) was living a normal life, but one morning she had a mysterious dream that led her to wander into an unknown world.
-In this world where neither words nor common sense apply, Noriko wanders aimlessly, and the one who saves her is Isaac, a migratory warrior who continues on her journey alone.
-At the same time, people around the world were whispering, ``Someone will appear who will awaken the ``heavenly demon&#x27;&#x27; who will bring destruction,&#x27;&#x27; and ``Be the first to get it before any other country.&#x27;&#x27;
-As if he knew the answer to what awakening is and what a heavenly demon is, Isaac looks at Noriko and mutters.
-&quot;I have to kill this girl.&quot;
-Even though the two people have different languages and cultures, a small bond gradually grows between them.
-The two of them are eventually swallowed up by a majestic whirlpool of fate.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p141/thumb001.png" />
+  <desc>Noriko is kidnapped by the attackers. Knowing that Noriko is going to be sacrificed, Isaac releases intense energy of anger without stopping, transforms into a strange form in front of everyone, and goes to rescue Noriko. However, Isaac&#x27;s ego collapses due to anger. What will be the fate of Noriko and Isaac? A suspicious shadow is moving towards the two of them.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-90_s1_p12/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261225173000 +0000" stop="20261225190000 +0000" catchup-id="8fwPuZZ7NgfvM5">
   <title>Shura no Hado 2 [Free 1 week]</title>
@@ -28194,7 +28186,7 @@ The two of them are eventually swallowed up by a majestic whirlpool of fate.</de
 </programme>
 <programme channel="abema-anime" start="20261225180000 +0000" stop="20261225183000 +0000" catchup-id="8fwQdiYmemDF8s">
   <title>Yozakura Family&#x27;s Great Strategy Season 2 #50/Missed Broadcast</title>
-  <desc>ある日夜桜屋敷を訪れたのは、夜桜家初代当主で一連の事件の中心にいる人物・つぼみだった。玄関で倒れ込んだつぼみは、身体のいたるところがひび割れ、呼吸もままならないほど弱りきっている状態。七悪が容態を観察する中、百や零の心臓と共に管理されていた研究室からどういうわけか逃げ出してきたことが判明する。さらに四怨が解析を進めるうちに、つぼみに関する今までの事件には、兄妹たちも深い関りがあることが分かり…!?</desc>
+  <desc>One day, Tsubomi, the first head of the Yozakura family and the person at the center of a series of incidents, visited the Sakura mansion at night. Tsubomi collapsed at the entrance, her body cracked all over, and she was so weak that she could barely breathe. As the Seven Evils monitor his condition, it turns out that he somehow escaped from the laboratory where he was being kept along with the hearts of Hyaku and Zero. Furthermore, as the Four Ons proceed with their analysis, they discover that the siblings are also deeply involved in the past incidents involving Tsubomi...!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-60_s2_p50/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261225180000 +0000" stop="20261225190000 +0000" catchup-id="DGzxpsoitjygv3">
@@ -28250,6 +28242,11 @@ Which artist will win the prestigious Grand Prize?</desc>
   <title>Yeon Gae So Moon Episodes 50-51</title>
   <desc>When Yang Kwang learns of Yang Hyung-gam&#x27;s rebellion, he is unable to move due to fear of a pincer attack from the Goguryeo army and the rebel army. Furthermore, Gok Sa-jeong, who knows secrets of the Sui Dynasty, plans to surrender to Goguryeo. Although Yang Guan was confident of victory, he made a difficult choice and announced the withdrawal of all his troops, crossing the Liao River in an attempt to escape. Meanwhile, a deep rift develops between Yang Hyung-gam and Lee Miru, who have lost sight of their original purpose in their own desires.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-146_s1_p50/thumb001.png" />
+</programme>
+<programme channel="abema-anime" start="20261225183000 +0000" stop="20261225190000 +0000" catchup-id="9LviCKrmi31Xsu">
+  <title>Vertex Force #12 [Latest episode]</title>
+  <desc>Michiaki Higashi, a junior high school student living in the northern part of Okinawa, lives a peaceful life with his older sister Haruka and his mother who runs a cafe. However, this family had a secret. Haruka inherited a power called &quot;Engine&quot; from her father, and she lived her life hiding that power from others. On the other hand, Akira did not inherit his father&#x27;s powers and had a complex about his own weakness. Meanwhile, a phenomenon called a &quot;power down&quot; occurs that paralyzes networks around the world. Akira and his friends were living their daily lives feeling inconvenienced, but suddenly Haruka&#x27;s forehead glowed red. It was the same phenomenon that happened to his father when EDVA approached Earth. The battle between boys and girls who carry the fate of the universe begins now.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/506-9_s1_p12/thumb001.png" />
 </programme>
 <programme channel="isekai-anime" start="20261225183000 +0000" stop="20261226070000 +0000" catchup-id="8cZmUue7gr7gEs">
   <title>Journey to another world led by the moon, Act 2 #1-25 [1 week of free video]</title>
@@ -28916,6 +28913,11 @@ In preparation for the next day&#x27;s game, the Seigaku members have finished t
 When Wada complains to Yamamoto about being criticized on the internet...?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-292_s1_p101/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261226000000 +0000" stop="20261226053000 +0000" catchup-id="AFJezPM1HXVxgo">
+  <title>Nisemonogatari #1-11 [1 week of free videos]</title>
+  <desc>Koyomi Araragi, a third-year high school student, meets five girls possessed by &quot;mysteries&quot; and solves their problems. About a month after that encounter, during summer vacation, Koyomi woke up in the ruins of a cram school...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-6_s2_p1/thumb001.png" />
+</programme>
 <programme channel="anime-special-2" start="20261226000000 +0000" stop="20261226063000 +0000" catchup-id="AFJezPgqoq1KKd">
   <title>Umi Monogatari ~Things you were with~ #1~13 [1 week of free videos]</title>
   <desc>Marin, a mariner, and her younger sister, Urin, live in the sea world. One day, the two find a beautiful ring that fell from the sky (ground), and visit the sky (ground) world, which they were forbidden to interact with, in order to find the ring&#x27;s owner. The two arrive at Tenjinko Island and meet the ring&#x27;s owner, a high school girl named Natsune. However, Natsune throws the ring away again, saying that it was a gift from her ex-boyfriend and that she didn&#x27;t need it anymore, so she threw it away. Believing that Sorato must have a beautiful heart, Marin goes back to look for the ring, but...</desc>
@@ -29413,6 +29415,11 @@ In a tense situation between the police, the Kanto Mutsumi Alliance, and the Gis
 In Tokyo, the leader of the independence group Kimata-gumi instigated Minagawa to withdraw from the alliance, and without the permission of the alliance, the Minagawa-gumi and Kimata declared war on Aragaki and others of the Gishinkai. Kimata secretly hands over the reward to the killer. Kimata was the mastermind behind the attack. Maezaki puts pressure on Kimata-gumi. The Kimata-gumi responded with a fierce resistance and engaged in a gunfight with Maezaki and others, with a hail of gunfire and smoke bombs. And finally, the Tokyo conflict is brought to an end.
 Meanwhile, Yanagida finally finds out Tsunami&#x27;s whereabouts and heads out for a one-on-one battle. Settle the relationship with Tsunami. And a new drama begins...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p24/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261226053000 +0000" stop="20261226110000 +0000" catchup-id="EoYHNPymL9F415">
+  <title>Nisemonogatari #1-11 [1 week of free videos]</title>
+  <desc>Koyomi Araragi, a third-year high school student, meets five girls possessed by &quot;mysteries&quot; and solves their problems. About a month after that encounter, during summer vacation, Koyomi woke up in the ruins of a cram school...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-6_s2_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261226054600 +0000" stop="20261226075000 +0000" catchup-id="9QBhEh6xuJ9mts">
   <title>Fishing Idiot Diary 19 Welcome! Suzuki Construction Group</title>
@@ -29982,7 +29989,7 @@ Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s 
 </programme>
 <programme channel="abema-anime" start="20261226110000 +0000" stop="20261226120000 +0000" catchup-id="8j5kGaCA6gzPtb">
   <title>TV anime “Reincarnated Elf” special program just before broadcasting</title>
-  <desc>このたびABEMAにて無料放送が決定した特別番組『TVアニメ「転生エルフ」放送直前特番』には、山下大輝（リース役）、菱川花菜（ミノリ役）、照井春佳（ラハブ役）、下野紘（ガリウス役）らメインキャスト4名が出演。アニメの放送開始を目前に控え、個性豊かなキャラクターや、アニメの見どころなど、作品の魅力を徹底解説いたします。さらに、シンガーソングライター・aoも出演し、本作のオープニングテーマ「ブレス」を初披露いたします。</desc>
+  <desc>The special program ``TV anime ``Reincarnated Elf&#x27;&#x27; pre-broadcast special program, which has been decided to be aired for free on ABEMA, features four main cast members, including Daiki Yamashita (Reese), Kana Hishikawa (Minori), Haruka Terui (Rahab), and Hiro Shimono (Galius). As the anime is about to begin broadcasting, we will thoroughly explain the appeal of the work, including its unique characters and highlights of the anime. In addition, singer-songwriter ao will also appear and perform the opening theme of this work, &quot;Breath&quot; for the first time.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-944_s1_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261226110000 +0000" stop="20261226120000 +0000" catchup-id="DGzxBHT3WpSakf">
@@ -30017,6 +30024,11 @@ In preparation for the next day&#x27;s game, the Seigaku members have finished t
   <title>Tokyo Metropolitan Police Department / First Investigation Division Chief S3 Episodes 8-9 [Free 2 days]</title>
   <desc>Junichi Oiwa (Takashi Naito), head of the First Investigative Division, arrives at the scene after receiving news that the body of a &quot;supermodel&quot; wearing a flashy dress has been found at a dock in Nihonbashi. However, ``supermarket&#x27;&#x27; means ``supermarket,&#x27;&#x27; and the victim, Reika Izumi (Nori Sato), has been active as a model for fashion magazines for many years, and has recently appeared in flyer advertisements for supermarkets. She was well-known in the industry as a charismatic flyer model.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-154_s3_p8/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261226110000 +0000" stop="20261226130000 +0000" catchup-id="AFJf1Jcv7BaniT">
+  <title>Neko Monogatari (Black) #1-4 [Free video for 1 week]</title>
+  <desc>The morning of the first day of Golden Week. Koyomi Araragi meets Tsubasa Hanekawa, who has an injury to her cheek. He comes to know about the circumstances of the Hanekawa family, but Tsubasa begs him not to tell anyone about it.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-7_s3_p1/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261226110000 +0000" stop="20261226150000 +0000" catchup-id="AFJf4duEbHaucT">
   <title>Slam Dunk #35-42 [Free video for 1 week]</title>
@@ -30135,21 +30147,8 @@ https://www.winticket.jp/keirin/matsusaka/racecard/2026122447/races?index=3</des
 </programme>
 <programme channel="abema-anime" start="20261226120000 +0000" stop="20261226123000 +0000" catchup-id="8fwPyDSZPKr9Hy">
   <title>Firefly&#x27;s Wedding #12/Missed Broadcast</title>
-  <desc>A crazy love story between a killer who loves too much and a young lady who has little time left to live.
-A time when women were considered the property of the family.
-  
-Satoko Kirigaya, the daughter of a count, is born into a prestigious family and blessed with good looks, but is said to have only a short time to live. 
-Her dream is to marry into a famous family and make her father proud. 
-However, one night, he is taken away by someone&#x27;s plan. 
-  
-To the assassin Shinpei Goto, who was in a desperate situation.
-&quot;Let&#x27;s get married. With me, you can have everything.&quot;
-Satoko immediately tells a lie. 
-  
-Shinpei is madly in love with Satoko and says, “We are destined to be together.”
-Satoko wavers between her mission and her feelings for Shinpei.
-A form of love that is devoted and unforgivable.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p139/thumb001.png" />
+  <desc>A crazy love story between a hitman who loves too much and a young lady with only a short time left to live.In an era when women were regarded as family property--Satsuko Kirigaya, the daughter of an earl, was born into a prestigious family and blessed with beauty, but is said to have only a short time left to live. Her dream is to marry into a famous family and make her father proud. However, one night, he is taken away by someone&#x27;s plan. Satoko immediately lies to Shinpei Goto, an assassin who was present in a desperate situation, saying, ``Let&#x27;s get married. If you&#x27;re with me, you can have everything.&#x27;&#x27;   Shinpei is madly in love with Satoko, saying that she is his ``destined partner,&#x27;&#x27; and Satoko is torn between her own mission and her feelings for Shinpei, and the form of a single-minded and unforgivable love.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-300_s1_p12/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261226120000 +0000" stop="20261226125500 +0000" catchup-id="9QBhEzoYuSc2xX">
   <title>#1: Jin Akanishi&#x27;s unknown face is fully revealed!! Gorgeous stars Shohei Miura collide in golf!!</title>
@@ -30271,16 +30270,8 @@ A talk variety show where you can express your feelings that you can&#x27;t usua
 </programme>
 <programme channel="abema-anime" start="20261226130000 +0000" stop="20261226133000 +0000" catchup-id="9LvhXpkZSbeS31">
   <title>Hello, I&#x27;m a witch who was asked to give a love potion to someone I like. #12 [Latest episode]</title>
-  <desc>“I want you to make a love potion.”
-湖に住む魔女ロゼは、密かに想いを寄せていた騎士ハリージュから、その一言を告げられる。
-彼が想っているのは、自分ではない誰か――その現実に、ロゼは失恋する。
-
-Still, Rose cannot refuse his request and spends her days with a sad feeling in her heart, wishing that they could be together even if only until the love potion is completed.
-叶わぬ恋だとわかっていても、想いは消せない。
-
-これは、不器用な引きこもり魔女×世話焼きな生真面目騎士。
-惚れ薬をきっかけに紡がれる、切ない恋物語。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p101/thumb001.png" />
+  <desc>``I want you to make a love potion for me.&#x27;&#x27; Rose, a witch who lives in a lake, is told these words by Khalij, a knight she secretly has feelings for. The person he is thinking of is someone other than himself - Rose is heartbroken by this reality. Still, Rose cannot refuse his request and spends her days with a sad feeling in her heart, wishing that they could be together even if only until the love potion is completed. Even though I know it&#x27;s a love that won&#x27;t come true, I can&#x27;t erase my feelings. This is a clumsy reclusive witch x a caring and serious knight. A heartbreaking love story that begins with a love potion.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-341_s1_p12/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261226130000 +0000" stop="20261226140000 +0000" catchup-id="A24ry8e6JyGK6X">
   <title>RAPSTAR 2026 #12</title>
@@ -30343,6 +30334,11 @@ Meanwhile, Yanagida finally finds out Tsunami&#x27;s whereabouts and heads out f
   <title>Shining Star Terminal Episodes 9-16</title>
   <desc>Soo-young is shaken when she suddenly loses strength in her right hand, but it quickly returns to normal and she is relieved. The plane that Yeo-reum&#x27;s mother was on lands safely, but Soo-young stops Yeo-reum from breaking the rules and going to the scene to make sure her mother is safe. However, Soo-young personally goes to the scene for Yeo-reum and provides first aid to Yeo-reum&#x27;s injured mother.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-24_s1_p9/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261226130000 +0000" stop="20261226210000 +0000" catchup-id="AFJf4deJZar8Vu">
+  <title>&lt;Monogatari&gt; Series Second Season #1-16 [1 week of free video]</title>
+  <desc>On the morning of the first day of the second term, Tsubasa Hanekawa talks to a ghost girl, Mayoi Hachikuji, on the way to school. Immediately after that, I witnessed a monster of a huge &quot;tiger&quot;. On the same day, his house was completely destroyed by fire.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p1/thumb001.png" />
 </programme>
 <programme channel="rizin" start="20261226130000 +0000" stop="20261226210500 +0000" catchup-id="9xmek4jv5ZAAMD">
   <title>RIZIN.49</title>
@@ -30508,24 +30504,8 @@ We will bring you great comedy from New Year&#x27;s!</desc>
 </programme>
 <programme channel="abema-anime" start="20261226140200 +0000" stop="20261226143000 +0000" catchup-id="9QBhH7q61KMsGK">
   <title>Bearish MAX Lady #12/Missed Broadcast</title>
-  <desc>Pia was reincarnated from an ordinary graduate student to a mob villainess in an otome game.
-
-What awaits you at the climax of the game
-Condemnation event at the graduation party
-Pia&#x27;s fate is that she is sentenced to break off the engagement and be deported!
-
-&quot;I&#x27;d rather have the person I love hate me...&quot;
-Pia, completely weakened, asks Rufus, the prime minister&#x27;s son, to cancel the engagement.
-However, on the contrary, Rufus&#x27; pride was ignited!
-
-“Would you like to bet that I will actually break off the engagement?”
-
-The expulsion flag in the path of the peer
-Rufus keeps breaking down! ! ?
-
-The weakest villainess x the strongest fiance
-What is the ending of the “bet of fate”?</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p140/thumb001.png" />
+  <desc>At the climax of the peer game, where she was reincarnated from an ordinary graduate student to a mob villainess in an otome game, a condemnation event awaits her at the graduation party.Pia&#x27;s fate is that she is sentenced to break off her engagement and be deported from the country! ``I&#x27;d rather be hated by the person I love...&#x27;&#x27; Pia, who had become completely weak, asked Rufus, the prime minister&#x27;s son, to cancel the engagement, but instead, Rufus&#x27; pride was ignited! ``Shall I bet that I will actually break off the engagement?&#x27;&#x27; Rufus keeps breaking the expulsion flags that are in Pia&#x27;s way! ! ? What is the ending of the “bet of fate” between the weakest villainess and the strongest fiance?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-126_s1_p12/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261226141000 +0000" stop="20261226150500 +0000" catchup-id="8fwPtxv6RLuNuu">
   <title>Doctor X ~Surgeon Michiko Daimon~ (2021) Episode 9 [Free 2 days]</title>
@@ -30593,42 +30573,13 @@ Top student swimmers gather!!</desc>
 </programme>
 <programme channel="abema-anime" start="20261226150000 +0000" stop="20261226153000 +0000" catchup-id="8fwPyX2QMATUX9">
   <title>Firefly&#x27;s Wedding #12/Missed Broadcast</title>
-  <desc>A crazy love story between a killer who loves too much and a young lady who has little time left to live.
-A time when women were considered the property of the family.
-  
-Satoko Kirigaya, the daughter of a count, is born into a prestigious family and blessed with good looks, but is said to have only a short time to live. 
-Her dream is to marry into a famous family and make her father proud. 
-However, one night, he is taken away by someone&#x27;s plan. 
-  
-To the assassin Shinpei Goto, who was in a desperate situation.
-&quot;Let&#x27;s get married. With me, you can have everything.&quot;
-Satoko immediately tells a lie. 
-  
-Shinpei is madly in love with Satoko and says, “We are destined to be together.”
-Satoko wavers between her mission and her feelings for Shinpei.
-A form of love that is devoted and unforgivable.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p139/thumb001.png" />
+  <desc>A crazy love story between a hitman who loves too much and a young lady with only a short time left to live.In an era when women were regarded as family property--Satsuko Kirigaya, the daughter of an earl, was born into a prestigious family and blessed with beauty, but is said to have only a short time left to live. Her dream is to marry into a famous family and make her father proud. However, one night, he is taken away by someone&#x27;s plan. Satoko immediately lies to Shinpei Goto, an assassin who was present in a desperate situation, saying, ``Let&#x27;s get married. If you&#x27;re with me, you can have everything.&#x27;&#x27;   Shinpei is madly in love with Satoko, saying that she is his ``destined partner,&#x27;&#x27; and Satoko is torn between her own mission and her feelings for Shinpei, and the form of a single-minded and unforgivable love.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-300_s1_p12/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261226150000 +0000" stop="20261226153000 +0000" catchup-id="8frzLMKzAKYYfq">
   <title>#Looking for zombies #12 [Fastest on the web]</title>
-  <desc>&quot;This is the wrong person... no, it&#x27;s the wrong zombie.&quot;
-
-90% of humanity was infected and died from a mysterious infectious disease
-13 years since “Akaihi”
-Those who survived left the city and lived in isolated villages.
-
-Aki, a new generation with no memories of before the destruction, goes to find her father, who once left the village.
-He escapes from the village with his childhood friends Natsuki and Haru.
-
-When you leave the village, there are zombies everywhere.
-Still, the “outside world” that I felt for the first time was vast, fresh, and beautiful!
-
-Yuu and Sakura, who I met on the way, also joined,
-A harsh yet fun new life begins for the boy and girl.
-
-Drawn by Katsuwo of “Mitsuboshi Colors” and “Hitoribocchi no XX Life”
-“Extraordinary” entertainment full of zombies!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p18/thumb001.png" />
+  <desc>``This is the wrong person... no, it&#x27;s not a zombie.&#x27;&#x27; 13 years after ``Akaihi,&#x27;&#x27; when 90% of humanity was infected and died from a mysterious infectious disease, those who survived have left the city and lived in isolated villages. Aki, a new generation with no memories of before the destruction, escapes from the village with her childhood friends Natsuki and Haru to find her father who once left the village. When you leave the village, there are zombies everywhere. Still, the “outside world” that I felt for the first time was vast, fresh, and beautiful! Yuu and Sakura, whom they met along the way, join them, and a harsh yet fun new life begins for the boy and girl - an &quot;extraordinary&quot; entertainment full of zombies, drawn by Katsuwo of &quot;Mitsuboshi Colors&quot; and &quot;Hitoribocchi no XX Life&quot;!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-336_s1_p12/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261226150000 +0000" stop="20261226160000 +0000" catchup-id="91MzEZHUGAUbUs">
   <title>Explained by the deputy editor of a women&#x27;s magazine! “Initial Ban” Love Scoop 2026</title>
@@ -30728,14 +30679,8 @@ A new program that picks up popular music videos that are currently attracting a
 </programme>
 <programme channel="abema-anime" start="20261226153200 +0000" stop="20261226160000 +0000" catchup-id="9QBhJdqCDWbunX">
   <title>From Beyond #12・Missed Broadcast</title>
-  <desc>High school girl Noriko Tachiki (Tachiki Noriko) was living a normal life, but one morning she had a mysterious dream that led her to wander into an unknown world.
-In this world where neither words nor common sense apply, Noriko wanders aimlessly, and the one who saves her is Isaac, a migratory warrior who continues on her journey alone.
-At the same time, people around the world were whispering, ``Someone will appear who will awaken the ``heavenly demon&#x27;&#x27; who will bring destruction,&#x27;&#x27; and ``Be the first to get it before any other country.&#x27;&#x27;
-As if he knew the answer to what awakening is and what a heavenly demon is, Isaac looks at Noriko and mutters.
-&quot;I have to kill this girl.&quot;
-Even though the two people have different languages and cultures, a small bond gradually grows between them.
-The two of them are eventually swallowed up by a majestic whirlpool of fate.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p141/thumb001.png" />
+  <desc>Noriko is kidnapped by the attackers. Knowing that Noriko is going to be sacrificed, Isaac releases intense energy of anger without stopping, transforms into a strange form in front of everyone, and goes to rescue Noriko. However, Isaac&#x27;s ego collapses due to anger. What will be the fate of Noriko and Isaac? A suspicious shadow is moving towards the two of them.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-90_s1_p12/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261226153500 +0000" stop="20261226175500 +0000" catchup-id="9HhvsUrAmW8TrP">
   <title>Meika Episodes 1-2 [Today&#x27;s top picks! ]</title>
@@ -30754,24 +30699,8 @@ The two of them are eventually swallowed up by a majestic whirlpool of fate.</de
 </programme>
 <programme channel="abema-anime" start="20261226160000 +0000" stop="20261226163000 +0000" catchup-id="9LviCw2TdiECLF">
   <title>#Looking for zombies #12・Missed broadcast</title>
-  <desc>&quot;This is the wrong person... no, it&#x27;s the wrong zombie.&quot;
-
-90% of humanity was infected and died from a mysterious infectious disease
-13 years since “Akaihi”
-Those who survived left the city and lived in isolated villages.
-
-Aki, a new generation with no memories of before the destruction, goes to find her father, who once left the village.
-He escapes from the village with his childhood friends Natsuki and Haru.
-
-When you leave the village, there are zombies everywhere.
-Still, the “outside world” that I felt for the first time was vast, fresh, and beautiful!
-
-Yuu and Sakura, who I met on the way, also joined,
-A harsh yet fun new life begins for the boy and girl.
-
-Drawn by Katsuwo of “Mitsuboshi Colors” and “Hitoribocchi no XX Life”
-“Extraordinary” entertainment full of zombies!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p18/thumb001.png" />
+  <desc>``This is the wrong person... no, it&#x27;s not a zombie.&#x27;&#x27; 13 years after ``Akaihi,&#x27;&#x27; when 90% of humanity was infected and died from a mysterious infectious disease, those who survived have left the city and lived in isolated villages. Aki, a new generation with no memories of before the destruction, escapes from the village with her childhood friends Natsuki and Haru to find her father who once left the village. When you leave the village, there are zombies everywhere. Still, the “outside world” that I felt for the first time was vast, fresh, and beautiful! Yuu and Sakura, whom they met along the way, join them, and a harsh yet fun new life begins for the boy and girl - an &quot;extraordinary&quot; entertainment full of zombies, drawn by Katsuwo of &quot;Mitsuboshi Colors&quot; and &quot;Hitoribocchi no XX Life&quot;!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-336_s1_p12/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261226160000 +0000" stop="20261226170000 +0000" catchup-id="9HhvDHohK1swdq">
   <title>Futari Lonely Abepura - Naoyuki Hiraishi&#x27;s &quot;Chi. ” 1on1 conversation with Uotoyo</title>
@@ -30836,16 +30765,8 @@ In this season, when the fish move from the inland sea to the open sea, the key 
 </programme>
 <programme channel="abema-anime" start="20261226170000 +0000" stop="20261226173000 +0000" catchup-id="8fwQeKiTaSRubD">
   <title>Hello, I&#x27;m a witch who was asked to give a love potion to someone I like. #12・Missed broadcast</title>
-  <desc>“I want you to make a love potion.”
-湖に住む魔女ロゼは、密かに想いを寄せていた騎士ハリージュから、その一言を告げられる。
-彼が想っているのは、自分ではない誰か――その現実に、ロゼは失恋する。
-
-Still, Rose cannot refuse his request and spends her days with a sad feeling in her heart, wishing that they could be together even if only until the love potion is completed.
-叶わぬ恋だとわかっていても、想いは消せない。
-
-これは、不器用な引きこもり魔女×世話焼きな生真面目騎士。
-惚れ薬をきっかけに紡がれる、切ない恋物語。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p101/thumb001.png" />
+  <desc>``I want you to make a love potion for me.&#x27;&#x27; Rose, a witch who lives in a lake, is told these words by Khalij, a knight she secretly has feelings for. The person he is thinking of is someone other than himself - Rose is heartbroken by this reality. Still, Rose cannot refuse his request and spends her days with a sad feeling in her heart, wishing that they could be together even if only until the love potion is completed. Even though I know it&#x27;s a love that won&#x27;t come true, I can&#x27;t erase my feelings. This is a clumsy reclusive witch x a caring and serious knight. A heartbreaking love story that begins with a love potion.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-341_s1_p12/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261226170000 +0000" stop="20261226180000 +0000" catchup-id="DGzv6dDZES58tf">
   <title>CM</title>
@@ -31175,16 +31096,8 @@ Then, the ``Imanishi-gumi,&#x27;&#x27; led by Yoshimoto Imanishi (Naoya Makoto) 
 </programme>
 <programme channel="abema-anime" start="20261226210000 +0000" stop="20261226213000 +0000" catchup-id="8fwPuGs5kc1KsM">
   <title>Hello, I&#x27;m a witch who was asked to give a love potion to someone I like. #12・Missed broadcast</title>
-  <desc>“I want you to make a love potion.”
-湖に住む魔女ロゼは、密かに想いを寄せていた騎士ハリージュから、その一言を告げられる。
-彼が想っているのは、自分ではない誰か――その現実に、ロゼは失恋する。
-
-Still, Rose cannot refuse his request and spends her days with a sad feeling in her heart, wishing that they could be together even if only until the love potion is completed.
-叶わぬ恋だとわかっていても、想いは消せない。
-
-これは、不器用な引きこもり魔女×世話焼きな生真面目騎士。
-惚れ薬をきっかけに紡がれる、切ない恋物語。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p101/thumb001.png" />
+  <desc>``I want you to make a love potion for me.&#x27;&#x27; Rose, a witch who lives in a lake, is told these words by Khalij, a knight she secretly has feelings for. The person he is thinking of is someone other than himself - Rose is heartbroken by this reality. Still, Rose cannot refuse his request and spends her days with a sad feeling in her heart, wishing that they could be together even if only until the love potion is completed. Even though I know it&#x27;s a love that won&#x27;t come true, I can&#x27;t erase my feelings. This is a clumsy reclusive witch x a caring and serious knight. A heartbreaking love story that begins with a love potion.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-341_s1_p12/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261226210000 +0000" stop="20261226220000 +0000" catchup-id="DGzv6voQCGgU7q">
   <title>CM</title>
@@ -31223,6 +31136,11 @@ Each person will proceed while hiding the ``secret absolute conditions they seek
 &quot;Medicine&quot; suddenly prescribed as rehabilitation for them
 Some of them are extremely powerful drugs...!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2055_s1_p1/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261226210000 +0000" stop="20261227043000 +0000" catchup-id="9QBhGDqVJvyVBV">
+  <title>&lt;Monogatari&gt; Series Second Season #17-31 [1 week of free video]</title>
+  <desc>Koyomi returns from a time slip with Shinobu. He returned home from Kitahiraja Shrine with Mayoi Hachikuji and returned his backpack to her. However, immediately after that, the two are attacked by an unknown &quot;Kurayami&quot;.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p17/thumb001.png" />
 </programme>
 <programme channel="rizin" start="20261226210500 +0000" stop="20261226230000 +0000" catchup-id="9xmfQsRyJq8bRH">
   <title>Mirai Asakura [Super RIZIN.6 participant]</title>
@@ -32106,6 +32024,11 @@ Provided by: Hot Staff Co., Ltd.</desc>
   <desc>Urgent news is just in the fastest! The press conference will be broadcast live</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p283/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261227043000 +0000" stop="20261227063000 +0000" catchup-id="AFJf42ha2bmaLo">
+  <title>Neko Monogatari (Black) #1-4 [Free video for 1 week]</title>
+  <desc>The morning of the first day of Golden Week. Koyomi Araragi meets Tsubasa Hanekawa, who has an injury to her cheek. He comes to know about the circumstances of the Hanekawa family, but Tsubasa begs him not to tell anyone about it.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-7_s3_p1/thumb001.png" />
+</programme>
 <programme channel="special-plus" start="20261227050000 +0000" stop="20261227055500 +0000" catchup-id="9xmehw4AUfs9h1">
   <title>#1: Jin Akanishi&#x27;s unknown face is fully revealed!! Gorgeous stars Shohei Miura collide in golf!!</title>
   <desc>Season 3 of “STAR CHIP GOLF”, a golf battle where gorgeous stars gather, begins!!
@@ -32298,6 +32221,11 @@ Yoshinari Ogawa &amp; HAYATA vs Kotaro Suzuki &amp; Ikuto Hidaka</desc>
   <title>[Re] Mainz vs Leverkusen [Bundesliga 2026-2027]</title>
   <desc>Bundesliga Round 5: Mainz vs Leverkusen [Bundesliga 2026-2027] Mainz, to which Japan representative Kaishu Sano and Sota Kawasaki belong, will face Leverkusen at home! Will Mainz be able to win against a strong opponent? A match to watch!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/760-3_s70_p2/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261227063000 +0000" stop="20261227143000 +0000" catchup-id="EoYHMoWRmtYsTD">
+  <title>&lt;Monogatari&gt; Series Second Season #1-16 [1 week of free video]</title>
+  <desc>On the morning of the first day of the second term, Tsubasa Hanekawa talks to a ghost girl, Mayoi Hachikuji, on the way to school. Immediately after that, I witnessed a monster of a huge &quot;tiger&quot;. On the same day, his house was completely destroyed by fire.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p1/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261227070000 +0000" stop="20261227080000 +0000" catchup-id="Ah7rcm17D9i7hq">
   <title>ABEMA NEWS Latest News &amp; Trend Information</title>
@@ -33334,6 +33262,11 @@ The history of agents, which has been passed down since ancient times, begins li
 --In the beginning, there was winter.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-262_s1_p1/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261227143000 +0000" stop="20261227220000 +0000" catchup-id="AFJf4x2xuvs1vX">
+  <title>&lt;Monogatari&gt; Series Second Season #17-31 [1 week of free video]</title>
+  <desc>Koyomi returns from a time slip with Shinobu. He returned home from Kitahiraja Shrine with Mayoi Hachikuji and returned his backpack to her. However, immediately after that, the two are attacked by an unknown &quot;Kurayami&quot;.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p17/thumb001.png" />
+</programme>
 <programme channel="noah" start="20261227145500 +0000" stop="20261227205000 +0000" catchup-id="9QBhGpJjLa6z2B">
   <title>NOAH “THE NEW YEAR” 2022.1.1</title>
   <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
@@ -33478,16 +33411,8 @@ An unforgettable new season begins for Daiki, with club activities, love, and st
 </programme>
 <programme channel="abema-anime-3" start="20261227153000 +0000" stop="20261227213000 +0000" catchup-id="9LviC2bLVH1m3V">
   <title>Hello, I&#x27;m a witch who was asked to give a love potion to someone I like. #1~12 [2 weeks of free videos]</title>
-  <desc>“I want you to make a love potion.”
-湖に住む魔女ロゼは、密かに想いを寄せていた騎士ハリージュから、その一言を告げられる。
-彼が想っているのは、自分ではない誰か――その現実に、ロゼは失恋する。
-
-Still, Rose cannot refuse his request and spends her days with a sad feeling in her heart, wishing that they could be together even if only until the love potion is completed.
-叶わぬ恋だとわかっていても、想いは消せない。
-
-これは、不器用な引きこもり魔女×世話焼きな生真面目騎士。
-惚れ薬をきっかけに紡がれる、切ない恋物語。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p101/thumb001.png" />
+  <desc>An elite knight, Khalij, comes to Rose, a witch who lives and makes medicine on a small island in the lake. Rose is secretly shocked when she learns that what he is looking for is a love potion. Harij was someone Rose had a crush on for a long time...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-341_s1_p1/thumb001.png" />
 </programme>
 <programme channel="tenipuri" start="20261227153000 +0000" stop="20261227213000 +0000" catchup-id="9HnMBSejGpeEqu">
   <title>New Prince of Tennis #1-13 [Free video until 12/31]</title>
@@ -33513,17 +33438,8 @@ The person who caught the ball was Ryoma, who had gone to America to train as a 
 </programme>
 <programme channel="abema-anime" start="20261227160000 +0000" stop="20261227163000 +0000" catchup-id="9Lvi9uCWtWDNb9">
   <title>Tetsuryo! meet with Railway Musume #12 [Latest episode]</title>
-  <desc>I want to escape from my everyday life and go on a trip somewhere.
-I have thought so many times.
-There are days when I don&#x27;t even know what I want to be in the future.
-But someday, I want to find something that I&#x27;m passionate about.
-
-As the campus was buzzing with excitement at the beginning of a new day, the person who reached out to Misaki was...
-Members of the Railway Travel Club (commonly known as Tetsuryo-kai).
-Misaki&#x27;s heart begins to pound as she sees the world expanding through the railways!
-
-The Tetsuryokai travels to the world where ``Railway Girls&#x27;&#x27; work, which is celebrating its 20th anniversary, in search of ``excitement&#x27;&#x27;.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p67/thumb001.png" />
+  <desc>I want to escape from my daily life and go on a trip somewhere. I have thought so many times. There are days when I don&#x27;t even know what I want to be in the future. But someday, I want to find something that I&#x27;m passionate about. As the campus buzzes with excitement at the beginning of a new day, the members of the Railway Travel Club (commonly known as Tetsuryo-kai) reach out to Misaki. Misaki&#x27;s heart begins to pound as she sees the world expanding through the railways! Tetsuryokai travels to the world where ``Railway Girls&#x27;&#x27; work, which is celebrating its 20th anniversary, in search of ``excitement&#x27;&#x27;.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/189-93_s1_p12/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261227160000 +0000" stop="20261227170000 +0000" catchup-id="DGzvnwpqGu6E6b">
   <title>CM</title>
@@ -33992,6 +33908,11 @@ There are many species locally called mebai, so I went fishing with the expectat
   <desc>We will send you the video of the press conference as soon as it becomes available.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47904/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261227220000 +0000" stop="20261228000000 +0000" catchup-id="AFJf3jDhmPcybM">
+  <title>Possessing Story #1-4 [1 week of free videos]</title>
+  <desc>Koyomi Araragi, who is studying hard for entrance exams, is taking a bath with her younger sister, Tsukihi Araragi. At that moment, Koyomi notices a change in her body that she cannot ignore.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-9_s5_p1/thumb001.png" />
+</programme>
 <programme channel="abema-news" start="20261227220000 +0000" stop="20261228010000 +0000" catchup-id="91MzFTjfhTaWWK">
   <title>ABEMA NEWS Check the latest news during your free time</title>
   <desc>We deliver the latest news compactly at 7:00, 8:00 and 9:00. Check it easily before you go out, in your free time!</desc>
@@ -34154,6 +34075,11 @@ In late November, we targeted spots from the middle reaches of the river to the 
   <desc>Travel nurse Ayumu Nasuda (Masaki Okada) is engaged in medical activities while moving around the United States. She saved many lives by making full use of her NP (Nurse Practitioner) qualification, which allows her to assist doctors in operating rooms and perform certain medical procedures. At that time, Ayumu returns to Japan at the request of a &quot;certain person&quot; and begins working at the private hospital &quot;Amano General Medical Center.&quot; In fact, nurses at the hospital are quitting one after another, and a chronic shortage of staff has become a serious problem. Toko Aikawa (Shinobu Terajima), the head of the nursing department, is exhausted from her daily hard work and from having to apologize to the hospital director, Ryunosuke Amano (Ken Matsudaira), and the doctors who look down on the nurses.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-151_s1_p1/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261228000000 +0000" stop="20261228020000 +0000" catchup-id="AFJf1cSDuc4sUs">
+  <title>Possessing Story #1-4 [1 week of free videos]</title>
+  <desc>Koyomi Araragi, who is studying hard for entrance exams, is taking a bath with her younger sister, Tsukihi Araragi. At that moment, Koyomi notices a change in her body that she cannot ignore.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-9_s5_p1/thumb001.png" />
+</programme>
 <programme channel="rizin" start="20261228000000 +0000" stop="20261228024000 +0000" catchup-id="9xmg6HHiTnKgwh">
   <title>Super RIZIN.3 [second half]</title>
   <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
@@ -34302,8 +34228,8 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=1</de
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/316-1_s1_p1/thumb001.png" />
 </programme>
 <programme channel="anime-special-3" start="20261228013000 +0000" stop="20261228133000 +0000" catchup-id="8fwPvUsQdVuAab">
-  <title>とある科学の超電磁砲S #1〜24</title>
-  <desc>『学園都市』。一八〇万人を超える学生が集い、超能力開発が行われている巨大区域。教師によるボランティア組織『警備員(アンチスキル)』や学生による『風紀委員(ジャッジメント)』によって守られたその日常の裏側には、今日も路地裏でいたいけな少女に絡む不良学生たちの姿があった。そんな不良学生たちを、一筋の電光が一蹴する。しびれて地に伏す不良たちの中に傲然と立つその人の名は、御坂美琴。学園都市に七人しかいない『超能力者(レベル5)』の第三位にして、『超電磁砲(レールガン)』の異名を持つ少女の姿だった。そして、白井黒子、初春飾利、佐天涙子。四人による学園都市の日常が、ふたたび幕を開ける。</desc>
+  <title>A Certain Scientific Railgun S #1~24</title>
+  <desc>``Academy City&#x27;&#x27;. A huge area where over 1.8 million students gather and develop their superpowers. Behind the scenes, protected by the volunteer organization ``Anti-Skill&#x27;&#x27; made up of teachers and the ``Disciplinary Committee&#x27;&#x27; made up of students, there are delinquent students who continue to get involved with naughty girls in back alleys. A ray of lightning dismisses these delinquent students. The person standing arrogantly among the paralyzed delinquents lying on the ground is Misaka Mikoto. She was the third-ranked ``Level 5 Psychic&#x27;&#x27; among only seven people in Academy City, and was a girl nicknamed ``Railgun.&#x27;&#x27; And Kuroko Shirai, Kazari Uiharu, and Ruiko Saten. The daily life of the four of them in Academy City begins once again.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-27jhh4r7j72j_s0_p1/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228020000 +0000" stop="20261228023000 +0000" catchup-id="9LvhViYsJZFwtB">
@@ -34343,6 +34269,11 @@ Make full use of the skills cultivated in the home of America! I was planning to
   <title>Live streaming so you don&#x27;t miss out on the hottest news conferences. The latest news is also constantly updated.</title>
   <desc>We will send you the video of the press conference as soon as it becomes available.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47908/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261228020000 +0000" stop="20261228083000 +0000" catchup-id="9QBhGpAtL1sRHH">
+  <title>Owarimonogatari (Part 1/Medium) #1-12 [1 week of free video]</title>
+  <desc>Araragi Koyomi is introduced to Kanbaru Suruga by a transfer student girl, Ogi Ogi, who calls herself Meme Oshino&#x27;s niece. Ogi, who creates drawings of the school building every time he moves to another school, discovers a mysterious point in the drawings of Naoetsu High School and invites Koyomi to the hidden room, but...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-10_s6_p1/thumb001.png" />
 </programme>
 <programme channel="mahjong" start="20261228020200 +0000" stop="20261228052700 +0000" catchup-id="9QBhv7875axyzF">
   <title>RTD League 2017 WHITE DIVISION Rounds 37 and 38</title>
@@ -34871,6 +34802,11 @@ The Oriki-gumi, led by Nobuhide Oriki (Tokuma Nishioka) of Owari, set out to uni
 Furthermore, the ``Saimon-gumi&#x27;&#x27; led by Dosan Saimon (Shinzo Hotta) of Mino has also set up an office in Aichi with the aim of invading Owari. Toyomi Hideyoshi (Nakano Hideo), a member of the Oriki-gumi Wakashu, goes to investigate as a scout, but...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-77_s1_p2/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261228083000 +0000" stop="20261228120000 +0000" catchup-id="EoYHKyZEEyyCNK">
+  <title>“Owarimonogatari” Mayoi Hell/Hitagi Rendezvous/Ougi Dark All episodes at once [1 week free]</title>
+  <desc>When Koyomi woke up, what appeared before him was Mayoi Hachikuji, who was supposed to have attained Buddhahood. Mayoi tells Koyomi that they are in the lowest layer of hell, Abi Hell. Koyomi wonders why Mayoi knew the timing of her death and the hell she would fall into. Then, Mayoi says that she came to pick up Koyomi at someone&#x27;s request.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-61_s6_p1/thumb001.png" />
+</programme>
 <programme channel="abema-anime-2" start="20261228083000 +0000" stop="20261228150000 +0000" catchup-id="8conLsehN2t9FD">
   <title>[Oshinoko] Season 2 #12-24 [Free video 2 weeks]</title>
   <desc>Stage rehearsals for ``Tokyo Blade&#x27;&#x27; have begun. Aqua uses even acting as a means to find out the truth behind Ai&#x27;s death. However, the presence of Himekawa, the leading actor of the theater company Ralalai, strongly stimulated the cast...! ?</desc>
@@ -34898,7 +34834,7 @@ Get behind the scenes of J1&#x27;s &quot;first promotion&quot; team &quot;FC Mac
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2012_s1_p10/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228090000 +0000" stop="20261228100000 +0000" catchup-id="9HhvG1utGAQv6b">
-  <title>#アベモニ にゃんですか【傑作選】　ほか</title>
+  <title>#Abemoni Nyanka [Masterpiece Selection] and more</title>
   <desc>``ABEMA Morning&#x27;&#x27; is a news program where you can easily check out the news you want to know first thing in the morning with short videos on busy weekday mornings, before going out or between commuting to work or school. In addition to trending news in politics, society, the economy, entertainment, sports, and SNS, there is also a 1-minute corner where you can find out about the weather forecast and the latest news picked up by programs that you may be interested in before you go out!In the ``comment corner,&#x27;&#x27; which connects with viewers, you can find out the unexpected real faces and true feelings of the announcers!?We broadcast live from 7am on weekdays!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-56_s0_p3256/thumb001.png" />
 </programme>
@@ -35175,6 +35111,11 @@ Covering many songs that became a hot topic in 2026!</desc>
   <desc>The Japanese national team defeated France and advanced to the semi-finals. The next opponent is Germany, the world&#x27;s No. 1 powerhouse, which features his former teammate Tezuka! Before the battle, Ryoma observes the match between America and Switzerland, where he is informed that Ryoga has disappeared from the team. Meanwhile, Atobe visits Tezuka and offers him a partner for voluntary training. Kirihara, who happened to see Atobe entering a German facility, sees Atobe and Tezuka and wonders if Tezuka is a spy. I have a suspicion...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-8_s2_p1/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261228120000 +0000" stop="20261228183000 +0000" catchup-id="AFJf1uurHyKMxj">
+  <title>Owarimonogatari (Part 1/Medium) #1-12 [1 week of free video]</title>
+  <desc>Araragi Koyomi is introduced to Kanbaru Suruga by a transfer student girl, Ogi Ogi, who calls herself Meme Oshino&#x27;s niece. Ogi, who creates drawings of the school building every time he moves to another school, discovers a mysterious point in the drawings of Naoetsu High School and invites Koyomi to the hidden room, but...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-10_s6_p1/thumb001.png" />
+</programme>
 <programme channel="drama" start="20261228123000 +0000" stop="20261228143500 +0000" catchup-id="9QBhxqrTWQ7LX9">
   <title>Solitary Gourmet S7 Episodes 1-4 [1 week free]</title>
   <desc>Goro Inogashira (Yutaka Matsushige) lands in Ageo, Saitama Prefecture. For lunch that day, as I was about to go in the day before, I got an urgent work call, so I decided to have tonkatsu, which I had given up on. After the business meeting, Goro, exhausted, desperately searches for a tonkatsu restaurant, but he can&#x27;t find one. I finally found a restaurant far away from Ageo Station. Moreover, I learned that the main store was a butcher shop, so I went into the store with a smile on my face. The store where the proprietress (Tomoko Tabata) greets customers seems to be quite busy. Although Goro&#x27;s heart is shaken by the menu other than cutlet, he sticks to his original intention and orders the cutlet set meal. I was amazed at the intimidating feeling of the cutlet that was brought to me.</desc>
@@ -35257,8 +35198,8 @@ A different world fantasy x supernatural battle unfolds in a different world and
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p133/thumb001.png" />
 </programme>
 <programme channel="anime-special-3" start="20261228133000 +0000" stop="20261229013000 +0000" catchup-id="8fwPvnTFbLWVom">
-  <title>とある科学の超電磁砲S #1〜24</title>
-  <desc>『学園都市』。一八〇万人を超える学生が集い、超能力開発が行われている巨大区域。教師によるボランティア組織『警備員(アンチスキル)』や学生による『風紀委員(ジャッジメント)』によって守られたその日常の裏側には、今日も路地裏でいたいけな少女に絡む不良学生たちの姿があった。そんな不良学生たちを、一筋の電光が一蹴する。しびれて地に伏す不良たちの中に傲然と立つその人の名は、御坂美琴。学園都市に七人しかいない『超能力者(レベル5)』の第三位にして、『超電磁砲(レールガン)』の異名を持つ少女の姿だった。そして、白井黒子、初春飾利、佐天涙子。四人による学園都市の日常が、ふたたび幕を開ける。</desc>
+  <title>A Certain Scientific Railgun S #1~24</title>
+  <desc>``Academy City&#x27;&#x27;. A huge area where over 1.8 million students gather and develop their superpowers. Behind the scenes, protected by the volunteer organization ``Anti-Skill&#x27;&#x27; made up of teachers and the ``Disciplinary Committee&#x27;&#x27; made up of students, there are delinquent students who continue to get involved with naughty girls in back alleys. A ray of lightning dismisses these delinquent students. The person standing arrogantly among the paralyzed delinquents lying on the ground is Misaka Mikoto. She was the third-ranked ``Level 5 Psychic&#x27;&#x27; among only seven people in Academy City, and was a girl nicknamed ``Railgun.&#x27;&#x27; And Kuroko Shirai, Kazari Uiharu, and Ruiko Saten. The daily life of the four of them in Academy City begins once again.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-27jhh4r7j72j_s0_p1/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228140000 +0000" stop="20261228143000 +0000" catchup-id="9HhvDtagQ2mau5">
@@ -35998,8 +35939,8 @@ Naoki Setokuma, Taro Suzuki, Jun Murakami, Susumu Fujita</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p75/thumb001.png" />
 </programme>
 <programme channel="anime-special-3" start="20261229013000 +0000" stop="20261229031500 +0000" catchup-id="8conMVGPwPWAzj">
-  <title>劇場版「とある魔術の禁書目録－エンデュミオンの奇蹟－」</title>
-  <desc>学園都市製宇宙エレベーター『エンデュミオン』。その完成を目前に控えたある日、上条とインデックスは無能力者(レベル0)の少女・鳴護アリサと出会う。路上ライブで素晴らしい歌声を披露していた彼女と意気投合し、放課後を楽しんでいたところ、アリサにオーディション合格の知らせが舞い込む。エンデュミオン開通キャンペーンのイメージソングに、彼女の曲が大抜擢されたのだ。そんな幸せもつかの間、魔術師を引き連れたステイルが突如襲いかかってくる。ターゲットは、アリサ。なぜ科学サイドの人間である彼女が魔術サイドに狙われるのか？ 魔術サイドの強襲を受け、学園都市側は女リーダー・シャットアウラ率いる秩序維持部隊『黒烏部隊(くろからすぶたい)』を展開する。上条とインデックス、そしてアリサを取り巻く状況が混迷を極める中、ステイルは、こう言った。｢そこの彼女は、魔術サイドと科学サイドの間で戦争を引き起こしかねない｣と――。科学と魔術、そして、歌と奇蹟が交差するとき、『エンデュミオン』を舞台に物語がはじまる――！</desc>
+  <title>Movie version &quot;A Certain Magical Index - Endymion&#x27;s Miracle&quot;</title>
+  <desc>Academy City&#x27;s space elevator &quot;Endymion&quot;. One day, just before its completion, Kamijou and Index meet Arisa Nargo, a girl who is incompetent (level 0). Arisa hits it off with her girlfriend who was showing off her amazing singing voice at a live performance on the street, and while they were having fun after school, Arisa receives news that she passed the audition. Her song was chosen as the image song for the Endymion opening campaign. That happiness is short-lived, however, when Stiyl, accompanied by a magician, suddenly attacks. The target is Arisa. Why is she, a person from the science side, targeted by the magic side? In response to the attack from the magic side, Academy City deploys the ``Kurokara Subutai&#x27;&#x27;, an order maintenance force led by female leader Shut Aura. As the situation surrounding Kamijou, Index, and Arisa became extremely confusing, Stiyl said this. &quot;She could cause a war between the magic side and the science side.&quot; When science and magic, song and miracles intersect, the story begins in &quot;Endymion&quot;!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-35_s0_p1/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261229013000 +0000" stop="20261229043000 +0000" catchup-id="9rFfDf5kLnJaUf">
@@ -36032,6 +35973,11 @@ https://www.winticket.jp/keirin/iwakidaira/predictions/
 ▼Iwakidaira GP Girls Grand Prix (Day)
 https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-2_s1_p2837/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261229013000 +0000" stop="20261229050000 +0000" catchup-id="AFJf1v4KX1hPDq">
+  <title>“Owarimonogatari” Mayoi Hell/Hitagi Rendezvous/Ougi Dark All episodes at once [1 week free]</title>
+  <desc>When Koyomi woke up, what appeared before him was Mayoi Hachikuji, who was supposed to have attained Buddhahood. Mayoi tells Koyomi that they are in the lowest layer of hell, Abi Hell. Koyomi wonders why Mayoi knew the timing of her death and the hell she would fall into. Then, Mayoi says that she came to pick up Koyomi at someone&#x27;s request.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-61_s6_p1/thumb001.png" />
 </programme>
 <programme channel="late-night-anime" start="20261229013000 +0000" stop="20261229070000 +0000" catchup-id="8conPuBBXoMQ7h">
   <title>PSYCHO-PASS 2 #1-11 [1 week of free videos]</title>
@@ -36192,9 +36138,9 @@ After a long battle, four players who have obtained the right to challenge the c
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/69-75_s10000_p33/thumb001.png" />
 </programme>
 <programme channel="anime-special-3" start="20261229031500 +0000" stop="20261229161500 +0000" catchup-id="8fwPw636ZB7q2w">
-  <title>とある魔術の禁書目録Ⅲ #1〜26</title>
-  <desc>夏の終わりに起こった、何者かによる学園都市への大規模な襲撃。外部の宗教組織による犯行と発表されたこの事件に端を発し、欧米のローマ正教圏では、学園都市に対する反発が高まっていた。各地で頻発し、過激さを増していくデモ活動。そんな状況をあおるかのように、学園都市では迎撃兵器ショーが開催され、両者の緊張はいや増していた。
-緊迫した世界情勢の中、学園都市のとある高校でも激しい戦いが繰り広げられていた。『クラスの三バカ』上条・土御門・青髪ピアスによるバニーガール最強論――男たちの真実を求める戦いに、鉄壁の女・吹寄を巻き込んで白熱する論戦は、罰当番の宣告によって終わりを告げる。しかし、そんな平和な日常風景の裏側で、事態は着々と動いており――。</desc>
+  <title>A Certain Magical Index III #1-26</title>
+  <desc>A large-scale attack on Academy City by someone occurred at the end of summer. This incident, which was announced to have been committed by an outside religious organization, sparked a growing backlash against Academy City in the Roman Orthodox Church of Europe and the United States. Demonstrations are occurring frequently and becoming more extreme in various places. As if to aggravate this situation, an interceptor weapon show was held in Academy City, and the tension between the two sides was increasing.
+Amid the tense world situation, a fierce battle is unfolding at a high school in Academy City. ``The Three Idiots in the Class&#x27;&#x27; Kamijo, Tsuchimikado, and Ao-Hair Pierce argue about the strongest bunny girl - The battle for men&#x27;s truth involves the impregnable woman Fukiyose, and a heated debate ends with her being sentenced to punishment. However, behind the scenes of such a peaceful daily life, things are steadily changing.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/199-24_s3_p1/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261229032500 +0000" stop="20261229054500 +0000" catchup-id="8conPJRbscPsGs">
@@ -36327,6 +36273,11 @@ In late November, we targeted spots from the middle reaches of the river to the 
   <desc>We will send you the video of the press conference as soon as it becomes available.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47935/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261229050000 +0000" stop="20261229080000 +0000" catchup-id="AFJf2WNDtaMqjm">
+  <title>Continued/Owarimonogatari #1-6 [1 week of free video]</title>
+  <desc>The morning after the high school graduation ceremony. When Koyomi faces the mirror in the sink to wash her face, she instinctively touches the mirror and her fingertips sink into it... When I came to, I found myself in a world that seemed to have been turned upside down.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-78_s8_p1/thumb001.png" />
+</programme>
 <programme channel="drama" start="20261229050500 +0000" stop="20261229062000 +0000" catchup-id="9QBhEQAmcEuRFd">
   <title>Wakako Sake S7 Episodes 1-2 [1 week free]</title>
   <desc>On her way home from work, Wakako spots a clam specialty store in a building scheduled for demolition and immediately goes inside. After enjoying the clam shabu-shabu and sake, Wakako sees the clam opening its mouth in the pot and wants to talk to someone...</desc>
@@ -36390,8 +36341,8 @@ The stage is Tidal River, where the water level changes depending on the tide. A
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47936/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261229060000 +0000" stop="20261229120000 +0000" catchup-id="8conNPT7w32Fiw">
-  <title>薬屋のひとりごと 第2期 #37〜48</title>
-  <desc>猫猫はもうすぐ後宮での年季が明ける小蘭から、次の働き口について相談を受けていた。その話を一緒に聞いていた子翠から突然、伝手を作りに行こうと湯殿へと誘われる。下女だけでなく、下級妃や中級妃たちも利用している大浴場で、小蘭は妃たちへの“とある奉仕“で仕事の伝手探しを始める。そして風呂場で気の緩んだ妃たちからは、上級妃たちの懐妊、そして新しく入った美麗な宦官の噂が聞こえてきて…。</desc>
+  <title>Pharmacist&#x27;s Monologue Season 2 #37-48</title>
+  <desc>Maomao was consulted by Xiaoran, who will soon end his term in the inner palace, about his next job. Kosui, who was listening to the story with him, suddenly invites him to the bathhouse to make a den. At the large public bath, which is used not only by the maidservants but also by lower-ranking and middle-ranking queens, Xiaoran begins looking for someone to help him with his job as a ``certain service&#x27;&#x27; to the princesses. Then, from the queens who were relaxed in the bathroom, they heard rumors that the senior queens were pregnant and about a beautiful new eunuch...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-174_s2_p37/thumb001.png" />
 </programme>
 <programme channel="anime-live2" start="20261229060000 +0000" stop="20261229120000 +0000" catchup-id="9xmekNCnhXJLPH">
@@ -36523,6 +36474,12 @@ Fly fishing originated in England. Sugisaka takes on the target that can be call
   <title>Live streaming so you don&#x27;t miss out on the hottest news conferences. The latest news is also constantly updated.</title>
   <desc>We will send you the video of the press conference as soon as it becomes available.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47938/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261229080000 +0000" stop="20261229110000 +0000" catchup-id="AFJf2pPxqzXaZV">
+  <title>Calendar Story #1-12 [1 week of free videos]</title>
+  <desc>April. Koyomi hears from her classmate Tsubasa Hanekawa about the ``Stone Ghost Story&#x27;&#x27; that is rumored at Naoetsu High School.
+Koyomi goes to talk to Meme Oshino about what it is that is enshrined in the shrine and the offerings are placed there.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-60_s7_p1/thumb001.png" />
 </programme>
 <programme channel="chibimaruko" start="20261229080000 +0000" stop="20261229160000 +0000" catchup-id="8j5kLWFK4uaWhM">
   <title>Chibi Maruko-chan Season 1 #89-104 [1 week of free videos]</title>
@@ -36746,6 +36703,11 @@ The destination is Usuki City, Oita Prefecture. Kilo-up fish are being caught he
   <desc>The body of a woman clutching freshly fried croquettes was found in a small coin parking lot with space for only two cars in a corner of Ginza, Tokyo. Junichi Oiwa (Takashi Naito), head of the Tokyo Metropolitan Police Department&#x27;s First Investigative Division, immediately arrives at the scene.
 When I examined the croquettes, I was sure that they were freshly fried based on the temperature, but they were slightly different in color and size from the ones sold in the delicatessen corners of convenience stores and department stores within a 30-minute walk, making it a mystery as to where they had been purchased. Makoto Hirai (Yuki Saito), a detective from the crime scene materials team, sees someone wearing a cook&#x27;s coat among the onlookers and calls out to him, but the woman, Emi Kitao (Maria Tani), says she didn&#x27;t witness anything and leaves.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-154_s6_p3/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261229110000 +0000" stop="20261229140000 +0000" catchup-id="AFJf3jURG7JGJb">
+  <title>Continued/Owarimonogatari #1-6 [1 week of free video]</title>
+  <desc>The morning after the high school graduation ceremony. When Koyomi faces the mirror in the sink to wash her face, she instinctively touches the mirror and her fingertips sink into it... When I came to, I found myself in a world that seemed to have been turned upside down.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-78_s8_p1/thumb001.png" />
 </programme>
 <programme channel="drama-5" start="20261229110000 +0000" stop="20261229150000 +0000" catchup-id="9HnNVqUWNi2sno">
   <title>CSI: Forensic Investigation Team Season 2 Episodes 6-9</title>
@@ -36992,6 +36954,12 @@ An entertainment show where we talk about rumors that are true or false in this 
 *You are the one who decides whether it is true or not.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p152/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261229140000 +0000" stop="20261229170000 +0000" catchup-id="AFJezgoBHF9aSK">
+  <title>Calendar Story #1-12 [1 week of free videos]</title>
+  <desc>April. Koyomi hears from her classmate Tsubasa Hanekawa about the ``Stone Ghost Story&#x27;&#x27; that is rumored at Naoetsu High School.
+Koyomi goes to talk to Meme Oshino about what it is that is enshrined in the shrine and the offerings are placed there.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-60_s7_p1/thumb001.png" />
+</programme>
 <programme channel="drama-3" start="20261229140600 +0000" stop="20261229162200 +0000" catchup-id="9QBhHRvEX23BMq">
   <title>The X-Files Season 5 Episodes 3-4</title>
   <desc>In flashbacks, the Lone Gunmen meet Mulder for the first time and work together to stop a secret government experiment.</desc>
@@ -37148,8 +37116,8 @@ On the other hand, college student Suga (Yutaro Furudate) learns that Yasunaga i
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-109_s1_p105/thumb001.png" />
 </programme>
 <programme channel="anime-special-3" start="20261229161500 +0000" stop="20261229223000 +0000" catchup-id="8coo2HxTAfUc4o">
-  <title>とある科学の一方通行 #1〜12</title>
-  <desc>夏休みの終わった学園都市。新学期の始まる中、とある事件で負傷していた学園都市第一位の『超能力者（レべル５）』アクセラレータは、いまだ入院生活を送っていた。その傍らには、なにかと世話を焼こうとまとわりつくラストオーダーの姿もあった。アクセラレータに命を救われていた彼女は、彼の快方を喜び『包帯取れた記念パーティ』を画策、『妹達（シスターズ）』を動員してその準備にいそしんでいた。そんな平和な昼下がり、病院を完全武装した数人の『警備員（アンチスキル）』が訪れる。第四学区にある大気連続体力学研究施設にて開発中の実験機器盗難事件が起こり、その機器が対アクセラレータ用秘匿兵器と判明したというのだ。当然、犯人の狙いはアクセラレータ本人。彼らの襲撃により病院は一転、騒然となり――。</desc>
+  <title>A Certain Scientific One-Way #1-12</title>
+  <desc>Academy city after summer vacation. As the new semester begins, Accelerator, the #1 ``Psychic (Level 5)&#x27;&#x27; in Academy City, who was injured in a certain incident, is still hospitalized. Beside him, there was the figure of Last Order clinging to him, trying to take care of him. Her life was saved by Accelerator, and she was happy to see him recover and planned a ``party to commemorate the removal of his bandages,&#x27;&#x27; and mobilized her ``Sisters&#x27;&#x27; to prepare for it. One such peaceful afternoon, several fully armed &quot;security guards (Anti-Skill)&quot; visit the hospital. Experimental equipment being developed at the Atmospheric Continuum Dynamics Research Facility in the Fourth School District was stolen, and the equipment turned out to be a secret anti-accelerator weapon. Naturally, the culprit&#x27;s target is Accelerator himself. Their attack completely turns the hospital into an uproar.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/199-28_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20261229162200 +0000" stop="20261229190000 +0000" catchup-id="AFJfh28mkqXxAj">
@@ -37314,8 +37282,8 @@ Was it the hotel&#x27;s fault, or did he die of natural causes due to the heat?<
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-19_s2_p6/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261229190000 +0000" stop="20261230003000 +0000" catchup-id="8fwQbbUMo52R5H">
-  <title>シャングリラ・フロンティア 2nd Season #26〜37【無料1週間】</title>
-  <desc>ビィラックの育成に必要な「魔力運用ユニット」を求めて、サンラクたちは「去栄の残骸遺道」に向かう。しかし、サンラクたちの行く手を神代の頃に作られたゴーレムが立ちはだかる。サンラクとエムルがゴーレムに立ち向かおうと思った矢先、その横をアラミースが駆け抜けた…。</desc>
+  <title>Shangri-La Frontier 2nd Season #26-37 [1 week free]</title>
+  <desc>In search of the &quot;magic power operation unit&quot; needed to train Virak, Sanraku and his friends head to the &quot;Remains of Gyoei&quot;. However, a golem created during the Age of the Gods stands in Sanrak&#x27;s way. Just as Sanrak and Emuru were about to confront the golem, Aramis ran past them...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/632-3_s2_p26/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261229190000 +0000" stop="20261230010000 +0000" catchup-id="8cooiK7sVMYcEB">
@@ -37695,9 +37663,14 @@ Oiwa begins an investigation with Chiyoko Takai (Yoshiko Miyazaki), who has been
   <desc>It was a dark and stormy night. It&#x27;s been over 100 days since the Lunar Attack threat. The story about the warrior princesses begins with a speeding transport train and the sound of noise that seems to cover the sky. Hibiki and Chris fight off the swarm of noises that seem to have been manipulated by someone with a well-matched combination. The train arrives at its destination, the U.S. military base in Iwakuni, Yamaguchi Prefecture, and the mission to transport the holy relic ``Solomon&#x27;s Staff&#x27;&#x27; is completed. At the same time, Tsubasa Kazanari, who will be performing at the largest music festival &quot;QUEENS of MUSIC&quot;, will form a special unit with up-and-coming artist Maria and perform on stage. Few people know the true meaning of Maria, who calls this stage the last stage in the world.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/115-141_s2_p1/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261230010000 +0000" stop="20261230080000 +0000" catchup-id="AFJf1JghS4QPP5">
+  <title>&lt;Monogatari&gt; Series Off &amp; Monster Season #1-14 [1 week of free video]</title>
+  <desc>Yotsugi Akenogi has infiltrated the Araragi family in order to monitor Tsukihi Araragi. While Tsukihi goes to school, Yotan is relaxing, but suddenly Tsukihi comes back and sees him moving.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-2mzbynr-cph_s100_p1/thumb001.png" />
+</programme>
 <programme channel="anime-special-3" start="20261230010000 +0000" stop="20261230133000 +0000" catchup-id="8conMnrEuE7WDu">
-  <title>とある科学の超電磁砲T #1〜25</title>
-  <desc>学園都市すべての学校が参加して7日間にわたって開催され、全世界にその様子が配信される『大覇星祭』。一大イベントを前に街中がお祭りムードの中、美琴と初春、佐天は『残骸（レムナント）』事件で重傷を負った黒子を見舞う。黒子は入院中にもかかわらず自分のせいで美琴が『大覇星祭』を楽しめないのではと気に病んでおり、3人は心配せずにはいられない。しかも黒子は早々に退院して『風紀委員（ジャッジメント）』の巡回に参加すると息巻いていると聞き、初春は黒子の分まで頑張らねばと張り切ることに。そんな日常の裏側では、『大覇星祭』の開会式で『超能力者（レベル５）』に選手宣誓をさせようという企てが持ち上がり、さっそく7人への打診が試みられて……。</desc>
+  <title>A Certain Scientific Railgun T #1~25</title>
+  <desc>The ``Ohasei Festival&#x27;&#x27; is held for 7 days with the participation of all schools in Academy City, and the event is broadcast all over the world. Ahead of the big event, the city is in a festive mood, and Mikoto, Uiharu, and Saten visit Kuroko, who was seriously injured in the ``Remnant&#x27;&#x27; incident. Even though Kuroko is in the hospital, he is worried that Mikoto won&#x27;t be able to enjoy the Daihasei Festival because of him, and the three of them can&#x27;t help but worry. Moreover, when she hears that Kuroko is doing well and will soon be discharged from the hospital to join the ``Judgment&#x27;&#x27; patrols, Uiharu decides to do her best for Kuroko. Behind the scenes, a plan is hatched to have a ``psychic (Level 5)&#x27;&#x27; take the oath as a player at the opening ceremony of the ``Daihasei Festival,&#x27;&#x27; and an attempt is made to approach seven people...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/199-30_s3_p1/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261230011000 +0000" stop="20261230020500 +0000" catchup-id="9QBibXU6sytwXd">
@@ -38198,6 +38171,11 @@ https://www.winticket.jp/keirin/takeo/predictions/
 https://www.winticket.jp/keirin/takeo/racecard/2026122884/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-3_s1_p2833/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261230080000 +0000" stop="20261230150000 +0000" catchup-id="AFJf3jNT1exrPy">
+  <title>&lt;Monogatari&gt; Series Off &amp; Monster Season #1-14 [1 week of free video]</title>
+  <desc>Yotsugi Akenogi has infiltrated the Araragi family in order to monitor Tsukihi Araragi. While Tsukihi goes to school, Yotan is relaxing, but suddenly Tsukihi comes back and sees him moving.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-2mzbynr-cph_s100_p1/thumb001.png" />
+</programme>
 <programme channel="chibimaruko" start="20261230080000 +0000" stop="20261230160000 +0000" catchup-id="8j5m1cXDG2AGzb">
   <title>Chibi Maruko-chan Season 1 #105-120 [1 week of free video]</title>
   <desc>Maruko&#x27;s mother told her that she saves most of her New Year&#x27;s money every year, and she begins to doubt whether there really is a savings passbook in her name. When his mother showed him his bankbook, there was 50,000 yen in it. Thinking that this passbook is a treasure trove, Maruko immediately runs to the bank, but...</desc>
@@ -38226,7 +38204,7 @@ And Yoshimoto Imanishi (Naoya Makoto) of Suruga, the most powerful force, advanc
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s7_p3/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261230090000 +0000" stop="20261230100000 +0000" catchup-id="9HhvG176TGSyu1">
-  <title>#アベモニ にゃんですか【傑作選】見逃し配信　ほか</title>
+  <title>#Abemoni Nyan? [Masterpiece Selection] Missed distribution and more</title>
   <desc>``ABEMA Morning&#x27;&#x27; is a news program where you can easily check out the news you want to know first thing in the morning with short videos on busy weekday mornings, before going out or between commuting to work or school. In addition to trending news in politics, society, the economy, entertainment, sports, and SNS, there is also a 1-minute corner where you can find out about the weather forecast and the latest news picked up by programs that you may be interested in before you go out!In the ``comment corner,&#x27;&#x27; which connects with viewers, you can find out the unexpected real faces and true feelings of the announcers!?We broadcast live from 7am on weekdays!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-56_s0_p3257/thumb001.png" />
 </programme>
@@ -38592,8 +38570,8 @@ There was no way for him to know that on his way there, he would have an encount
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1163_s1_p1/thumb001.png" />
 </programme>
 <programme channel="anime-special-3" start="20261230133000 +0000" stop="20261231020000 +0000" catchup-id="8fwQcCJzkHhbLB">
-  <title>とある科学の超電磁砲T #1〜25</title>
-  <desc>学園都市すべての学校が参加して7日間にわたって開催され、全世界にその様子が配信される『大覇星祭』。一大イベントを前に街中がお祭りムードの中、美琴と初春、佐天は『残骸（レムナント）』事件で重傷を負った黒子を見舞う。黒子は入院中にもかかわらず自分のせいで美琴が『大覇星祭』を楽しめないのではと気に病んでおり、3人は心配せずにはいられない。しかも黒子は早々に退院して『風紀委員（ジャッジメント）』の巡回に参加すると息巻いていると聞き、初春は黒子の分まで頑張らねばと張り切ることに。そんな日常の裏側では、『大覇星祭』の開会式で『超能力者（レベル５）』に選手宣誓をさせようという企てが持ち上がり、さっそく7人への打診が試みられて……。</desc>
+  <title>A Certain Scientific Railgun T #1~25</title>
+  <desc>The ``Ohasei Festival&#x27;&#x27; is held for 7 days with the participation of all schools in Academy City, and the event is broadcast all over the world. Ahead of the big event, the city is in a festive mood, and Mikoto, Uiharu, and Saten visit Kuroko, who was seriously injured in the ``Remnant&#x27;&#x27; incident. Even though Kuroko is in the hospital, he is worried that Mikoto won&#x27;t be able to enjoy the Daihasei Festival because of him, and the three of them can&#x27;t help but worry. Moreover, when she hears that Kuroko is doing well and will soon be discharged from the hospital to join the ``Judgment&#x27;&#x27; patrols, Uiharu decides to do her best for Kuroko. Behind the scenes, a plan is hatched to have a ``psychic (Level 5)&#x27;&#x27; take the oath as a player at the opening ceremony of the ``Daihasei Festival,&#x27;&#x27; and an attempt is made to approach seven people...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/199-30_s3_p1/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261230140000 +0000" stop="20261230143000 +0000" catchup-id="9HhvG1j5K7aMBd">

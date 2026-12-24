@@ -200,6 +200,10 @@
   <display-name>麻雀チャンネル2</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong-2/logo.png" />
 </channel>
+<channel id="monogatari">
+  <display-name>物語シリーズチャンネル</display-name>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/monogatari/logo.png" />
+</channel>
 <channel id="news-plus">
   <display-name>ABEMA NEWS会見チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/news-plus/logo.png" />
@@ -24118,6 +24122,12 @@ LIGHTSUMとの楽しいクリスマスイブをお楽しみに！</desc>
   <desc>5年前にクーデターによって滅ぼされたアーカディア旧帝国の皇子であるルクスは、アティスマータ新王国で咎人として国民の雑用を引き受けるという契約のもと、日々様々な仕事に励んでいた。そんなある日、不運にも屋根が壊れ、ドラグナイトを目指す少女たちが通う学園の浴場に落下してしまったルクスは、新王国の姫であるリーズシャルテことリーシャに目を付けられ……。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-32_s1_p1/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261224110000 +0000" stop="20261224183000 +0000" catchup-id="9QBhFutbPgwREF">
+  <title>化物語 #1〜15【無料ビデオ1週間】</title>
+  <desc>高校3年のある日、阿良々木暦は階段を踏み外し落ちてきた同級生の戦場ヶ原ひたぎを助ける。
+そんな何気ない行動から彼女の意外な秘密を知ってしまった暦は、秘密をばらさない様ひたぎから強烈な口止めを受ける。一方的な罵りと攻撃を受けた暦だが、彼は、ひたぎが抱える問題解決の為に協力を申し出る。実は彼も、ひたぎと同様、人に言えない大きな秘密を隠していたのだった―――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-2mzbynr-cph_s1_p1/thumb001.png" />
+</programme>
 <programme channel="atashinchi" start="20261224110000 +0000" stop="20261224190000 +0000" catchup-id="EoYHJAW4JTa1ZR">
   <title>あたしンち #417〜468【無料ビデオ1週間】</title>
   <desc>魔法の国ファンタジェリー。この国では人々の暮らしは、魔法使いによって支えられている。国の町外れの山の上に１人の魔法使いマンマ・タチバナが住んでいる。マンマ・タチバナは、魔法使いなのに魔法が苦手、だからお店にはお客が来ません。しかしそんな彼女でもたった一つ人に誇れるところがあります。それは、スイーツの天才だったのです…。そんなマンマのところに、今度お城で大スイーツ大会が開かれるという知らせが届き…。</desc>
@@ -25267,6 +25277,12 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>異世界に召喚された挙句アッサリ追放された私。まあ、それはそれとして異世界でもキャンプだーっ！　と、そんな調子で湖で釣り糸を垂らしていたら、近くの川からドンブラコドンブラコと鬼が流され……って、そこは桃じゃないんですか!?　なんにせよ、記念すべき異世界人との接近遭遇を果たした以上、やることは一つ！　そう、ごはんの時間だぁーっ！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/169-156_s1_p1/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261224200000 +0000" stop="20261225033000 +0000" catchup-id="AFJf2DKqb56tM5">
+  <title>化物語 #1〜15【無料ビデオ1週間】</title>
+  <desc>高校3年のある日、阿良々木暦は階段を踏み外し落ちてきた同級生の戦場ヶ原ひたぎを助ける。
+そんな何気ない行動から彼女の意外な秘密を知ってしまった暦は、秘密をばらさない様ひたぎから強烈な口止めを受ける。一方的な罵りと攻撃を受けた暦だが、彼は、ひたぎが抱える問題解決の為に協力を申し出る。実は彼も、ひたぎと同様、人に言えない大きな秘密を隠していたのだった―――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-2mzbynr-cph_s1_p1/thumb001.png" />
+</programme>
 <programme channel="mahjong" start="20261224200100 +0000" stop="20261224213200 +0000" catchup-id="A5XgVGA5gG6ysu">
   <title>第12回 女流モンド杯 #13</title>
   <desc>人気実力ともに兼ね備えた女流プロ12名が予選は各自が4回を打ち(予選全12戦)、総合点の上位8名が準決勝卓に進みます(4名は予選敗退)。準決勝は点数を持ち越して各自1回(準決勝全2戦)、総合点の上位4名が決勝進出。決勝は予選の点数を持ち越さずリセット。2回戦を行い優勝者を決定します。なお、優勝者には、麻雀プロリーグの最高タイトル戦、『王座決定戦』の出場権が与えられます。
@@ -26198,6 +26214,12 @@ Rd.10 ラリー・フィンランド厳選SSを8月1日(土)〜2日(日)で放�
   <desc>迷宮都市オラリオ。その都市の象徴ともいうべき『ダンジョン』にこだまする魔獣の咆哮――新米冒険者・ベル・クラネルは、まさに絶体絶命の危機を迎えていた。少々残念な神・ヘスティアの唯一の眷族となり、はや半月。眼前には、5階層で遭遇するはずのない高レベルモンスター。すくむ足、震える身体……恐怖と絶望に支配されたベルの前に、一人の剣士が舞い降りる……。剣、魔法、魔物、そして神々。オラリオの零細ファミリア所属、ベル・クラネルの冒険譚は、ここから始まった――。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-3_s0_p1/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261225033000 +0000" stop="20261225110000 +0000" catchup-id="AFJf1uiW6FnugK">
+  <title>化物語 #1〜15【無料ビデオ1週間】</title>
+  <desc>高校3年のある日、阿良々木暦は階段を踏み外し落ちてきた同級生の戦場ヶ原ひたぎを助ける。
+そんな何気ない行動から彼女の意外な秘密を知ってしまった暦は、秘密をばらさない様ひたぎから強烈な口止めを受ける。一方的な罵りと攻撃を受けた暦だが、彼は、ひたぎが抱える問題解決の為に協力を申し出る。実は彼も、ひたぎと同様、人に言えない大きな秘密を隠していたのだった―――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-2mzbynr-cph_s1_p1/thumb001.png" />
+</programme>
 <programme channel="k-world" start="20261225034000 +0000" stop="20261225051000 +0000" catchup-id="8xENewvu8UeQLX">
   <title>三食ごはん 山村編 #10</title>
   <desc>ソジュンが二重跳びに挑戦し1万ウォンをゲットしたあと、前跳びに挑戦するジョンア。しかし結果は惜しくも8回で失敗。翌日、失ったお金を取り戻すため再挑戦することに。昼食のメニューはキムチそうめん。火を起こすソダムのそばに立ち、日よけになるソジュン。ソジュンの優しさにより昼食の準備もはかどる。夕食は、ソジュンが持ってきたステーキと明太子パスタ。「ユン食堂」の調理補助だったソジュンがメインシェフを務める。</desc>
@@ -27122,6 +27144,11 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
   <desc>侍の国―そう呼ばれていたのは今は昔。かつて侍たちが仰ぎ夢をはせた江戸の空には、突如舞い降り台頭した『天人』の船が飛び交い、街には天人たちがふんぞり返って歩く。侍は剣も地位も、そして誇りも失った…。そんな江戸の街で万事屋を営む坂田銀時の元に依頼人・加藤健が現れる。無くした物を取り戻したい。そのためには三千万ほど必要だという。身に続く不幸を語る加藤に、万事屋はやむなく協力することになる。一方そのころ、江戸の片隅では天人カリヤとその一味が、江戸掌握を目論み策謀を交わしていた…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-20xc-mkyminy_s0_p1/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261225110000 +0000" stop="20261225163000 +0000" catchup-id="AFJezh5CbC6huZ">
+  <title>偽物語 #1〜11【無料ビデオ1週間】</title>
+  <desc>「怪異」にとり憑かれた５人の少女と出会い、彼女たちが抱える問題を解決した高校３年生の阿良々木暦。そんな出会いを経てから約１か月後の夏休み、暦が目を醒ましたのはなぜか廃墟の学習塾跡だった…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-6_s2_p1/thumb001.png" />
+</programme>
 <programme channel="conan" start="20261225110000 +0000" stop="20261225170000 +0000" catchup-id="91N1YLHMjrrsEF">
   <title>名探偵コナンseason20 #782〜797【無料ビデオ12/31まで】</title>
   <desc>安室は赤井が生きていると確信し、工藤邸にいる沖矢を訪ねる。来葉峠で頭を拳銃で撃たれ、車ごと焼かれた男性。安室は来葉峠の遺体は楠田と睨んでいた。その頃、ジョディもキャメルが運転する車で安室と同じ事を考えていた。間違いなく沖矢が赤井だと考えていた安室は、マスクを取ってくれと沖矢に要求して…。</desc>
@@ -27371,7 +27398,7 @@ ABEMA公式SNSでの事前投票でコンセプトを決定するスペシャル
 <programme channel="abema-anime" start="20261225130000 +0000" stop="20261225133000 +0000" catchup-id="9LviB7XPrgaCyD">
   <title>BEYBLADE X #146【最新話】</title>
   <desc>黒須一族によるベイブレードの破壊と再生を阻止し、文字通り未来を掴み取ったチームペルソナ。しかし、彼らの触れた「X」は、まだごく一部に過ぎなかった。彼らが招聘されたのは、ベイブレードで全てが決まる王国――「ベイキングダム」。ペルソナは国王の後継者の座をかけて99人の王子が争う「スピンクラウンウォー」に代打ちとして参戦する。しかし、この国には知られざるペルソナとの因縁があった。今を打ち砕き、扉を開け。Xが極限を超える――。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p138/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/190-32_s4_p146/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261225130000 +0000" stop="20261225134900 +0000" catchup-id="B9BpYyd911UMgb">
   <title>＃７：お世話になったセクシー女優大捜索＆美女ジムは天国か地獄</title>
@@ -27972,21 +27999,8 @@ M-1ラストイヤーのグラビアアイドルコンビ・爆乳パンチが�
 </programme>
 <programme channel="abema-anime" start="20261225163000 +0000" stop="20261225170000 +0000" catchup-id="9LviBih5nMnsRZ">
   <title>ホタルの嫁入り #12【最新話】</title>
-  <desc>愛が重すぎる殺し屋×余命わずかな令嬢の狂愛ストーリー 
-女は家の財産とされた時代―― 
-  
-名家に生まれ美貌に恵まれるも、余命わずかと言われている伯爵家の令嬢・桐ヶ谷紗都子。 
-そんな彼女の夢は名家に嫁ぎ、父の誇りになること。 
-しかしある夜、何者かの企てによって連れ去られてしまう。 
-  
-絶体絶命の場面に居合わせた殺し屋・後藤進平に 
-「私たち結婚しましょう。私と一緒になれば全てが手に入ります。」 
-と咄嗟の嘘をつく紗都子。 
-  
-「運命の相手だ」と紗都子を狂愛する進平と 
-自らの使命と進平への想いの間で揺れる紗都子の 
-一途で許されぬ愛のかたち。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p139/thumb001.png" />
+  <desc>愛が重すぎる殺し屋×余命わずかな令嬢の狂愛ストーリー 女は家の財産とされた時代――   名家に生まれ美貌に恵まれるも、余命わずかと言われている伯爵家の令嬢・桐ヶ谷紗都子。 そんな彼女の夢は名家に嫁ぎ、父の誇りになること。 しかしある夜、何者かの企てによって連れ去られてしまう。   絶体絶命の場面に居合わせた殺し屋・後藤進平に 「私たち結婚しましょう。私と一緒になれば全てが手に入ります。」 と咄嗟の嘘をつく紗都子。   「運命の相手だ」と紗都子を狂愛する進平と 自らの使命と進平への想いの間で揺れる紗都子の 一途で許されぬ愛のかたち。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-300_s1_p12/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261225163000 +0000" stop="20261225170000 +0000" catchup-id="8frzL3k9CUwDSf">
   <title>小林千晃のPARTY×PARTY #90</title>
@@ -28055,24 +28069,8 @@ party peopleのみなさんも、そうじゃないみなさんも一緒に盛�
 </programme>
 <programme channel="abema-anime" start="20261225170000 +0000" stop="20261225173000 +0000" catchup-id="9LvhXDasWvRmaf">
   <title>弱気MAX令嬢 #12【最新話】</title>
-  <desc>平凡な大学院生から乙女ゲームのモブ悪役令嬢に転生してしまったピア
-
-ゲームのクライマックスに待ち受けているのは
-卒業パーティーでの《　断罪イベント　》
-そこで婚約破棄と国外追放を言い渡されるのが、ピアの運命！
-
-「愛する人に嫌われるくらいなら……」
-すっかり弱気になったピアは、宰相令息のルーファスに婚約解消を申し出る
-ところが、逆にルーファスのプライドに火をつけてしまった！
-
-「私が本当に婚約破棄するか賭けようか？」
-
-ピアの行く手にある追放フラグを
-ルーファスがどんどんへし折っていく！！？
-
-最弱悪役令嬢×最強婚約者の
-“運命の賭け”がもたらす結末（エンディング）はーー？</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p140/thumb001.png" />
+  <desc>平凡な大学院生から乙女ゲームのモブ悪役令嬢に転生してしまったピアゲームのクライマックスに待ち受けているのは卒業パーティーでの《　断罪イベント　》そこで婚約破棄と国外追放を言い渡されるのが、ピアの運命！「愛する人に嫌われるくらいなら……」すっかり弱気になったピアは、宰相令息のルーファスに婚約解消を申し出るところが、逆にルーファスのプライドに火をつけてしまった！「私が本当に婚約破棄するか賭けようか？」ピアの行く手にある追放フラグをルーファスがどんどんへし折っていく！！？最弱悪役令嬢×最強婚約者の“運命の賭け”がもたらす結末（エンディング）はーー？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-126_s1_p12/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261225170000 +0000" stop="20261225180000 +0000" catchup-id="DGzxA57ffU1Fqy">
   <title>CM</title>
@@ -28163,14 +28161,8 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 </programme>
 <programme channel="abema-anime" start="20261225173000 +0000" stop="20261225180000 +0000" catchup-id="9LvhXXAiUm36oq">
   <title>彼方から #12【最新話】</title>
-  <desc>ごく普通の日々を送っていた女子高生・立木典子（たちき のりこ）は、ある朝見た不思議な夢に誘われるように、見知らぬ異世界へと迷い込んでしまう。
-言葉も常識も通用しないこの世界で、行く当てもなく彷徨う典子を救ったのは、たった一人で旅を続ける渡り戦士・イザークだった。
-時を同じくして、世界中では「破壊をもたらす“天上鬼”を目覚めさせる者が現れる」「どの国よりも早く手に入れろ」と囁かれていた。
-目覚めとは、そして天上鬼とは何なのか——その答えを知るかのように、イザークは典子を見て呟く。
-「この娘を殺さなければならない」
-言葉も文化も異なる二人の間には、それでも少しずつ小さな絆が芽生えていく。
-そんな二人は、やがて壮大な運命の渦へと飲み込まれていく——。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p141/thumb001.png" />
+  <desc>襲撃者たちによって、さらわれるノリコ。生贄にするつもりだと知ったイザークは、強烈な怒りのエネルギーを止めることなく放出し、一同の前で異形の姿に変身して、ノリコの救出に向かう。だが、怒りのあまり自我が崩壊していくイザーク。果たしてノリコとイザークの運命はー。二人を狙う怪しい影が蠢く。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-90_s1_p12/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261225173000 +0000" stop="20261225190000 +0000" catchup-id="8fwPuZZ7NgfvM5">
   <title>修羅の覇道2【無料1週間】</title>
@@ -28250,6 +28242,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>淵蓋蘇文 ヨンゲソムン 第50〜51話</title>
   <desc>ヤン・ヒョンガムの反乱を知ったヤン・グァンは、高句麗軍と反乱軍からの挟撃を恐れるあまり、身動きが取れなくなる。さらに、隋の機密を知るコク・サジョンが高句麗へ投降を図る。勝利を確信していたヤン・グァンだったが、苦渋の選択で全軍撤退を告げ、逃げるように遼河を渡る。一方、己の欲望に本来の目的を見失ったヤン・ヒョンガムとイ・ミルの間には深い溝が出来ていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-146_s1_p50/thumb001.png" />
+</programme>
+<programme channel="abema-anime" start="20261225183000 +0000" stop="20261225190000 +0000" catchup-id="9LviCKrmi31Xsu">
+  <title>バーテックスフォース #12【最新話】</title>
+  <desc>オキナワの北部に住む中学生・東道明は、姉の晴香、カフェを営む母親の3人で平穏な日常を送っていた。 だが、この家族にはある秘密があった。晴香は父から&quot;エンジン&quot;と呼ばれる力を受け継いでおり、他人にその力を隠して生活していたのだ。一方、明は父の力を継いでおらず、自らの弱さにコンプレックスを抱いていた。 そんな中、“パワーダウン”と呼ばれる世界中のネットワークが麻痺する現象が起こる。不便さを感じながら日常を送っていた明たちだったが、突如晴香の額が赤く光る。それは、かつてEDVAが地球に迫ったとき、父の身に起きたのと同じ現象だった――。宇宙の命運を背負った少年少女の戦いが、いま始まる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/506-9_s1_p12/thumb001.png" />
 </programme>
 <programme channel="isekai-anime" start="20261225183000 +0000" stop="20261226070000 +0000" catchup-id="8cZmUue7gr7gEs">
   <title>月が導く異世界道中 第二幕 #1〜25【無料ビデオ1週間】</title>
@@ -28916,6 +28913,11 @@ https://www.winticket.jp/keirin/sasebo/racecard/2026122685/races?index=1</desc>
 そんなネットで叩かれた話を和田が山本に愚痴ると……？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-292_s1_p101/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261226000000 +0000" stop="20261226053000 +0000" catchup-id="AFJezPM1HXVxgo">
+  <title>偽物語 #1〜11【無料ビデオ1週間】</title>
+  <desc>「怪異」にとり憑かれた５人の少女と出会い、彼女たちが抱える問題を解決した高校３年生の阿良々木暦。そんな出会いを経てから約１か月後の夏休み、暦が目を醒ましたのはなぜか廃墟の学習塾跡だった…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-6_s2_p1/thumb001.png" />
+</programme>
 <programme channel="anime-special-2" start="20261226000000 +0000" stop="20261226063000 +0000" catchup-id="AFJezPgqoq1KKd">
   <title>うみものがたり～あなたがいてくれたコト～ #1〜13【無料ビデオ1週間】</title>
   <desc>海の世界で生活する海人、マリンとその妹、ウリン。ある日、空（地上）から落ちてきた美しい指輪を拾った二人は、指輪の持ち主を探すため、関わる事を禁じられていた空（地上）の世界を訪れる。天神子島に辿り着いた二人は、指輪の持ち主である女子高生・夏音に出会う。しかし夏音は、それは元カレからもらった物で、もういらないから捨てたのだと言って、再び指輪を放り投げてしまう。マリンは、空人にも美しい心があるはずと信じて、再び指輪を探しに行くのだが……。</desc>
@@ -29413,6 +29415,11 @@ RISE女子トーナメント決勝戦 第13試合 寺山 日葵 vs 紅 絹
 東京では、独立派の木俣組組長の暗躍により、皆川に連合脱退をそそのかし、皆川組と木俣は連合の許可なく、義真会の新垣らに宣戦布告する。陰で例の殺し屋に報酬を渡す木俣。襲撃の黒幕は木俣であった。木俣組にかちこみをかける前崎。木俣組は徹底抗戦で迎え、前崎らと砲煙弾雨の銃撃戦を繰り広げる。そしてとうとう、東京抗争にけじめをつける。
 一方、ようやく津浪の居場所を突き止め、丸腰のまま一対一の勝負に出る柳田。津浪との因縁に決着をつける。そして新たなドラマが始まる...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-20_s1_p24/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261226053000 +0000" stop="20261226110000 +0000" catchup-id="EoYHNPymL9F415">
+  <title>偽物語 #1〜11【無料ビデオ1週間】</title>
+  <desc>「怪異」にとり憑かれた５人の少女と出会い、彼女たちが抱える問題を解決した高校３年生の阿良々木暦。そんな出会いを経てから約１か月後の夏休み、暦が目を醒ましたのはなぜか廃墟の学習塾跡だった…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-6_s2_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261226054600 +0000" stop="20261226075000 +0000" catchup-id="9QBhEh6xuJ9mts">
   <title>釣りバカ日誌19 ようこそ!鈴木建設御一行様</title>
@@ -30018,6 +30025,11 @@ K-1アマチュア~THE MASTERS~ -60kgスペシャルファイト
   <desc>日本橋の船着き場で派手なドレスを着た“スーパーモデル”の遺体が発見されたという知らせを受け、捜査一課長・大岩純一(内藤剛志)は臨場する。だが、“スーパー”とは“スーパーマーケット”のことで、被害者・和泉礼香(佐藤乃莉)は長年、ファッション雑誌のモデルとして活躍してきたが、最近ではスーパーのチラシ広告にも出演。チラシモデルのカリスマとして、業界では有名な存在だった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-154_s3_p8/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261226110000 +0000" stop="20261226130000 +0000" catchup-id="AFJf1Jcv7BaniT">
+  <title>猫物語(黒) #1〜4【無料ビデオ1週間】</title>
+  <desc>ゴールデンウィーク初日の朝。阿良々木暦は、頬に怪我をしている羽川翼と出会う。羽川家の事情について知ることになったが、このことは誰にも言わないでほしい、と翼に懇願されてしまう。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-7_s3_p1/thumb001.png" />
+</programme>
 <programme channel="90s-anime-1" start="20261226110000 +0000" stop="20261226150000 +0000" catchup-id="AFJf4duEbHaucT">
   <title>スラムダンク #35〜42【無料ビデオ1週間】</title>
   <desc>第三試合でもファウルを5つ取られ、またまた退場の花道｡試合には勝ったものの素直に喜べずにいた｡そして晴子に励まされて挑んだ第四試合でも同様に退場処分を言い渡され、もはや花道の「退場王」は不動のものとなってしまう。そのせいか、すでにベスト８まで駒を進め、順調な湘北の中で花道だけは落ち込んだままだった。</desc>
@@ -30135,21 +30147,8 @@ https://www.winticket.jp/keirin/matsusaka/racecard/2026122447/races?index=3</des
 </programme>
 <programme channel="abema-anime" start="20261226120000 +0000" stop="20261226123000 +0000" catchup-id="8fwPyDSZPKr9Hy">
   <title>ホタルの嫁入り #12・見逃し放送</title>
-  <desc>愛が重すぎる殺し屋×余命わずかな令嬢の狂愛ストーリー 
-女は家の財産とされた時代―― 
-  
-名家に生まれ美貌に恵まれるも、余命わずかと言われている伯爵家の令嬢・桐ヶ谷紗都子。 
-そんな彼女の夢は名家に嫁ぎ、父の誇りになること。 
-しかしある夜、何者かの企てによって連れ去られてしまう。 
-  
-絶体絶命の場面に居合わせた殺し屋・後藤進平に 
-「私たち結婚しましょう。私と一緒になれば全てが手に入ります。」 
-と咄嗟の嘘をつく紗都子。 
-  
-「運命の相手だ」と紗都子を狂愛する進平と 
-自らの使命と進平への想いの間で揺れる紗都子の 
-一途で許されぬ愛のかたち。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p139/thumb001.png" />
+  <desc>愛が重すぎる殺し屋×余命わずかな令嬢の狂愛ストーリー 女は家の財産とされた時代――   名家に生まれ美貌に恵まれるも、余命わずかと言われている伯爵家の令嬢・桐ヶ谷紗都子。 そんな彼女の夢は名家に嫁ぎ、父の誇りになること。 しかしある夜、何者かの企てによって連れ去られてしまう。   絶体絶命の場面に居合わせた殺し屋・後藤進平に 「私たち結婚しましょう。私と一緒になれば全てが手に入ります。」 と咄嗟の嘘をつく紗都子。   「運命の相手だ」と紗都子を狂愛する進平と 自らの使命と進平への想いの間で揺れる紗都子の 一途で許されぬ愛のかたち。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-300_s1_p12/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261226120000 +0000" stop="20261226125500 +0000" catchup-id="9QBhEzoYuSc2xX">
   <title>#1：赤西仁の知られざる素顔が全開!! 三浦翔平ら豪華スターがゴルフで大激突!!</title>
@@ -30271,16 +30270,8 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 </programme>
 <programme channel="abema-anime" start="20261226130000 +0000" stop="20261226133000 +0000" catchup-id="9LvhXpkZSbeS31">
   <title>どうも、好きな人に惚れ薬を依頼された魔女です。#12【最新話】</title>
-  <desc>「惚れ薬を作ってほしい」
-湖に住む魔女ロゼは、密かに想いを寄せていた騎士ハリージュから、その一言を告げられる。
-彼が想っているのは、自分ではない誰か――その現実に、ロゼは失恋する。
-
-それでも彼の依頼を断れず、惚れ薬が完成するまでの間だけでも一緒にいられたらと、切ない想いを胸に日々を重ねていくロゼ。
-叶わぬ恋だとわかっていても、想いは消せない。
-
-これは、不器用な引きこもり魔女×世話焼きな生真面目騎士。
-惚れ薬をきっかけに紡がれる、切ない恋物語。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p101/thumb001.png" />
+  <desc>「惚れ薬を作ってほしい」湖に住む魔女ロゼは、密かに想いを寄せていた騎士ハリージュから、その一言を告げられる。彼が想っているのは、自分ではない誰か――その現実に、ロゼは失恋する。それでも彼の依頼を断れず、惚れ薬が完成するまでの間だけでも一緒にいられたらと、切ない想いを胸に日々を重ねていくロゼ。叶わぬ恋だとわかっていても、想いは消せない。これは、不器用な引きこもり魔女×世話焼きな生真面目騎士。惚れ薬をきっかけに紡がれる、切ない恋物語。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-341_s1_p12/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261226130000 +0000" stop="20261226140000 +0000" catchup-id="A24ry8e6JyGK6X">
   <title>RAPSTAR 2026 #12</title>
@@ -30343,6 +30334,11 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <title>輝く星のターミナル 第9〜16話</title>
   <desc>突然右手に力が入らなくなりスヨンは動揺するが、すぐに元に戻り安堵する。ヨルムの母親が乗っていた飛行機は無事に着陸するが、母親の無事を確認するために規則を破り現場へ行こうとするヨルムをスヨンが引き止める。しかしスヨンはヨルムのために自ら現場へ行き負傷したヨルムの母親の応急処置をする。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-24_s1_p9/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261226130000 +0000" stop="20261226210000 +0000" catchup-id="AFJf4deJZar8Vu">
+  <title>〈物語〉シリーズ セカンドシーズン #1〜16【無料ビデオ1週間】</title>
+  <desc>2学期初日の朝、羽川翼は通学路で幽霊の少女・八九寺真宵とお喋りする。その直後、巨大な「虎」の怪異を目撃。同日、自宅が火事で全焼してしまう。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p1/thumb001.png" />
 </programme>
 <programme channel="rizin" start="20261226130000 +0000" stop="20261226210500 +0000" catchup-id="9xmek4jv5ZAAMD">
   <title>RIZIN.49</title>
@@ -30508,24 +30504,8 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 </programme>
 <programme channel="abema-anime" start="20261226140200 +0000" stop="20261226143000 +0000" catchup-id="9QBhH7q61KMsGK">
   <title>弱気MAX令嬢 #12・見逃し放送</title>
-  <desc>平凡な大学院生から乙女ゲームのモブ悪役令嬢に転生してしまったピア
-
-ゲームのクライマックスに待ち受けているのは
-卒業パーティーでの《　断罪イベント　》
-そこで婚約破棄と国外追放を言い渡されるのが、ピアの運命！
-
-「愛する人に嫌われるくらいなら……」
-すっかり弱気になったピアは、宰相令息のルーファスに婚約解消を申し出る
-ところが、逆にルーファスのプライドに火をつけてしまった！
-
-「私が本当に婚約破棄するか賭けようか？」
-
-ピアの行く手にある追放フラグを
-ルーファスがどんどんへし折っていく！！？
-
-最弱悪役令嬢×最強婚約者の
-“運命の賭け”がもたらす結末（エンディング）はーー？</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p140/thumb001.png" />
+  <desc>平凡な大学院生から乙女ゲームのモブ悪役令嬢に転生してしまったピアゲームのクライマックスに待ち受けているのは卒業パーティーでの《　断罪イベント　》そこで婚約破棄と国外追放を言い渡されるのが、ピアの運命！「愛する人に嫌われるくらいなら……」すっかり弱気になったピアは、宰相令息のルーファスに婚約解消を申し出るところが、逆にルーファスのプライドに火をつけてしまった！「私が本当に婚約破棄するか賭けようか？」ピアの行く手にある追放フラグをルーファスがどんどんへし折っていく！！？最弱悪役令嬢×最強婚約者の“運命の賭け”がもたらす結末（エンディング）はーー？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-126_s1_p12/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261226141000 +0000" stop="20261226150500 +0000" catchup-id="8fwPtxv6RLuNuu">
   <title>ドクターX~外科医・大門未知子~(2021) 第9話【無料2日間】</title>
@@ -30593,42 +30573,13 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 </programme>
 <programme channel="abema-anime" start="20261226150000 +0000" stop="20261226153000 +0000" catchup-id="8fwPyX2QMATUX9">
   <title>ホタルの嫁入り #12・見逃し放送</title>
-  <desc>愛が重すぎる殺し屋×余命わずかな令嬢の狂愛ストーリー 
-女は家の財産とされた時代―― 
-  
-名家に生まれ美貌に恵まれるも、余命わずかと言われている伯爵家の令嬢・桐ヶ谷紗都子。 
-そんな彼女の夢は名家に嫁ぎ、父の誇りになること。 
-しかしある夜、何者かの企てによって連れ去られてしまう。 
-  
-絶体絶命の場面に居合わせた殺し屋・後藤進平に 
-「私たち結婚しましょう。私と一緒になれば全てが手に入ります。」 
-と咄嗟の嘘をつく紗都子。 
-  
-「運命の相手だ」と紗都子を狂愛する進平と 
-自らの使命と進平への想いの間で揺れる紗都子の 
-一途で許されぬ愛のかたち。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p139/thumb001.png" />
+  <desc>愛が重すぎる殺し屋×余命わずかな令嬢の狂愛ストーリー 女は家の財産とされた時代――   名家に生まれ美貌に恵まれるも、余命わずかと言われている伯爵家の令嬢・桐ヶ谷紗都子。 そんな彼女の夢は名家に嫁ぎ、父の誇りになること。 しかしある夜、何者かの企てによって連れ去られてしまう。   絶体絶命の場面に居合わせた殺し屋・後藤進平に 「私たち結婚しましょう。私と一緒になれば全てが手に入ります。」 と咄嗟の嘘をつく紗都子。   「運命の相手だ」と紗都子を狂愛する進平と 自らの使命と進平への想いの間で揺れる紗都子の 一途で許されぬ愛のかたち。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-300_s1_p12/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261226150000 +0000" stop="20261226153000 +0000" catchup-id="8frzLMKzAKYYfq">
   <title>#ゾンビさがしてます #12【WEB最速】</title>
-  <desc>「これは人違い……いや、ゾンビ違い」
-
-人類の9割が謎の感染症に感染・死亡した
-“あかいひ”から13年、
-生き延びた人々は都市を離れ隔離された村で暮らしていた。
-
-壊滅前の記憶がない新世代のアキは、かつて村を出て行った父親を探すため、
-幼馴染のナツキ、ハルと共に村を抜け出す。
-
-村から出ると、どこもかしこもゾンビだらけ。
-それでも初めて感じる“外の世界”は、広大で、新鮮で、美しい！
-
-道中出会ったユウ、サクラも加わって、
-少年少女の過酷で楽しい新生活がはじまる——
-
-『三ツ星カラーズ』『ひとりぼっちの〇〇生活』のカツヲが描く、
-ゾンビだらけの“非”日常系エンターテインメント！</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p18/thumb001.png" />
+  <desc>「これは人違い……いや、ゾンビ違い」人類の9割が謎の感染症に感染・死亡した“あかいひ”から13年、生き延びた人々は都市を離れ隔離された村で暮らしていた。壊滅前の記憶がない新世代のアキは、かつて村を出て行った父親を探すため、幼馴染のナツキ、ハルと共に村を抜け出す。村から出ると、どこもかしこもゾンビだらけ。それでも初めて感じる“外の世界”は、広大で、新鮮で、美しい！道中出会ったユウ、サクラも加わって、少年少女の過酷で楽しい新生活がはじまる——『三ツ星カラーズ』『ひとりぼっちの〇〇生活』のカツヲが描く、ゾンビだらけの“非”日常系エンターテインメント！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-336_s1_p12/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261226150000 +0000" stop="20261226160000 +0000" catchup-id="91MzEZHUGAUbUs">
   <title>女性誌副編集長が解説！「イニシャル解禁」熱愛スクープ2026</title>
@@ -30728,14 +30679,8 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 </programme>
 <programme channel="abema-anime" start="20261226153200 +0000" stop="20261226160000 +0000" catchup-id="9QBhJdqCDWbunX">
   <title>彼方から #12・見逃し放送</title>
-  <desc>ごく普通の日々を送っていた女子高生・立木典子（たちき のりこ）は、ある朝見た不思議な夢に誘われるように、見知らぬ異世界へと迷い込んでしまう。
-言葉も常識も通用しないこの世界で、行く当てもなく彷徨う典子を救ったのは、たった一人で旅を続ける渡り戦士・イザークだった。
-時を同じくして、世界中では「破壊をもたらす“天上鬼”を目覚めさせる者が現れる」「どの国よりも早く手に入れろ」と囁かれていた。
-目覚めとは、そして天上鬼とは何なのか——その答えを知るかのように、イザークは典子を見て呟く。
-「この娘を殺さなければならない」
-言葉も文化も異なる二人の間には、それでも少しずつ小さな絆が芽生えていく。
-そんな二人は、やがて壮大な運命の渦へと飲み込まれていく——。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p141/thumb001.png" />
+  <desc>襲撃者たちによって、さらわれるノリコ。生贄にするつもりだと知ったイザークは、強烈な怒りのエネルギーを止めることなく放出し、一同の前で異形の姿に変身して、ノリコの救出に向かう。だが、怒りのあまり自我が崩壊していくイザーク。果たしてノリコとイザークの運命はー。二人を狙う怪しい影が蠢く。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-90_s1_p12/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261226153500 +0000" stop="20261226175500 +0000" catchup-id="9HhvsUrAmW8TrP">
   <title>名家 第1〜2話【今日のイチオシ！】</title>
@@ -30754,24 +30699,8 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 </programme>
 <programme channel="abema-anime" start="20261226160000 +0000" stop="20261226163000 +0000" catchup-id="9LviCw2TdiECLF">
   <title>#ゾンビさがしてます #12・見逃し放送</title>
-  <desc>「これは人違い……いや、ゾンビ違い」
-
-人類の9割が謎の感染症に感染・死亡した
-“あかいひ”から13年、
-生き延びた人々は都市を離れ隔離された村で暮らしていた。
-
-壊滅前の記憶がない新世代のアキは、かつて村を出て行った父親を探すため、
-幼馴染のナツキ、ハルと共に村を抜け出す。
-
-村から出ると、どこもかしこもゾンビだらけ。
-それでも初めて感じる“外の世界”は、広大で、新鮮で、美しい！
-
-道中出会ったユウ、サクラも加わって、
-少年少女の過酷で楽しい新生活がはじまる——
-
-『三ツ星カラーズ』『ひとりぼっちの〇〇生活』のカツヲが描く、
-ゾンビだらけの“非”日常系エンターテインメント！</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p18/thumb001.png" />
+  <desc>「これは人違い……いや、ゾンビ違い」人類の9割が謎の感染症に感染・死亡した“あかいひ”から13年、生き延びた人々は都市を離れ隔離された村で暮らしていた。壊滅前の記憶がない新世代のアキは、かつて村を出て行った父親を探すため、幼馴染のナツキ、ハルと共に村を抜け出す。村から出ると、どこもかしこもゾンビだらけ。それでも初めて感じる“外の世界”は、広大で、新鮮で、美しい！道中出会ったユウ、サクラも加わって、少年少女の過酷で楽しい新生活がはじまる——『三ツ星カラーズ』『ひとりぼっちの〇〇生活』のカツヲが描く、ゾンビだらけの“非”日常系エンターテインメント！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-336_s1_p12/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261226160000 +0000" stop="20261226170000 +0000" catchup-id="9HhvDHohK1swdq">
   <title>ふたりぼっちのアベプラ～平石直之が『チ。』魚豊と1on1対談</title>
@@ -30836,16 +30765,8 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 </programme>
 <programme channel="abema-anime" start="20261226170000 +0000" stop="20261226173000 +0000" catchup-id="8fwQeKiTaSRubD">
   <title>どうも、好きな人に惚れ薬を依頼された魔女です。#12・見逃し放送</title>
-  <desc>「惚れ薬を作ってほしい」
-湖に住む魔女ロゼは、密かに想いを寄せていた騎士ハリージュから、その一言を告げられる。
-彼が想っているのは、自分ではない誰か――その現実に、ロゼは失恋する。
-
-それでも彼の依頼を断れず、惚れ薬が完成するまでの間だけでも一緒にいられたらと、切ない想いを胸に日々を重ねていくロゼ。
-叶わぬ恋だとわかっていても、想いは消せない。
-
-これは、不器用な引きこもり魔女×世話焼きな生真面目騎士。
-惚れ薬をきっかけに紡がれる、切ない恋物語。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p101/thumb001.png" />
+  <desc>「惚れ薬を作ってほしい」湖に住む魔女ロゼは、密かに想いを寄せていた騎士ハリージュから、その一言を告げられる。彼が想っているのは、自分ではない誰か――その現実に、ロゼは失恋する。それでも彼の依頼を断れず、惚れ薬が完成するまでの間だけでも一緒にいられたらと、切ない想いを胸に日々を重ねていくロゼ。叶わぬ恋だとわかっていても、想いは消せない。これは、不器用な引きこもり魔女×世話焼きな生真面目騎士。惚れ薬をきっかけに紡がれる、切ない恋物語。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-341_s1_p12/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261226170000 +0000" stop="20261226180000 +0000" catchup-id="DGzv6dDZES58tf">
   <title>CM</title>
@@ -31175,16 +31096,8 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 </programme>
 <programme channel="abema-anime" start="20261226210000 +0000" stop="20261226213000 +0000" catchup-id="8fwPuGs5kc1KsM">
   <title>どうも、好きな人に惚れ薬を依頼された魔女です。#12・見逃し放送</title>
-  <desc>「惚れ薬を作ってほしい」
-湖に住む魔女ロゼは、密かに想いを寄せていた騎士ハリージュから、その一言を告げられる。
-彼が想っているのは、自分ではない誰か――その現実に、ロゼは失恋する。
-
-それでも彼の依頼を断れず、惚れ薬が完成するまでの間だけでも一緒にいられたらと、切ない想いを胸に日々を重ねていくロゼ。
-叶わぬ恋だとわかっていても、想いは消せない。
-
-これは、不器用な引きこもり魔女×世話焼きな生真面目騎士。
-惚れ薬をきっかけに紡がれる、切ない恋物語。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p101/thumb001.png" />
+  <desc>「惚れ薬を作ってほしい」湖に住む魔女ロゼは、密かに想いを寄せていた騎士ハリージュから、その一言を告げられる。彼が想っているのは、自分ではない誰か――その現実に、ロゼは失恋する。それでも彼の依頼を断れず、惚れ薬が完成するまでの間だけでも一緒にいられたらと、切ない想いを胸に日々を重ねていくロゼ。叶わぬ恋だとわかっていても、想いは消せない。これは、不器用な引きこもり魔女×世話焼きな生真面目騎士。惚れ薬をきっかけに紡がれる、切ない恋物語。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-341_s1_p12/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261226210000 +0000" stop="20261226220000 +0000" catchup-id="DGzv6voQCGgU7q">
   <title>CM</title>
@@ -31223,6 +31136,11 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 彼らへのリハビリとして、突如処方される「おくすり」
 その中にはとんでもない劇薬も...!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2055_s1_p1/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261226210000 +0000" stop="20261227043000 +0000" catchup-id="9QBhGDqVJvyVBV">
+  <title>〈物語〉シリーズ セカンドシーズン #17〜31【無料ビデオ1週間】</title>
+  <desc>忍とのタイムスリップから帰ってきた暦。北白蛇神社から八九寺真宵とともに家に帰り彼女にリュックサックを返す。しかし、その直後に二人は正体不明の『くらやみ』に襲われる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p17/thumb001.png" />
 </programme>
 <programme channel="rizin" start="20261226210500 +0000" stop="20261226230000 +0000" catchup-id="9xmfQsRyJq8bRH">
   <title>朝倉未来【超RIZIN.6出場選手】</title>
@@ -32106,6 +32024,11 @@ chilldspot「Ladyy」
   <desc>緊急ニュースは最速でジャストイン！注目会見は生中継でお届けします</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p283/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261227043000 +0000" stop="20261227063000 +0000" catchup-id="AFJf42ha2bmaLo">
+  <title>猫物語(黒) #1〜4【無料ビデオ1週間】</title>
+  <desc>ゴールデンウィーク初日の朝。阿良々木暦は、頬に怪我をしている羽川翼と出会う。羽川家の事情について知ることになったが、このことは誰にも言わないでほしい、と翼に懇願されてしまう。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-7_s3_p1/thumb001.png" />
+</programme>
 <programme channel="special-plus" start="20261227050000 +0000" stop="20261227055500 +0000" catchup-id="9xmehw4AUfs9h1">
   <title>#1：赤西仁の知られざる素顔が全開!! 三浦翔平ら豪華スターがゴルフで大激突!!</title>
   <desc>豪華スターが集うゴルフバトル「STAR CHIP GOLF」シーズン3開幕!!
@@ -32298,6 +32221,11 @@ Delgermuru拳信王 vs 相内 誠</desc>
   <title>【再】マインツvsレヴァークーゼン【ブンデスリーガ2026-2027】</title>
   <desc>ブンデスリーガ第5節: マインツvsレヴァークーゼン【ブンデスリーガ2026-2027】 日本代表・佐野海舟と川﨑颯太が所属するマインツは、 ホームでレヴァークーゼンと対戦! マインツは強豪相手に勝利できるか!? 注目の一戦!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/760-3_s70_p2/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261227063000 +0000" stop="20261227143000 +0000" catchup-id="EoYHMoWRmtYsTD">
+  <title>〈物語〉シリーズ セカンドシーズン #1〜16【無料ビデオ1週間】</title>
+  <desc>2学期初日の朝、羽川翼は通学路で幽霊の少女・八九寺真宵とお喋りする。その直後、巨大な「虎」の怪異を目撃。同日、自宅が火事で全焼してしまう。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p1/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261227070000 +0000" stop="20261227080000 +0000" catchup-id="Ah7rcm17D9i7hq">
   <title>ABEMA NEWS　最新ニュース＆トレンド情報</title>
@@ -33334,6 +33262,11 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
 ——はじめに、冬があった、と。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-262_s1_p1/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261227143000 +0000" stop="20261227220000 +0000" catchup-id="AFJf4x2xuvs1vX">
+  <title>〈物語〉シリーズ セカンドシーズン #17〜31【無料ビデオ1週間】</title>
+  <desc>忍とのタイムスリップから帰ってきた暦。北白蛇神社から八九寺真宵とともに家に帰り彼女にリュックサックを返す。しかし、その直後に二人は正体不明の『くらやみ』に襲われる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p17/thumb001.png" />
+</programme>
 <programme channel="noah" start="20261227145500 +0000" stop="20261227205000 +0000" catchup-id="9QBhGpJjLa6z2B">
   <title>NOAH “THE NEW YEAR” 2022.1.1</title>
   <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
@@ -33478,16 +33411,8 @@ HAYATA vs 小川良成
 </programme>
 <programme channel="abema-anime-3" start="20261227153000 +0000" stop="20261227213000 +0000" catchup-id="9LviC2bLVH1m3V">
   <title>どうも、好きな人に惚れ薬を依頼された魔女です。#1〜12【無料ビデオ2週間】</title>
-  <desc>「惚れ薬を作ってほしい」
-湖に住む魔女ロゼは、密かに想いを寄せていた騎士ハリージュから、その一言を告げられる。
-彼が想っているのは、自分ではない誰か――その現実に、ロゼは失恋する。
-
-それでも彼の依頼を断れず、惚れ薬が完成するまでの間だけでも一緒にいられたらと、切ない想いを胸に日々を重ねていくロゼ。
-叶わぬ恋だとわかっていても、想いは消せない。
-
-これは、不器用な引きこもり魔女×世話焼きな生真面目騎士。
-惚れ薬をきっかけに紡がれる、切ない恋物語。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p101/thumb001.png" />
+  <desc>湖の小島で薬を作りながら暮らす魔女・ロゼのもとに、エリート騎士のハリージュがやってくる。彼の求めているものが惚れ薬と知り、密かにショックを受けるロゼ。ハリージュはロゼがずっと片思いしている相手だった……。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-341_s1_p1/thumb001.png" />
 </programme>
 <programme channel="tenipuri" start="20261227153000 +0000" stop="20261227213000 +0000" catchup-id="9HnMBSejGpeEqu">
   <title>新テニスの王子様 #1〜13【無料ビデオ12/31まで】</title>
@@ -33513,17 +33438,8 @@ HAYATA vs 小川良成
 </programme>
 <programme channel="abema-anime" start="20261227160000 +0000" stop="20261227163000 +0000" catchup-id="9Lvi9uCWtWDNb9">
   <title>てつりょー！meet with 鉄道むすめ #12【最新話】</title>
-  <desc>日常を飛び出して、どこかに旅に出掛けたい。
-そう思ったことは何度もあった。
-将来何になりたいのかもわからない日々。
-でもいつか、夢中になれるものを見つけたい。
-
-新しい日々のはじまりに沸き立つキャンパスの中で、みさきに手を差し伸べたのは、
-鉄道旅行同好会 (通称：てつりょー会)の面々。
-線路を通して広がっていく世界に、みさきの胸は高鳴りだす！
-
-20周年を迎える『鉄道むすめ』たちが働く世界を、てつりょー会が「トキメキ」を探しに旅をしていく。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p67/thumb001.png" />
+  <desc>日常を飛び出して、どこかに旅に出掛けたい。そう思ったことは何度もあった。将来何になりたいのかもわからない日々。でもいつか、夢中になれるものを見つけたい。新しい日々のはじまりに沸き立つキャンパスの中で、みさきに手を差し伸べたのは、鉄道旅行同好会 (通称：てつりょー会)の面々。線路を通して広がっていく世界に、みさきの胸は高鳴りだす！20周年を迎える『鉄道むすめ』たちが働く世界を、てつりょー会が「トキメキ」を探しに旅をしていく。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/189-93_s1_p12/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261227160000 +0000" stop="20261227170000 +0000" catchup-id="DGzvnwpqGu6E6b">
   <title>CM</title>
@@ -33992,6 +33908,11 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47904/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261227220000 +0000" stop="20261228000000 +0000" catchup-id="AFJf3jDhmPcybM">
+  <title>憑物語 #1〜4【無料ビデオ1週間】</title>
+  <desc>受験勉強に追い込みをかける阿良々木暦は、小さいほうの妹、阿良々木月火と入浴していた。その時、暦は自らの体に現れた“見過ごすことのできない”変化に気付いてしまう―――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-9_s5_p1/thumb001.png" />
+</programme>
 <programme channel="abema-news" start="20261227220000 +0000" stop="20261228010000 +0000" catchup-id="91MzFTjfhTaWWK">
   <title>ABEMA NEWS　すきま時間に最新ニュースをチェック</title>
   <desc>7時・8時・9時にはコンパクトに最新ニュースをお届け。お出かけ前に、すきま時間に、手軽にチェック！</desc>
@@ -34153,6 +34074,11 @@ NBAへの切符を再び掴みことはできるのか——</desc>
   <title>ザ・トラベルナース（2022） 第1話【無料2日間】</title>
   <desc>トラベルナースの那須田歩(岡田将生)は、アメリカ国内を転々としながら医療活動に従事。手術場で医師を補助し、一定の医療行為を実施できる看護資格「NP(=ナース・プラクティショナー)」を存分に生かし、数々の命を救っていた。そんな折、歩は“ある人物”からの要請で日本へ帰国し、民間病院「天乃総合メディカルセンター」で働くことになる。実は、同院では看護師が次々と辞め、慢性的な人手不足が深刻な問題に...。看護部長・愛川塔子(寺島しのぶ)も日々の激務に加え、院長・天乃隆之介(松平健)や、ナースを下に見ている医師たちへの謝罪に追われ、疲弊していた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-151_s1_p1/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261228000000 +0000" stop="20261228020000 +0000" catchup-id="AFJf1cSDuc4sUs">
+  <title>憑物語 #1〜4【無料ビデオ1週間】</title>
+  <desc>受験勉強に追い込みをかける阿良々木暦は、小さいほうの妹、阿良々木月火と入浴していた。その時、暦は自らの体に現れた“見過ごすことのできない”変化に気付いてしまう―――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-9_s5_p1/thumb001.png" />
 </programme>
 <programme channel="rizin" start="20261228000000 +0000" stop="20261228024000 +0000" catchup-id="9xmg6HHiTnKgwh">
   <title>超RIZIN.3【後半】</title>
@@ -34343,6 +34269,11 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=1</de
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47908/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261228020000 +0000" stop="20261228083000 +0000" catchup-id="9QBhGpAtL1sRHH">
+  <title>終物語 （上・中）#1〜12【無料ビデオ1週間】</title>
+  <desc>神原駿河に忍野メメの姪と自称する転校生の少女、忍野扇を紹介された阿良々木暦。 学校を移るたびに校舎の図面を作成している扇は直江津高校の図面に存在する不思議な点を発見し、その隠し部屋に暦を誘ったのだが…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-10_s6_p1/thumb001.png" />
 </programme>
 <programme channel="mahjong" start="20261228020200 +0000" stop="20261228052700 +0000" catchup-id="9QBhv7875axyzF">
   <title>RTDリーグ 2017 WHITE DIVISION 37回戦・38回戦</title>
@@ -34871,6 +34802,11 @@ https://www.winticket.jp/keirin/takeo/racecard/2026122884/races?index=1</desc>
 そしてさらに、美濃の斎門道三(堀田眞三)率いる『斎門組』も、尾張侵攻を狙い、愛知に事務所を構えていた。その偵察として、織木組若衆・豊海秀吉(中野英雄)が探りを入れに行くのだが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-77_s1_p2/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261228083000 +0000" stop="20261228120000 +0000" catchup-id="EoYHKyZEEyyCNK">
+  <title>「終物語」まよいヘル／ひたぎランデブー／おうぎダーク 全話一挙【無料1週間】</title>
+  <desc>暦が目を覚ましたとき、彼の前に現れたのは成仏したはずの八九寺真宵だった。真宵は自分たちがいるのは地獄の最下層、阿鼻地獄だと暦に伝える。なぜ自分が死ぬタイミングと落ちる地獄を、真宵が知っていたのかいぶかしむ暦。すると真宵は、自分はある人物の依頼で暦を迎えに来たと言い出すのだった。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-61_s6_p1/thumb001.png" />
+</programme>
 <programme channel="abema-anime-2" start="20261228083000 +0000" stop="20261228150000 +0000" catchup-id="8conLsehN2t9FD">
   <title>【推しの子】第2期 #12〜24【無料ビデオ2週間】</title>
   <desc>『東京ブレイド』の舞台稽古が始まった。演技すらもアイの死の真相を追う手段として利用するアクア。だが劇団ララライの看板役者・姫川の存在が出演陣を強く刺激して──！？</desc>
@@ -35174,6 +35110,11 @@ KYOUSUKI MUSIC STAGE 2026
   <title>新テニスの王子様 U-17 WORLD CUP SEMIFINAL #1〜13</title>
   <desc>フランスを下し、準決勝へと駒を進めた日本代表。次の相手はかつての仲間、手塚を擁する世界No.1の強豪・ドイツ！戦いを前に、アメリカとスイスの試合を視察したリョーマはそこでリョーガがチームから姿を消したことを知らされる。一方、手塚の元を跡部が訪れ自主トレーニングの相手を買って出る。跡部がドイツの施設に入るのを偶然見かけた切原は、跡部と手塚の姿を目撃、手塚がスパイなのでは？という疑念を持つ……。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-8_s2_p1/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261228120000 +0000" stop="20261228183000 +0000" catchup-id="AFJf1uurHyKMxj">
+  <title>終物語 （上・中）#1〜12【無料ビデオ1週間】</title>
+  <desc>神原駿河に忍野メメの姪と自称する転校生の少女、忍野扇を紹介された阿良々木暦。 学校を移るたびに校舎の図面を作成している扇は直江津高校の図面に存在する不思議な点を発見し、その隠し部屋に暦を誘ったのだが…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-10_s6_p1/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261228123000 +0000" stop="20261228143500 +0000" catchup-id="9QBhxqrTWQ7LX9">
   <title>孤独のグルメS7 第1〜4話【無料1週間】</title>
@@ -36033,6 +35974,11 @@ https://www.winticket.jp/keirin/iwakidaira/predictions/
 https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-2_s1_p2837/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261229013000 +0000" stop="20261229050000 +0000" catchup-id="AFJf1v4KX1hPDq">
+  <title>「終物語」まよいヘル／ひたぎランデブー／おうぎダーク 全話一挙【無料1週間】</title>
+  <desc>暦が目を覚ましたとき、彼の前に現れたのは成仏したはずの八九寺真宵だった。真宵は自分たちがいるのは地獄の最下層、阿鼻地獄だと暦に伝える。なぜ自分が死ぬタイミングと落ちる地獄を、真宵が知っていたのかいぶかしむ暦。すると真宵は、自分はある人物の依頼で暦を迎えに来たと言い出すのだった。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-61_s6_p1/thumb001.png" />
+</programme>
 <programme channel="late-night-anime" start="20261229013000 +0000" stop="20261229070000 +0000" catchup-id="8conPuBBXoMQ7h">
   <title>PSYCHO-PASS サイコパス 2 #1～11【無料ビデオ1週間】</title>
   <desc>2114年、シビュラシステム運用下にある東京の繁華街で連続爆破事件が起きた。公安局刑事課一係の監視官・常守朱は、事件直後に色相が悪化した人物のサイマスティックスキャンのログをトレースすることで居場所を特定。一係と二係の刑事と現場へ向かう。朱は逃亡を図る潜在犯・喜汰沢旭をすぐに執行しようとせず、ある可能性に賭けようとしていた――。</desc>
@@ -36327,6 +36273,11 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=2</de
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47935/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261229050000 +0000" stop="20261229080000 +0000" catchup-id="AFJf2WNDtaMqjm">
+  <title>続・終物語 #1〜6【無料ビデオ1週間】</title>
+  <desc>高校の卒業式の翌朝。顔を洗おうと洗面台の鏡に向かい合った暦は、思わず鏡に手を触れると、そのまま指先が沈み込んでいき……。気がついたとき、反転したような世界にいた。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-78_s8_p1/thumb001.png" />
+</programme>
 <programme channel="drama" start="20261229050500 +0000" stop="20261229062000 +0000" catchup-id="9QBhEQAmcEuRFd">
   <title>ワカコ酒 S7 第1〜2話【無料1週間】</title>
   <desc>会社からの帰り道、取り壊しが決まっているビルの中にハマグリ専門店を見つけたワカコは早速入ってみる。ハマグリしゃぶしゃぶと日本酒を堪能したワカコは、鍋の中で口を開くハマグリを見て誰かと話したくなり...。</desc>
@@ -36523,6 +36474,12 @@ FIBAアジアカップ2025 メンバーの生き残りを懸けたアピール�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47938/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261229080000 +0000" stop="20261229110000 +0000" catchup-id="AFJf2pPxqzXaZV">
+  <title>暦物語 #1〜12【無料ビデオ1週間】</title>
+  <desc>4月。暦は同級生の羽川翼から、直江津高校で噂される「石の怪談」という話を聞く。
+祠に祀られお供え物の置かれたそれが何なのか――暦は忍野メメに話をしに行く。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-60_s7_p1/thumb001.png" />
 </programme>
 <programme channel="chibimaruko" start="20261229080000 +0000" stop="20261229160000 +0000" catchup-id="8j5kLWFK4uaWhM">
   <title>ちびまる子ちゃん 1期 #89〜104【無料ビデオ1週間】</title>
@@ -36746,6 +36703,11 @@ AMAKUSA vs 宮脇純太
   <desc>東京・銀座の一角にある車2台ほどの小さなコインパーキングで、揚げたてのコロッケを握った女性の遺体が見つかった。知らせを受けた警視庁捜査一課長・大岩純一(内藤剛志)は、すぐさま臨場する。
 コロッケを調べたところ、その温度から揚げたてであることは間違いなかったが、徒歩30分圏内にあるコンビニエンスストアやデパートの総菜コーナーで売っているものとは、色も大きさも微妙に異なっており、どこで購入したのかは謎だった。現場資料班刑事・平井真琴(斉藤由貴)は野次馬の中にコックコートを着た人物を見かけて声をかけるが、その女性・北尾映見(谷まりあ)は何も目撃していないと話して去っていく。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-154_s6_p3/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261229110000 +0000" stop="20261229140000 +0000" catchup-id="AFJf3jURG7JGJb">
+  <title>続・終物語 #1〜6【無料ビデオ1週間】</title>
+  <desc>高校の卒業式の翌朝。顔を洗おうと洗面台の鏡に向かい合った暦は、思わず鏡に手を触れると、そのまま指先が沈み込んでいき……。気がついたとき、反転したような世界にいた。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-78_s8_p1/thumb001.png" />
 </programme>
 <programme channel="drama-5" start="20261229110000 +0000" stop="20261229150000 +0000" catchup-id="9HnNVqUWNi2sno">
   <title>CSI:科学捜査班 Season2 第6〜9話</title>
@@ -36991,6 +36953,12 @@ https://abema.tv/video/title/444-15?s=444-15_s40
 この世にあるかどうかわからない真偽不明の噂を“愛と浪漫&quot;&quot;をもって楽しく語り合うエンターテイメンショー！
 ※真実か否か判断するのはアナタです</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p152/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261229140000 +0000" stop="20261229170000 +0000" catchup-id="AFJezgoBHF9aSK">
+  <title>暦物語 #1〜12【無料ビデオ1週間】</title>
+  <desc>4月。暦は同級生の羽川翼から、直江津高校で噂される「石の怪談」という話を聞く。
+祠に祀られお供え物の置かれたそれが何なのか――暦は忍野メメに話をしに行く。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-60_s7_p1/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20261229140600 +0000" stop="20261229162200 +0000" catchup-id="9QBhHRvEX23BMq">
   <title>X-ファイル Season 5 第3〜4話</title>
@@ -37695,6 +37663,11 @@ https://www.winticket.jp/keirin/nara/racecard/2026122853/races?index=3</desc>
   <desc>それは、暗い嵐の夜であった。ルナ・アタックの脅威から100日あまり。戦姫たちをめぐる物語は、疾走する輸送列車と、空を覆いつくさんとするノイズにて幕をあける。何者かによって操られたと思しきノイズの群れを息の合ったコンビネーションにて撃退する響とクリス。列車は目的地である山口県・岩国の米軍基地に到着し、完全聖遺物「ソロモンの杖」の護送任務は完了するのであったが…。時同じくして、最大規模の音楽祭典「QUEENS of MUSIC」に出演する風鳴翼は、新進気鋭のアーティスト・マリアと特別ユニットを組み、登壇する。この舞台を、世界最後のステージと称するマリアの真意を知るものは少ない。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/115-141_s2_p1/thumb001.png" />
 </programme>
+<programme channel="monogatari" start="20261230010000 +0000" stop="20261230080000 +0000" catchup-id="AFJf1JghS4QPP5">
+  <title>〈物語〉シリーズ オフ&amp;モンスターシーズン #1〜14【無料ビデオ1週間】</title>
+  <desc>阿良々木月火を監視するため、阿良々木家に潜入している斧乃木余接。月火が学校に行っている間、のびのびと過ごしている余接だったが、突然帰ってきた月火に動いている姿を目撃されてしまった。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-2mzbynr-cph_s100_p1/thumb001.png" />
+</programme>
 <programme channel="anime-special-3" start="20261230010000 +0000" stop="20261230133000 +0000" catchup-id="8conMnrEuE7WDu">
   <title>とある科学の超電磁砲T #1〜25</title>
   <desc>学園都市すべての学校が参加して7日間にわたって開催され、全世界にその様子が配信される『大覇星祭』。一大イベントを前に街中がお祭りムードの中、美琴と初春、佐天は『残骸（レムナント）』事件で重傷を負った黒子を見舞う。黒子は入院中にもかかわらず自分のせいで美琴が『大覇星祭』を楽しめないのではと気に病んでおり、3人は心配せずにはいられない。しかも黒子は早々に退院して『風紀委員（ジャッジメント）』の巡回に参加すると息巻いていると聞き、初春は黒子の分まで頑張らねばと張り切ることに。そんな日常の裏側では、『大覇星祭』の開会式で『超能力者（レベル５）』に選手宣誓をさせようという企てが持ち上がり、さっそく7人への打診が試みられて……。</desc>
@@ -38197,6 +38170,11 @@ https://www.winticket.jp/keirin/takeo/predictions/
 ▼武雄 F1 最終日(ナイター)
 https://www.winticket.jp/keirin/takeo/racecard/2026122884/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-3_s1_p2833/thumb001.png" />
+</programme>
+<programme channel="monogatari" start="20261230080000 +0000" stop="20261230150000 +0000" catchup-id="AFJf3jNT1exrPy">
+  <title>〈物語〉シリーズ オフ&amp;モンスターシーズン #1〜14【無料ビデオ1週間】</title>
+  <desc>阿良々木月火を監視するため、阿良々木家に潜入している斧乃木余接。月火が学校に行っている間、のびのびと過ごしている余接だったが、突然帰ってきた月火に動いている姿を目撃されてしまった。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-2mzbynr-cph_s100_p1/thumb001.png" />
 </programme>
 <programme channel="chibimaruko" start="20261230080000 +0000" stop="20261230160000 +0000" catchup-id="8j5m1cXDG2AGzb">
   <title>ちびまる子ちゃん 1期 #105〜120【無料ビデオ1週間】</title>
