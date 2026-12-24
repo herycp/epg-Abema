@@ -34,7 +34,7 @@ README_END_MARKER = "<!-- ABEMA_EPG_REPORT:END -->"
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Generate full JA XMLTV + incremental translated Abema XMLTV + catchup slots JSON + README report."
+        description="Generate full JA XMLTV + incremental translated Abema XMLTV + compact catchup slots JSON + README report."
     )
     parser.add_argument(
         "--keep-days",
@@ -65,7 +65,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--catchup-slots-file",
         default="",
-        help="Path JSON slot catchup (default: <out-dir>/catchup_slots.json)",
+        help="Path JSON slot catchup ringkas (default: <out-dir>/catchup_slots.json)",
     )
     parser.add_argument("--cache-file", default="cache/abema_translate_cache.json")
     parser.add_argument("--token-file", default="cache/abema_token.json")
@@ -83,9 +83,25 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
+def _safe_int_ts(value: object) -> int:
+    if value is None or value == "":
+        return 0
+    try:
+        return int(float(value))
+    except (TypeError, ValueError):
+        return 0
+
+
+def _atomic_write_text(target: Path, content: str) -> None:
+    target.parent.mkdir(parents=True, exist_ok=True)
+    tmp = target.with_name(f"{target.name}.{os.getpid()}.tmp")
+    tmp.write_text(content, encoding="utf-8")
+    tmp.replace(target)
+
+
 def filter_slots_by_keep_days(slots: list[dict], keep_days: int) -> list[dict]:
     if not slots or keep_days <= 0:
-        return list(slots or [])
+        return [s for s in (slots or []) if isinstance(s, dict)]
 
     jst = datetime.timezone(datetime.timedelta(hours=9))
     today = datetime.datetime.now(jst).date()
@@ -100,8 +116,10 @@ def filter_slots_by_keep_days(slots: list[dict], keep_days: int) -> list[dict]:
 
     out: list[dict] = []
     for slot in slots:
-        start_at = float(slot.get("startAt", 0) or 0)
-        end_at = float(slot.get("endAt", 0) or 0)
+        if not isinstance(slot, dict):
+            continue
+        start_at = _safe_int_ts(slot.get("startAt"))
+        end_at = _safe_int_ts(slot.get("endAt"))
         if start_at <= 0 and end_at <= 0:
             out.append(slot)
             continue
@@ -127,16 +145,19 @@ def curate_slots(slots: list[dict]) -> list[dict]:
         return score
 
     for slot in slots or []:
+        if not isinstance(slot, dict):
+            continue
         slot_id = str(slot.get("id") or "").strip()
+        start_at = _safe_int_ts(slot.get("startAt"))
+        end_at = _safe_int_ts(slot.get("endAt"))
+        channel_id = str(slot.get("channelId") or "").strip()
+        title = str(slot.get("title") or "").strip()
+
         if slot_id:
             key = f"id:{slot_id}"
         else:
-            key = (
-                f"sig:{slot.get('channelId', '')}|"
-                f"{int(float(slot.get('startAt', 0) or 0))}|"
-                f"{int(float(slot.get('endAt', 0) or 0))}|"
-                f"{str(slot.get('title') or '').strip()}"
-            )
+            key = f"sig:{channel_id}|{start_at}|{end_at}|{title}"
+
         if key not in by_key:
             by_key[key] = slot
             order.append(key)
@@ -146,8 +167,8 @@ def curate_slots(slots: list[dict]) -> list[dict]:
     curated = [by_key[k] for k in order]
     curated.sort(
         key=lambda s: (
-            float(s.get("startAt", 0) or 0),
-            float(s.get("endAt", 0) or 0),
+            _safe_int_ts(s.get("startAt")),
+            _safe_int_ts(s.get("endAt")),
             str(s.get("channelId") or ""),
             str(s.get("id") or ""),
         )
@@ -155,88 +176,40 @@ def curate_slots(slots: list[dict]) -> list[dict]:
     return curated
 
 
-def extract_catchup_slots(slots: list[dict]) -> list[dict]:
-    """Ekstrak daftar slot & jam tayang terstandarisasi untuk lookup server catchup."""
-    jst = datetime.timezone(datetime.timedelta(hours=9))
-    extracted: list[dict] = []
-
+def build_compact_catchup_index(slots: list[dict]) -> dict[str, list[list]]:
+    """Kelompokkan slot menjadi [start, end, slot_id, program_id] terurut per channel."""
+    grouped: dict[str, list[list]] = defaultdict(list)
     for slot in slots or []:
+        if not isinstance(slot, dict):
+            continue
         channel_id = str(slot.get("channelId") or "").strip()
+        start_ts = _safe_int_ts(slot.get("startAt"))
+        end_ts = _safe_int_ts(slot.get("endAt"))
+        if not channel_id or end_ts <= start_ts:
+            continue
         slot_id = str(slot.get("id") or "").strip()
-        program_id = str(slot.get("displayProgramId") or "").strip()
-        title = str(slot.get("title") or "").strip()
-        content = str(slot.get("content") or "").strip()
+        prog_id = str(slot.get("displayProgramId") or "").strip()
+        grouped[channel_id].append([start_ts, end_ts, slot_id, prog_id])
 
-        start_ts = int(float(slot.get("startAt", 0) or 0))
-        end_ts = int(float(slot.get("endAt", 0) or 0))
-        duration_sec = max(0, end_ts - start_ts) if (end_ts > start_ts) else 0
-
-        start_utc = (
-            datetime.datetime.fromtimestamp(start_ts, datetime.timezone.utc).isoformat()
-            if start_ts > 0
-            else ""
-        )
-        end_utc = (
-            datetime.datetime.fromtimestamp(end_ts, datetime.timezone.utc).isoformat()
-            if end_ts > 0
-            else ""
-        )
-        start_jst = (
-            datetime.datetime.fromtimestamp(start_ts, jst).isoformat()
-            if start_ts > 0
-            else ""
-        )
-        end_jst = (
-            datetime.datetime.fromtimestamp(end_ts, jst).isoformat()
-            if end_ts > 0
-            else ""
-        )
-
-        extracted.append(
-            {
-                "id": slot_id,
-                "channelId": channel_id,
-                "displayProgramId": program_id,
-                "startAt": start_ts,
-                "endAt": end_ts,
-                "durationSec": duration_sec,
-                "startUtc": start_utc,
-                "endUtc": end_utc,
-                "startJst": start_jst,
-                "endJst": end_jst,
-                "title": title,
-                "content": content,
-            }
-        )
-
-    extracted.sort(
-        key=lambda item: (
-            item["channelId"],
-            item["startAt"],
-            item["endAt"],
-            item["id"],
-        )
-    )
-    return extracted
-
-
-def _slot_fingerprint(entries: list[dict]) -> str:
-    payload = json.dumps(entries, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
-    return hashlib.sha256(payload.encode("utf-8")).hexdigest()
+    normalized: dict[str, list[list]] = {}
+    for ch_id in sorted(grouped.keys()):
+        rows = grouped[ch_id]
+        rows.sort(key=lambda r: (r[0], r[1], r[2]))
+        deduped: list[list] = []
+        for row in rows:
+            if deduped and deduped[-1][0] == row[0] and deduped[-1][1] == row[1] and deduped[-1][2] == row[2]:
+                continue
+            deduped.append(row)
+        normalized[ch_id] = deduped
+    return normalized
 
 
 def sync_catchup_slots_json(output_path: Path, slots: list[dict]) -> dict:
-    """
-    Simpan & perbarui JSON slot catchup hanya jika ada perubahan jadwal/slot.
-    Menggabungkan slot lama yang belum kedaluwarsa/masih relevan? Tidak: menyelaraskan
-    dengan daftar slot aktif hasil kurasi agar tidak ada slot stale, lalu mencatat hash.
-    """
-    entries = extract_catchup_slots(slots)
-    new_hash = _slot_fingerprint(entries)
-
-    by_channel: dict[str, list[dict]] = defaultdict(list)
-    for item in entries:
-        by_channel[item["channelId"]].append(item)
+    """Simpan/perbarui JSON catchup ringkas hanya jika isi slot/jadwal berubah."""
+    channels_map = build_compact_catchup_index(slots)
+    total_slots = sum(len(rows) for rows in channels_map.values())
+    payload_bytes = json.dumps(channels_map, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    new_hash = hashlib.sha256(payload_bytes).hexdigest()
 
     existing_doc: dict | None = None
     if output_path.exists():
@@ -249,31 +222,26 @@ def sync_catchup_slots_json(output_path: Path, slots: list[dict]) -> dict:
         return {
             "file": output_path.name,
             "updated": False,
-            "slots_count": len(entries),
-            "channels_count": len(by_channel),
+            "slots_count": total_slots,
+            "channels_count": len(channels_map),
             "slots_hash": new_hash,
         }
 
-    now_utc = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    now_ts = int(time.time())
     doc = {
-        "updated_at_utc": now_utc,
+        "updated_at": now_ts,
         "slots_hash": new_hash,
-        "slots_count": len(entries),
-        "channels_count": len(by_channel),
-        "slots": entries,
-        "by_channel": {ch: ch_slots for ch, ch_slots in sorted(by_channel.items())},
+        "slots_count": total_slots,
+        "channels_count": len(channels_map),
+        "channels": channels_map,
     }
-
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    tmp_path = output_path.with_suffix(".tmp")
-    tmp_path.write_text(json.dumps(doc, ensure_ascii=False, indent=2), encoding="utf-8")
-    tmp_path.replace(output_path)
+    _atomic_write_text(output_path, json.dumps(doc, ensure_ascii=False, separators=(",", ":")))
 
     return {
         "file": output_path.name,
         "updated": True,
-        "slots_count": len(entries),
-        "channels_count": len(by_channel),
+        "slots_count": total_slots,
+        "channels_count": len(channels_map),
         "slots_hash": new_hash,
     }
 
@@ -287,9 +255,9 @@ def build_priority_queue(slots: list[dict], translate_desc: bool) -> tuple[list[
     for slot in slots:
         title = str(slot.get("title") or "").strip()
         content = str(slot.get("content") or "").strip()
-        start_at = float(slot.get("startAt", 0) or 0)
-        end_at = float(slot.get("endAt", 0) or 0)
-        dur = max(0.0, end_at - start_at) if (end_at > start_at) else 0.0
+        start_at = _safe_int_ts(slot.get("startAt"))
+        end_at = _safe_int_ts(slot.get("endAt"))
+        dur = max(0.0, float(end_at - start_at)) if (end_at > start_at) else 0.0
 
         if title:
             raw_texts.append(title)
@@ -362,13 +330,10 @@ def _load_cached_token(token_file: Path) -> str:
 
 
 def _save_cached_token(token_file: Path, bearer_token: str) -> None:
-    token_file.parent.mkdir(parents=True, exist_ok=True)
-    tmp = token_file.with_suffix(".tmp")
-    tmp.write_text(
+    _atomic_write_text(
+        token_file,
         json.dumps({"token": bearer_token, "saved_at": int(time.time())}, ensure_ascii=False),
-        encoding="utf-8",
     )
-    tmp.replace(token_file)
 
 
 def _generate_aks(device_id: str) -> str:
@@ -426,9 +391,7 @@ def _request_guest_token(session: requests.Session, token_file: Path) -> tuple[s
         )
         if resp.status_code == 200:
             data = resp.json() if resp.text else {}
-            tok = _normalize_bearer(
-                str(data.get("token") or data.get("accessToken") or "")
-            )
+            tok = _normalize_bearer(str(data.get("token") or data.get("accessToken") or ""))
             if tok:
                 _save_cached_token(token_file, tok)
                 return tok, ""
@@ -518,10 +481,7 @@ def fetch_timetable(
                     continue
                 normalized = _normalize_timetable(payload)
                 if normalized is not None:
-                    fallback_path.parent.mkdir(parents=True, exist_ok=True)
-                    tmp = fallback_path.with_suffix(".tmp")
-                    tmp.write_text(json.dumps(normalized, ensure_ascii=False), encoding="utf-8")
-                    tmp.replace(fallback_path)
+                    _atomic_write_text(fallback_path, json.dumps(normalized, ensure_ascii=False))
                     return normalized
                 keys = list(payload.keys()) if isinstance(payload, dict) else type(payload).__name__
                 errors.append(f"{base_url} -> 200 unexpected schema ({keys})")
@@ -557,13 +517,10 @@ def load_cache(cache_path: Path) -> dict[str, dict[str, str]]:
 
 
 def save_cache(cache_path: Path, cache: dict[str, dict[str, str]]) -> None:
-    cache_path.parent.mkdir(parents=True, exist_ok=True)
-    tmp_path = cache_path.with_suffix(".tmp")
-    tmp_path.write_text(
+    _atomic_write_text(
+        cache_path,
         json.dumps(cache, ensure_ascii=False, indent=2, sort_keys=True),
-        encoding="utf-8",
     )
-    tmp_path.replace(cache_path)
 
 
 def translate_incremental(
@@ -652,7 +609,7 @@ def translate_incremental(
 
 
 def format_xmltv_ts(utime) -> str:
-    dt = datetime.datetime.fromtimestamp(float(utime), datetime.timezone.utc)
+    dt = datetime.datetime.fromtimestamp(float(_safe_int_ts(utime)), datetime.timezone.utc)
     return dt.strftime("%Y%m%d%H%M%S +0000")
 
 
@@ -665,6 +622,8 @@ def build_xmltv(
 ) -> str:
     lines = ["<?xml version='1.0' encoding='UTF-8'?>", "<tv>"]
     for ch in channels:
+        if not isinstance(ch, dict):
+            continue
         ch_id = html.escape(str(ch.get("id", "")))
         title = html.escape(str(ch.get("name") or ch_id))
         logo = html.escape(f"https://image.p-c2-x.abema-tv.com/image/channels/{ch_id}/logo.png")
@@ -677,6 +636,8 @@ def build_xmltv(
 
     lang_cache = cache.get(lang, {})
     for slot in slots:
+        if not isinstance(slot, dict):
+            continue
         ch_id = html.escape(str(slot.get("channelId", "")))
         slot_id = html.escape(str(slot.get("id", "")))
         start = format_xmltv_ts(slot.get("startAt", 0))
@@ -793,7 +754,6 @@ def build_readme_report_section(
 
 
 def update_readme(readme_path: Path, section_md: str) -> None:
-    readme_path.parent.mkdir(parents=True, exist_ok=True)
     if readme_path.exists():
         content = readme_path.read_text(encoding="utf-8")
         if README_START_MARKER in content and README_END_MARKER in content:
@@ -805,10 +765,7 @@ def update_readme(readme_path: Path, section_md: str) -> None:
             new_content = f"{content}{sep}\n{section_md}\n"
     else:
         new_content = f"# Abema EPG\n\n{section_md}\n"
-
-    tmp_path = readme_path.with_suffix(".tmp")
-    tmp_path.write_text(new_content, encoding="utf-8")
-    tmp_path.replace(readme_path)
+    _atomic_write_text(readme_path, new_content)
 
 
 def main() -> None:
@@ -834,14 +791,19 @@ def main() -> None:
             auto_auth=args.auto_auth,
         )
 
-    channels = sorted(timetable.get("channels", []), key=lambda c: str(c.get("id", "")))
-    filtered = filter_slots_by_keep_days(timetable.get("slots", []), keep_days=args.keep_days)
+    raw_channels = timetable.get("channels") or []
+    channels = sorted(
+        (c for c in raw_channels if isinstance(c, dict)),
+        key=lambda c: str(c.get("id", "")),
+    )
+    raw_slots = timetable.get("slots") or []
+    filtered = filter_slots_by_keep_days(raw_slots, keep_days=args.keep_days)
     slots = curate_slots(filtered)
 
     catchup_meta = sync_catchup_slots_json(catchup_path, slots)
 
     ja_xml = build_xmltv(channels, slots, "ja", cache, False)
-    (out_dir / "abema.xml").write_text(ja_xml, encoding="utf-8")
+    _atomic_write_text(out_dir / "abema.xml", ja_xml)
 
     queue, raw_total, unique_total = build_priority_queue(slots, translate_desc=args.translate_desc)
     removed = max(0, raw_total - unique_total)
@@ -865,7 +827,7 @@ def main() -> None:
         )
         xml_text = build_xmltv(channels, slots, lang, cache, args.translate_desc)
         filename = "abema-en.xml" if lang == "en" else f"abema-{lang}.xml"
-        (out_dir / filename).write_text(xml_text, encoding="utf-8")
+        _atomic_write_text(out_dir / filename, xml_text)
 
         stats[lang] = {
             "file": filename,
@@ -885,10 +847,7 @@ def main() -> None:
         "catchup_slots": catchup_meta,
         "languages": stats,
     }
-    (out_dir / "status.json").write_text(
-        json.dumps(report, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
+    _atomic_write_text(out_dir / "status.json", json.dumps(report, ensure_ascii=False, indent=2))
 
     section_md = build_readme_report_section(
         report=report,
