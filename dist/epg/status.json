@@ -1,50 +1,50 @@
 {
-  "generated_at_utc": "2026-12-24T08:00:45.824234+00:00",
+  "generated_at_utc": "2026-12-24T08:38:31.884441+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
   "channels": 62,
   "catchup_slots": {
     "file": "catchup_slots.json",
-    "updated": false,
-    "slots_count": 6174,
+    "updated": true,
+    "slots_count": 6185,
     "channels_count": 60,
-    "slots_hash": "0800e84c6af72052b987a5e2407feac2886f8a726e17894ef0add86df3d0dd74"
+    "slots_hash": "078f18fe4b7769cbf7db59fa8b8ab424e9a652423988afd7deb1ab51b0713387"
   },
   "languages": {
     "ja": {
       "file": "abema.xml",
-      "slots": 6174,
+      "slots": 6185,
       "mode": "full"
     },
     "en": {
       "file": "abema-en.xml",
-      "slots": 6174,
-      "raw_total": 12348,
-      "unique_after_dedup": 5854,
-      "dedup_removed": 6494,
-      "dedup_percent": 52.6,
-      "total_unique": 5854,
-      "cached_before": 5854,
-      "batch_budget": 0,
-      "translated_now": 0,
+      "slots": 6185,
+      "raw_total": 6185,
+      "unique_after_dedup": 3130,
+      "dedup_removed": 3055,
+      "dedup_percent": 49.4,
+      "total_unique": 3130,
+      "cached_before": 3112,
+      "batch_budget": 18,
+      "translated_now": 18,
       "remaining_after_run": 0,
       "coverage_pct": 100.0,
-      "elapsed_sec": 0.1
+      "elapsed_sec": 8.6
     },
     "id": {
       "file": "abema-id.xml",
-      "slots": 6174,
-      "raw_total": 12348,
-      "unique_after_dedup": 5854,
-      "dedup_removed": 6494,
-      "dedup_percent": 52.6,
-      "total_unique": 5854,
-      "cached_before": 5854,
-      "batch_budget": 0,
-      "translated_now": 0,
+      "slots": 6185,
+      "raw_total": 6185,
+      "unique_after_dedup": 3130,
+      "dedup_removed": 3055,
+      "dedup_percent": 49.4,
+      "total_unique": 3130,
+      "cached_before": 3112,
+      "batch_budget": 18,
+      "translated_now": 18,
       "remaining_after_run": 0,
       "coverage_pct": 100.0,
-      "elapsed_sec": 0.1
+      "elapsed_sec": 19.5
     }
   }
 }
