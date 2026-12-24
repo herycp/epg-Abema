@@ -31534,6 +31534,11 @@ MASAKING vs 田丸辰
 笠原友希 vs 那須川天心</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/464-10_s150_p5/thumb001.png" />
 </programme>
+<programme channel="shogi" start="20261226233000 +0000" stop="20261227033300 +0000" catchup-id="9xmekfUrp5bXAF">
+  <title>【再】第6期 叡王戦 段位別予選 藤井聡太王位・棋聖 対 広瀬章人八段</title>
+  <desc>叡王戦は全棋士の段位別予選と本戦を勝ち抜いた2名が決勝五番勝負を行い、先に3勝した棋士が「叡王」の称号を獲得します(第4期以降は本戦優勝者が叡王への挑戦権を獲得)。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/268-89_s6_p83/thumb001.png" />
+</programme>
 <programme channel="abema-anime" start="20261226233000 +0000" stop="20261227053000 +0000" catchup-id="8cZ21V3aDLY6xF">
   <title>転生したら剣でしたII #1〜12</title>
   <desc>港町ダーズを目指す師匠とフランは、道中で発見した浮遊島（ふゆうとう）に接近する。しかし骸骨騎士に迎撃され、あえなく墜落。落下した先で、死霊術師ジャン・ドゥービーに出会う。</desc>
@@ -31919,7 +31924,7 @@ https://www.winticket.jp/autorace/kawaguchi/racecard/2026122702?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47885/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261227030000 +0000" stop="20261227043000 +0000" catchup-id="Ah7rbYcjj8DMCb">
-  <title>ABEMA的ニュースショー【見逃し配信】</title>
+  <title>ABEMA的ニュースショー</title>
   <desc>「ジュニアさん事件です」土曜の夜は事件の深層へ！世間を騒がす事件の核心「的」に千原ジュニアが切り込む事件派ニュースショー。百戦錬磨のスペシャリストが結集！事件現場の裏も表も知りつくす元刑事や捜査関係者たちが明かすリアルとは？事件のカラクリや謎に迫ります。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-75_s0_p1240/thumb001.png" />
 </programme>
@@ -31990,6 +31995,11 @@ https://www.winticket.jp/autorace/kawaguchi/racecard/2026122702?index=1</desc>
   <title>薬屋のひとりごと 第3期 #49〜60</title>
   <desc>子の一族の反乱の後始末も落ち着き、後宮の毒見役を解任された猫猫は花街の薬師の生活へと戻っていた。一方、皇弟であることを公にした壬氏は正式に政に参加し、楼蘭から最後に託された≪国を襲う災害の予兆≫に頭を悩ませていた。ある日の朝、猫猫と趙迂は緑青館のやり手婆から朝餉として蝗の煮つけを振る舞われ、それをひと口食べた趙迂が気になることを言い出して…</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-174_s3_p49/thumb001.png" />
+</programme>
+<programme channel="shogi" start="20261227033300 +0000" stop="20261227080000 +0000" catchup-id="9xmfRUAv3MZxEK">
+  <title>【再】第19回 朝日杯 決勝 藤井竜王名人 対 伊藤匠二冠</title>
+  <desc>朝日杯は全棋士、アマチュア10人、女流棋士3人によるトーナメントです。 1次予選から本戦まで全てがトーナメントで、決勝も1番勝負となります。優勝者が獲得する賞金は750万円。1次予選、2次予選、本戦(16名)のトーナメント制で持ち時間は40分となります。 朝日アマ名人、朝日アマ名人戦全国大会ベスト8進出者、学生名人の計10名。女流棋士は主催者推薦3名を選抜。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/268-183_s190_p316/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261227034000 +0000" stop="20261227050000 +0000" catchup-id="9xmej9eyZsAtpf">
   <title>しくじり先生 青木マッチョ #348~349</title>
@@ -32672,7 +32682,7 @@ J1“初昇格”チーム「FC町田ゼルビア」躍進の裏側に迫る…!
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47892/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261227100000 +0000" stop="20261227113000 +0000" catchup-id="Ah7rbrNYncVqZH">
-  <title>ABEMA的ニュースショー【見逃し配信】</title>
+  <title>ABEMA的ニュースショー</title>
   <desc>「ジュニアさん事件です」土曜の夜は事件の深層へ！世間を騒がす事件の核心「的」に千原ジュニアが切り込む事件派ニュースショー。百戦錬磨のスペシャリストが結集！事件現場の裏も表も知りつくす元刑事や捜査関係者たちが明かすリアルとは？事件のカラクリや謎に迫ります。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-75_s0_p1241/thumb001.png" />
 </programme>
@@ -33098,6 +33108,11 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=1</desc>
   <title>RIZIN師走の超強者祭り</title>
   <desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p58/thumb001.png" />
+</programme>
+<programme channel="shogi" start="20261227131200 +0000" stop="20261227224800 +0000" catchup-id="9xmejkmpu9p8qD">
+  <title>【再】ヒューリック杯第97期棋聖戦五番勝負第3局藤井聡太棋聖対服部慎一郎七段</title>
+  <desc>棋聖戦は、全棋士と女流棋士2名で行う。一次予選・二次予選をトーナメントで行い、その勝ち上がり者とシード棋士の16名で決勝トーナメントを行う。その優勝者と棋聖が、例年6月から8月にかけて五番勝負を行う。(第81期よりシステム変更)</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/268-13_s98_p53/thumb001.png" />
 </programme>
 <programme channel="abema-anime-2" start="20261227133000 +0000" stop="20261227135800 +0000" catchup-id="9QBhEQ9qn6utB1">
   <title>D.Gray-man【試し見#1続きはABEMAビデオへ】</title>
@@ -34022,6 +34037,11 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
 
 黒川会長(梅宮辰夫)の特命を受けた只野は彼女の死の真相を探るべく、緑の友人だった秘書課の派遣社員・小松梨香(菊地麻衣子)に接近するが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-197fhwrajwe9_s0_p2/thumb001.png" />
+</programme>
+<programme channel="shogi" start="20261227224800 +0000" stop="20261228005000 +0000" catchup-id="9xmek4MfrzRU4P">
+  <title>【再】2026年度「将棋日本シリーズ」一回戦第三局羽生善治九段対石田直裕六段</title>
+  <desc>「ABEMA」にて全対局生中継する「JTプロ公式戦」は、日本将棋連盟と各地区新聞社主催のもと開催される、公式棋戦です。 大会への参加資格は前年覇者とタイトルホルダー、賞金ランキング上位者の12名という、トップ棋士のみが参加を許されたトーナメント棋戦です。 今年の覇者は一体誰になるのか?公開対局ならではの緊張感と迫力、持ち時間10分の早差し戦というスピード感で競う「JTプロ公式戦」の全対局を、ぜひ「ABEMA」でお楽しみください。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/268-22_s90_p5/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261227230000 +0000" stop="20261228000000 +0000" catchup-id="DGzx8rnnhHeRTu">
   <title>CM</title>
@@ -35154,11 +35174,6 @@ KYOUSUKI MUSIC STAGE 2026
   <title>孤独のグルメS7 第1〜4話【無料1週間】</title>
   <desc>埼玉県・上尾に降り立った井之頭五郎(松重豊)。この日の昼飯は、前日入ろうとしたところ、急ぎの仕事の電話が入り、泣く泣く諦めたとんかつに決めていた。商談を終え、疲れ切った五郎は必死にとんかつ屋さんを探すが、なかなか見つからない。ようやく見つけたのは、上尾駅からはるか遠くのある食堂。しかも本店が精肉店と知り、ニンマリしながら店内へ。 女将(田畑智子)が出迎える店内はかなり繁盛している様子。カツ以外のメニューに、五郎は心が揺れながらも、初志貫徹でカツ定食を注文。運ばれてきたカツの威圧感に舌を巻く。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-24_s7_p1/thumb001.png" />
-</programme>
-<programme channel="anime-live2" start="20261228123000 +0000" stop="20261228200000 +0000" catchup-id="9B9iKAD6wALzVV">
-  <title>クレバテスⅡ-魔獣の王と偽りの勇者伝承- #1〜13【無料ビデオ2週間】</title>
-  <desc>長い戦いの末、再会を果たしたハイデン王太后トアラとその息子ルナ。クレンたち一行はトアラからルナを保護していたことへの褒美を与えられ、クレンは希望通りルナ専属の魔術教師に任命された。しかし、ルナの教育が始まるのは３歳から。それまでの約２年間、クレンはアリシアと共に神学校ソルセインに通うことにする。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-293_s2_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261228130000 +0000" stop="20261228140000 +0000" catchup-id="DGzwUxrGMXVz5M">
   <title>CM</title>
@@ -36923,16 +36938,6 @@ https://abema.tv/video/title/444-15?s=444-15_s40
   <desc>速報や緊急ニュース、発生現場のライブ映像、注目の会見のノーカット、気になる話題を深掘りする「記者解説」など、新しい情報を空き時間にスマホでチェック!キャスターには現役大学生らも登場。フレッシュにお伝えしています!　移動中に、お昼休みに、おやすみ前に...1日のニュースは「ABEMA NEWS」でチェック!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p356/thumb001.png" />
 </programme>
-<programme channel="abema-special" start="20261229140000 +0000" stop="20261229150000 +0000" catchup-id="CHWBGk4GxcqEg7">
-  <title>ナオキマンの都市伝説ワイドショー#11：</title>
-  <desc>「ナオキマンの都市伝説ワイドショー」Season4スタート！
-
-都市伝説好きの豪華有名人が集結し、
-陰謀論・オカルト・アングラ・スピリチュアルなど世を賑わす話題やロケ企画、さらに独自検証企画で、
-この世にあるかどうかわからない真偽不明の噂を“愛と浪漫&quot;&quot;をもって楽しく語り合うエンターテイメンショー！
-※真実か否か判断するのはアナタです</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p152/thumb001.png" />
-</programme>
 <programme channel="commercial" start="20261229140000 +0000" stop="20261229150000 +0000" catchup-id="DGzvm8LGP3WjGB">
   <title>CM</title>
   <desc>ABEMAで掲載されているCMを放送します。</desc>
@@ -36953,6 +36958,16 @@ https://abema.tv/video/title/444-15?s=444-15_s40
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47944/thumb001.png" />
+</programme>
+<programme channel="abema-special" start="20261229140000 +0000" stop="20261229151000 +0000" catchup-id="CHWBGk4GxcqEg7">
+  <title>ナオキマンの都市伝説ワイドショー#11：</title>
+  <desc>「ナオキマンの都市伝説ワイドショー」Season4スタート！
+
+都市伝説好きの豪華有名人が集結し、
+陰謀論・オカルト・アングラ・スピリチュアルなど世を賑わす話題やロケ企画、さらに独自検証企画で、
+この世にあるかどうかわからない真偽不明の噂を“愛と浪漫&quot;&quot;をもって楽しく語り合うエンターテイメンショー！
+※真実か否か判断するのはアナタです</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p152/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20261229140600 +0000" stop="20261229162200 +0000" catchup-id="9QBhHRvEX23BMq">
   <title>X-ファイル Season 5 第3〜4話</title>
@@ -39360,9 +39375,10 @@ https://www.winticket.jp/autorace/kawaguchi/racecard/2026122702?index=5</desc>
 梅野源治 vs. 井原良太郎
 
 松尾クリスチャンアキラ vs. 金子蒼空
-濱口奏琉 vs. 小林大介
-アラン“ヒロ”ヤマニハ vs. 山本有人
 稲田将 vs. 金田一孝介
+アラン“ヒロ”ヤマニハ vs. 山本有人
+濱口奏琉 vs. 小林大介
+
 
 ===</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s10001_p9/thumb001.png" />
@@ -39946,6 +39962,16 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=2</des
   <desc>王太子セシルは10歳の折、バーティアを婚約者に迎えた。前世の記憶を持つという彼女は、ここはかつてプレイした乙女ゲームの世界であり、自分は悪役令嬢であると言う。突飛な発言は、退屈だったセシルの心に好奇心を芽吹かせる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/786-2_s1_p1/thumb001.png" />
 </programme>
+<programme channel="abema-special" start="20261231120000 +0000" stop="20261231125600 +0000" catchup-id="9xmejmR9NBiyzF">
+  <title>ひみつのスピ会#5：加護亜依の衝撃予知夢&amp;収入倍増！？ひみつの財布術</title>
+  <desc>【きょうのマイスピ】
+当たりすぎて友人も恐れる予知夢の秘密
+お金持ちになるための秘密の財布術
+人に恨まれていることをピシャリと当てた霊媒師
+現世が生きづらいと感じる理由！スターシードの秘密
+前世をみて今世の因縁を鑑定 共感型霊媒師</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2070_s1_p5/thumb001.png" />
+</programme>
 <programme channel="abema-news" start="20261231120000 +0000" stop="20261231130000 +0000" catchup-id="91MzFT4vyHixK9">
   <title>#アベプラ SP「孤独孤立」</title>
   <desc>キャッチコピーは｢みんなでしゃべるとニュースはおもしろい｣。これまでの常識や価値観が大きく変わる中、今の時代らしい新しいネット言論に挑戦します。レギュラーメンバーは70人。色んなバックグラウンドをもつ論客たちと多様で新しい議論をお届けします。テーマ楽曲はKREVAの｢Expert｣です。（MC）EXIT、岸谷蘭丸、午前0時のプリンセス、松陰寺太勇、田村淳、ひろゆき、益若つばさ（コメンテーター）あおちゃんぺ、アレン様、安部敏樹、安藤美姫、池澤あやか、岩澤直美、岩田温、宇佐美典也、ウスビ・サコ、大槻奈那、小澤健祐、小原ブラス、カマたく、河崎環、国山ハセン、後藤寛勝、佐々木俊尚、柴田阿弥、鈴木涼美、孫辰洋、たかまつなな、竹中平蔵、武井亜樹、田端信太郎、辻伸弘、てぃ先生、當間ローズ、Tehu、中川淳一郎、長谷川ミラ、夏野剛、成田修造、西岡壱誠、ネルソン・バビンコイ、はましゃか、パックン、速水健朗、堀潤、松尾潔、南和行、室井佑月、茂木健一郎、森脇透青、ヤマトパンクス、山田邦子、山田俊浩、山田真央、山内萌、山本昌子、山本康二、Yuna、ヨッピー、呂布カルマ、若新雄純（進行）平石直之、小松靖（ナレーター）新井里美、榎本温子、篠田みなみ、田所あずさ</desc>
@@ -39966,16 +39992,6 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=2</des
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47990/thumb001.png" />
-</programme>
-<programme channel="abema-special" start="20261231120000 +0000" stop="20261231135600 +0000" catchup-id="9xmejmR9NBiyzF">
-  <title>ひみつのスピ会#5：加護亜依の衝撃予知夢&amp;収入倍増！？ひみつの財布術</title>
-  <desc>【きょうのマイスピ】
-当たりすぎて友人も恐れる予知夢の秘密
-お金持ちになるための秘密の財布術
-人に恨まれていることをピシャリと当てた霊媒師
-現世が生きづらいと感じる理由！スターシードの秘密
-前世をみて今世の因縁を鑑定 共感型霊媒師</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2070_s1_p5/thumb001.png" />
 </programme>
 <programme channel="bungosd" start="20261231120000 +0000" stop="20261231183000 +0000" catchup-id="9HhvCfiQ9GPtF9">
   <title>文豪ストレイドッグス 第4シーズン #38〜50【TVアニメ10周年記念】</title>
@@ -40095,15 +40111,6 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=2</des
   <title>年越しリレー中継</title>
   <desc>未定</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-21_s0_p438/thumb001.png" />
-</programme>
-<programme channel="abema-special" start="20261231144500 +0000" stop="20261231160000 +0000" catchup-id="9LvhVhahZyCjLK">
-  <title>第10回 ももいろ歌合戦 ～カウントダウン＆ももクロ歌会始2027～</title>
-  <desc>大晦日23時45分からは、年越しカウントダウン特番「ももいろ歌合戦」が放送決定！
-豪華アーティストと一緒に、2027年最高の幕開けを迎えよう！
-さらに、ももいろクローバーZの歌い始めライブも！
-
-※放送時間は変更になる場合がございます。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/351-9_s10001_p402/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261231145000 +0000" stop="20261231154000 +0000" catchup-id="9QBhE6cRHvXZcK">
   <title>ドクターX～外科医・大門未知子～（2012） 第4話【無料2日間】</title>
