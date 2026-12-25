@@ -200,10 +200,6 @@
   <display-name>麻雀チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong/logo.png" />
 </channel>
-<channel id="mahjong-2">
-  <display-name>麻雀チャンネル2</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong-2/logo.png" />
-</channel>
 <channel id="monogatari">
   <display-name>物語シリーズチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/monogatari/logo.png" />
@@ -312,14 +308,6 @@ Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian 
 Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p611/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261218100000 +0000" stop="20261218170000 +0000" catchup-id="Ah7rdMUUM7msNw">
-  <title>Liga M Daiwa Securities Furin Kazan x ABEMAS x Raiden x Bajak Laut</title>
-  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
-Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
-Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
-Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p612/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261218102500 +0000" stop="20261218160000 +0000" catchup-id="9Rg59xErNhKVXM">
   <title>Pokemon Generasi Lanjutan #54-65 [Gratis 1 minggu]</title>
@@ -9540,14 +9528,6 @@ Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, 
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p613/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261221100000 +0000" stop="20261221170000 +0000" catchup-id="B2fq7S7eSB7Mk3">
-  <title>Daiwa Securities M League JETS x Furin Kazan x Klub Pertarungan Mahjong x BEAST</title>
-  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
-Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
-Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
-Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p614/thumb001.png" />
-</programme>
 <programme channel="drama-4" start="20261221100100 +0000" stop="20261221110000 +0000" catchup-id="8coo1yhEU7KaJs">
   <title>DOCTORS2 Dokter Terkuat Episode 5 [Gratis 2 hari]</title>
   <desc>Sachi (Ami Higa) bingung saat Sagara (Kazuki Sawamura) menyatakan dirinya akan menjadi direktur Rumah Sakit Umum Dojo. Saat itulah, mereka tiba-tiba mendapat kabar bahwa Tamaki (Yoko Nogiwa) pingsan. Untuk beberapa alasan, dia menerima panggilan telepon dari Profesor Matsuda (Fumiyo Kohinata) dari Rumah Sakit Universitas Saito, yang dia tidak kenal, meminta belasungkawa, dan Moriyama (Masanobu Takashima) memutuskan untuk berterima kasih padanya.
@@ -12448,14 +12428,6 @@ Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, 
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p615/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261222100000 +0000" stop="20261222170000 +0000" catchup-id="9Rg58jd3drHXAo">
-  <title>Klub Pertarungan Mahjong Liga M Daiwa Securities x ABEMAS x BEAST x Bajak Laut</title>
-  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
-Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
-Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
-Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p616/thumb001.png" />
-</programme>
 <programme channel="special-plus-7" start="20261222100000 +0000" stop="20261222220000 +0000" catchup-id="9HhvF6aTLCpweX">
   <title>Tokyo Ghoul:re #1~24 [1 minggu video gratis]</title>
   <desc>Ghoul adalah makhluk yang terlihat seperti manusia tetapi hanya bisa bertahan hidup dengan memakan daging manusia. Di CCG (Biro Penanggulangan Ghoul), yang didirikan untuk melindungi orang-orang dari ancaman tersebut, sebuah tim bernama Quinx dibentuk. Mereka terdiri dari manusia yang memperoleh kemampuan hantu melalui perlakuan khusus, dan Haise Sasaki, yang memimpin tim sebagai mentor, tidak ingat apa yang terjadi dua tahun lalu. Dia juga memiliki rahasia yang terkenal di kalangan CCG.
@@ -14612,11 +14584,6 @@ Mayat seorang pemuda yang cacat ditemukan di padang pasir, beberapa hari setelah
   <title>Atashinchi #365-416 [Video gratis selama 1 minggu]</title>
   <desc>Mizushima-san dan ibunya pergi berbelanja bersama. Saya melihat sebuah toko bebas di dekat pintu masuk supermarket dan bergegas melewatinya. “Setelah kamu melihatnya, kamu menginginkannya,” kata ibuku. ``Orang-orang membelinya hanya karena mereka pikir itu nyaman,&#x27;&#x27; jawab Mizushima, dan mereka berdua berkata, ``Pada akhirnya, itu sia-sia, bukan?&#x27;&#x27; Selanjutnya, mereka berdua datang ke bagian sayuran, melihat kubis, dan berbicara tentang betapa membeli satu kubis akan terlalu mahal. Dan kemudian ibuku bertanya pada Mizushima-san apakah dia boleh memberinya setengah dari sayurannya. Saat saya usulkan, Pak Mizushima menjawab akan lebih hemat. Keduanya mulai berbelanja sambil berkata, &quot;Setengahnya.&quot;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-34_s1_p365/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261223030000 +0000" stop="20261223145000 +0000" catchup-id="B9BpYgrYMmn3d9">
-  <title>Pertandingan peringkat tertinggi ke-51 Putaran 4 [ABEMA Select]</title>
-  <desc>Pertarungan untuk menentukan peringkat tertinggi organisasi profesional peringkat tertinggi di dunia mahjong, Asosiasi Mahjong Profesional Jepang.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/630-11_s10004_p4/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261223032000 +0000" stop="20261223044000 +0000" catchup-id="8xENhNZfJVD63R">
   <title>Tiga Kali Makan Yamamura Edisi #8</title>
@@ -18697,14 +18664,6 @@ Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, 
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p617/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261224100000 +0000" stop="20261224170000 +0000" catchup-id="B2fq6DCxdRrJjq">
-  <title>Daiwa Securities M League JETS x Klub Pertarungan Mahjong x BEAST x Bajak Laut</title>
-  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
-Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
-Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
-Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p618/thumb001.png" />
-</programme>
 <programme channel="asia-drama-2" start="20261224101500 +0000" stop="20261224110500 +0000" catchup-id="9HhvCg1ADpRKzX">
   <title>Oh Ja Ryung Pergi Episode 27</title>
   <desc>Mari tiba-tiba menyerbu masuk ke rumah Yeon-seok. Ma-ri bertemu Gi-ja dan Ki-young dan mengonfrontasi Yeon-seok tentang sudah berapa lama dia berbohong padanya. Gi-ja terkejut mendengar apa yang keduanya bicarakan, tapi dengan cepat pulih dan mengatakan bahwa dia tidak tahu apakah bayi di perutnya adalah bayi Yeon-seok. Mari menjadi marah ketika dia mendengar kata-kata itu. Yeon-seok, yang menyaksikan percakapan keduanya, mau tidak mau menyeret Mari keluar. Ma-ri mengatakan bahwa dia tidak akan pernah membiarkan dia meninggalkan dia dan anaknya untuk menikahi gadis kaya, tapi Yeon-seok pergi, mengatakan bahwa meskipun mereka tidak bisa menikah, dia tidak akan kembali bersama Ma-ri dan bahwa dia akan membayar tunjangan anak selama sisa hidupnya. Terinspirasi oleh camilan larut malam Jae-ryeong, Jae-ryeong mulai menjual tteokbokki di taman, namun penjualannya tidak berjalan sesuai harapannya dan dia pusing. Jae-ryeong kebetulan melihat Ja-ryeong dan mengetahui bahwa dia telah dipecat dari toko.</desc>
@@ -21761,14 +21720,6 @@ Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian 
 Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
 Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p619/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261225100000 +0000" stop="20261225170000 +0000" catchup-id="B2fq4hXjZnKqEo">
-  <title>Liga M Daiwa Securities JETS×ABEMAS×Phoenix×Raiden</title>
-  <desc>&quot;Bawalah antusiasme ini ke luar&quot;
-Liga Nasional hanya terbuka untuk segelintir profesional papan atas dari sekian banyak pemain mahjong.
-Para pemain akan bersaing memperebutkan hadiah 70 juta yen dan prestise timnya, bersaing memperebutkan kejayaan cawan petri pemenang.
-Di M League 2026-27, dua pertandingan simultan akan diadakan setiap hari selama musim reguler (hingga 25 Desember), dan tiga pemain M League baru akan ditambahkan, menjadikan musim dengan 10 tim dengan total 40 pemain.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p620/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261225100500 +0000" stop="20261225113500 +0000" catchup-id="9HhvCgK66cjs99">
   <title>Tidak Ada yang Tahu Episode 1-2</title>

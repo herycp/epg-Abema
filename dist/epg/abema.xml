@@ -200,10 +200,6 @@
   <display-name>麻雀チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong/logo.png" />
 </channel>
-<channel id="mahjong-2">
-  <display-name>麻雀チャンネル2</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong-2/logo.png" />
-</channel>
 <channel id="monogatari">
   <display-name>物語シリーズチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/monogatari/logo.png" />
@@ -312,14 +308,6 @@
 優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p611/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261218100000 +0000" stop="20261218170000 +0000" catchup-id="Ah7rdMUUM7msNw">
-  <title>大和証券 Mリーグ 風林火山×ABEMAS×雷電×Pirates</title>
-  <desc>「この熱狂を外へ」
-数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
-優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
-Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p612/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261218102500 +0000" stop="20261218160000 +0000" catchup-id="9Rg59xErNhKVXM">
   <title>ポケットモンスター アドバンスジェネレーション #54〜65【無料1週間】</title>
@@ -9540,14 +9528,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p613/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261221100000 +0000" stop="20261221170000 +0000" catchup-id="B2fq7S7eSB7Mk3">
-  <title>大和証券 Mリーグ JETS×風林火山×麻雀格闘倶楽部×BEAST</title>
-  <desc>「この熱狂を外へ」
-数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
-優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
-Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p614/thumb001.png" />
-</programme>
 <programme channel="drama-4" start="20261221100100 +0000" stop="20261221110000 +0000" catchup-id="8coo1yhEU7KaJs">
   <title>DOCTORS2 最強の名医 第5話【無料2日間】</title>
   <desc>自分が堂上総合病院の院長になる、と宣言した相良(沢村一樹)に戸惑う佐知(比嘉愛未)。その時、突然、たまき(野際陽子)が倒れたとの知らせが入る。なぜかそこに、面識のない西都大学病院の松田教授(小日向文世)からお見舞いの電話が入り、森山(高嶋政伸)がお礼をすることに。
@@ -12448,14 +12428,6 @@ YOUNG JUJU「The Way」</desc>
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p615/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261222100000 +0000" stop="20261222170000 +0000" catchup-id="9Rg58jd3drHXAo">
-  <title>大和証券 Mリーグ 麻雀格闘倶楽部×ABEMAS×BEAST×Pirates</title>
-  <desc>「この熱狂を外へ」
-数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
-優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
-Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p616/thumb001.png" />
-</programme>
 <programme channel="special-plus-7" start="20261222100000 +0000" stop="20261222220000 +0000" catchup-id="9HhvF6aTLCpweX">
   <title>東京喰種トーキョーグール:re #1〜24【無料ビデオ1週間】</title>
   <desc>“ヒト”と変わらぬ姿をしながら“ヒト”の肉を喰らうことでしか生きながらえることができない存在“喰種（グール）”――。　彼らの脅威から人々を守るために設立された[ＣＣＧ]（喰種対策局）”で、“クインクス”と呼ばれるチームが結成された。彼らは特殊な施術により喰種の能力を持つようになったヒトで構成されており、メンターとしてチームを率いる佐々木琲世（ささき はいせ）には、なぜか２年前までの記憶がない。そして彼には、[ＣＣＧ]内ではよく知られた秘密があった。
@@ -14612,11 +14584,6 @@ https://www.winticket.jp/keirin/kumamoto/racecard/2026122187/races?index=3</desc
   <title>あたしンち #365〜416【無料ビデオ1週間】</title>
   <desc>一緒に買い物に行く母と水島さん。スーパーの入り口近くで店頭販売をしているのに気付き、駆け足でその前を通りすぎる。「一度見ちゃうと欲しくなるのよね」と母。「便利そうだなって、つい買っちゃうのよね～」と水島さんは答え、「結局むだなのよね～」と言う2人。次に野菜売り場に来た2人はキャベツを見て、一個買うと多すぎて困ると会話する。そして母は水島さんに野菜とかを半分ずつにわけない？と提案すると水島さんもその方が経済的と言い返す。2人は「半分こ～」と言いながら買い物をしはじめる…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-34_s1_p365/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261223030000 +0000" stop="20261223145000 +0000" catchup-id="B9BpYgrYMmn3d9">
-  <title>第51期最高位決定戦 第4節【ABEMAセレクト】</title>
-  <desc>麻雀界で最も歴史あるプロ団体「最高位戦日本プロ麻雀協会」の頂点最高位を決める戦い</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/630-11_s10004_p4/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261223032000 +0000" stop="20261223044000 +0000" catchup-id="8xENhNZfJVD63R">
   <title>三食ごはん 山村編 #8</title>
@@ -18697,14 +18664,6 @@ SAHO vs ソフィア・ツォラキドゥ
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p617/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261224100000 +0000" stop="20261224170000 +0000" catchup-id="B2fq6DCxdRrJjq">
-  <title>大和証券 Mリーグ JETS×麻雀格闘倶楽部×BEAST×Pirates</title>
-  <desc>「この熱狂を外へ」
-数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
-優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
-Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p618/thumb001.png" />
-</programme>
 <programme channel="asia-drama-2" start="20261224101500 +0000" stop="20261224110500 +0000" catchup-id="9HhvCg1ADpRKzX">
   <title>オ・ジャリョンが行く 第27話</title>
   <desc>ヨンソクの家に突然押しかけたマリ。ギジャとギヨンに会ったマリは、ヨンソクにいつからウソをついていたのかと詰め寄る。2人の話を聞いてしまったギジャは驚くものの、すぐに居直って、おなかの子がヨンソクの子かどうか分からないと話す。その言葉を聞いて激怒するマリ。2人のやりとりを見ていたヨンソクはいたたまれず、マリを引きずるようにして外へ連れ出すのだった。マリは子どもと自分を捨てて金持ちの娘と結婚することは絶対にさせないと言うが、ヨンソクはたとえ結婚できなくてもマリとヨリを戻すことない、養育費だけは一生払うと言って立ち去ってしまう。ジェリョンの夜食にヒントを得たジャリョンは、公園でトッポッキ売りを始めるが、思うようには売れず頭を痛める。ジャリョンの姿を偶然見かけたジェリョンは、ジャリョンが店をクビになったことを知る。</desc>
@@ -21761,14 +21720,6 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
 Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p619/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261225100000 +0000" stop="20261225170000 +0000" catchup-id="B2fq4hXjZnKqEo">
-  <title>大和証券 Mリーグ JETS×ABEMAS×フェニックス×雷電</title>
-  <desc>「この熱狂を外へ」
-数多の麻雀プレイヤー達の中から、ほんの一握りのトッププロだけが出場できるナショナルリーグ。
-優勝賞金7000万円とチームの威信をかけて知を競い合い、優勝シャーレの栄光を目指して戦う。
-Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が開催され(12月25日まで)、新たなMリーガー3名が加わり、10チーム総勢40名でのシーズンとなる。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p620/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261225100500 +0000" stop="20261225113500 +0000" catchup-id="9HhvCgK66cjs99">
   <title>誰も知らない 第1〜2話</title>
