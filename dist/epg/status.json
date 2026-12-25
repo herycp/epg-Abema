@@ -1,50 +1,50 @@
 {
-  "generated_at_utc": "2026-12-25T15:04:27.802223+00:00",
+  "generated_at_utc": "2026-12-25T16:28:45.592441+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
   "channels": 66,
   "catchup_slots": {
     "file": "catchup_slots.json",
     "updated": true,
-    "slots_count": 7123,
+    "slots_count": 7194,
     "channels_count": 64,
-    "slots_hash": "39704f5ab869bb44eb3790e68a0bcdf6132f7c09b686a658a1db33dd4e4bdcba"
+    "slots_hash": "237939c88bf600d782b7f5a350c5c5649d492e778a7f312471a3221d84ddd87d"
   },
   "languages": {
     "ja": {
       "file": "abema.xml",
-      "slots": 7123,
+      "slots": 7194,
       "mode": "full"
     },
     "en": {
       "file": "abema-en.xml",
-      "slots": 7123,
-      "raw_total": 14246,
-      "unique_after_dedup": 7080,
-      "dedup_removed": 7166,
-      "dedup_percent": 50.3,
-      "total_unique": 7080,
-      "cached_before": 5991,
+      "slots": 7194,
+      "raw_total": 7194,
+      "unique_after_dedup": 3830,
+      "dedup_removed": 3364,
+      "dedup_percent": 46.8,
+      "total_unique": 3830,
+      "cached_before": 3583,
       "batch_budget": 120,
       "translated_now": 120,
-      "remaining_after_run": 969,
-      "coverage_pct": 86.3,
-      "elapsed_sec": 89.7
+      "remaining_after_run": 127,
+      "coverage_pct": 96.7,
+      "elapsed_sec": 69.3
     },
     "id": {
       "file": "abema-id.xml",
-      "slots": 7123,
-      "raw_total": 14246,
-      "unique_after_dedup": 7080,
-      "dedup_removed": 7166,
-      "dedup_percent": 50.3,
-      "total_unique": 7080,
-      "cached_before": 6051,
+      "slots": 7194,
+      "raw_total": 7194,
+      "unique_after_dedup": 3830,
+      "dedup_removed": 3364,
+      "dedup_percent": 46.8,
+      "total_unique": 3830,
+      "cached_before": 3610,
       "batch_budget": 120,
       "translated_now": 120,
-      "remaining_after_run": 909,
-      "coverage_pct": 87.2,
-      "elapsed_sec": 130.3
+      "remaining_after_run": 100,
+      "coverage_pct": 97.4,
+      "elapsed_sec": 126.0
     }
   }
 }
