@@ -1,50 +1,50 @@
 {
-  "generated_at_utc": "2026-12-25T07:04:10.315140+00:00",
+  "generated_at_utc": "2026-12-25T08:54:17.734706+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
   "channels": 64,
   "catchup_slots": {
     "file": "catchup_slots.json",
     "updated": true,
-    "slots_count": 6757,
+    "slots_count": 6768,
     "channels_count": 62,
-    "slots_hash": "cad208f0e3422e379ffb32c934050cea8f573ff391a4294326813fb06e039ea8"
+    "slots_hash": "9bec359530a08fd7fdbffa448a577e576f32ffe0cd8ca80fa1ec5a6aebe27d84"
   },
   "languages": {
     "ja": {
       "file": "abema.xml",
-      "slots": 6757,
+      "slots": 6768,
       "mode": "full"
     },
     "en": {
       "file": "abema-en.xml",
-      "slots": 6757,
-      "raw_total": 13514,
-      "unique_after_dedup": 6736,
-      "dedup_removed": 6778,
-      "dedup_percent": 50.2,
-      "total_unique": 6736,
-      "cached_before": 5879,
+      "slots": 6768,
+      "raw_total": 6768,
+      "unique_after_dedup": 3593,
+      "dedup_removed": 3175,
+      "dedup_percent": 46.9,
+      "total_unique": 3593,
+      "cached_before": 3259,
       "batch_budget": 120,
-      "translated_now": 116,
-      "remaining_after_run": 741,
-      "coverage_pct": 89.0,
-      "elapsed_sec": 74.4
+      "translated_now": 120,
+      "remaining_after_run": 214,
+      "coverage_pct": 94.0,
+      "elapsed_sec": 64.5
     },
     "id": {
       "file": "abema-id.xml",
-      "slots": 6757,
-      "raw_total": 13514,
-      "unique_after_dedup": 6736,
-      "dedup_removed": 6778,
-      "dedup_percent": 50.2,
-      "total_unique": 6736,
-      "cached_before": 5888,
+      "slots": 6768,
+      "raw_total": 6768,
+      "unique_after_dedup": 3593,
+      "dedup_removed": 3175,
+      "dedup_percent": 46.9,
+      "total_unique": 3593,
+      "cached_before": 3266,
       "batch_budget": 120,
       "translated_now": 120,
-      "remaining_after_run": 728,
-      "coverage_pct": 89.2,
-      "elapsed_sec": 132.1
+      "remaining_after_run": 207,
+      "coverage_pct": 94.2,
+      "elapsed_sec": 133.6
     }
   }
 }
