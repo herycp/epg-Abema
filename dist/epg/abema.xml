@@ -37990,6 +37990,11 @@ https://www.winticket.jp/keirin/takeo/racecard/2026122884/races?index=3</desc>
   <desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p59/thumb001.png" />
 </programme>
+<programme channel="lovecomedy-anime" start="20261230083000 +0000" stop="20261230210000 +0000" catchup-id="8conN6L1BUCBif">
+  <title>君に届け #1〜25【無料ビデオ1週間】</title>
+  <desc>黒沼爽子はその見た目から、みんなに「貞子」と呼ばれ恐れられていた。みんなと打ち解けたい爽子にとって、明るく爽やかで常にみんなの中心にいる風早翔太は憧れの人。その憧れの風早から爽子は、終業式の前日に行う肝試しに参加しよう、と誘われたのであった。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/143-43_s1_p1/thumb001.png" />
+</programme>
 <programme channel="drama" start="20261230085000 +0000" stop="20261230100000 +0000" catchup-id="9QBhGpqXJwn551">
   <title>ワカコ酒 S7 第3〜4話【無料1週間】</title>
   <desc>会社からの帰り道、取り壊しが決まっているビルの中にハマグリ専門店を見つけたワカコは早速入ってみる。ハマグリしゃぶしゃぶと日本酒を堪能したワカコは、鍋の中で口を開くハマグリを見て誰かと話したくなり...。</desc>
@@ -39660,6 +39665,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 「超絶トサカにくるぜ！！テメーを、 ブッ倒す！！！」</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/283-36_s1_p1/thumb001.png" />
 </programme>
+<programme channel="lovecomedy-anime" start="20261230210000 +0000" stop="20261231033000 +0000" catchup-id="8coo2u24QkAcnj">
+  <title>君に届け 2ND SEASON #0〜12【無料ビデオ1週間】</title>
+  <desc>降り続く雪の中、バレンタインデーの飾りつけがされた街の喫茶店で、くるみが１人お茶を飲んでいる。中学の時のことや風早のこと、そして爽子のことを思い返していた。いよいよ、明日はバレンタインデー。くるみは、ある決意をもって準備を始めたのだった。（1ST SEASON総集編）</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/143-43_s2_p1/thumb001.png" />
+</programme>
 <programme channel="special-plus" start="20261230210500 +0000" stop="20261230214500 +0000" catchup-id="8g5WwpGMx3cZY3">
   <title>パーラーカチ盛り ABEMA店 #97【2026年厳選回】</title>
   <desc>史上最大規模、史上最大ギャラ！？で開催される
@@ -40748,10 +40758,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>★「ドクターX」最新シリーズ大ヒット記念!シリーズ第1作をAbemaTVで一挙放送!★帝都医科大学付属第三病院・第二外科きっての敏腕ドクター・加地秀樹(勝村政信)が、スーパードクターを紹介するテレビ番組の取材を受ける。加地は“腹腔鏡の魔術師”として番組の中で華々しく紹介され、院長の毒島(伊東四朗)や事務長の金子(室井滋)も満足顔だ。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-2_s0_p4/thumb001.png" />
 </programme>
-<programme channel="doraemon" start="20261231062000 +0000" stop="20261231081000 +0000" catchup-id="9rFfGz29U6qYwy">
-  <title>映画ドラえもん のび太の宇宙小戦争【無料ビデオ1週間】</title>
-  <desc>特撮ビデオの撮影中に、のび太たちは小さなロケットを発見する。それは宇宙の小さな星、ピリカ星の小さな大統領パピが、反乱軍から逃れるために乗ってきたものだった。さらには、パピを追う反乱軍の戦艦も現れたのだ。パピをかくまうのび太たち。しかし、しずかちゃんが反乱軍の人質になってしまい、心を痛めたパピは、ひとりで戦艦の待つ公園に向かった・・・。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-46_s0_p6/thumb001.png" />
+<programme channel="doraemon" start="20261231062000 +0000" stop="20261231081500 +0000" catchup-id="9rFfGz29U6qYwy">
+  <title>映画ドラえもん のび太の宇宙小戦争2021【無料ビデオ1週間】</title>
+  <desc>夏休みのある日。のび太が拾った小さなロケットの中から、手のひらサイズの宇宙人・パピがあらわれる！彼は、宇宙のかなたにある小さな星・ピリカ星の大統領で、反乱軍から逃れるために地球にやってきたという。最初はパピのあまりの小ささに戸惑うドラえもんたちだったが、ひみつ道具‟スモールライト“で自分たちも小さくなって一緒に遊ぶうち、次第に仲良くなっていく。ところが、パピを追って地球にやってきたクジラ型の宇宙戦艦が、パピをとらえるためにドラえもんやのび太たちを攻撃。みんなを巻き込んでしまったことに責任を感じたパピは、ひとり反乱軍に立ち向かおうとするが......。
+大切な友だちと、その故郷を守るため、ドラえもんたちはピリカ星へと出発する！！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-46_s0_p41/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261231062500 +0000" stop="20261231074500 +0000" catchup-id="9B9iKUDAnyero9">
   <title>私はチャン・ボリ！ 第47話</title>
@@ -41022,7 +41033,7 @@ https://www.winticket.jp/keirin/nagoya/racecard/2026123042/races?index=2</desc>
   <desc>省エネを自称する折木奉太郎は高校に入学しても灰色人生を突き進むはずだった。ところが、ソウハさせまい!と千反田えるになし崩し的に古典部に入部させられ・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-7krpy-sgurg_s0_p1/thumb001.png" />
 </programme>
-<programme channel="doraemon" start="20261231081000 +0000" stop="20261231100000 +0000" catchup-id="9xmeh2ThU6RX4j">
+<programme channel="doraemon" start="20261231081500 +0000" stop="20261231100000 +0000" catchup-id="9xmeh2ThU6RX4j">
   <title>ドラえもん #1102〜1108【無料ビデオ1週間】</title>
   <desc>ママの知り合いの家に遊びに行ったのび太は、幼い弟の面倒をよく見る、その家の男の子と比べられ、ママから「うちはひとりっ子だから、わがままでぐうたらで…」などと言われ、悔しくてたまらない。そして、弟のいる気分を味わってみようと考え、タイムマシンで7年前に戻り、3歳の自分を連れてくることに。 さっそく、3歳の自分と一緒に遊ぶのび太。だが、兄弟のように仲良く遊ぶ二人の姿を見たママは、大混乱。最近、物忘れが多くて記憶力に自信がなくなっていたこともあり、自分には二人の子どもがいるのだと思いはじめて…！？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-53_s1_p1102/thumb001.png" />
@@ -41521,10 +41532,11 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=2</des
   <desc>スンジュとの別れ話に納得できないナムジンは、スンジュの部屋のドアをたたき続けるが、悲痛なナムジンの呼びかけにもスンジュは答えようとしない。一方、チャン室長とサンヒョンは、スヒをキャンプに連れ出す。チャン室長はこの旅行を思い出をたどる旅だと言い、スヒも心を開く。スヒはシウの父親との出会いや別れざるを得なかった悲しいいきさつについて2人に語り、今日が彼の命日だと気づく。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-46_s1_p104/thumb001.png" />
 </programme>
-<programme channel="doraemon" start="20261231115000 +0000" stop="20261231134000 +0000" catchup-id="8g5WvbsvAYUebH">
-  <title>映画ドラえもん のび太の宇宙小戦争【無料ビデオ1週間】</title>
-  <desc>特撮ビデオの撮影中に、のび太たちは小さなロケットを発見する。それは宇宙の小さな星、ピリカ星の小さな大統領パピが、反乱軍から逃れるために乗ってきたものだった。さらには、パピを追う反乱軍の戦艦も現れたのだ。パピをかくまうのび太たち。しかし、しずかちゃんが反乱軍の人質になってしまい、心を痛めたパピは、ひとりで戦艦の待つ公園に向かった・・・。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-46_s0_p6/thumb001.png" />
+<programme channel="doraemon" start="20261231115000 +0000" stop="20261231134500 +0000" catchup-id="8g5WvbsvAYUebH">
+  <title>映画ドラえもん のび太の宇宙小戦争2021【無料ビデオ1週間】</title>
+  <desc>夏休みのある日。のび太が拾った小さなロケットの中から、手のひらサイズの宇宙人・パピがあらわれる！彼は、宇宙のかなたにある小さな星・ピリカ星の大統領で、反乱軍から逃れるために地球にやってきたという。最初はパピのあまりの小ささに戸惑うドラえもんたちだったが、ひみつ道具‟スモールライト“で自分たちも小さくなって一緒に遊ぶうち、次第に仲良くなっていく。ところが、パピを追って地球にやってきたクジラ型の宇宙戦艦が、パピをとらえるためにドラえもんやのび太たちを攻撃。みんなを巻き込んでしまったことに責任を感じたパピは、ひとり反乱軍に立ち向かおうとするが......。
+大切な友だちと、その故郷を守るため、ドラえもんたちはピリカ星へと出発する！！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-46_s0_p41/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261231120000 +0000" stop="20261231125600 +0000" catchup-id="9xmejmR9NBiyzF">
   <title>ひみつのスピ会#5：加護亜依の衝撃予知夢&amp;収入倍増！？ひみつの財布術</title>
@@ -42401,6 +42413,13 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>最新ニュースやホットな芸能情報満載のエンタメニュースをお届け。キャスターには現役大学生らも登場します。早く起きた朝に、通勤・通学前に、手軽にチェック！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p300/thumb001.png" />
 </programme>
+<programme channel="00s-anime-1" start="20261231190000 +0000" stop="20261231220000 +0000" catchup-id="8coo3CZZ5rfFef">
+  <title>アイシールド２１ #31〜36【無料ビデオ1週間】</title>
+  <desc>泥門デビルバッツ全員が参加を決めたデス・マーチ。それはアメリカを横断して2000kmを走り抜くという過酷すぎる特訓だった。
+どぶろくに致命的な弱点があると告げられたセナは、秋大会までの40日間でその弱点を克服するため走り出すのだった。
+一方その頃日本では、NASAエイリアンズのパンサーが、富士山で単身高地トレーニングを行う王城ホワイトナイツの進へ勝負を挑んでいた…</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-24_s1_p31/thumb001.png" />
+</programme>
 <programme channel="sponge-bob" start="20261231190000 +0000" stop="20261231223000 +0000" catchup-id="9QBhwcvPUUrS2B">
   <title>スポンジ・ボブ Season4 第14〜20話</title>
   <desc>&lt;休暇なんて大嫌い&gt;カーニさんのもとへフライ料理労働組合から通知が届いた。内容は、フライ料理人のスポンジ・ボブの有給休暇がたまりすぎているため、休暇を取らなければ罰金を支払えというもの。そこで休暇を取ることになったスポンジ・ボブ。&lt;カツラはカッコいい!&gt;ロックバンドの「ネッド&amp;ニードルフィッシュ」のメンバー ネッドは、実はカツラ。ツアー中、バスに乗っていた他のメンバーたちからカツラのことをからかわれ、取り合いになった。</desc>
@@ -42810,6 +42829,11 @@ LTに入れて後を追う天羽希純
   <title>ポケットモンスター アドバンスジェネレーション #186〜192【無料1週間】</title>
   <desc>ついにフェンネル谷にたどりつき、バトルピラミッドに再バトルを挑むサトシ。しかし、ジンダイが忙しいためバトルは翌日へ持ち越しとなる。すぐ近くのポケモンセンターに向かったサトシたちは、ポケモンバトル好きなジョーイさんに歓迎される。しかもなんと、ジョーイさんがサトシの練習バトルの相手もするという！練習バトルといいながらも、ジョーイさんとパートナーのラッキーのたくみなコンビネーションにピンチとなるサトシ。果たして、これで明日のジンダイ戦に勝てるのか！？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-25_s1_p186/thumb001.png" />
+</programme>
+<programme channel="00s-anime-1" start="20261231220000 +0000" stop="20270101020000 +0000" catchup-id="8cooi1FcK8dgij">
+  <title>頭文字[イニシャル]D Second Stage #6〜13【無料ビデオ1週間】</title>
+  <desc>ミスファイアリングシステムを搭載した京一のエヴォ3はコーナーからの立ち上がりで目覚ましい速度を披露。S字のカウンターアタックでハチロクを抜き去った。続く直線でさらに差を広げようとするエヴォ3。対する拓海は必死に追いすがるべく、アクセルを踏み込む。いつもなら拓海の動きにハチロクは応えてくれるはずだった。ところが突然、エンジンルームから異音が鳴り響き、白煙を噴き上げたハチロクは動きを止めてしまった……。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-49_s2_p6/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261231220000 +0000" stop="20270101020000 +0000" catchup-id="8g5Wxj1pDKcVvw">
   <title>男磨きハウス2 #1~5【2026年人気バラエティ】</title>
@@ -43266,6 +43290,12 @@ https://www.winticket.jp/keirin/kishiwada/racecard/2026123156/races?index=2</des
   <desc>お酒を飲みながら口論しているとホシ・ウジ編で暴露された、エスクプスとミンギュが参戦。違うようで似ているところもあるみたい?兄弟のような仲の良さが伝わる2人のトークをお見逃しなく!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-51_s1_p9/thumb001.png" />
 </programme>
+<programme channel="00s-anime-1" start="20270101020000 +0000" stop="20270101030000 +0000" catchup-id="9HnMBSYZqhm4Wb">
+  <title>銀魂 #48〜49【無料ビデオ1週間】</title>
+  <desc>「似てる二人は喧嘩する」真選組に仲間を捕らえられ、報復のため土方を狙う八虎留三兄弟。オフの日を狙い、定食屋で飯を食う土方の隣に座る三男だが…。
+「何であれやるからには負けちゃダメ」子供たちと一緒に缶蹴りで遊ぶ神楽。しかし、ムキになって遊ぶ神楽に子供たちはついて行けず、遊ぶのを止めてしまい…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-20xc-mkyminy_s0_p48/thumb001.png" />
+</programme>
 <programme channel="commercial" start="20270101020000 +0000" stop="20270101030000 +0000" catchup-id="DGzwWBC9641oWf">
   <title>CM</title>
   <desc>ABEMAで掲載されているCMを放送します。</desc>
@@ -43385,15 +43415,21 @@ AGFCからは会長・井阪が参加。強いうねりと強風に耐えつつ�
   <desc>サトシたちは、&quot;大地の剣&quot;と呼ばれる城を中心に広がる街、アイントオークにやってきた。そこで、人やポケモンにふしぎなパワーを与えることのできる幻のポケモン・ビクティニにと出会い、仲良くなる。しかし、大地の民の末裔、ドレッドが、ビクティニのパワーを利用しようと企み、サトシがレシラムとともに戦う。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-8_s2_p15/thumb001.png" />
 </programme>
-<programme channel="doraemon" start="20270101024000 +0000" stop="20270101043000 +0000" catchup-id="8g5WydupK1QwHq">
-  <title>映画ドラえもん のび太の宇宙小戦争【無料ビデオ1週間】</title>
-  <desc>特撮ビデオの撮影中に、のび太たちは小さなロケットを発見する。それは宇宙の小さな星、ピリカ星の小さな大統領パピが、反乱軍から逃れるために乗ってきたものだった。さらには、パピを追う反乱軍の戦艦も現れたのだ。パピをかくまうのび太たち。しかし、しずかちゃんが反乱軍の人質になってしまい、心を痛めたパピは、ひとりで戦艦の待つ公園に向かった・・・。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-46_s0_p6/thumb001.png" />
+<programme channel="doraemon" start="20270101024000 +0000" stop="20270101043500 +0000" catchup-id="8g5WydupK1QwHq">
+  <title>映画ドラえもん のび太の宇宙小戦争2021【無料ビデオ1週間】</title>
+  <desc>夏休みのある日。のび太が拾った小さなロケットの中から、手のひらサイズの宇宙人・パピがあらわれる！彼は、宇宙のかなたにある小さな星・ピリカ星の大統領で、反乱軍から逃れるために地球にやってきたという。最初はパピのあまりの小ささに戸惑うドラえもんたちだったが、ひみつ道具‟スモールライト“で自分たちも小さくなって一緒に遊ぶうち、次第に仲良くなっていく。ところが、パピを追って地球にやってきたクジラ型の宇宙戦艦が、パピをとらえるためにドラえもんやのび太たちを攻撃。みんなを巻き込んでしまったことに責任を感じたパピは、ひとり反乱軍に立ち向かおうとするが......。
+大切な友だちと、その故郷を守るため、ドラえもんたちはピリカ星へと出発する！！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-46_s0_p41/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20270101025000 +0000" stop="20270101045000 +0000" catchup-id="9xmeh2ZBkLWnMD">
   <title>R U Next？ #1【独占配信】</title>
   <desc>ENHYPENを輩出し、大きな反響を集めた「I-LAND」に続き、HYBE LABELS傘下のBELIFT LABが手掛ける次世代グローバルガールグループデビューサバイバルプログラム「R U Next?」！デビューを夢見る参加者たちがHYBEのカリキュラムの中でトレーニングを受け、可能性、表現力、ジャンル消化力、専門性、差別性、創造性、スター性など計7つのラウンドコンテストを1つずつ通過し、自分の潜在力とスター性を証明していく。TOMORROW X TOGETHER、ENHYPEN、NewJeans、LE SSERAFIMなど多くの大人気アイドルグループを誕生させたHYBE LABELSから、次世代グローバルガールズグループとしてデビューするのは果たして誰なのか…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/553-4_s1_p1/thumb001.png" />
+</programme>
+<programme channel="00s-anime-1" start="20270101030000 +0000" stop="20270101040000 +0000" catchup-id="9HnM7CeBpuAVqh">
+  <title>銀魂 2年目 #50〜51【無料ビデオ1週間】</title>
+  <desc>どさくさに紛れて、なんとなくなだれこんじゃった感じの銀魂二年目。低視聴率、放送枠移動、苦情殺到…思い返したくもない過去といつ訪れるかわからない打ち切りに頭を抱える万事屋。銀時は二年目を機にテコイレしようと思い立つ。タイトル変更からストーリー刷新まで、あり得なさそうなネタを羅列する新八、神楽。しかし、どれも今一つピンとこない。そんな中、噂を聞きつけた人々が万事屋を訪れ、自分の案を披露し始める…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-21iyycernntt_s0_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20270101030000 +0000" stop="20270101040000 +0000" catchup-id="DGzxAytCKKzEaj">
   <title>CM</title>
@@ -43550,6 +43586,11 @@ CSIのメンバー全員で現場に向かう。ハイウエイをくまなく�
   <desc>その事件は何の前触れもなく起きた。京都で侠和会の組員が銃撃されたのだ。侠和会が統一を果たしたはずの関西で起きたこの銃撃事件は、氷室(本宮泰風)たちにも大きな衝撃を与えた。神戸で緊急の執行部会を行うため、慌ただしく支度をしていた氷室と田村(山口祥行)だったが、氷室組を訪れてきた八曲署の黒岩(寺島進)によって足止めされることに。黒岩によると、特捜班の松宮(本郷弦)は今回の事件は侠和会の内部抗争と考えているというのだ。内部抗争を疑われたのは、林田(江原シュウ)と神山(山崎直樹)が京都の土地の再開発の件でぶつかったことが原因だと知った氷室と田村は京都へ向かうことに。その地域には様々な人の思いが複雑に絡まり合っていた...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p65/thumb001.png" />
 </programme>
+<programme channel="00s-anime-1" start="20270101040000 +0000" stop="20270101070000 +0000" catchup-id="8conNhTLpRJ9om">
+  <title>家庭教師ヒットマンREBORN！ #31〜36【無料ビデオ1週間】</title>
+  <desc>上陸したマフィアランドは、遊園地や海水浴ができる浜辺などが存在するリゾートアイランドだった。マフィア絡みと知り最初は嫌がっていたツナだったが、島の様子とみんなの楽しそうな笑顔に警戒心を解く。だが、リボーンに入島手続きが必要だと言われ、代表者にされていたツナが渋々受付に向かうと、マフィア審査を受けさせられてしまう。審査内容は、何とワイロの渡し方！当然不合格だったツナは、裏マフィアランドに連れて行かれることに。そこには、リボーンと昔なじみの赤ん坊、コロネロがいた。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/171-8_s1_p31/thumb001.png" />
+</programme>
 <programme channel="drama-3" start="20270101040000 +0000" stop="20270101070000 +0000" catchup-id="AFJfjSGD2pQrij">
   <title>ライ・トゥ・ミー 嘘の瞬間 Season 1 第1〜3話</title>
   <desc>カル・ライトマン博士は世界屈指の嘘の専門家で、顔の表情と無意識のしぐさを研究し、人が嘘をついているかどうかやその理由を知る。彼は臨床心理学者と組み、警察・政府機関や、真実を求めるなかで障害に当たった個人の人々を手助けする機関を立ち上げる。初期の案件の一つに敬虔なエホバの証人信者一家の息子のものがあった。</desc>
@@ -43629,15 +43670,15 @@ KING陸斗 vs 大久保祐
 若きエース・岩佐歩夢と野尻智紀ら日本屈指の猛者たちが激突!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/634-4_s10_p1/thumb001.png" />
 </programme>
-<programme channel="doraemon" start="20270101043000 +0000" stop="20270101062000 +0000" catchup-id="8g5WvHaoF3rZgb">
-  <title>ドラえもん #1115〜1121【無料ビデオ1週間】</title>
-  <desc>亡くなったおばあちゃんの形見で、ママが大切にしている指輪をこっそり持ち出し、失くしてしまったのび太。力を落とすのび太を見かねたドラえもんは、失したものの形を思い浮かべてボタンを押すと、手元に戻ってくる『なくし物とりよせ機』を取り出す。 指輪を取り戻すことができたのび太は、ママに捨てられたマンガ本、昔のオモチャなどを次々と取りよせる。一方のママは、自分が指輪を失くしてしまったのだと思い込み、大あわて。財布がなくなったとウソをついて、ドラえもんからなくし物とりよせ機を借り、指輪を取り戻すが…！？</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-53_s1_p1115/thumb001.png" />
-</programme>
 <programme channel="bungosd" start="20270101043000 +0000" stop="20270101100000 +0000" catchup-id="9HhvEnhqHmLdAo">
   <title>文豪ストレイドッグス 第5シーズン #51〜61【TVアニメ10周年記念】</title>
   <desc>ニューヨークの市街地で、天空カジノのテロ摘発で発見されたものと同一の硬貨爆弾が爆発。いつ、どこで、同様の事件が起きるかもしれない。そんな悲惨なニュースを、病室の寝台から眺めることしかできない国木田に、条野は非情な取り引きを持ちかける。その頃、敦は「天人五衰」から「白紙の本」の頁を奪い返す唯一の手掛かりであったシグマを失った絶望から立ち上がろうとするも、原因不明の昏睡に陥ってしまう。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
+</programme>
+<programme channel="doraemon" start="20270101043500 +0000" stop="20270101062000 +0000" catchup-id="8g5WvHaoF3rZgb">
+  <title>ドラえもん #1115〜1121【無料ビデオ1週間】</title>
+  <desc>亡くなったおばあちゃんの形見で、ママが大切にしている指輪をこっそり持ち出し、失くしてしまったのび太。力を落とすのび太を見かねたドラえもんは、失したものの形を思い浮かべてボタンを押すと、手元に戻ってくる『なくし物とりよせ機』を取り出す。 指輪を取り戻すことができたのび太は、ママに捨てられたマンガ本、昔のオモチャなどを次々と取りよせる。一方のママは、自分が指輪を失くしてしまったのだと思い込み、大あわて。財布がなくなったとウソをついて、ドラえもんからなくし物とりよせ機を借り、指輪を取り戻すが…！？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-53_s1_p1115/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20270101044500 +0000" stop="20270101061500 +0000" catchup-id="A5XgTjXzUtF8C7">
   <title>明日も晴れ 第1〜2話【今日のイチオシ！】</title>
@@ -43843,6 +43884,13 @@ AGFCからは会長・井阪が参加。強いうねりと強風に耐えつつ�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48009/thumb001.png" />
+</programme>
+<programme channel="00s-anime-1" start="20270101070000 +0000" stop="20270101100000 +0000" catchup-id="8coo3W9Q3hGasq">
+  <title>アイシールド２１ #31〜36【無料ビデオ1週間】</title>
+  <desc>泥門デビルバッツ全員が参加を決めたデス・マーチ。それはアメリカを横断して2000kmを走り抜くという過酷すぎる特訓だった。
+どぶろくに致命的な弱点があると告げられたセナは、秋大会までの40日間でその弱点を克服するため走り出すのだった。
+一方その頃日本では、NASAエイリアンズのパンサーが、富士山で単身高地トレーニングを行う王城ホワイトナイツの進へ勝負を挑んでいた…</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-24_s1_p31/thumb001.png" />
 </programme>
 <programme channel="80s-anime-1" start="20270101070000 +0000" stop="20270101110000 +0000" catchup-id="8conMB3DN5rBCK">
   <title>一休さん #54〜61【無料ビデオ1週間】</title>
@@ -44247,6 +44295,11 @@ YouTubeで「【アニメ】あたしンち公式チャンネル」と検索！<
   <title>木更津キャッツアイ 日本シリーズ</title>
   <desc>21歳にして余命半年と宣告されたぶっさん(岡田准一)。死の淵から甦って半年が過ぎたが、相変わらず野球にビールに明け暮れるいつもと変わらない毎日を送っている。だがこの夏、大規模なロックフェスティバルが木更津で開催されることに。そして、出演アーティスト・氣志團(氣志團)の推薦で、キャッツのメンバーもぶっさん作詞作曲のラブソングをひっさげ参加が決定する。そんな中、みんなの前に死んだはずのオジー(古田新太)が突然現れ、キャッツたちは大騒ぎ。そして、山口先輩(山口智充)は出所した猫田(阿部サダヲ)を店長に木更津ホールを韓国パブに改装。そこで働く韓国人・ユッケ(ユンソナ)と出会ったぶっさんは、ひょんなことから一緒に伝説の赤い橋を彼女と渡り、ふたりは急接近する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-1272_s1_p1/thumb001.png" />
+</programme>
+<programme channel="00s-anime-1" start="20270101100000 +0000" stop="20270101140000 +0000" catchup-id="8conP13BnFuV2w">
+  <title>頭文字[イニシャル]D Second Stage #6〜13【無料ビデオ1週間】</title>
+  <desc>ミスファイアリングシステムを搭載した京一のエヴォ3はコーナーからの立ち上がりで目覚ましい速度を披露。S字のカウンターアタックでハチロクを抜き去った。続く直線でさらに差を広げようとするエヴォ3。対する拓海は必死に追いすがるべく、アクセルを踏み込む。いつもなら拓海の動きにハチロクは応えてくれるはずだった。ところが突然、エンジンルームから異音が鳴り響き、白煙を噴き上げたハチロクは動きを止めてしまった……。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-49_s2_p6/thumb001.png" />
 </programme>
 <programme channel="bungosd" start="20270101100000 +0000" stop="20270101153000 +0000" catchup-id="9HhvCNM1MKFgMm">
   <title>文豪ストレイドッグス 第5シーズン #51〜61【TVアニメ10周年記念】</title>
@@ -44724,6 +44777,12 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>突如、謎の男に襲われた一ノ瀬四季。養父の剛志に連れられて逃げる中、出生の秘密を告げられる。実は四季は“鬼”の血を継ぐ存在であり、“桃太郎”の血を継ぐ者たち“桃太郎機関”に狙われているのだと――。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/675-7_s1_p1/thumb001.png" />
 </programme>
+<programme channel="00s-anime-1" start="20270101140000 +0000" stop="20270101150000 +0000" catchup-id="AFJf37dujv2VLB">
+  <title>銀魂 #48〜49【無料ビデオ1週間】</title>
+  <desc>「似てる二人は喧嘩する」真選組に仲間を捕らえられ、報復のため土方を狙う八虎留三兄弟。オフの日を狙い、定食屋で飯を食う土方の隣に座る三男だが…。
+「何であれやるからには負けちゃダメ」子供たちと一緒に缶蹴りで遊ぶ神楽。しかし、ムキになって遊ぶ神楽に子供たちはついて行けず、遊ぶのを止めてしまい…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-20xc-mkyminy_s0_p48/thumb001.png" />
+</programme>
 <programme channel="commercial" start="20270101140000 +0000" stop="20270101150000 +0000" catchup-id="DGzwSEcfTLAz63">
   <title>CM</title>
   <desc>ABEMAで掲載されているCMを放送します。</desc>
@@ -44820,6 +44879,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>夜桜さんちの大作戦　第2期 #51・見逃し放送</title>
   <desc>皮下 真率いる犯罪組織・タンポポを殲滅し「夜桜前線」を見事完遂。さらに太陽と六美の結婚披露宴も無事に行われ、平穏な日常を送っていた夜桜家…だったが、新たな任務が発生――!?ある日、太陽は夢の中で夜桜家初代当主の夜桜つぼみと対話する。彼女が告げたのは「私を殺して」という願いと、２つの必要なもの。つぼみの言葉に従い、そのカギを握る皮下との接触をするため太陽は銀級スパイ試験に挑戦するが、「今年の合格者は０」と噂される最凶試験官たちが待ち受ける！そしていよいよ、動き出したのは不敵な笑みを浮かべる六美たちの父・夜桜 百。謎に包まれた彼の目的とは!?夜桜家に降りかかる様々な事件！試されるのは家族の絆!!TVアニメ『夜桜さんちの大作戦』新章、作戦開始!!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-60_s2_p51/thumb001.png" />
+</programme>
+<programme channel="00s-anime-1" start="20270101150000 +0000" stop="20270101160000 +0000" catchup-id="AFJf4e12S96ivK">
+  <title>銀魂 2年目 #50〜51【無料ビデオ1週間】</title>
+  <desc>どさくさに紛れて、なんとなくなだれこんじゃった感じの銀魂二年目。低視聴率、放送枠移動、苦情殺到…思い返したくもない過去といつ訪れるかわからない打ち切りに頭を抱える万事屋。銀時は二年目を機にテコイレしようと思い立つ。タイトル変更からストーリー刷新まで、あり得なさそうなネタを羅列する新八、神楽。しかし、どれも今一つピンとこない。そんな中、噂を聞きつけた人々が万事屋を訪れ、自分の案を披露し始める…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-21iyycernntt_s0_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20270101150000 +0000" stop="20270101160000 +0000" catchup-id="DGzx73Jigc9RA7">
   <title>CM</title>
@@ -45046,6 +45110,11 @@ CSIのメンバー全員で現場に向かう。ハイウエイをくまなく�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48018/thumb001.png" />
+</programme>
+<programme channel="00s-anime-1" start="20270101160000 +0000" stop="20270101190000 +0000" catchup-id="8coo3ojF1Xsv71">
+  <title>家庭教師ヒットマンREBORN！ #31〜36【無料ビデオ1週間】</title>
+  <desc>上陸したマフィアランドは、遊園地や海水浴ができる浜辺などが存在するリゾートアイランドだった。マフィア絡みと知り最初は嫌がっていたツナだったが、島の様子とみんなの楽しそうな笑顔に警戒心を解く。だが、リボーンに入島手続きが必要だと言われ、代表者にされていたツナが渋々受付に向かうと、マフィア審査を受けさせられてしまう。審査内容は、何とワイロの渡し方！当然不合格だったツナは、裏マフィアランドに連れて行かれることに。そこには、リボーンと昔なじみの赤ん坊、コロネロがいた。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/171-8_s1_p31/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20270101160000 +0000" stop="20270101190000 +0000" catchup-id="AFJezgzgApbcE3">
   <title>ライ・トゥ・ミー 嘘の瞬間 Season 1 第1〜3話</title>
@@ -45375,6 +45444,11 @@ https://abema.tv/video/title/634-4
   <desc>カフェを営む亮介(松坂桃李)の日常はある日突然崩れ去った。男手ひとつで育ててくれた父親が余命わずかと診断され、結婚を控えていた千絵(清野菜名)はこつ然と姿を消してしまったのだ。新しい家族を作ろうとしていた矢先の出来事を受けとめきれない亮介は、実家の押し入れで一冊のノートと巡り会う。「ユリゴコロ」と書かれたそのノートに書かれていたのは、美紗子と名乗る女(吉高由里子)の手記。人を殺めることでしか自分の生きる世界と繋がることができない女性の衝撃的な告白だった。そんな美紗子もやがて洋介(松山ケンイチ)と運命的な出会いをし、「愛」というこれまで知る由もなかった感情に触れることとなる。しかしそれはさらなる悲劇の幕開けにすぎなかった。自らの失意の中、美紗子の人生の奥深くに触れていくにつれ、次第にその物語が創作だとは思えなくなる亮介。いったい誰が、何のためにこれを書いたのか。なぜ自分はこれほどまでにこの手記に惹かれるのか。そして機を待っていたかのように、千絵のかつての同僚だったという細谷(木村多江)が、千絵からの伝言を手に亮介の前に現れた...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/122-16_s0_p1/thumb001.png" />
 </programme>
+<programme channel="00s-anime-1" start="20270101190000 +0000" stop="20270101220000 +0000" catchup-id="8conPJd2k6WpG7">
+  <title>アイシールド２１ #37〜42【無料ビデオ1週間】</title>
+  <desc>泥門デビルバッツがアメリカでデス･マーチをしている間、富士山で合宿を続けていた王城ホワイトナイツ。自らの才能のなさに苦悩する桜庭は、その苦悩をふっきるかのようにひたすら練習に励んでいた。しかし、練習に励めば励むほど感じるのは進との力の差ばかり。思いつめた桜庭がとった意外な行動とは！？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-24_s1_p37/thumb001.png" />
+</programme>
 <programme channel="abema-news" start="20270101190000 +0000" stop="20270101220000 +0000" catchup-id="A24rxDPmNDjewZ">
   <title>ABEMA NEWS　お出かけ前に最新ニュースをチェック</title>
   <desc>最新ニュースやホットな芸能情報満載のエンタメニュースをお届け。キャスターには現役大学生らも登場します。早く起きた朝に、通勤・通学前に、手軽にチェック！</desc>
@@ -45666,6 +45740,12 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48024/thumb001.png" />
 </programme>
+<programme channel="00s-anime-1" start="20270101220000 +0000" stop="20270102000000 +0000" catchup-id="8coo47K5yNVFLB">
+  <title>頭文字[イニシャル]D Third Stage【無料ビデオ1週間】</title>
+  <desc>若者たちはそれぞれの思いを胸に、新たに旅立つ…
+「オレたちの県外遠征チームに加わらないか？」。拓海の元に走り屋チーム・レッドサンズのリーダー高橋涼介が訪れた。即答できずに悩む拓海。そんなとき、SW20を駆る男、小柏カイが現れ拓海にバトルを迫る。数々のバトルを経験し、人間としても成長をしていく拓海。卒業を間近に控え、なつきが大切な人であることに気づいた拓海は、自分の素直な気持ちを伝える。そして、春。拓海はひとつの結論を下した…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-49_s3_p1/thumb001.png" />
+</programme>
 <programme channel="drama-4" start="20270101220000 +0000" stop="20270102000000 +0000" catchup-id="AFJf384wmW2n1u">
   <title>警視庁・捜査一課長 S6 第10話【無料2日間】</title>
   <desc>「一課長、“殺し”です――」。小山田大介管理官(金田明夫)からいつになくシンプルな報告を受けた警視庁捜査一課長・大岩純一(内藤剛志)は、胸騒ぎを覚えながらも臨場する。
@@ -45946,6 +46026,14 @@ https://abema.tv/video/title/634-4
   <desc>京都駅前の土地の再開発を巡って起こった事件は、氷室(本宮泰風)と田村(山口祥行)も現地に赴く事態に。そんな最中、渦中にある土地の自治会長であり、玲子(荒井玲良)の父である健次郎(佐戸井けん太)が撃たれて死亡してしまう。駆け付けた兵庫県警の手越(曽根悠多)に玲子は「侠和会に殺された!」と訴え、氷室と田村はそれぞれ手越と黒岩(寺島進)に事情聴取されることに。玲子とは実の姉妹のように育った美南(飛鳥凛)は、複雑な想いでいた。一方関東では丸神会岡田連合会長・岡田(松村雄基)が出所。血気盛んな岡田は氷室と田村が不在なこの機会に侠和会を潰そうと意気込み、丸神会に緊張が走る。ところが三田はそれを制止。その頃侠和会でも、川谷が丸神会とぶつかることは避けるよう指示していた。さまざまな想いが絡み合い、事態は深刻化していくことに。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p66/thumb001.png" />
 </programme>
+<programme channel="00s-anime-1" start="20270102000000 +0000" stop="20270102010000 +0000" catchup-id="8conPcCshw89VH">
+  <title>頭文字[イニシャル]D Extra Stage【無料ビデオ1週間】</title>
+  <desc>TV版にも登場し、ファンから絶大な支持を集めている美少女コンビ真子&amp;沙雪を主人公に描くオリジナルストーリー。
+彼女達の出逢いから、“碓氷峠最速”と呼ばれるに到るまでの二人の知られざる過去に迫る。
+長年の謎“何故、青いシルエイティーなのか?が遂に明かされるなど、
+原作でも一切触れられなかったエピソードだけに、ファンにはこたえられない内容!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-50_s1_p1/thumb001.png" />
+</programme>
 <programme channel="commercial" start="20270102000000 +0000" stop="20270102010000 +0000" catchup-id="DGzv7Xz5tJ47dR">
   <title>CM</title>
   <desc>ABEMAで掲載されているCMを放送します。</desc>
@@ -46011,6 +46099,13 @@ https://abema.tv/video/title/634-4
 　ガッカリしているしずかをかわいそうに思ったのび太は、「ボクがハワイにつれていってあげる！」と約束する。ところが、あてにしていた『どこでもドア』は調子が悪く、修理に出したばかりだとわかる。
 　「そんなにどこでもドアがほしいなら、自分で作ってみる？」。こまっているのび太を見て、ドラえもんが取りだしたのは、『ハツメイカー』。なんと、ほしいひみつ道具を注文すると、その作り方を教えてくれる道具だという。のび太はさっそく、どこでもドアを作ろうとするが…!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-53_s1_p1130/thumb001.png" />
+</programme>
+<programme channel="00s-anime-1" start="20270102010000 +0000" stop="20270102020000 +0000" catchup-id="8coo4QtvwD6aZM">
+  <title>頭文字[イニシャル]D Battle Stage【無料ビデオ1週間】</title>
+  <desc>あの衝撃バトルシーンがさらにリアルな３DCGで蘇る！
+First StageからThird Stageまでの17バトルをリメイク。
+全新曲のユーロビートにのせて一気に回顧！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-50_s1_p2/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20270102010000 +0000" stop="20270102020000 +0000" catchup-id="9HhvEobZ7GUAfy">
   <title>ABEMA NEWS　最新ニュース＆注目会見を速報</title>
@@ -46169,6 +46264,11 @@ https://www.winticket.jp/keirin/kishiwada/racecard/2026123156/races?index=3</des
 カードだけでは決まらない、究極の心理戦。
 果たして山添は、モンスターの牙城を崩せるのか。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2077_s1_p1/thumb001.png" />
+</programme>
+<programme channel="00s-anime-1" start="20270102020000 +0000" stop="20270102040000 +0000" catchup-id="AFJf11SnRVDqDh">
+  <title>銀魂 2年目 #52〜55【無料ビデオ1週間】</title>
+  <desc>捕らえたお房に対し、勘七郎の行方を問い詰める賀兵衛。そこに、似蔵に追われた新八と神楽がなだれ込んだ。彼らの姿を見てもなお、お房への追及の手をゆるめない賀兵衛に、神楽が煙幕を張り、その隙にお房を助けて身を潜める新八たち。しかし、盲目の似蔵の前には煙幕も役に立たず、あっさりと追い詰められてしまう。一方銀時は、勘七郎を連れ、橋田屋敷へと乗り込むが、アポがないために社長＝賀兵衛に取り次いで貰えないでいた。エレベーターホールに追い詰められた新八たちに似蔵の刃が迫る中、どうにか受付を突破した銀時と勘七郎もエレベーターに乗り込む…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-21iyycernntt_s0_p3/thumb001.png" />
 </programme>
 <programme channel="anime-special-3" start="20270102020000 +0000" stop="20270102080000 +0000" catchup-id="8conN6S5s4iqT5">
   <title>モブサイコ100 Ⅲ #1〜12</title>
@@ -46444,6 +46544,11 @@ https://abema.tv/video/title/634-4
   <title>ライ・トゥ・ミー 嘘の瞬間 Season 1 第4〜5話</title>
   <desc>格式ある結婚式で、ライトマンとチームは韓国大使の暗殺を阻止すべく動く。別の一人が撃たれた時、ライトマンは長年の家族の秘密を暴き、暗殺者を特定するため嘘をつく。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1487_s1_p4/thumb001.png" />
+</programme>
+<programme channel="00s-anime-1" start="20270102040000 +0000" stop="20270102070000 +0000" catchup-id="8conPunifmjUiT">
+  <title>家庭教師ヒットマンREBORN！ #37〜42【無料ビデオ1週間】</title>
+  <desc>独力で特訓を開始した獄寺。だが、無茶な遣り方を続け自らでピンチを招いてしまう。見かねたツナがやめさせようとするが、物陰で見守っていたシャマルがそれを制止した。「オレに見えてなかったのは……自分の命だ……」シャマルが家庭教師を拒んだ理由は、獄寺が自分の命を軽く扱っていたから。家光の助言により、獄寺はそのことに気づく。一部始終を見ていたシャマルは漸く獄寺を受け入れ、家庭教師を引き受けたのだった。一方その頃、山本は父・剛から『時雨蒼燕流』を継承し、了平はコロネロから技を伝授されていた。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/171-8_s2_p37/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20270102040000 +0000" stop="20270102081000 +0000" catchup-id="9xmeiZ97bfrUwq">
   <title>RISE195</title>
@@ -46732,6 +46837,11 @@ https://abema.tv/video/title/634-4
 キャサリンは、ホレイショが率いるマイアミCSIチームと合流する。
 ラスベガス、マイアミ両CSIチームは臭いに...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-19_s2_p22/thumb001.png" />
+</programme>
+<programme channel="00s-anime-1" start="20270102070000 +0000" stop="20270102100000 +0000" catchup-id="8coo4iUmu3hunX">
+  <title>アイシールド２１ #37〜42【無料ビデオ1週間】</title>
+  <desc>泥門デビルバッツがアメリカでデス･マーチをしている間、富士山で合宿を続けていた王城ホワイトナイツ。自らの才能のなさに苦悩する桜庭は、その苦悩をふっきるかのようにひたすら練習に励んでいた。しかし、練習に励めば励むほど感じるのは進との力の差ばかり。思いつめた桜庭がとった意外な行動とは！？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-24_s1_p37/thumb001.png" />
 </programme>
 <programme channel="80s-anime-1" start="20270102070000 +0000" stop="20270102110000 +0000" catchup-id="8conMnCuHm4qef">
   <title>一休さん #62〜69【無料ビデオ1週間】</title>
@@ -47098,6 +47208,12 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 地球の危機を救う、勇気と友情の大冒険がいま始まる!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-46_s0_p37/thumb001.png" />
 </programme>
+<programme channel="00s-anime-1" start="20270102100000 +0000" stop="20270102120000 +0000" catchup-id="8conQDNZdcLowd">
+  <title>頭文字[イニシャル]D Third Stage【無料ビデオ72時間】</title>
+  <desc>若者たちはそれぞれの思いを胸に、新たに旅立つ…
+「オレたちの県外遠征チームに加わらないか？」。拓海の元に走り屋チーム・レッドサンズのリーダー高橋涼介が訪れた。即答できずに悩む拓海。そんなとき、SW20を駆る男、小柏カイが現れ拓海にバトルを迫る。数々のバトルを経験し、人間としても成長をしていく拓海。卒業を間近に控え、なつきが大切な人であることに気づいた拓海は、自分の素直な気持ちを伝える。そして、春。拓海はひとつの結論を下した…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-49_s3_p1/thumb001.png" />
+</programme>
 <programme channel="boatrace" start="20270102100000 +0000" stop="20270102120000 +0000" catchup-id="9xmehe8i5MKzS3">
   <title>『波乗りSPLASH CAFE 2号店』#40</title>
   <desc>MCの藤森慎吾がボートレース好きが集まるカフェのマスターに扮し、カフェスタッフ（男性アイドル・俳優）や見習いパティシエ（女性タレント）たちとともに、さまざまな企画に挑戦します！
@@ -47385,6 +47501,14 @@ https://abema.tv/video/title/634-4
   <desc>病院を辞めたカン・シヨンは父の友人で刑務所の所長オ・ジョンナムに頼まれ、矯正医官としてバイトすることにする。受刑者が相手でも物怖じしないシヨンだが、急患を前に処置に戸惑っていると、そこにチャ・ヨハンが現れる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-29_s1_p1/thumb001.png" />
 </programme>
+<programme channel="00s-anime-1" start="20270102120000 +0000" stop="20270102130000 +0000" catchup-id="8coo524crtKF1h">
+  <title>頭文字[イニシャル]D Extra Stage【無料ビデオ72時間】</title>
+  <desc>TV版にも登場し、ファンから絶大な支持を集めている美少女コンビ真子&amp;沙雪を主人公に描くオリジナルストーリー。
+彼女達の出逢いから、“碓氷峠最速”と呼ばれるに到るまでの二人の知られざる過去に迫る。
+長年の謎“何故、青いシルエイティーなのか?が遂に明かされるなど、
+原作でも一切触れられなかったエピソードだけに、ファンにはこたえられない内容!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-50_s1_p1/thumb001.png" />
+</programme>
 <programme channel="commercial" start="20270102120000 +0000" stop="20270102130000 +0000" catchup-id="DGzvnwqq3FFD9q">
   <title>CM</title>
   <desc>ABEMAで掲載されているCMを放送します。</desc>
@@ -47503,6 +47627,13 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <title>ちいかわ #195【無料ビデオ1週間】</title>
   <desc>脱獄しておにぎりを頬張るちいかわたち、具で入っていたミートボールを見てオデが心配になり…</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-181_s1_p195/thumb001.png" />
+</programme>
+<programme channel="00s-anime-1" start="20270102130000 +0000" stop="20270102140000 +0000" catchup-id="8conQWxQbSx9Ao">
+  <title>頭文字[イニシャル]D Battle Stage【無料ビデオ72時間】</title>
+  <desc>あの衝撃バトルシーンがさらにリアルな３DCGで蘇る！
+First StageからThird Stageまでの17バトルをリメイク。
+全新曲のユーロビートにのせて一気に回顧！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-50_s1_p2/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20270102130000 +0000" stop="20270102140000 +0000" catchup-id="DGzwTkXtGXDeDu">
   <title>CM</title>
@@ -47657,6 +47788,11 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 
 普段は言えない思いを吐き出して、最後は必ずウララカな気持ちになるトークバラエティ番組、開宴！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2067_s1_p10/thumb001.png" />
+</programme>
+<programme channel="00s-anime-1" start="20270102140000 +0000" stop="20270102160000 +0000" catchup-id="AFJezQEcRaDCZ5">
+  <title>銀魂 2年目 #52〜55【無料ビデオ1週間】</title>
+  <desc>捕らえたお房に対し、勘七郎の行方を問い詰める賀兵衛。そこに、似蔵に追われた新八と神楽がなだれ込んだ。彼らの姿を見てもなお、お房への追及の手をゆるめない賀兵衛に、神楽が煙幕を張り、その隙にお房を助けて身を潜める新八たち。しかし、盲目の似蔵の前には煙幕も役に立たず、あっさりと追い詰められてしまう。一方銀時は、勘七郎を連れ、橋田屋敷へと乗り込むが、アポがないために社長＝賀兵衛に取り次いで貰えないでいた。エレベーターホールに追い詰められた新八たちに似蔵の刃が迫る中、どうにか受付を突破した銀時と勘七郎もエレベーターに乗り込む…。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-21iyycernntt_s0_p3/thumb001.png" />
 </programme>
 <programme channel="conan" start="20270102140000 +0000" stop="20270102173000 +0000" catchup-id="Ae7dvyway5gjRH">
   <title>名探偵コナンseason1 #23〜29【無料ビデオ1週間】</title>
