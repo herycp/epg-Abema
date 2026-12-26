@@ -1,50 +1,50 @@
 {
-  "generated_at_utc": "2026-12-26T05:05:43.336306+00:00",
+  "generated_at_utc": "2026-12-26T07:04:56.007918+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
   "channels": 65,
   "catchup_slots": {
     "file": "catchup_slots.json",
     "updated": true,
-    "slots_count": 7211,
+    "slots_count": 7256,
     "channels_count": 63,
-    "slots_hash": "1d48aaeae5afd10cdc87b08a74c4ce1bcb5b4cc14b02bc8639e9feda08bc12c8"
+    "slots_hash": "5b05c8f9ceb5ac24f18dccfd9a806899ba4f65265ae1a17c48016b77365209ed"
   },
   "languages": {
     "ja": {
       "file": "abema.xml",
-      "slots": 7211,
+      "slots": 7256,
       "mode": "full"
     },
     "en": {
       "file": "abema-en.xml",
-      "slots": 7211,
-      "raw_total": 14422,
-      "unique_after_dedup": 7195,
-      "dedup_removed": 7227,
+      "slots": 7256,
+      "raw_total": 14512,
+      "unique_after_dedup": 7248,
+      "dedup_removed": 7264,
       "dedup_percent": 50.1,
-      "total_unique": 7195,
-      "cached_before": 6817,
+      "total_unique": 7248,
+      "cached_before": 6924,
       "batch_budget": 120,
-      "translated_now": 108,
-      "remaining_after_run": 270,
-      "coverage_pct": 96.2,
-      "elapsed_sec": 113.8
+      "translated_now": 119,
+      "remaining_after_run": 205,
+      "coverage_pct": 97.2,
+      "elapsed_sec": 59.6
     },
     "id": {
       "file": "abema-id.xml",
-      "slots": 7211,
-      "raw_total": 14422,
-      "unique_after_dedup": 7195,
-      "dedup_removed": 7227,
+      "slots": 7256,
+      "raw_total": 14512,
+      "unique_after_dedup": 7248,
+      "dedup_removed": 7264,
       "dedup_percent": 50.1,
-      "total_unique": 7195,
-      "cached_before": 6865,
+      "total_unique": 7248,
+      "cached_before": 6984,
       "batch_budget": 120,
-      "translated_now": 120,
-      "remaining_after_run": 210,
-      "coverage_pct": 97.1,
-      "elapsed_sec": 175.8
+      "translated_now": 115,
+      "remaining_after_run": 149,
+      "coverage_pct": 97.9,
+      "elapsed_sec": 186.6
     }
   }
 }
