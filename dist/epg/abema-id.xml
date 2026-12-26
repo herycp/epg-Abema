@@ -24990,7 +24990,7 @@ Sebuah program yang membuat olahraga semakin menyenangkan!</desc>
 Berdasarkan konsep tersebut, program ramalan cuaca ini menyiarkan informasi cuaca dan udara besok setiap hari. Kami memberikan prakiraan &quot;udara&quot; yang berguna tidak hanya tentang cuaca, tetapi juga tentang keseimbangan suhu dan kelembapan, keindahan, tingkat konsentrasi, dan banyak lagi!
 
 [Disediakan oleh] Industri Daikin</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p239/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p270/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261226110000 +0000" stop="20261226115000 +0000" catchup-id="Ah7rdxtbJ1ehJX">
   <title>Stasiun Berita MINGGUAN Minggu ini yang &quot;wajib dilihat&quot; sekaligus</title>
@@ -25182,6 +25182,14 @@ https://www.winticket.jp/keirin/matsusaka/racecard/2026122447/races?index=3</des
   <desc>Ketika Gu Yi kembali dari rumah orang tuanya di Timur Laut, dia ditanya oleh Yu Duler apakah dia telah mendengar kabar dari Guan Xingxin, dan mengetahui bahwa orang tuanya tidak menyukainya. Di sisi lain, Guan Xingxing marah karena ibunya membatalkan kontrak tanpa izin dan berbicara buruk tentang kekasihnya, sehingga dia kabur dari rumah, namun Yu Dule mendesaknya untuk kembali ke rumah. Suatu hari, Gu Yi dipanggil ke rumah sakit oleh ibunya dan diberitahu kebenaran yang tidak terduga.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-94_s1_p26/thumb001.png" />
 </programme>
+<programme channel="k-world" start="20261226115700 +0000" stop="20261226120000 +0000" catchup-id="9xmehLEb1BGxUo">
+  <title>Prakiraan Udara Daikin 26/12</title>
+  <desc>Kami ingin menghadirkan suasana yang membuat kehidupan masyarakat lebih baik.
+Berdasarkan konsep tersebut, program ramalan cuaca ini menyiarkan informasi cuaca dan udara besok setiap hari. Kami memberikan prakiraan &quot;udara&quot; yang berguna tidak hanya tentang cuaca, tetapi juga tentang keseimbangan suhu dan kelembapan, keindahan, tingkat konsentrasi, dan banyak lagi!
+
+[Disediakan oleh] Industri Daikin</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p270/thumb001.png" />
+</programme>
 <programme channel="abema-anime" start="20261226120000 +0000" stop="20261226123000 +0000" catchup-id="8fwPyDSZPKr9Hy">
   <title>Pernikahan Firefly #12/Siaran Terlewatkan</title>
   <desc>Kotaro mencoba membawa Satoko kembali, dan Shinpei bersumpah tidak akan melepaskannya. Saat perasaan kuat mereka bertabrakan, Satoko menghadapi masa depannya dan mengambil keputusan.</desc>
@@ -25309,10 +25317,26 @@ Apa yang mereka pikirkan dan jalankan sekarang?
 Film menyentuh yang memadukan kepahitan dan kecerahan masa muda dalam balap perahu [A DAY]</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-332_s1_p1/thumb001.png" />
 </programme>
+<programme channel="special-plus" start="20261226125500 +0000" stop="20261226125800 +0000" catchup-id="9QBhHRSpJFqhcs">
+  <title>Prakiraan Udara Daikin 26/12</title>
+  <desc>Kami ingin menghadirkan suasana yang membuat kehidupan masyarakat lebih baik.
+Berdasarkan konsep tersebut, program ramalan cuaca ini menyiarkan informasi cuaca dan udara besok setiap hari. Kami memberikan prakiraan &quot;udara&quot; yang berguna tidak hanya tentang cuaca, tetapi juga tentang keseimbangan suhu dan kelembapan, keindahan, tingkat konsentrasi, dan banyak lagi!
+
+[Disediakan oleh] Industri Daikin</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p270/thumb001.png" />
+</programme>
 <programme channel="abema-anime" start="20261226125700 +0000" stop="20261226130000 +0000" catchup-id="9LviBjDMjiMhVR">
   <title>Chikawa #194 [Video gratis 1 minggu]</title>
   <desc>Hachiware menyuruh Ode untuk melarikan diri bersamanya, dan kemudian Ode kabur dari penjara dengan paksa...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-181_s1_p194/thumb001.png" />
+</programme>
+<programme channel="abema-special" start="20261226125700 +0000" stop="20261226130000 +0000" catchup-id="EoYHKyLHQuZHf5">
+  <title>Prakiraan Udara Daikin 26/12</title>
+  <desc>Kami ingin menghadirkan suasana yang membuat kehidupan masyarakat lebih baik.
+Berdasarkan konsep tersebut, program ramalan cuaca ini menyiarkan informasi cuaca dan udara besok setiap hari. Kami memberikan prakiraan &quot;udara&quot; yang berguna tidak hanya tentang cuaca, tetapi juga tentang keseimbangan suhu dan kelembapan, keindahan, tingkat konsentrasi, dan banyak lagi!
+
+[Disediakan oleh] Industri Daikin</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p270/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261226125800 +0000" stop="20261226140000 +0000" catchup-id="9xmekyB5hkCxXH">
   <title>Uraraka Uraraka #4: Kebenaran di balik kebakaran besar Ryuji &amp; episode pingsan Ammika yang mengejutkan</title>
@@ -25615,7 +25639,7 @@ Sementara itu, Hachisuka mengambil tindakan tegas untuk mencegah &quot;korupsi o
 Berdasarkan konsep tersebut, program ramalan cuaca ini menyiarkan informasi cuaca dan udara besok setiap hari. Kami memberikan prakiraan &quot;udara&quot; yang berguna tidak hanya tentang cuaca, tetapi juga tentang keseimbangan suhu dan kelembapan, keindahan, tingkat konsentrasi, dan banyak lagi!
 
 [Disediakan oleh] Industri Daikin</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p239/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p270/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261226143000 +0000" stop="20261226150000 +0000" catchup-id="9LvhY8LQQSFmGB">
   <title>Strategi untuk dunia lain dimulai dengan Sama, dewi tanpa pengikut #11 [Episode terbaru]</title>
@@ -25666,6 +25690,14 @@ Tomoyuki Matsushita &amp; Tatsuya Murasa &amp; Minoru Narita &amp; Shintomi Kato
 Perwakilan dari kompetisi internasional (Pampashi Swimming &amp; Asian Games tahun ini)
 Perenang pelajar terbaik berkumpul!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/38-465_s10_p2/thumb001.png" />
+</programme>
+<programme channel="mahjong" start="20261226145700 +0000" stop="20261226150000 +0000" catchup-id="91MzsqYweqU2Vm">
+  <title>Prakiraan Udara Daikin 26/12</title>
+  <desc>Kami ingin menghadirkan suasana yang membuat kehidupan masyarakat lebih baik.
+Berdasarkan konsep tersebut, program ramalan cuaca ini menyiarkan informasi cuaca dan udara besok setiap hari. Kami memberikan prakiraan &quot;udara&quot; yang berguna tidak hanya tentang cuaca, tetapi juga tentang keseimbangan suhu dan kelembapan, keindahan, tingkat konsentrasi, dan banyak lagi!
+
+[Disediakan oleh] Industri Daikin</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p270/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261226150000 +0000" stop="20261226153000 +0000" catchup-id="8fwPyX2QMATUX9">
   <title>Pernikahan Firefly #12/Siaran Terlewatkan</title>
@@ -30071,7 +30103,7 @@ Cinta seperti apa yang akan dimiliki keduanya dalam cinta pertama mereka sebagai
 </programme>
 <programme channel="family-anime-2" start="20261227220000 +0000" stop="20261228070000 +0000" catchup-id="8fwPyWKPH4kPRH">
   <title>Dragon Ball Super #1-18 [Video gratis hingga 31 Desember]</title>
-  <desc>魔人ブウとの激闘からしばらくたった地球。悟空は、チチの言いつけで農業をしながらさぼって修業する日々を送っていた。その一方、地球を２度救った事になったミスターサタンは世界平和賞を受賞するが！？</desc>
+  <desc>Bumi, beberapa waktu telah berlalu sejak pertarungan sengit dengan Majin Buu. Goku menghabiskan hari-harinya dengan bersantai dan berlatih sambil bertani atas perintah Chi-Chi. Sementara itu, Tuan Setan, yang telah menyelamatkan Bumi dua kali, memenangkan Hadiah Perdamaian Dunia! ?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227220100 +0000" stop="20261227233000 +0000" catchup-id="AFJf2DeiBYDfDZ">
@@ -32444,7 +32476,7 @@ Apakah ini akan menjadi kemenangan, comeback, atau kemenangan yang sudah lama di
 </programme>
 <programme channel="asia-love-comedy" start="20261228142000 +0000" stop="20261228154000 +0000" catchup-id="9B9iH3r21iKJsh">
   <title>Bisakah aku jatuh cinta padamu secara diam-diam? ? Episode 11 [Dibintangi Seo In Guk]</title>
-  <desc>高校生だということをスヨンに知られてしまったミンソク。自分の気持ちだけを信じてほしいとスヨンを説得するが、ミンソクが高校生だったというショックに加えて、ユアの好きな人もミンソクだったという事実にスヨンは動揺を隠せない。退職願を置いて姿を消したスヨンが気になって、ミンソクは大きなミスをしてしまう。一方、ユアからスヨンが実家にいると聞いたジヌはスヨンを訪ね、そばにいてほしいと気持ちを伝えるが...</desc>
+  <desc>Min-seok mengetahui bahwa Soo-young adalah seorang siswa sekolah menengah. Dia mencoba meyakinkan Soo-young untuk hanya memercayai perasaannya, tapi selain terkejut karena Min-seok adalah seorang siswa sekolah menengah, Soo-young tidak bisa menyembunyikan kekesalannya pada kenyataan bahwa Min-seok juga orang yang disukai Yoo-ah. Min-seok membuat kesalahan besar saat dia mengkhawatirkan Soo-yeon, yang menghilang setelah meninggalkan surat pengunduran dirinya. Sementara itu, Jin-woo mendengar dari Yoo-ah bahwa Soo-young ada di rumah orang tuanya, jadi dia mengunjungi Soo-young dan mengatakan padanya bahwa dia ingin Soo-young berada di sisinya, tapi...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-36_s1_p11/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261228142700 +0000" stop="20261228143000 +0000" catchup-id="9xmek4zVTifQGX">
@@ -32991,7 +33023,7 @@ Ke mana Anda pergi untuk menemukan jawabannya?</desc>
 </programme>
 <programme channel="asia-drama-2" start="20261228185500 +0000" stop="20261228192000 +0000" catchup-id="9B9ivvpo7dEH8b">
   <title>Saya tidak suka sekolah tetapi saya ingin melakukan piknik sekolah [Rekomendasi hari ini! ]</title>
-  <desc>高校生のボムは同性愛者だと噂になりイジメに遭う日々。親友のダイムは高校を中退してバイクの整備工場で働きながらボムを気に掛けていた。ボムの母親からボムが修学旅行に行くと聞いたダイムはあることを思い立つ。</desc>
+  <desc>Bom, seorang siswa sekolah menengah, dikabarkan menjadi gay dan diintimidasi setiap hari. Sahabat Bom, Daim, putus sekolah dan bekerja di bengkel sepeda motor sambil merawat Bom. Saat Dai-mu mendengar dari ibu Bom bahwa Bom akan melakukan piknik sekolah, dia memikirkan sesuatu.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-126_s1_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261228190000 +0000" stop="20261228200000 +0000" catchup-id="DGzv9xdqpemnPZ">
@@ -33179,7 +33211,7 @@ Iwasaki akan mendarat di Tsushima untuk pertama kalinya. Hanya ada sedikit infor
 </programme>
 <programme channel="chinese-drama" start="20261228202000 +0000" stop="20261228230000 +0000" catchup-id="8xENdjpeVF1LYo">
   <title>Kekaisaran Qin Besar Episode 7-9</title>
-  <desc>魏国への潜入を命じられた熒玉は男装をして、「黒林」と名を変える。魏国の国都・安邑では、上将軍が有数の商人を集め、「王の軍令に従うこと」「派遣した密偵を受け入れること」「定期的な情報の報告」この3つを条件に秦国で商売を始めると発表。全ては秦国を自滅させるためであった。一方、公叔座は見舞いに訪れた恵王に、後継者として衛鞅を推薦するが、身分の低さから興味を持たれなかった。「魏国の将来のために、衛鞅を他国に出してはならない」と進言し、公叔座は息を引き取った。</desc>
+  <desc>Diperintahkan untuk menyusup ke negara Wei, Xiyu menyamar sebagai seorang pria dan mengubah namanya menjadi &quot;Black Lin.&quot; Di An&#x27;i, ibu kota negara bagian Wei, jenderal Shang mengumpulkan para pedagang terkemuka dan mengumumkan bahwa mereka akan memulai bisnis di negara bagian Qin dengan tiga syarat: ``menaati perintah militer raja,&#x27;&#x27; ``menerima mata-mata yang dikirim,&#x27;&#x27; dan ``melaporkan informasi secara teratur.&#x27;&#x27; Semua ini dilakukan untuk menyebabkan negara Qin menghancurkan dirinya sendiri. Sementara itu, Koshuza merekomendasikan Emo sebagai penerus Raja Kei yang datang menemuinya, namun dia tidak tertarik karena status sosialnya yang rendah. ``Demi masa depan negara Wei, kita tidak boleh mengirim Wei Kui ke negara lain,&#x27;&#x27; nasihat Gongshuza, sebelum menghembuskan nafas terakhirnya.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/91-68_s1_p7/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261228202500 +0000" stop="20261228210200 +0000" catchup-id="9xmekfg9eL6fTm">
@@ -33477,7 +33509,7 @@ Akankah para anggota dapat menemukan cinta takdir mereka?</desc>
 </programme>
 <programme channel="k-world" start="20261228221000 +0000" stop="20261228235000 +0000" catchup-id="9xmejTdGBNhgzB">
   <title>Makan tiga kali sehari desa nelayan edisi 3 #3</title>
-  <desc>食材に恵まれた島、得糧島!貝だってざくざくとれる。ソジニーを働かせてエリックはボンゴレパスタを作る。口の中で広がる海の香りに魅了された3人は、激しい雨風にも負けず干潟へ。夜空の星のごとく干潟を彩る貝に、ギュンサンの目が輝く。量はたっぷり、味も最高。“エシェフ”特製の晩餐で、三食ハウスは毎日が誕生日パーティー。そしてソジニーが、かまどの前に立った。料理の天才エリックも感嘆したソジニーの料理とは...</desc>
+  <desc>Tokuryojima adalah pulau yang kaya akan makanan! Bahkan kerang pun bisa dipanen di sini. Eric membuat Pasta Vongole dengan Soginy berfungsi. Terpesona dengan aroma laut di mulut mereka, mereka bertiga menantang hujan lebat dan angin untuk menuju ke dataran pasang surut. Mata Gyunsan berbinar melihat kerang yang menghiasi dataran pasang surut seperti bintang di langit malam. Porsinya banyak dan rasanya enak. Setiap hari di Rumah Sanshoku ada pesta ulang tahun, dengan makan malam spesial yang disiapkan oleh “Echef.” Dan Soginy berdiri di depan kompor. Apa masakan Soginy yang bahkan si jenius kuliner Eric pun terkesan...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-11_s3_p3/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261228221500 +0000" stop="20261229000000 +0000" catchup-id="9B9ixA7vCpu5Aw">
@@ -33661,7 +33693,7 @@ Ini adalah kedua kalinya dia tampil di program ini, namun terakhir kali dia terg
 </programme>
 <programme channel="asia-drama" start="20261229000000 +0000" stop="20261229012000 +0000" catchup-id="9B9jcLknu1sqrP">
   <title>Oknyeo Wanita Takdir Episode 37</title>
-  <desc>養父を救うためのオクニョの弁護で、被害者の再検視が決まる。オクニョの活躍を見たユン・テウォンは、外知部(ウェジブ)を育てることを決意。再検視の結果、被害者の死因が毒殺であることが判明する。そんなとき、チョン・ナンジョンは明宗(ミョンジョン)とオクニョが密かに会っていたことを知らされる。オクニョは大妃の使いから、大妃が呼んでいるとしてある屋敷に連れていかれる。</desc>
+  <desc>Berkat pembelaan Ok-nyeo untuk menyelamatkan ayah angkatnya, pemeriksaan ulang terhadap korban diputuskan. Yoon Tae-won yang melihat kesuksesan Ok-nyeo memutuskan untuk melatih klub intelijen eksternal. Otopsi ulang mengungkapkan bahwa penyebab kematian korban adalah keracunan. Saat itu, Jeong Nan-jeong diberi tahu bahwa Myeong-jong dan Ok-nyeo sedang bertemu secara diam-diam. Ok-nyeo dibawa ke sebuah rumah besar atas perintah ratu, mengatakan bahwa ratu memanggilnya.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-397_s1_p37/thumb001.png" />
 </programme>
 <programme channel="anime-live2" start="20261229000000 +0000" stop="20261229060000 +0000" catchup-id="9xmeiZ2eE1XNoH">
@@ -35834,20 +35866,20 @@ Pertunjukan lelucon tentang reinkarnasi ke dunia lain di mana Anda dapat melihat
 </programme>
 <programme channel="special-plus" start="20261229153000 +0000" stop="20261229173000 +0000" catchup-id="AkdckA5dVrZQhd">
   <title>Waktu peluang #351#357 [Dipilih dengan cermat pada tahun 2026]</title>
-  <desc>隠し事は&quot;発覚した時&quot;が一番怖い――
-今年のうちに相方に言っておきたい秘密を、漫才中に強制カミングアウト！
+  <desc>Hal yang paling menakutkan tentang rahasia adalah ketika rahasia itu terungkap.
+Terpaksa keluar saat Manzai, rahasia yang ingin saya sampaikan kepada pasangan saya tahun ini!
 
-2025年M-1準優勝ドンデコルテに決勝進出・豪快キャプテン、さらに大バズり中のコンビも参戦！
-飛ぶ鳥を落とす勢いの実力派が続々登場する漫才の祭典！
+Runner-up M-1 2025 Dondecorte telah melaju ke final dan merupakan kapten yang menarik, dan duo yang membuat heboh juga akan berpartisipasi!
+Festival manzai di mana seniman berbakat yang bisa menjatuhkan burung terbang muncul satu demi satu!
 
-ドンデコルテ渡辺銀治は想像もつかない性癖暴露！
-ラパルフェはコンビ間の給料格差が発覚…!? 
-豪快キャプテンはまさかの動画流出疑惑で大混乱！ 
+Don Decorte Ginji Watanabe mengungkap kecenderungan seksual yang tak terbayangkan!
+Laparfait menemukan perbedaan gaji antara keduanya...!?
+Kapten Dinamis sedang kacau karena dugaan kebocoran video! 
 
-さらに千鳥も互いにカミングアウト…!? 
-5組の漫才をガチ採点。優勝は誰の手に。
+Selanjutnya, Chidori juga saling terbuka...!?
+Penilaian serius dari 5 kelompok manzai. Siapa yang akan menang?
 
-千鳥MC「チャンスの時間」！ 身近にある、言われてみれば気になるクセ強めの疑問を取り上げたり、気になる若手芸人が対決したり、今後活躍するであろうニュースターを発掘していく番組！千鳥もこの番組に出る人も、またこの番組を観る人もチャンスをつかむための時間！</desc>
+Chidori MC “Waktunya Kesempatan”! Ini adalah program yang menjawab pertanyaan-pertanyaan unik yang akrab bagi orang-orang di sekitar kita, di mana para komedian muda yang kita minati saling berhadapan, dan di mana kita menemukan bintang-bintang baru yang akan aktif di masa depan! Sudah waktunya bagi Chidori, orang-orang yang tampil di program ini, dan orang-orang yang menonton program ini untuk memanfaatkan peluang mereka!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-979_s1_p351/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261229153500 +0000" stop="20261229174500 +0000" catchup-id="AkdckTQ9YF6q8b">
@@ -36071,7 +36103,7 @@ Ke mana Anda pergi untuk menemukan jawabannya?</desc>
 </programme>
 <programme channel="asia-drama" start="20261229171500 +0000" stop="20261229192000 +0000" catchup-id="9B9iveA234PRqZ">
   <title>Atlet dan ibu terpisah [Teater Tengah Malam Korea]</title>
-  <desc>離れの賃貸業だけをやって１５年目、男子禁制のヘジュ家の離れにソウルからのお客さんが入居する。最後のロマンスを夢見たヘジュは、秀麗な容貌にマナーまでそろえたお客さんの出現がとても嬉しい。三食すべてにゆで卵を出したり、汚れ物の手洗いまで自ら申し出るほどの熱心さだが、お客さんがヘジュの離れに泊まった理由は、別にあったのだった。</desc>
+  <desc>Setelah 15 tahun berkecimpung dalam bisnis persewaan, seorang pelanggan dari Seoul pindah ke rumah terpisah keluarga Hye-joo, di mana laki-laki tidak diperbolehkan. Hye-joo, yang memimpikan kisah cinta terakhirnya, sangat senang melihat pelanggan berpenampilan cantik dan sopan santun. Dia sangat antusias sehingga dia menawarkan diri untuk menyajikan telur rebus untuk ketiga kali makan dan mencuci tangan kotornya, tetapi ada alasan lain mengapa tamu tersebut tetap tinggal di paviliun Hae-joo.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/158-204_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261229173000 +0000" stop="20261229180000 +0000" catchup-id="9xmekg3EN5dpYX">
@@ -36414,7 +36446,7 @@ Siswa Mizuki Nagasawa memegang fly rod untuk pertama kalinya pada hari itu. Bisa
 </programme>
 <programme channel="dailylife-anime" start="20261229200000 +0000" stop="20261230023000 +0000" catchup-id="8coo3CXwfh3zDu">
   <title>Tempat Lebih Jauh Dari Alam Semesta #1-13 [Video Gratis 2 Minggu]</title>
-  <desc>高校に入ったら何かを始めたいと思いながらも、なかなか一歩を踏み出すことのできないまま、高校2年生になってしまった少女・玉木マリ(たまき・まり)ことキマリは、とあることをきっかけに南極を目指す少女・小淵沢報瀬(こぶちざわ・しらせ)と出会う。高校生が南極になんて行けるわけがないと言われても、絶対にあきらめようとしない報瀬の姿に心を動かされたキマリは、報瀬と共に南極を目指すことを誓う。</desc>
+  <desc>Mari Tamaki (juga dikenal sebagai Kimari), seorang gadis sekolah menengah tahun kedua yang ingin memulai sesuatu ketika dia masuk sekolah menengah, tetapi tidak dapat mengambil langkah pertama, bertemu Shirase Kobuchizawa, seorang gadis yang bertujuan ke Antartika karena suatu kejadian tertentu. Kimari tergerak oleh penolakan Shose untuk menyerah bahkan ketika dia diberitahu bahwa tidak mungkin seorang siswa sekolah menengah bisa pergi ke Antartika, dan dia bersumpah untuk mencapai Kutub Selatan bersama Shose.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-229_s1_p1/thumb001.png" />
 </programme>
 <programme channel="late-night-anime" start="20261229200000 +0000" stop="20261230023000 +0000" catchup-id="8coo51T5iuwAQw">
@@ -36427,7 +36459,7 @@ Ujian ini melampaui batas kelas.</desc>
 </programme>
 <programme channel="chinese-drama" start="20261229202000 +0000" stop="20261229230000 +0000" catchup-id="8xENfFxKUKX82T">
   <title>Kekaisaran Qin Besar Episode 10-12</title>
-  <desc>龐涓は公叔座が後継者として推薦した衛鞅を調べさせる。また、景監と熒玉も酒場「洞香春」に通い、衛鞅の動向を探った。そこで、法家の名士・慎到や申不害と酒を交わす衛鞅を目撃する。一方、丞相の座を狙う公子昂は、支持を得るべく龐涓を訪ね、諸国制覇への協力を条件に手を結んだ。だが、衛鞅の本心が見えてきた頃、龐涓は自ら衛鞅を訪ねる。</desc>
+  <desc>Pang Huan menyelidiki Wei Qing, yang direkomendasikan Gongshuza sebagai penggantinya. Kankei Kei dan Higyoku juga pergi ke bar ``Tokoharu&#x27;&#x27; untuk mencari tahu pergerakan Eiku. Di sana, dia menyaksikan Eijun sedang minum dengan sarjana hukum terkenal Shinji dan Shin Fuju. Sementara itu, Gongzigong yang mengincar posisi kanselir mengunjungi Pang Huan untuk mendapatkan dukungannya dan menandatangani aliansi dengannya dengan syarat dia bekerja sama dalam menaklukkan negara. Namun, saat perasaan Wei yang sebenarnya menjadi jelas, Pang Chun mengunjungi perasaan Wei sendirian.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/91-68_s1_p10/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261229203000 +0000" stop="20261229215500 +0000" catchup-id="8xEQ24m2FhmDz7">
@@ -37992,7 +38024,7 @@ Shinichi Nishida bertujuan untuk meningkatkan penjualan dengan strategi hukum</d
 </programme>
 <programme channel="lovecomedy-anime" start="20261230083000 +0000" stop="20261230210000 +0000" catchup-id="8conN6L1BUCBif">
   <title>Kimi ni Todoke #1-25 [1 minggu video gratis]</title>
-  <desc>黒沼爽子はその見た目から、みんなに「貞子」と呼ばれ恐れられていた。みんなと打ち解けたい爽子にとって、明るく爽やかで常にみんなの中心にいる風早翔太は憧れの人。その憧れの風早から爽子は、終業式の前日に行う肝試しに参加しよう、と誘われたのであった。</desc>
+  <desc>Karena penampilannya, Sawako Kuronuma ditakuti dan dipanggil ``Sadako&#x27;&#x27; oleh semua orang. Bagi Sawako yang ingin terbuka kepada semua orang, Shota Kazehaya, yang cerdas dan menyegarkan serta selalu menjadi pusat perhatian semua orang, adalah orang yang dia kagumi. Kazehaya yang ia kagumi mengajak Sawako untuk mengikuti tes keberanian yang diadakan sehari sebelum upacara penutupan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/143-43_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261230085000 +0000" stop="20261230100000 +0000" catchup-id="9QBhGpqXJwn551">
@@ -38044,7 +38076,7 @@ Oiwa memulai penyelidikan dengan Chiyoko Takai (Yoshiko Miyazaki), yang telah di
 </programme>
 <programme channel="dailylife-anime" start="20261230090000 +0000" stop="20261230150000 +0000" catchup-id="8coo3W7ndXfKT5">
   <title>Edomae Elf #1-12 [1 minggu video gratis]</title>
-  <desc>髙耳神社15代目巫女の小金井小糸は、今日もご神体のエルフ・エルダにお仕え中。ところが、600年以上生きるエルダは今やオタク趣味を満喫する引きこもり。どうして一人が好きなのか、小糸はその理由を探ろうとする。</desc>
+  <desc>Koito Koganei, gadis kuil ke-15 dari Kuil Takamimi, terus melayani Elda, dewa kuil. Namun, Elda yang telah hidup selama lebih dari 600 tahun, kini menjadi seorang pertapa yang menikmati hobi otakunya. Koito mencoba mencari tahu kenapa dia begitu menyukai seseorang.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/564-5_s1_p1/thumb001.png" />
 </programme>
 <programme channel="mahjong" start="20261230090000 +0000" stop="20261230150300 +0000" catchup-id="Aabs7ZqEYYZoTM">
@@ -38315,7 +38347,7 @@ aku akan kembali ke toko itu lagi...</desc>
 </programme>
 <programme channel="chinese-drama" start="20261230111000 +0000" stop="20261230125500 +0000" catchup-id="9B9ivKyncczYBh">
   <title>Pernikahan Kontrak Indah Episode 23-24</title>
-  <desc>鹿鳴は株価が下がり続けていた。ファンニンは資金繰りの問題を解決するために新たな出資者を探し、起死回生を図って苦渋の決断を下す。有力な出資者と契約を結ぶことになったが、なぜか出資者は締結式の日にファンニンの前に姿を現さなかった。緊急で取締役会が開かれることになるが、そこに意外な人物が姿を現す。</desc>
+  <desc>Harga saham Rokumei terus turun. Fan Ning mencari investor baru untuk memecahkan masalah pendanaannya dan membuat keputusan sulit dalam upaya untuk menghidupkan kembali dirinya sendiri. Sebuah kontrak ditandatangani dengan investor yang kuat, tetapi karena alasan tertentu investor tersebut tidak muncul di depan Fang Ning pada hari upacara penandatanganan. Rapat dewan darurat diadakan, namun orang tak terduga muncul.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-77_s1_p23/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261230112000 +0000" stop="20261230123500 +0000" catchup-id="9HhvFhQj6UDoNP">
@@ -39197,7 +39229,7 @@ Musim gugur dikaitkan dengan memancing. Setelah itu, sering kali dianggap sedang
 </programme>
 <programme channel="asia-historical" start="20261230170000 +0000" stop="20261230194000 +0000" catchup-id="8xENhfiHeWFgkf">
   <title>Dewan Perwakilan Rakyat Jeju / Choi Joong Won Episode 35~Final</title>
-  <desc>高宗(コジョン)皇帝の診察に来ていたファン·ジョンは、日本軍が皇帝の位を皇太子に譲位しろと高宗を脅すところを見て、怒って彼らを追いはらう。日本公使から医療技術の進歩を遂げろと命じられたワタナベは、朝鮮の人々を対象とした生体実験を計画する。衛生検査という名目で朝鮮の女性たちを翻弄しているという事実を知ったソンナンは大きな憤りを感じる。ファン·ジョンはその対策として婦人科検査を実施し日本側の妨害をすることを提案する。漢城(ハンソン)病院から禁じられた薬物が処方されていることに気付いたドヤンは、サトウに激しく抗議する。ファン·ジョンの存在が目障りだった日本公使は、彼を義兵と結びつけ始末することを指示する。 日本軍に連れ去られたファン·ジョンは電気拷問を受けてしまう。ドヤンはナオコにファン·ジョンの助命を求める手紙を送る。</desc>
+  <desc>Hwang Jeong, yang datang menemui Kaisar Gojong, melihat tentara Jepang mengancam Gojong untuk menyerahkan takhta kepada putra mahkota, dan dengan marah mengusir mereka. Diperintahkan oleh menteri Jepang untuk memajukan teknologi medis, Watanabe merencanakan eksperimen biologis pada masyarakat Korea. Saat Seong-nan mengetahui bahwa wanita Korea dipermainkan atas nama pemeriksaan sanitasi, dia merasa sangat marah. Hwang Jeong mengusulkan untuk menghalangi pihak Jepang dengan melakukan pemeriksaan ginekologi sebagai tindakan balasan. Ketika Do-yang menyadari bahwa Rumah Sakit Hanseong telah meresepkan obat terlarang, dia dengan keras memprotes Sato. Menteri Jepang yang merasa terganggu dengan kehadiran Hwang Jeong, memerintahkan dia untuk diikat dengan tentara sukarelawan dan dibunuh. Hwang Jeong dibawa pergi oleh tentara Jepang dan disiksa dengan listrik. Do-yang mengirimkan surat kepada Naoko meminta agar nyawa Hwang-jung diampuni.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-97_s1_p35/thumb001.png" />
 </programme>
 <programme channel="late-night-anime" start="20261230170000 +0000" stop="20261230233000 +0000" catchup-id="8conQoviRKBPoD">
@@ -39304,7 +39336,7 @@ Pemain &quot;Babak Penyisihan 6&quot;: Masayoshi Ara x Takeo Kojima x Yudai Maeh
 </programme>
 <programme channel="chinese-drama" start="20261230184500 +0000" stop="20261230202000 +0000" catchup-id="9B9jbSFgojaJUw">
   <title>Sesuai perintah Permaisuri Liu Episode 21-22</title>
-  <desc>閲兵式は中止された。京畿営の兵たちは禁衛軍の子孫だけで組織されている精鋭という触れ込みだったが、実際は老兵ばかりで、装備もお粗末なもの。「どういうことだ？」と声を荒らげる段雲嶂（だん・うんしょう）に、劉歇（りゅう・けつ）が答えた。彼は、閲兵式の場で、あえて軍の置かれている実情を暴いたというのだ。増税して軍費を拡充すべきと主張する劉歇と、民に負担を強いるのを避けたい雲嶂は、再び対立し…。</desc>
+  <desc>Parade militer dibatalkan. Para prajurit di kamp Gyeonggi dikatakan elit, hanya terdiri dari keturunan Tentara Terlarang, namun kenyataannya mereka semua adalah prajurit tua dan perlengkapannya buruk. ``Apa maksudmu?&#x27;&#x27; Duan Yunshou bertanya dengan suara meninggi, dan Liu Ketsu menjawab. Ia disebut-sebut berani mengungkap realita situasi militer di parade militer tersebut. Liu Xun, yang bersikeras menaikkan pajak dan memperluas belanja militer, dan Yunji, yang ingin menghindari beban rakyat, sekali lagi berselisih.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/216-52_s1_p21/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261230184500 +0000" stop="20261230203500 +0000" catchup-id="Akdci2wrTVtg6j">
@@ -39680,7 +39712,7 @@ Rahasia kursi Saturnus yang memberi Anda keberuntungan saat duduk di atasnya</de
 </programme>
 <programme channel="lovecomedy-anime" start="20261230210000 +0000" stop="20261231033000 +0000" catchup-id="8coo2u24QkAcnj">
   <title>Kimi ni Todoke 2ND SEASON #0-12 [video gratis 1 minggu]</title>
-  <desc>降り続く雪の中、バレンタインデーの飾りつけがされた街の喫茶店で、くるみが１人お茶を飲んでいる。中学の時のことや風早のこと、そして爽子のことを思い返していた。いよいよ、明日はバレンタインデー。くるみは、ある決意をもって準備を始めたのだった。（1ST SEASON総集編）</desc>
+  <desc>Kurumi sedang minum teh sendirian di kedai kopi di kota yang didekorasi untuk Hari Valentine di tengah salju yang terus turun. Dia memikirkan tentang masa SMP-nya, tentang Kazehaya, dan tentang Sawako. Akhirnya, besok adalah Hari Valentine. Kurumi mulai bersiap dengan tekad tertentu. (omnibus MUSIM 1)</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/143-43_s2_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261230210500 +0000" stop="20261230214500 +0000" catchup-id="8g5WwpGMx3cZY3">
@@ -41265,7 +41297,7 @@ Apakah pertemuan mereka kebetulan atau tidak bisa dihindari?</desc>
 </programme>
 <programme channel="asia-loveromance" start="20261231092500 +0000" stop="20261231110000 +0000" catchup-id="A5Xh67u2MhN41D">
   <title>Semua yang kami sukai Episode 1-2 [Pilihan teratas hari ini! ]</title>
-  <desc>高校2年生のコ・ユとコ・ジュニは幼馴染で親友。ユは両親が医者で忙しく、小さい頃から寂しい思いをしてきた。ジュニは体が弱く祖母と2人暮らし。そんなある日、かわいい転校生が来るという噂を耳にした2人だが...。</desc>
+  <desc>Go Yoo dan Go Jun Hee, siswa sekolah menengah tahun kedua, adalah teman masa kecil dan sahabat. Orang tua Yu adalah dokter yang sibuk, dan dia merasa kesepian sejak dia masih kecil. Juni secara fisik lemah dan tinggal bersama neneknya. Suatu hari, keduanya mendengar rumor bahwa seorang murid pindahan yang lucu akan datang...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-234_s1_p1/thumb001.png" />
 </programme>
 <programme channel="lovecomedy-anime" start="20261231093000 +0000" stop="20261231153000 +0000" catchup-id="8conNgnwcFSDjd">
@@ -41534,7 +41566,7 @@ Catherine akhirnya mengambil tindakan bersama...</desc>
 </programme>
 <programme channel="asia-historical" start="20261231111500 +0000" stop="20261231124000 +0000" catchup-id="8xEPy2w5WVkQF1">
   <title>Kikyuu Episode 1-2</title>
-  <desc>龍潭(ヨンダム)谷で巫堂(ムーダン)である祖母のノプトクと暮らす少女ヨリは、人間を憎悪する大蛇(イムギ)カンチョリに付きまとわれるようになる。13年後、王宮では王子に異変が起き、鬼神の仕業だと考えた検書官のユン・ガプは故郷へ向かうことにする。</desc>
+  <desc>Yori, gadis yang tinggal bersama neneknya, Noptok, seorang dukun di Lembah Yongdam, dibuntuti oleh Kanchori, seekor ular raksasa yang membenci manusia. Tiga belas tahun kemudian, sesuatu yang aneh terjadi pada sang pangeran di istana kerajaan, dan Yoon Gap, inspektur jenderal, memutuskan untuk pergi ke kampung halamannya, percaya bahwa itu adalah pekerjaan iblis.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-246_s1_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261231111900 +0000" stop="20261231135700 +0000" catchup-id="AkdckTa27QdExf">
@@ -42189,7 +42221,7 @@ Penatua Ham mengundang Ham-chan ke hutan, menyamar sebagai serigala, dan mengund
 </programme>
 <programme channel="lovecomedy-anime" start="20261231160000 +0000" stop="20261231220000 +0000" catchup-id="8g5WvuPJrG3Aoq">
   <title>Uruwashi no Yoi no Tsuki #1-12 [1 minggu video gratis]</title>
-  <desc>高校1年生の滝口 宵(たきぐち よい)は、容姿端麗・スマートな振る舞いから女子ながら「王子」と呼ばれる。複雑な思いも抱く中、学校でもう一人の「王子」と呼ばれる先輩の市村 琥珀(いちむら こはく)と出会い、「めちゃくちゃ美しいな」と声をかけられる。初めてのことに戸惑うその日の夜、コンビニで客に絡まれる女性店員を助けようとした宵は、たまたま居合わせた琥珀に手を引かれ、そのままふたりきりの公園へ。また胸がざわつく中、琥珀は驚きの行動を─!?</desc>
+  <desc>Yoi Takiguchi, seorang siswa sekolah menengah tahun pertama, dijuluki ``Pangeran&#x27;&#x27; karena ketampanan dan perilakunya yang cerdas, meskipun ia seorang perempuan. Meskipun perasaannya campur aduk, dia bertemu dengan senior lainnya di sekolah, Kohaku Ichimura, yang dikenal sebagai &quot;pangeran&quot; dan berkata kepadanya, &quot;Kamu sangat cantik.&quot; Malam itu, dia sedang kebingungan memikirkan sesuatu yang baru untuknya, dan ketika dia mencoba membantu seorang pegawai wanita di sebuah toko serba ada yang terjerat dengan seorang pelanggan, Kohaku, yang kebetulan ada di sana, menggandeng tangannya, dan mereka langsung pergi ke taman sendirian. Saat jantungnya berdebar kencang lagi, Kohaku melakukan sesuatu yang mengejutkan!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/194-79_s1_p1/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261231160000 +0000" stop="20270101000000 +0000" catchup-id="Ae7dExv9tTGySX">
@@ -43843,6 +43875,11 @@ Pemain jagoan muda Ayumu Iwasa dan Tomoki Nojiri serta petarung terbaik Jepang l
 Suatu hari, setelah setengah tahun berlalu tanpa kemajuan apa pun, Chika Fujiwara, seorang sekretaris, memenangkan hadiah berupa ``sepasang tiket film dengan kutukan yang akan mengikat jika seorang pria dan seorang wanita pergi menontonnya bersama&#x27;&#x27;, dan ``pertarungan otak cinta&#x27;&#x27; pun dimulai...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-66_s1_p1/thumb001.png" />
 </programme>
+<programme channel="late-night-anime" start="20270101043000 +0000" stop="20270101110000 +0000" catchup-id="9QBhH8JxR2KX8K">
+  <title>Date A Live #1-12 [1 minggu video gratis]</title>
+  <desc>Shido Itsuka telah dipromosikan ke tahun kedua di SMA Raizen. Saat dia berinteraksi dengan adik perempuannya, Kotori, yang tinggal bersamanya, dan menjalani kehidupan sekolah normalnya, alarm &quot;gempa spasial&quot; tiba-tiba berbunyi. Ini adalah manuver evakuasi yang seharusnya sudah biasa dia lakukan, tapi gempa luar angkasa ini membuat Shido bertemu dengan &quot;roh&quot; cantik -- &quot;Apakah kamu datang untuk membunuhku juga?&quot;</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-28_s1_p1/thumb001.png" />
+</programme>
 <programme channel="doraemon" start="20270101043500 +0000" stop="20270101062000 +0000" catchup-id="8g5WvHaoF3rZgb">
   <title>Doraemon #1115-1121 [Video gratis selama 1 minggu]</title>
   <desc>Nobita menyelinap pergi dengan membawa cincin kesayangan ibunya, kenang-kenangan mendiang neneknya, dan kehilangan cincin itu. Tidak dapat melihat Nobita kehilangan kekuatannya, Doraemon membayangkan bentuk dari apa yang telah hilang dan menekan tombol untuk mengeluarkan Mesin Pengambil Barang Hilang, yang mengembalikannya kepadanya. Nobita mampu mendapatkan cincin itu kembali dan mengambil kembali buku manga dan mainan lama yang telah dibuang ibunya satu demi satu. Ibu, sebaliknya, panik, mengira dia kehilangan cincinnya. Dia berbohong bahwa dompetnya hilang, meminjam mesin pengambilan barang yang hilang dari Doraemon, dan mengambil cincinnya, tapi...! ?</desc>
@@ -43855,21 +43892,21 @@ Suatu hari, setelah setengah tahun berlalu tanpa kemajuan apa pun, Chika Fujiwar
 </programme>
 <programme channel="chinese-drama" start="20270101044500 +0000" stop="20270101063500 +0000" catchup-id="8xEQ3ax2AREPTV">
   <title>Nagafuto ~Hubungan yang menentukan denganmu~ Episode 31-32</title>
-  <desc>顧九思は国庫の不正の鍵を握る戸部侍郎・劉春(リウ・チュン)と会い、真実を話せば命を助けると約束して別れる。だがその直後、洛子商に薬を盛られ人格が豹変した范玉が劉春を殺害。洛子商はわれに返って取り乱す范玉を逃がし、九思を犯人として捕らえさせる。九思はなすすべもなく牢に入れられるが、そこへ雲裳公主が現れ取り引きを持ちかける。</desc>
+  <desc>Gu Jiushi bertemu dengan Tobe Samurai, Liu Chun, yang memegang kunci korupsi di perbendaharaan negara, dan mereka berpisah setelah berjanji untuk mengampuni nyawanya jika dia mengatakan yang sebenarnya. Namun, segera setelah itu, Fan Yu, yang kepribadiannya tiba-tiba berubah setelah dibius oleh Luo Zishang, membunuh Liu Chun. Luozi Shang sadar dan membiarkan Fan Yu yang putus asa melarikan diri, dan Jiushi ditangkap sebagai pelakunya. Gusi tak berdaya dijebloskan ke penjara, tapi kemudian Putri Cloudmo muncul dan menawarinya kesepakatan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-237_s1_p31/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20270101045000 +0000" stop="20270101064500 +0000" catchup-id="AkdcmNFXgWJmsd">
   <title>[Distribusi eksklusif] Cinta yang tertinggal untukku #1</title>
-  <desc>闘病を経験した若者たちの恋愛リアリティーの始まり。
-同じ悩みを抱えた参加者たちが登場する。
+  <desc>Awal dari kenyataan romantis bagi kaum muda yang pernah berjuang melawan penyakit.
+Peserta dengan kekhawatiran serupa akan muncul.
 
-初めて顔を合わせた参加者たちが緊張しながらも挨拶を交わしていく。
-全員が揃ったら、ハウス内の散策をし、さまざまな会話を交えて交流を深めていく。
-そんな中、休憩のティータイム中に突然玄関のベルが鳴り郵便が届く。
-届いたのは、彼らの闘病人生の1ページが記載された手紙。
-一人一人語り、お互いに理解を深めていく参加者たち。
-さらに、語り合ったあとは、「時間の部屋」が登場。
-自分の時間を誰に使うのか選択できる状況に、まさかの展開が?!</desc>
+Para peserta yang baru pertama kali bertemu saling bertukar sapa meski gugup.
+Setelah semua orang berkumpul, kami berjalan-jalan di sekitar rumah dan memperdalam interaksi kami melalui berbagai percakapan.
+Sementara itu, saat istirahat minum teh, bel pintu tiba-tiba berbunyi dan surat berdatangan.
+Apa yang mereka terima adalah surat berisi halaman kehidupan mereka melawan penyakit.
+Para peserta berbicara satu per satu dan memperdalam pemahaman satu sama lain.
+Selanjutnya setelah diskusi, muncullah “Ruang Waktu”.
+Sungguh kejadian tak terduga dalam situasi di mana Anda dapat memilih dengan siapa Anda akan menghabiskan waktu?!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/307-9_s1_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20270101050000 +0000" stop="20270101060000 +0000" catchup-id="DGzvqg5vpcehfm">
@@ -44679,6 +44716,11 @@ Saat mencari penyebab kecelakaan...</desc>
   <desc>Dari tim produksi ``Grey&#x27;s Anatomy&#x27;&#x27; dan ``Scandal,&#x27;&#x27; sebuah drama menegangkan baru yang luar biasa yang memenangkan Emmy Award dan menjadi hit besar di Amerika Serikat telah hadir! Latarnya adalah Universitas Middleton di Philadelphia. Pada malam ketika ``pesta api unggun&#x27;&#x27; tim sepak bola Amerika diadakan, mahasiswa hukum Wes, Connor, Michaela, dan Laurel menemukan diri mereka di hutan di belakang sekolah, memegang mayat yang terbunuh dan ``trofi misterius berlumuran darah.&#x27;&#x27; Mereka adalah siswa elit yang dipilih sebagai pekerja magang di kantornya tiga bulan lalu oleh profesor Annalize Keating, seorang pengacara aktif. Nasib mengejutkan apa yang akan terjadi dari &quot;kasus pembunuhan&quot; yang telah mereka pelajari melalui kelas praktik di ruang sidang tentang &quot;metode untuk lolos dari pembunuhan&quot; yang belum pernah terjadi sebelumnya?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1166_s1_p1/thumb001.png" />
 </programme>
+<programme channel="late-night-anime" start="20270101110000 +0000" stop="20270101163000 +0000" catchup-id="9QBhGXGHfNUVdZ">
+  <title>Date A Live II #1-10 [1 minggu video gratis]</title>
+  <desc>Semangat yang memiliki kekuatan untuk menghancurkan dunia dengan getaran spasial. Dan Shido Itsuka memiliki kemampuan untuk menyegel kekuatan roh yang luar biasa. Sore Shido yang damai dan sehat di hari liburnya terganggu oleh ledakan yang tiba-tiba. Itu adalah awal dari tanggal perang dengan roh, yang akan dimulai lagi... Tohka! Yoshino! Kotori! Origami! Dan Shido kembali! Kata sandi untuk musim kedua adalah ``Kencan dan buat aku jatuh cinta!&#x27;&#x27;”</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-28_s2_p1/thumb001.png" />
+</programme>
 <programme channel="80s-anime-1" start="20270101110000 +0000" stop="20270101190000 +0000" catchup-id="8coo1yjGbMpcGP">
   <title>Oishinbo #49-64 [Video gratis selama 1 minggu]</title>
   <desc>Pembuat tembikar Toyama mencoba menonjolkan warna merah tomat asli dengan lapisan glasir pada tembikarnya, tetapi tidak berhasil. Yuzan mendengarnya dan membawa tomat yang ditanam secara organik di lahan terbuka, namun Toto tidak puas. Apa itu tomat merah?</desc>
@@ -45404,6 +45446,15 @@ Dalam pertempuran berbahaya yang mendekati kematian, &quot;Ancaman&quot;, yang b
 Melibatkan Asuna dan Kirito――!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-256_s1_p1/thumb001.png" />
 </programme>
+<programme channel="late-night-anime" start="20270101163000 +0000" stop="20270101223000 +0000" catchup-id="AFJf4eBykvjz23">
+  <title>Date A Live III #1-12 [video gratis 2 minggu]</title>
+  <desc>Shido Itsuka menghabiskan hari-harinya yang hidup dan berisik namun damai dan memuaskan dengan roh yang dia selamatkan dari siklus keputusasaan dan pertempuran. Peringatan gempa bumi spasial menghancurkan pemandangan sehari-hari.
+
+Natsumi, roh yang disebut penyihir, muncul di sebuah taman hiburan yang ditinggalkan. Dia memancarkan pesona dewasa, dan anehnya terlihat ramah terhadap Shido. Saya pikir ini akan menjadi kesempatan langka untuk kencan mode mudah.
+
+Tirai perang Gokawa Shido (tanggal) telah dipotong tiga kali, dengan kelangsungan hidup umat manusia dan nasib para roh dipertaruhkan melawan roh-roh dewasa dengan daya tarik seks yang membedakan mereka dari roh-roh sebelumnya.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-343_s3_p1/thumb001.png" />
+</programme>
 <programme channel="asia-drama-4" start="20270101164000 +0000" stop="20270101185000 +0000" catchup-id="8xEPNUwaT8NAxF">
   <title>TSUNAMI</title>
   <desc>Pada tahun 2004, tsunami yang terjadi di Indonesia menimbulkan jumlah korban jiwa terbanyak sepanjang sejarah dan berdampak besar bagi seluruh dunia. Pada saat itu, Man-sik (Sol Kyung-gu), yang sedang berada di Samudera Hindia dengan kapal nelayan laut dalam, terjebak dalam tsunami yang tidak terduga, dan karena kesalahan penilaian, dia membunuh ayah dari teman masa kecilnya Yeon-hee (Ha Ji-won). Karena kecelakaan ini, dia tidak bisa mengungkapkan perasaannya kepada Yeon-hee. Namun, dia mengetahui perasaan Yeon-hee terhadapnya dan menyiapkan lamaran bagus untuknya. Hyun-sik (Lee Min-ki), adik laki-laki Man-sik dan seorang pekerja penyelamat laut di Haeundae, sedang berpatroli di laut ketika dia secara tidak sengaja jatuh ke laut dan menemukan Himi (Kang Ye-won) tenggelam. Setelah banyak tikungan dan belokan, dia menyelamatkannya. Himi jatuh cinta pada pandangan pertama dengan pemuda lugu yang membantunya, dan dengan ganas mendekatinya dengan ekspresi cinta yang berani. Kim Hwi (Park Joon-hoon), seorang ahli geologi di Institut Oseanografi Internasional, memperhatikan bahwa kerak bumi di daerah Haeundae tidak biasa dan mengunjungi situs tersebut. Di sana, dia bertemu kembali dengan istrinya Eugene (Uhm Jeong-hwa) dan putrinya Jimin, yang dia ceraikan tujuh tahun lalu. Eugene, yang bekerja di sebuah biro iklan, mengunjungi Haeundae untuk bekerja di sebuah konferensi internasional besar. Kim memiliki perasaan campur aduk tentang kenyataan bahwa Jimin tidak mengetahui keberadaannya. Sementara itu, situasi di laut terus berubah dari waktu ke waktu. Sesuai prediksi Kim, mega tsunami terjadi saat Tsushima, Jepang, tenggelam.</desc>
@@ -45514,7 +45565,7 @@ Silakan menikmatinya bersama dengan cerita utamanya!</desc>
 </programme>
 <programme channel="asia-drama" start="20270101173000 +0000" stop="20270101200000 +0000" catchup-id="8xENewmTA1Nrb1">
   <title>VIP Beasts of Shura [Teater Tengah Malam Korea]</title>
-  <desc>韓国国家情報院と米CIAの企てにより、北から亡命させられたエリート高官の息子キム・グァンイルが連続殺人事件の有力な容疑者として浮上する。彼が犯人であることを本能的に確信した警視のチェ・イドはグァンイルを追うが、国家情報院の要員パク・ジェヒョクの保護によりグァンイルは捜査網をすり抜けていく。さらには北朝鮮・保安省所属の工作員リ・デボムまでが介入し、事態は思いもよらない方向へと進んでいく。</desc>
+  <desc>Kim Gwang-il, putra seorang pejabat tinggi elit yang diasingkan dari Utara, muncul sebagai tersangka utama dalam serangkaian pembunuhan karena rencana Badan Intelijen Nasional Korea Selatan dan CIA AS. Secara naluriah yakin bahwa dialah pelakunya, Inspektur Choi I-do mengejar Gwang-il, namun dengan perlindungan agen Badan Intelijen Nasional Park Jae-hyuk, Gwang-il lolos dari jaringan investigasi. Selanjutnya, Ri Dae-beom, agen dari Kementerian Keamanan Korea Utara, turun tangan, dan situasi berubah secara tak terduga.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/274-74_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20270101173400 +0000" stop="20270101190000 +0000" catchup-id="AFJf38RjiaH8Uw">
@@ -45595,7 +45646,7 @@ Perenang pelajar terbaik berkumpul!!</desc>
 </programme>
 <programme channel="asia-drama-2" start="20270101182000 +0000" stop="20270101204000 +0000" catchup-id="9B9iJZekuViErj">
   <title>Yeon Gae So Moon Episode 52-53</title>
-  <desc>高句麗への異常な執念をみせるヤン・グァンは、三度目の高句麗征伐へ向かう。ネ・ホア水軍の卑沙[ピサ]城陥落を聞き大喜びするヤン・グァンだったが、ウムン将軍をはじめとする官僚から、今は撤退し国内の反乱勢力を制圧するよう進言される。一方、高句麗ではこの戦況に動揺を隠せず、策士ヨン・テスはコ・ゴンムに“降伏”と“誠意”を提案するのだった―。</desc>
+  <desc>Yang Kwang, yang menunjukkan obsesi yang tidak biasa terhadap Goguryeo, berangkat untuk menaklukkan Goguryeo untuk ketiga kalinya. Yang Guan sangat gembira saat mendengar jatuhnya Kastil Pisa oleh angkatan laut Ne Hoa, namun disarankan oleh Jenderal Umun dan birokrat lainnya untuk mundur dan menekan kekuatan pemberontak di dalam negeri. Sementara itu, di Goguryeo, karena tidak dapat menyembunyikan kekacauannya atas situasi perang, ahli strategi Yeon Tae-soo mengusulkan ``penyerahan&#x27;&#x27; dan ``ketulusan&#x27;&#x27; kepada Go Gun-moo.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-146_s1_p52/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20270101183000 +0000" stop="20270101190000 +0000" catchup-id="9xmehwaVbMFAsy">
@@ -45953,13 +46004,13 @@ Silakan menikmatinya bersama dengan cerita utamanya!</desc>
 </programme>
 <programme channel="k-world" start="20270101220000 +0000" stop="20270101224000 +0000" catchup-id="9xmejmHjmcTNfq">
   <title>[Distribusi eksklusif] Re:Idol #6</title>
-  <desc>２年ぶりの新曲「どうして」のMV撮影日。
-なんと場所は新宿の新たな名所、新宿歌舞伎町タワー！
-ハードスケジュールでの撮影の中、２年ぶりのMV撮影ということもあり幸せそうなメンバーたち。
-番組中盤ではMVラスサビを大公開！
+  <desc>Hari syuting MV untuk lagu baru “How” setelah dua tahun.
+Lokasinya adalah Shinjuku Kabukicho Tower, spot baru yang terkenal di Shinjuku!
+Para anggota nampaknya bahagia karena mereka syuting video musik untuk pertama kalinya dalam dua tahun di tengah jadwal syuting yang padat.
+Di tengah-tengah program, bagian chorus terakhir dari MV akan terungkap!
 
-そしてチョウォンのおばあちゃんとのエピソードに吉村感激...。
-サンアは２年間のリーダーとしての重圧を語る。</desc>
+Dan Yoshimura tersentuh oleh episode bersama nenek Cho-won...
+Sang-ah berbicara tentang tekanan menjadi pemimpin selama dua tahun.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/327-123_s1_p60/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20270101220000 +0000" stop="20270101230000 +0000" catchup-id="DGzwSqnMP1PeYP">
@@ -46094,6 +46145,12 @@ didukung oleh Svensson Co., Ltd.</desc>
   <title>Episode Dua Puluh Tahun Kedua 4-7 [Dibintangi Choi Ji-woo]</title>
   <desc>Hyun-seok kebetulan melihat buku catatan Nora dan terkejut mengetahui bahwa Nora tidak punya banyak waktu lagi untuk hidup. Sementara itu, Nora diberitahu di rumah sakit bahwa prognosis harapan hidupnya tidak tepat. Nora senang, namun ia semakin terisolasi akibat skandal pelecehan seksual di universitas. Hyun-seok, yang tidak menyadari bahwa Nora melakukan kesalahan di rumah sakit, percaya bahwa dia akan segera meninggal dan tidak bisa tidak mengkhawatirkan Nora. Jadi, dia mencoba membantu Nora, yang berada dalam kesulitan, dengan melibatkan asistennya San-ae dan Seung-hyun...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-19_s1_p4/thumb001.png" />
+</programme>
+<programme channel="late-night-anime" start="20270101223000 +0000" stop="20270102043000 +0000" catchup-id="AFJf4KpL5H8ins">
+  <title>Date A Live IV #1-12 [video gratis 2 minggu]</title>
+  <desc>Gadis yang disebut ``Roh&#x27;&#x27; memiliki kekuatan untuk menyebabkan bencana yang belum pernah terjadi sebelumnya yang disebut ``Gempa Luar Angkasa&#x27;&#x27;. Shido Itsuka, seorang siswa sekolah menengah, telah menyegel kekuatan spiritual gadis-gadis ini dan membebaskan mereka dari nasib menghabiskan seluruh waktu mereka dalam pertempuran. Shido, yang mencapai prestasi menyelamatkan dunia dari bencana dengan melampaui ruang dan waktu paralel, menghabiskan hari-hari yang menyenangkan bersama roh seperti Tohka Yatogami.
+Selama kehidupan sehari-harinya, Shido bertemu Nia Honjou, seorang seniman manga populer, dan karena alasan tertentu akhirnya membantunya membuat naskah.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-199_s4_p1/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20270101223500 +0000" stop="20270101230000 +0000" catchup-id="9xmemacJBiAcmd">
   <title>Don&#x27;t Lie Rahi Episode 1 [Rekomendasi hari ini! ]</title>
@@ -46874,8 +46931,13 @@ Sementara itu, Hae-hye, yang mengetahui bahwa Tae-kyung memandang Mi-nam sebagai
 </programme>
 <programme channel="anime-live2" start="20270102043000 +0000" stop="20270102103000 +0000" catchup-id="9FgXyKLXLZYGUF">
   <title>&quot;Attack on Titan&quot; Musim Terakhir #76-87 [gratis 1 minggu]</title>
-  <desc>降りしきる雨の中、一人の兵士が倒れている。その横で謎の巨人の蒸気の中から、あの男が這い出てきて……。</desc>
+  <desc>Seorang tentara terbaring di tengah hujan lebat. Di sebelahnya, pria itu merangkak keluar dari uap raksasa misterius...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/30-5_s4_p76/thumb001.png" />
+</programme>
+<programme channel="late-night-anime" start="20270102043000 +0000" stop="20270102103000 +0000" catchup-id="AFJezPsD5L1UC7">
+  <title>Date A Live V #1-12 [video gratis 2 minggu]</title>
+  <desc>Kotori, Tohka, dan yang lainnya berkumpul di jembatan pesawat Fraxinus, dan diberitahu bahwa Kurumi telah melakukan perjalanan kembali ke masa lalu sebanyak 204 kali untuk menyelamatkan Shido. Selain itu, Shido mencoba mencari ingatannya untuk mencari tahu siapa Mio Susumiya...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-199_s5_p1/thumb001.png" />
 </programme>
 <programme channel="pokemon-2" start="20270102043500 +0000" stop="20270102050500 +0000" catchup-id="9HhvDaYotRLTXu">
   <title>Pikachu, kunci apa ini? [Video gratis selama 1 minggu]</title>
@@ -47159,7 +47221,7 @@ Pertarungan yang ditunggu-tunggu ini akan disiarkan langsung secara gratis di Ab
 </programme>
 <programme channel="lovecomedy-anime" start="20270102073000 +0000" stop="20270102133000 +0000" catchup-id="9HnM7VqFyLWvUw">
   <title>Boneka berdandan jatuh cinta #1-12 [video gratis 1 minggu]</title>
-  <desc>雛人形の頭師を目指す高校生・五条新菜。雛人形作りに一途な反面、好きなものが周りと合わず、中々クラスに馴染めずにいる。いつも輪の中心にいる人気者・喜多川海夢は、新菜にとってまるで別世界の住人。ある日、二人は掃除当番となり、ともに教室に残ることになるが……。</desc>
+  <desc>Niina Gojo adalah seorang siswa SMA yang bercita-cita menjadi ahli boneka Hina. Meskipun dia berdedikasi dalam membuat boneka Hina, hal-hal favoritnya tidak cocok dengan orang-orang di sekitarnya, dan dia kesulitan menyesuaikan diri dengan kelasnya. Kitagawa Umi, orang populer yang selalu menjadi pusat lingkaran Niina, bagaikan penghuni dunia lain bagi Niina. Suatu hari, keduanya sedang bertugas membersihkan, dan keduanya akhirnya tinggal di kelas...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-156_s1_p1/thumb001.png" />
 </programme>
 <programme channel="keirin-auto" start="20270102074000 +0000" stop="20270102113000 +0000" catchup-id="9xmeh2SnRqbkq5">
@@ -47548,7 +47610,7 @@ Shima (Sho Aoyagi) dan Hayami (Tsuki Fujiwara), yang tersangkanya telah diculik,
 </programme>
 <programme channel="asia-love-comedy" start="20270102102000 +0000" stop="20270102132000 +0000" catchup-id="9B9iHeU7iac1NP">
   <title>30 tapi 17 Episode 17-20</title>
-  <desc>音楽祭の準備が着々と進んでいくなか、組織委員長の不純な意図を知ったウジンは、カン代表にも理由を告げず委員長につっかかり、ソリに出演を断るように言う。リン・キム監督を通して委員長の意図を知ったソリはウジンの言動を理解するも再び舞台に立つ夢を諦めきれず...。</desc>
+  <desc>Saat persiapan untuk festival musik terus berjalan, Woo-jin mengetahui niat tersembunyi ketua panitia penyelenggara dan mengonfrontasinya tanpa memberi tahu CEO Kang alasannya, dan meminta Sori untuk menolak tampil. Seo-ri mengetahui niat ketua melalui sutradara Lin Kim, dan meskipun dia memahami kata-kata dan tindakan Woo-jin, dia tidak bisa menyerah pada mimpinya untuk tampil di panggung lagi.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-18_s1_p17/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20270102102500 +0000" stop="20270102125500 +0000" catchup-id="9xmeheTZWu9X1h">
@@ -47575,6 +47637,17 @@ Sebuah program yang membuat olahraga semakin menyenangkan!</desc>
   <title>&quot;Attack on Titan&quot; Musim Terakhir #88-90 [gratis 1 minggu]</title>
   <desc>Setelah menyusup ke Marley, Eren bertemu dengan saudara tirinya Sieg dan akhirnya sadar akan kekuatan Founding Titan. Dengan kekuatan Attack on Titan, dia mampu melihat masa depan yang terfragmentasi, dan setelah banyak penderitaan dan konflik, dia memilih untuk mengaktifkan Gempa yang akan menghancurkan dunia di luar Pulau Paradis. Perjalanan The Wall Titan, yang digerakkan oleh kekuatan Eren, menginjak-injak segala sesuatu yang dilewatinya, membakarnya, dan merenggut banyak nyawa. Pada saat itu, Hange dan kelompoknya mampu mengatasi gangguan dari faksi Jaeger dan maju sepanjang jalur laut, tetap terdepan dalam keributan. Selama masa damai di laut, Armin bertukar kata dengan Annie dan mempertimbangkan kembali jalannya sejauh ini.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/30-5_s4_p88/thumb001.png" />
+</programme>
+<programme channel="late-night-anime" start="20270102103000 +0000" stop="20270102120000 +0000" catchup-id="9QBhHj1E1UFqYT">
+  <title>Date A Live Film Mayuri Judgment [Video Gratis 2 Minggu]</title>
+  <desc>Perang (tanggal) dilanjutkan.
+
+Itsuka Shido menyelamatkan roh dari pertempuran tanpa akhir dan menjalani kehidupan yang damai. Namun, rutinitas sehari-harinya terganggu oleh kemunculan sebuah bola tak dikenal yang memancarkan gelombang spiritual - seorang gadis misterius yang muncul di saat yang bersamaan. Apa tujuannya sambil terus mengawasi Shido...? Dalam situasi yang mengancam akan menimbulkan keadaan darurat, tugas (misi) yang diberikan kepada Shido adalah:
+ 
+“Berkencan dengan semua roh dan tertipu!?”
+ 
+--Perang (tanggal) akan segera dimulai kembali, dengan kelangsungan hidup umat manusia dipertaruhkan!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-344_s1_p1/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20270102110000 +0000" stop="20270102115700 +0000" catchup-id="AkdcjraCyjAmoV">
   <title>[Distribusi eksklusif] Tahukah Anda TELL? aespa</title>
@@ -47779,6 +47852,22 @@ Nobita dan kawan-kawan pun langsung berkembang dan menyebarkan virus dengan meng
   <desc>Setelah berhenti dari pekerjaannya di rumah sakit, Kang Si-young memutuskan untuk bekerja paruh waktu sebagai petugas medis pemasyarakatan atas permintaan teman ayahnya Oh Jeong-nam, sipir penjara. Si-young tidak kenal takut bahkan saat berhadapan dengan narapidana, namun saat dia bingung bagaimana menangani kasus darurat, Cha Yo-han muncul.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-29_s1_p1/thumb001.png" />
 </programme>
+<programme channel="late-night-anime" start="20270102120000 +0000" stop="20270102123000 +0000" catchup-id="9QBhE6RwQuRCW3">
+  <title>Berkencan dengan Peluru Mati atau Peluru [Video Gratis 2 Minggu]</title>
+  <desc>Dunia Tetangga: Dunia dimana roh dengan kekuatan yang disebut bencana pernah ada.
+Namun, para roh telah menghilang dari dunia tetangga, dan tempat itu telah menjadi medan perang bagi para gadis yang disebut &quot;roh semu&quot;...
+Bagian dari dunia tetangga yang disebut ``Alam ○ Pertama&#x27;&#x27; (Malkuth). Roh Kurumi Tokisaki terbangun di sana...
+Mengapa kita ada di sini? Bagaimana kita sampai di sini? Yang terpenting, tempat apa ini?
+Sebuah suara bergema di telinga Kurumi saat dia mengembara ke dunia di luar pengetahuannya.
+
+Nikmati sisa hidup Anda dengan ketenangan pikiran
+hanya satu yang bertahan
+Tolong bunuh satu sama lain sepuasnya.
+
+Sebuah pertempuran (battle royale) yang tiba-tiba dimulai. Sejumlah besar mangsa berpotongan, dan semprotan darah menari.
+Pemicu &quot;perang&quot; (tanggal) di sekitar Kurumi tiba-tiba ditarik...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-168_s0_p1/thumb001.png" />
+</programme>
 <programme channel="00s-anime-1" start="20270102120000 +0000" stop="20270102130000 +0000" catchup-id="8coo524crtKF1h">
   <title>Tahap Ekstra D Awal [video gratis 72 jam]</title>
   <desc>Sebuah kisah orisinal yang menampilkan duo gadis cantik Mako dan Sayuki, yang juga muncul dalam versi TV dan mendapatkan dukungan luar biasa dari para penggemar.
@@ -47869,6 +47958,24 @@ Animasi diputuskan dalam format omnibus! !
 Ini adalah kisah yang dijalin oleh seekor naga yang dibesarkan oleh kucing, kucing, dan manusia.
 Kisah tentang ikatan misterius yang mengharukan sekaligus sedikit memilukan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-122_s2_p13/thumb001.png" />
+</programme>
+<programme channel="late-night-anime" start="20270102123000 +0000" stop="20270102130500 +0000" catchup-id="9QBhGpj3H81TBd">
+  <title>Berkencan dengan Bullet Nightmare or Queen [video gratis 2 minggu]</title>
+  <desc>Pembunuhan besar-besaran yang tiba-tiba dimulai di Alam ke-10 (Malkuth)...
+Roh semu menghilang satu demi satu.
+Mereka yang bertahan terus berjuang tanpa kenal lelah hingga menjadi orang terakhir yang tersisa.
+
+Dan White Queen mulai bergerak...
+Pesta berdarah di mana hanya yang kuat yang bertahan akan mencapai klimaksnya...
+
+Dengan bantuan Hibiki Hii, Kurumi dengan gesit melintasi medan perang yang kacau balau.
+Kucing yang muncul di mata Kurumi adalah kucing yang dia temui saat dia tiba di dunia berikutnya.
+Saya mengejar seekor kucing yang tidak seharusnya ada di sana, dan apa yang saya temukan ketika saya tiba
+Kenyataan yang tidak seharusnya aku ketahui...
+
+Setelah battle royale tanpa akhir, yang &quot;terburuk&quot; (Kurumi) dan &quot;yang terburuk&quot; (Ratu) bertemu.
+&quot;Perang&quot; (Tanggal) Kurumi Tokisaki, apa yang ada di depan?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-169_s0_p1/thumb001.png" />
 </programme>
 <programme channel="drama" start="20270102123000 +0000" stop="20270102144000 +0000" catchup-id="9QBhuCtpNDBpSB">
   <title>Solitary Gourmet S8 Episode 9-12 [gratis 1 minggu]</title>
@@ -48033,7 +48140,7 @@ Namun, Touga Mimori dinilai sebagai peringkat terendah, kelas E... dan dicap seb
 </programme>
 <programme channel="lovecomedy-anime" start="20270102133000 +0000" stop="20270102193000 +0000" catchup-id="9QBhHRSXNgdCw9">
   <title>Boneka berdandan itu jatuh cinta Musim 2 #13-24 [video gratis 1 minggu]</title>
-  <desc>雛人形の頭師を目指す五条新菜と、アニメやゲームが大好きなギャル・喜多川海夢。さまざまな作品のコスプレを通して距離を縮めてきた二人は、次に海夢の好きなアニメ『こちカン』に登場する殺し屋・十六夜ありさのバニーガール衣装を作ることに。衣装作りに慣れてきたという新菜だったが……。</desc>
+  <desc>Niina Gojo, yang bercita-cita menjadi ahli boneka Hina, dan Umi Kitagawa, seorang gadis yang menyukai anime dan game. Keduanya semakin dekat melalui cosplay dalam berbagai karya, dan selanjutnya mereka memutuskan untuk membuatkan kostum bunny girl untuk Arisa Izayoi, sang pembunuh yang muncul di anime favorit Umi, Kochikan. Niina bilang dia sudah terbiasa membuat kostum, tapi...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-156_s2_p13/thumb001.png" />
 </programme>
 <programme channel="abema-anime-3" start="20270102133000 +0000" stop="20270103000000 +0000" catchup-id="9B9ivKjsLLvkvT">
@@ -48064,17 +48171,17 @@ Kali ini Taro Yamamoto, pengisi acara &quot;Chinu Do Issensen&quot;, akan mencob
 </programme>
 <programme channel="abema-special" start="20270102140000 +0000" stop="20270102150400 +0000" catchup-id="9QBhEh9tbafX4T">
   <title>Uraraka Uraraka #6: Ryuji &amp; Gekihaku itu! Restoran dan radio terburuk harganya sangat murah</title>
-  <desc>麒麟川島MC！&quot;&quot;SNS&quot;&quot;トークバラエティ
-「人に向かって「デカい」って言葉は褒めてないよね？デカいと背が高いは意味違うだろ！」
-「食べログ3.8以上じゃないと文句言うヤツへ。高けりゃいいってもんじゃないんだよ」
-「寒い〜って何回も言うヤツ何なの？服着ろよ！」
-「ラジオってギャラ安すぎじゃない？労働と対価が見合ってない！演者に還元しろ！」
+  <desc>Kirin Kawashima MC! Variasi pembicaraan &quot;SNS&quot;.
+“Kamu tidak memuji orang dengan menyebut mereka ``besar,&#x27;&#x27; kan? Besar dan tinggi memiliki arti yang berbeda!”
+&quot;Bagi yang mengeluh Tabelog tidak 3,8 atau lebih tinggi. Hanya karena mahal bukan berarti bagus.&quot;
+&quot;Ada apa dengan pria yang terus bilang ini dingin? Berpakaianlah!&quot;
+&quot;Bukankah bayaran radio terlalu rendah? Tenaga kerja dan kompensasinya tidak sepadan! Berikan kembali kepada pemainnya!&quot;
 
-ついSNSで本音を言ってしまうと、すぐに炎上してしまうこの時代。
-そんな世の中だからこそ、豪華芸能人ゲストが抱える本音を“番組専用の裏垢”に匿名で投稿！
-SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸々なトークを繰り広げる。
+Di zaman sekarang ini, jika Anda mengungkapkan perasaan Anda yang sebenarnya di SNS, Anda akan langsung mendapat kecaman.
+Justru karena kita hidup di dunia seperti itu, tamu selebriti cantik akan secara anonim mengungkapkan perasaan mereka yang sebenarnya di bagian &quot;di balik layar khusus program&quot;!
+Para tamu akan melakukan pembicaraan jujur ​​​​tentang tema perasaan terlarang yang sebenarnya yang tidak dapat diposting di SNS.
 
-普段は言えない思いを吐き出して、最後は必ずウララカな気持ちになるトークバラエティ番組、開宴！</desc>
+Sebuah variety show bincang-bincang di mana kamu bisa mengungkapkan perasaanmu yang biasanya tidak bisa kamu ungkapkan dan kamu pasti akan merasa bahagia di akhir!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2067_s1_p10/thumb001.png" />
 </programme>
 <programme channel="00s-anime-1" start="20270102140000 +0000" stop="20270102160000 +0000" catchup-id="AFJezQEcRaDCZ5">
