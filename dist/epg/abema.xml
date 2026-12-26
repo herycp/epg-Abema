@@ -232,6 +232,10 @@
   <display-name>アニメ ポケットモンスターチャンネル2</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/pokemon-2/logo.png" />
 </channel>
+<channel id="poker">
+  <display-name>ポーカーチャンネル</display-name>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/poker/logo.png" />
+</channel>
 <channel id="rizin">
   <display-name>RIZINチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/rizin/logo.png" />
@@ -243,6 +247,10 @@
 <channel id="special-plus">
   <display-name>ABEMA SPECIAL 2チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus/logo.png" />
+</channel>
+<channel id="special-plus-2">
+  <display-name>ABEMA SPECIAL 3チャンネル</display-name>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus-2/logo.png" />
 </channel>
 <channel id="special-plus-7">
   <display-name>アニメSPECIALチャンネル</display-name>
@@ -11706,6 +11714,13 @@ https://www.winticket.jp/keirin/tamano/predictions/
 https://www.winticket.jp/keirin/tamano/racecard/2026122361/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-3_s1_p2826/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261223074000 +0000" stop="20261223120000 +0000" catchup-id="EoYHLtveun5Fnf">
+  <title>警視庁麻薬取締課 MOGURA 全話一挙</title>
+  <desc>問題を起こし部署を転々とする元マル暴の警察官・伊弉諾翔吉（般若）が配属されたのは、麻薬取締課。
+そこで上司の草田（吹越満）と同僚の高橋（成海璃子）から命じられたのは、大麻畑の発見とラッパーたちの一斉摘発のための潜入捜査だった。
+ラッパーに扮し、クラブに潜入する伊弉諾。薬物の裏取引を目の当たりにするも、「9門」のリーダー・火薬（Jin Dogg）とOG-T（G-k.i.d）に囲まれてしまう。「お前何者？」火薬に問い詰められる伊奘諾。無事にラッパー集団「9門」に潜り込めるのか。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s1_p1/thumb001.png" />
+</programme>
 <programme channel="rizin" start="20261223075900 +0000" stop="20261223100000 +0000" catchup-id="EoYHNQi1TfZbAF">
   <title>朝倉未来【超RIZIN.6出場選手】</title>
   <desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
@@ -12379,6 +12394,16 @@ https://www.winticket.jp/keirin/nara/racecard/2026122153/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-31_s0_p25/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261223120000 +0000" stop="20261223173000 +0000" catchup-id="EoYHJm3WUW1kcP">
+  <title>警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー</title>
+  <desc>名をあげろ、匿名だらけの世の中で。
+
+貧困と暴力がはびこる街・灰島。 若きラッパー・レギオン（Pxrge Trxxxper）は、仲間と音楽で這い上がることを夢見ていた。金も居場所もない彼らに手を差し伸べたのは、SNSで悪をさらし、若者たちの支持を集める男・ドク（池内博之）。その救いの手は、彼らを犯罪の世界へと導いていく。
+一方、元警察官のラッパー・伊弉諾翔吉（般若）には、再び潜入の命が下る。標的は、「闇バイト」で若者を使い捨てる匿名・流動型犯罪グループ〈トクリュウ〉。 組織を追う伊弉諾と、その内側へ呑み込まれていくレギオン。二人の道が交わり、犯罪の脅威は仲間たちの居場所にまで迫っていく。
+
+何者かになるための夢さえ、何者かに利用される街で。 仲間を、未来を、受け継いだ誇りを守るため、彼らは己の“ラップ＝言葉”で巨大な闇に挑む。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p1/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20261223120000 +0000" stop="20261223173000 +0000" catchup-id="9QBhGpwXaizyxK">
   <title>警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー</title>
   <desc>名をあげろ、匿名だらけの世の中で。
 
@@ -23178,6 +23203,16 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <desc>ラッパー・シンガー・DJ・カメラマン・ダンサー・グラフィティアーティストなど、いつの時代にも不可欠な時代の先駆者たち。『my name is』は、そんな様々なジャンルで輝きを放ち、”今を生きるアーティスト&quot;に密着するリアルドキュメント。誰もが持つ”名前”に人生を掲げ、唯一無二として表現し続ける彼らの生き様とは・・・?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-97_s20_p58/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261226220000 +0000" stop="20261227033000 +0000" catchup-id="EoYHJkvUSaiHZh">
+  <title>MISS KING / ミス・キング【2026年アジア国際賞２冠達成の話題作！】</title>
+  <desc>天才棋士・彰一（中村獅童）を父に持つ飛鳥（のん）。
+母・桂子（奥貫薫）と三人で仲睦まじく暮らしていたが、やがて彰一は「勝利」への執着に囚われ、家族を捨てて家を出て行ってしまう。
+それから23年。桂子は病に倒れ、飛鳥は貧困のなかで孤独に生きていた。
+そんな彼女の目に映ったのは、将棋界で華々しく活躍する父・彰一の姿。
+捨てられた過去、叶わなかった日常、募る憎しみ――。
+抑えきれない感情が限界を迎えたとき、飛鳥は衝撃の行動に出る――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2038_s1_p11/thumb001.png" />
+</programme>
 <programme channel="asia-drama-2" start="20261226220000 +0000" stop="20261227042000 +0000" catchup-id="9HhvEBnX88TmXd">
   <title>オーロラ姫 第25〜32話</title>
   <desc>ママは台本の読み合わせで冷たくあしらわれるロラを見て、複雑な気持ちになる。一方、イムダンはカギを渡しに来たヨオクに、ロラのこともあり引っ越すのをやめたと伝える。辛い思いを抱えながらカラオケに来たロラは歌を歌いながらみんなの前で泣くのを我慢したが、トイレで泣いてしまう。</desc>
@@ -23380,6 +23415,11 @@ https://www.winticket.jp/keirin/sasebo/racecard/2026122685/races?index=2</desc>
   <title>TVアニメ『コウペンちゃん』 #90【最新話】</title>
   <desc>きみはいつでも、とってもえらい！ 「きみ」のまわりには、日常のささいなことを肯定してくれるコウテイペンギンのあかちゃん「コウペンちゃん」がいる。やさしくほめて、ふわっと包み込んでくれるコウペンちゃんたちの物語がついにTVアニメ化！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/12-27_s1_p90/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261226233000 +0000" stop="20261227004000 +0000" catchup-id="9B9iFDxQ2gx6Zd">
+  <title>AQOP #1：予選ステージ第1試合 Sashimi＆ちょめ参戦!!</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p1/thumb001.png" />
 </programme>
 <programme channel="motor-sport" start="20261226233000 +0000" stop="20261227005000 +0000" catchup-id="A5XgRvrH1Q65y9">
   <title>【再】#1 笑って学べる!超GTぱーてぃ</title>
@@ -23602,6 +23642,11 @@ HAYATA vs 小川良成
 たろう・石橋・藤田・小林</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p65/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261227004000 +0000" stop="20261227014000 +0000" catchup-id="8v6M4CXvCsEEXR">
+  <title>AQOP #2：予選ステージ第1試合 波乱の初戦を制するのは…!?</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p2/thumb001.png" />
+</programme>
 <programme channel="motor-sport" start="20261227005000 +0000" stop="20261227021000 +0000" catchup-id="A5XfmRk4jxiz8F">
   <title>【再】#2 富士スピードウェイ 笑って学べる!!超GTぱーてぃー</title>
   <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
@@ -23723,6 +23768,11 @@ https://www.winticket.jp/autorace/kawaguchi/racecard/2026122702?index=1</desc>
   <title>とある魔術の禁書目録Ⅱ#1〜24</title>
   <desc>夏休みも終わりに近づいた頃。美琴との疑似デートに連れ回されたり、そのついでにアステカの魔術師と戦うハメになったりと、上条の日常は相変わらずにぎやかで忙しかった。当然、山積していた夏休みの課題はまったく手つかず。学生寮の彼の部屋ではインデックスが『超機動少女カナミン』を垂れ流し、スフィンクスがぐったりしている。まったく先の見えない状況の中、上条の孤独な戦いは続いていた。 上条が夏休みの宿題に追われていた頃。学園都市近くの海中から、テトラポッドの上に上陸する者たちの姿があった。金属鎧で全身を包んだ彼ら--イギリス清教の騎士たちの背後で、突然響く鍔鳴りの音。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-5at-idi-yic_s0_p1/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261227014000 +0000" stop="20261227024000 +0000" catchup-id="9B9iJrjbS4T5qq">
+  <title>AQOP #3：予選ステージ第2試合 ポーカー女子の騙し合いバトル</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p3/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261227020000 +0000" stop="20261227023000 +0000" catchup-id="Ah7rcT8Kumsa6j">
   <title>テレメンタリー 被爆者のかたわらで～揺れる非核三原則～</title>
@@ -23852,6 +23902,11 @@ https://abema.tv/video/title/634-4
   <desc>1213年、イラン東部の都市トゥース。母を亡くし、故郷からも遠く引き離された幼い少女シタラは、学者一家の心優しい奥方・ファーティマに拾われる。最初は故郷に帰るために勉強を嫌がり逃げ出そうとしたシタラだが、ファーティマの息子で学者を目指すムハンマドから「賢くなれば、どんなに困ったことが起きたって何をすれば一番いいのかわかる」と勉学の大切さを教えられ……。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/12-31_s1_p1/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261227024000 +0000" stop="20261227034000 +0000" catchup-id="9B9iHwvaUscUcF">
+  <title>AQOP#4：予選ステージ第2試合 大混戦の結果は…!?</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p4/thumb001.png" />
+</programme>
 <programme channel="rizin" start="20261227024000 +0000" stop="20261227100000 +0000" catchup-id="9xmekNKm3PmVaP">
   <title>RIZIN師走の超強者祭り</title>
   <desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
@@ -23966,6 +24021,16 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 今、最高にスリリングな旅がはじまる!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-124_s10_p2/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261227033000 +0000" stop="20261227090000 +0000" catchup-id="EoYHKydmgJDQR5">
+  <title>MISS KING / ミス・キング【2026年アジア国際賞２冠達成の話題作！】</title>
+  <desc>天才棋士・彰一（中村獅童）を父に持つ飛鳥（のん）。
+母・桂子（奥貫薫）と三人で仲睦まじく暮らしていたが、やがて彰一は「勝利」への執着に囚われ、家族を捨てて家を出て行ってしまう。
+それから23年。桂子は病に倒れ、飛鳥は貧困のなかで孤独に生きていた。
+そんな彼女の目に映ったのは、将棋界で華々しく活躍する父・彰一の姿。
+捨てられた過去、叶わなかった日常、募る憎しみ――。
+抑えきれない感情が限界を迎えたとき、飛鳥は衝撃の行動に出る――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2038_s1_p11/thumb001.png" />
+</programme>
 <programme channel="abema-anime-3" start="20261227033000 +0000" stop="20261227093000 +0000" catchup-id="FJXJx5cLj3P3H9">
   <title>薬屋のひとりごと 第3期 #49〜60</title>
   <desc>子の一族の反乱の後始末も落ち着き、後宮の毒見役を解任された猫猫は花街の薬師の生活へと戻っていた。一方、皇弟であることを公にした壬氏は正式に政に参加し、楼蘭から最後に託された≪国を襲う災害の予兆≫に頭を悩ませていた。ある日の朝、猫猫と趙迂は緑青館のやり手婆から朝餉として蝗の煮つけを振る舞われ、それをひと口食べた趙迂が気になることを言い出して…</desc>
@@ -23992,6 +24057,11 @@ https://abema.tv/video/title/634-4
 
 初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s50_p1/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261227034000 +0000" stop="20261227044000 +0000" catchup-id="9B9iFDdVX1Gs4s">
+  <title>AQOP#5：予選ステージ第3試合 意地と意地のぶつかり合い!!</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p5/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261227034000 +0000" stop="20261227050000 +0000" catchup-id="9xmej9eyZsAtpf">
   <title>しくじり先生 青木マッチョ #348~349</title>
@@ -24113,6 +24183,11 @@ chilldspot「Ladyy」
   <desc>ゴールデンウィーク初日の朝。阿良々木暦は、頬に怪我をしている羽川翼と出会う。羽川家の事情について知ることになったが、このことは誰にも言わないでほしい、と翼に懇願されてしまう。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-7_s3_p1/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261227044000 +0000" stop="20261227054000 +0000" catchup-id="9B9iHLevCCXa71">
+  <title>AQOP#6：予選ステージ第3試合 遂にファイナリスト6名が決定!!</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p6/thumb001.png" />
+</programme>
 <programme channel="k-world" start="20261227045000 +0000" stop="20261227061500 +0000" catchup-id="A5Xfn26KrZ3PzF">
   <title>歩いてチケッティング #15〜16</title>
   <desc>広大なブドウ畑の剪定やワインのテイスティング、樽の洗浄まで、戸惑いながらもそれなりに楽しく仕事を終えた4人。そして最後の夕食は、ワイナリーにある冷蔵庫の食材を自由に使い、ジフンが特製料理をふるまうことに。</desc>
@@ -24222,6 +24297,11 @@ https://abema.tv/video/title/634-4
   <title>火の鳥 #1〜13【無料ビデオ1週間】</title>
   <desc>三世紀のヒの国(クマソ)から物語は始まる。病床の妻・ヒナクに火の鳥の生き血を飲ませるべく、ウラジは火の鳥に飛びかかった。しかし、ウラジは火の鳥の炎によって焼け死んでしまう。ヒナクの弟・ナギが悲しみに暮れている頃、薬師のグズリが浜に流れ着く。ヒナクはグズリによって命を救われ、二人は夫婦の契りを交わす。その婚礼の夜、猿田彦率いるヤマタイ国軍がナギたちの村を急襲した。軍の手引きをしたのはグズリであった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/815-5_s1_p1/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261227054000 +0000" stop="20261227064000 +0000" catchup-id="9B9iJFLy23LxET">
+  <title>AQOP#7：FINALテーブル 負けたら終わりのポーカーサバイバル!!</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p7/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261227054000 +0000" stop="20261227084000 +0000" catchup-id="AFJezgrLETbAQw">
   <title>RISE ELDORADO 2021 2.28 3時間濃縮版</title>
@@ -24355,6 +24435,11 @@ Delgermuru拳信王 vs 相内 誠</desc>
   <desc>2学期初日の朝、羽川翼は通学路で幽霊の少女・八九寺真宵とお喋りする。その直後、巨大な「虎」の怪異を目撃。同日、自宅が火事で全焼してしまう。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p1/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261227064000 +0000" stop="20261227074000 +0000" catchup-id="9B9iGRnv4Wkqqy">
+  <title>AQOP#8：FINALテーブル ついに決着!!初代女王の座を射止めるのは…⁉︎</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p8/thumb001.png" />
+</programme>
 <programme channel="motor-sport" start="20261227065500 +0000" stop="20261227075000 +0000" catchup-id="9xmemGW38gh2bR">
   <title>12月ABEMAモータースポーツ放送予定</title>
   <desc>-</desc>
@@ -24450,6 +24535,19 @@ Delgermuru拳信王 vs 相内 誠</desc>
   <title>才女のお世話 #1〜12【無料ビデオ1週間】</title>
   <desc>貧乏高校生の伊月は、偶然巻き込まれた日本随一の財閥のお嬢様・此花雛子の誘拐事件をきっかけに、雛子専属のお世話係に指名される。それは、名家のしがらみから“完璧なお嬢様”を演じなければならない雛子の怠惰な姿が世間に知られないよう、陰ながらサポートする仕事だった。伊月の刺激的な生活が幕を開ける。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/593-17_s1_p1/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261227074000 +0000" stop="20261227084000 +0000" catchup-id="9B9iHLVTmXeiW3">
+  <title>POKER SONIC＃1 「お前は向いてない！」小籔VS岡田！ 予選A卓</title>
+  <desc>岡田紗佳の喋りに小籔がキレる？
+クズ男・岡野の手の震えにプロポーカーが騙される？
+アカギを演じた本郷奏多VSはんにゃ.金田の睨み合い！
+
+プレイ中、喋ってもあり！
+表情だけでなく喋りで相手を揺さぶる、舌戦バトル
+
+賞金100万円と“芸能界ポーカー最強王者”の座をかけて戦う
+『POKER SONIC』</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s1_p1/thumb001.png" />
 </programme>
 <programme channel="keirin-auto" start="20261227074000 +0000" stop="20261227113000 +0000" catchup-id="9LvitLz4qyzgNT">
   <title>平塚 F1 最終日（ナイター）ＲＣ×ＨＰＣＪＣ×平塚ナナ杯</title>
@@ -24603,6 +24701,23 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>第1試合 スペシャルシングルマッチ YOH VS SHO | 2022/1/4 WRESTLE KINGDOM 16 in 東京ドーム 東京・東京ドーム</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1812694873959911038/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261227084000 +0000" stop="20261227094000 +0000" catchup-id="9B9iHe2KYsKvhm">
+  <title>POKER SONIC＃2小籔！そんなに言うならいけよ！嘘は見抜いた！ 予選A卓</title>
+  <desc>「これで散るのもいいよね」
+岡田紗佳VS中田花奈
+雀士同士のオールイン対決！
+
+ファイナルテーブルに進むのは誰だ？
+舌戦から一転！
+静かすぎる異様な空間で繰り広げられる名勝負
+
+まさかの引きにプロみさわが
+プライドを捨てて本気ガッツポーズ
+
+これがギャンブラー！
+岡野のあり得ない連続ツキ</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s1_p2/thumb001.png" />
+</programme>
 <programme channel="fighting-sports" start="20261227084000 +0000" stop="20261227100000 +0000" catchup-id="AFJf3RBQqZmaD5">
   <title>K-1 WGP 2015 ～THE CHAMPIONSHIP～ 11.21 後半</title>
   <desc>2015年11月21日に東京・国立代々木競技場第二体育館で行われた「~THE CHAMPIONSHIP~」の後半部分のみの特別編集。</desc>
@@ -24675,6 +24790,16 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>アラン使道伝 第12〜15話</title>
   <desc>以前ウノが骨の墓の近くで見つけた護符が、チェ大監家にあるものと同じことから、ウノはチェ大監の家に見張りを付けることにする。壁を通り抜けられ姿を見られることもない幽霊は見張り役に適任ということで、アランの提案で見張りは幽霊たちが行うことに。しかし、チェ大監家に到着した幽霊たちは、家の中に入ろうとするが入れない。あの護符に何か関係があるのかもしれないことから、巫女に護符を調べてもらうことにする。一方、ソリムの生前日記を読んだアランは、ソリムがジュワルを想い慕っていたことを知る。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/743-34_s1_p12/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20261227090000 +0000" stop="20261227143000 +0000" catchup-id="EoYHJmXLmTnsEX">
+  <title>MISS KING / ミス・キング【2026年アジア国際賞２冠達成の話題作！】</title>
+  <desc>天才棋士・彰一（中村獅童）を父に持つ飛鳥（のん）。
+母・桂子（奥貫薫）と三人で仲睦まじく暮らしていたが、やがて彰一は「勝利」への執着に囚われ、家族を捨てて家を出て行ってしまう。
+それから23年。桂子は病に倒れ、飛鳥は貧困のなかで孤独に生きていた。
+そんな彼女の目に映ったのは、将棋界で華々しく活躍する父・彰一の姿。
+捨てられた過去、叶わなかった日常、募る憎しみ――。
+抑えきれない感情が限界を迎えたとき、飛鳥は衝撃の行動に出る――。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2038_s1_p11/thumb001.png" />
 </programme>
 <programme channel="noah" start="20261227090000 +0000" stop="20261227145500 +0000" catchup-id="9QBhEhUG5CZ6bh">
   <title>NOAH “THE NEW YEAR” 2022.1.1</title>
@@ -24772,6 +24897,24 @@ https://abema.tv/video/title/634-4
   <title>転生したら剣でしたII #1〜12</title>
   <desc>港町ダーズを目指す師匠とフランは、道中で発見した浮遊島（ふゆうとう）に接近する。しかし骸骨騎士に迎撃され、あえなく墜落。落下した先で、死霊術師ジャン・ドゥービーに出会う。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-46_s2_p1/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261227094000 +0000" stop="20261227104000 +0000" catchup-id="9B9iJYisFtDoMq">
+  <title>POKER SONIC＃3「何でわかる？」IMP.横原の神フォールド 予選B卓</title>
+  <desc>「楽しけりゃいいんだから」
+吉村の誘いに後輩Denは？_x000B_
+破天荒VSカリスマのバチバチ対決！
+
+ビビりまくるIMP.横原
+世界No.１ポーカープレイヤーに
+軽く捻られてしまうのか？
+
+なぜ揺れる？
+マイファスHiroの不可思議な仕草
+緊張？ブラフ？
+
+無口で相手を睨む
+キャラ変で挑む大家志津香</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s1_p3/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261227095500 +0000" stop="20261227102500 +0000" catchup-id="8coo1gQqhNWy8s">
   <title>【再】#1 宮市亮(33)キャリアをかけた新たな挑戦</title>
@@ -24965,6 +25108,23 @@ https://abema.tv/video/title/634-4
 知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
 ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p40/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261227104000 +0000" stop="20261227114000 +0000" catchup-id="9B9iHMSF3jEUrs">
+  <title>POKER SONIC＃4大事故…あり得ない大物手同士の争い</title>
+  <desc>「こんなことある？」
+横原・Hiro・大家
+まさかのクィーン地獄！
+女神が微笑むのは誰の手だ！？
+
+「踊らなきゃ…いつ踊る？」
+Den決死の見せ場に
+大家がまさかのオールイン！
+果たして決着は？
+
+「お前、俺を越えようとしてるのか？」
+吉村vs新山！芸人同士の争いに
+ 女王岡本がけしかける！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s1_p4/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261227104500 +0000" stop="20261227142500 +0000" catchup-id="9HhvFhh9BsnmiX">
   <title>ヘチ 王座への道 第13〜15話</title>
@@ -25173,6 +25333,23 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=1</desc>
   <desc>あるお店を探すためにアメリカからやってきたジヌ。お店を探そうと街に出ると1通のメールが届く。一方でダウォンは番組プロデューサーとして働いている。しかし制作予定の番組で出演者と連絡がつかなくなってしまい途方に暮れているが...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-173_s3_p1/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261227114000 +0000" stop="20261227124000 +0000" catchup-id="9B9iFEJM8N33FD">
+  <title>POKER SONIC＃5 ギャンブラー岡野の嗅覚…本郷・横原に立ち向かう</title>
+  <desc>岡野が！岡野が！
+ギャンブラーの本領発揮
+強敵をなぎ倒す中…刺客横原がオールイン！
+果たして岡野は？
+
+みさわ 3%からの神がかり大逆転劇
+エーシーズ吉村が・・・
+
+攻めまくり岡田紗佳が
+クイーンズで何故かフォールド…
+驚くべき嗅覚とは？
+
+芸能界No.１のポーカープレイヤーは一体誰だ？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s1_p5/thumb001.png" />
+</programme>
 <programme channel="abema-special" start="20261227115300 +0000" stop="20261227130000 +0000" catchup-id="9xmemHPRKBcgF1">
   <title>#1：赤西仁の知られざる素顔が全開!! 三浦翔平ら豪華スターがゴルフで大激突!!</title>
   <desc>豪華スターが集うゴルフバトル「STAR CHIP GOLF」シーズン3開幕!!
@@ -25309,6 +25486,21 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=1</desc>
   <title>転生したらスライムだった件 #1〜25【無料ビデオ3日間】</title>
   <desc>サラリーマン、三上悟は通り魔に刺されて死んだ。ところが意識が戻ると三上はなんとスライムへと転生していた！　しかも300年前に封じられた暴風竜ヴェルドラが話しかけてくる。スライム三上の運命は……！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/420-11_s1_p1/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261227124000 +0000" stop="20261227134000 +0000" catchup-id="9B9iJsEzckLQRD">
+  <title>POKER SONIC＃6 遂に芸能界No.１が決定…二転三転の大どんでん返し</title>
+  <desc>岡野の悪魔的強運！
+プロも驚く成長具合はまさにギャンブラー
+しかし…まさかのフルハウスに「俺…死んだ？」
+
+運を天に任せたHiroのブラインドオールイン！
+するとまさかの大物手！
+小籔「やっぱりええとこの子や」
+
+
+大どんでん返しのファイナルテーブル！
+誰が”芸能界ポーカー最強王者”を名乗るのか？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s1_p6/thumb001.png" />
 </programme>
 <programme channel="boatrace" start="20261227124700 +0000" stop="20261227130300 +0000" catchup-id="AkdcmyrmxT5mCs">
   <title>Vlog休日の過ごし方#1 刑部亜里沙の休日の過ごし方</title>
@@ -25487,6 +25679,13 @@ https://abema.tv/video/title/634-4
 *Wi-fi環境下でのご利用をおすすめします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/154-18_s0_p1/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261227134000 +0000" stop="20261227175500 +0000" catchup-id="9B9iJFUMdPCHao">
+  <title>ヘッズアップトーナメント 1日目予選A 前編</title>
+  <desc>純粋な1対1のタイマン勝負だけで頂点を決める「ヘッズアップ・チャンピオンシップ」。多人数戦とは全く異なる、目の前の相手をねじ伏せるためだけの特殊なトーナメントが開幕。
+逃げ場のない空間で、3日間にわたり一対一の勝ち抜き戦を戦い抜く過酷なサバイバル。日本が誇る世界のヨコサワとみさわがこの容赦なき肉弾戦へ挑む。
+相手の癖を見抜き、裏をかき、最後の一人になるまで続く心理戦の連続。すべてのハンドが勝負どころとなる、息をもつかせぬスリリングな一騎打ちの行方に注目!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s70_p1/thumb001.png" />
+</programme>
 <programme channel="abema-news" start="20261227135000 +0000" stop="20261227140000 +0000" catchup-id="DjHS4ADDEpPr87">
   <title>ABEMA NEWS　最新ニュース＆注目会見を速報</title>
   <desc>緊急ニュースは最速でジャストイン！注目会見は生中継でお届けします</desc>
@@ -25652,6 +25851,14 @@ https://abema.tv/video/title/634-4
   <title>X-ファイル Season 4 第13話・第17話</title>
   <desc>モルダーの休暇中、スカリーはハンサムなバツイチ男に心が引かれてしまう。彼はまるで意志を持っているような、ベティ・ペイジに似たタトゥーを入れていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s4_p113/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20261227143000 +0000" stop="20261227163000 +0000" catchup-id="9xmej9K7uFwKhR">
+  <title>RAPSTAR 2026 #10〜11</title>
+  <desc>次世代ラッパーを発掘するオーディションプロジェクト「RAPSTAR 2026」。 
+
+9回目のシーズンとなる今回の応募者数は過去最多「12,953人」。 オーディション参加者は、人気ビートメイカーたちが制作したビートから1曲を選び、自己紹介のリリックを乗せたパフォーマンス動画を投稿。 
+豪華審査員による厳正な審査のもと、ステージを勝ち上がり、見事“RAPSTAR“に輝いた優勝者には、未来を切り開く活動資金「1000万円」を贈呈。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s2026_p19/thumb001.png" />
 </programme>
 <programme channel="80s-anime-1" start="20261227143000 +0000" stop="20261227190000 +0000" catchup-id="9HhvwR6P3kix9V">
   <title>一休さん #15〜21【無料ビデオ1週間】</title>
@@ -26002,6 +26209,11 @@ HAYATA vs 小川良成
 WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの中のKINGはいったい誰なのか... 漢 a.k.a. GAMI全面プロデュースのもと、日本最強のMCを決定するKING OF KINGS。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/66-16_s2_p1/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261227163000 +0000" stop="20261227220000 +0000" catchup-id="Akdcjr2SpG2AGX">
+  <title>スキャンダルイブ【2026年NYフェスティバル銀賞＆アジア国際賞W候補の話題作】</title>
+  <desc>芸能事務所社長の井岡咲は、所属俳優・藤原玖生の&quot;不倫スキャンダル”掲載の告知を週刊誌から受けとる。記事の発売までは72時間。芸能事務所VS週刊誌の熾烈な争いが火蓋を切る。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2042_s1_p10/thumb001.png" />
+</programme>
 <programme channel="mahjong" start="20261227163200 +0000" stop="20261227181900 +0000" catchup-id="AFJf2pcxwc1LPh">
   <title>Mリーグベストコレクション</title>
   <desc>ほんの一握りのトッププロだけが出場できる、麻雀プロリーグ戦「M.LEAGUE(Mリーグ)」。
@@ -26146,6 +26358,13 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 ある日、絵のモデルを20才年上の講師ユリ(永作博美)に頼まれ、その自由奔放な魅力に、吸い込まれるように恋におちた。友人の堂本(忍成修吾)に問いただされ、みるめは彼女との仲をうれしそうに告白するが、いつもつるんでいる仲間のえんちゃん(蒼井優)の顔は曇ったままだった。
 初恋に有頂天のみるめだったが、実はユリは結婚していた――</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/170-2_s0_p1/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261227175500 +0000" stop="20261227223000 +0000" catchup-id="9QBhHjGphPrkHD">
+  <title>WSOP ヘッズアップトーナメント 1日目予選A 後編</title>
+  <desc>純粋な1対1のタイマン勝負だけで頂点を決める「ヘッズアップ・チャンピオンシップ」。多人数戦とは全く異なる、目の前の相手をねじ伏せるためだけの特殊なトーナメントが開幕。
+逃げ場のない空間で、3日間にわたり一対一の勝ち抜き戦を戦い抜く過酷なサバイバル。日本が誇る世界のヨコサワとみさわがこの容赦なき肉弾戦へ挑む。
+相手の癖を見抜き、裏をかき、最後の一人になるまで続く心理戦の連続。すべてのハンドが勝負どころとなる、息をもつかせぬスリリングな一騎打ちの行方に注目!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s70_p2/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261227180000 +0000" stop="20261227181500 +0000" catchup-id="9xmek4Xb3Rebd9">
   <title>BEYOND REVENGE —リベンジの、その先へ。 by MOGURA　前編</title>
@@ -26737,6 +26956,11 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
 現役高校生たちの&quot;運命の恋と青春の修学旅行&quot;。2泊3日を繰り返す中で巻き起こる、現役高校生たちのリアルで等身大な、本気の&quot;恋&quot;と&quot;青春&quot;を追いかけます。果たしてメンバーは運命の恋を見つけることができるのか？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2056_s780_p1001/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261227220000 +0000" stop="20261228033000 +0000" catchup-id="AkdckTRaniPmGB">
+  <title>スキャンダルイブ【2026年NYフェスティバル銀賞＆アジア国際賞W候補の話題作】</title>
+  <desc>芸能事務所社長の井岡咲は、所属俳優・藤原玖生の&quot;不倫スキャンダル”掲載の告知を週刊誌から受けとる。記事の発売までは72時間。芸能事務所VS週刊誌の熾烈な争いが火蓋を切る。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2042_s1_p10/thumb001.png" />
+</programme>
 <programme channel="family-anime-2" start="20261227220000 +0000" stop="20261228070000 +0000" catchup-id="8fwPyWKPH4kPRH">
   <title>ドラゴンボール超 #1〜18【無料ビデオ12月31日まで】</title>
   <desc>魔人ブウとの激闘からしばらくたった地球。悟空は、チチの言いつけで農業をしながらさぼって修業する日々を送っていた。その一方、地球を２度救った事になったミスターサタンは世界平和賞を受賞するが！？</desc>
@@ -26778,6 +27002,11 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <title>三食ごはん 漁村編3 #2</title>
   <desc>ここはカニがざくざくとれる島。漁師三兄弟は大漁を夢見て海に出る。初めて海釣りに挑戦するギュンサンが、釣りの先生エリックを質問攻めに。彼らの大漁の夢はかなうのか?料理の天才エリックと一緒なら食事に困ることはない。韓国料理、西洋料理、中国料理はもちろん、各種キムチまで何でも作る。一方、玉筍峰(オクスンボン)の奴隷生活を忘れてキャプテンソジニーはまた前借りをするが、三兄弟はこれで大丈夫?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-11_s3_p2/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261227223000 +0000" stop="20261227233000 +0000" catchup-id="8conR828itvgrK">
+  <title>INVITATIONAL #1 日本最強の8名が集結 ポーカートーナメント開幕</title>
+  <desc>岡本詩菜、みさわら総獲得賞金10億円以上を誇る日本最強の8名がファイナルテーブルに集結。優勝賞金1000万円と最強の称号をかけ、究極のマインドスポーツが今、始まる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s1_p1/thumb001.png" />
 </programme>
 <programme channel="mahjong" start="20261227223700 +0000" stop="20261228020200 +0000" catchup-id="9QBhFJS3rJzYvB">
   <title>RTDリーグ 2017 BLACK DIVISION 35回戦・36回戦</title>
@@ -26899,6 +27128,11 @@ https://www.winticket.jp/keirin/sasebo/predictions/
 ▼佐世保 F2 最終日(モーニング)CTCなら3分前まで買える杯
 https://www.winticket.jp/keirin/sasebo/racecard/2026122685/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-1_s1_p2811/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261227233000 +0000" stop="20261228003000 +0000" catchup-id="8conQpNohPJk55">
+  <title>INVITATIONAL #2 最初の脱落者が。静寂を破るぶつかり合い</title>
+  <desc>誰もが脱落候補となりうる緊張感の中、最初にこのテーブルを去る非情の宣告を受けるのは誰か。トーナメントの運命を左右する、最初にして最大のクライマックスが訪れる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s1_p2/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261227233000 +0000" stop="20261228010000 +0000" catchup-id="AFJf2XEZ9NpzSj">
   <title>日本統一61【無料1週間】</title>
@@ -27033,6 +27267,11 @@ NBAへの切符を再び掴みことはできるのか——</desc>
 
 NBAへの切符を再び掴みことはできるのか——</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-186_s10_p12/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261228003000 +0000" stop="20261228013000 +0000" catchup-id="8j5kLD1zVApxoq">
+  <title>INVITATIONAL #3 生き残りを賭けた究極の読み合い</title>
+  <desc>プレイヤーが一人、また一人と姿を消していくトーナメントゲーム。残された者たちの間では、より深く、より熾烈な読み合いが繰り広げられる。相手の思考の裏をかく究極の心理戦。一瞬の油断が命取りになる中盤戦、勝負を分ける選択が続く。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s1_p3/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261228003000 +0000" stop="20261228023500 +0000" catchup-id="9QBhH8QsPcJumZ">
   <title>孤独のグルメS7 第1〜4話【無料1週間】</title>
@@ -27198,6 +27437,11 @@ NBAへの切符を再び掴みことはできるのか——</desc>
   <desc>殺し屋に生命維持装置のホースを引き抜かれたスヨンは生死の狭間をさまよい、怒りに震えるダンテは犯人捜しに全力をあげる。起業することになったジュンスは、新会社の法務部長としてミを迎え入れることにする。デザイン事業を行う会社の面接を受けたシムは久々の手応えを感じ...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-6_s1_p19/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261228013000 +0000" stop="20261228023000 +0000" catchup-id="8conQD5emBzMyy">
+  <title>INVITATIONAL #4 強者たちの激突。残るのは一体誰だ？</title>
+  <desc>戦いは折り返し地点へ。優勝賞金1000万円が現実味を帯びる中、プレイヤーたちの勝負はさらに激しさを増す。プライドと戦略がぶつかり合うアクションの応酬。頂点に立つ資格を持つ、最後の数名に残るのは一体誰なのか。生き残りをかけた激闘を見逃すな。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s1_p4/thumb001.png" />
+</programme>
 <programme channel="keirin-auto" start="20261228013000 +0000" stop="20261228043500 +0000" catchup-id="91Mzux9eMXhYHd">
   <title>いわき平 GP ヤンググランプリ（デイ）</title>
   <desc>全レース「WINTICKET」で投票可能!
@@ -27331,6 +27575,11 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=1</de
   <title>ピカチュウのなつやすみ【無料ビデオ1週間】</title>
   <desc>ポケモンたちの遊び場、それがポケモン広場。そこに遊びにきたピカチュウたちはライチュウ、カラカラ、ブルー、マリルの４人組とケンカになってしまう。ポケモンたちがくりひろげるハラハラドキドキの大騒動。ピカチュウたちの友情と可愛さ満載のミュージック ファンタジー。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/746-25_s1_p1/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261228023000 +0000" stop="20261228033000 +0000" catchup-id="8conPbrUmqm5yZ">
+  <title>INVITATIONAL #5 日本最強プレイヤー誕生！優勝を掴むのは誰だ</title>
+  <desc>宿命のヘッズアップ、ついに決着の時。互いの全てを懸けた激闘の末、賞金1000万円と「日本最強」の称号を手にする者が決まる。ポーカー史に残る名勝負のフィナーレ。栄光のトロフィーを掲げる、ただ一人の勝者が誕生する瞬間を見逃すな。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s1_p5/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228023000 +0000" stop="20261228040000 +0000" catchup-id="9QBhF1V1VMdWej">
   <title>日本統一39【無料12/31まで】</title>
@@ -27519,6 +27768,11 @@ LINEヤフー前会長宅やSKY-HI設立の事務所へ
 未知子を見た新人外科医の森本(田中圭)は、驚きを隠せずにいた。前日の夜、居合わせたクラブで倒れた急患の処置をしていたのが、他でもない未知子だったのだ。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-2_s0_p1/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261228033000 +0000" stop="20261228090000 +0000" catchup-id="AkdcmgYH3RQgMd">
+  <title>スキャンダルイブ【2026年NYフェスティバル銀賞＆アジア国際賞W候補の話題作】</title>
+  <desc>芸能事務所社長の井岡咲は、所属俳優・藤原玖生の&quot;不倫スキャンダル”掲載の告知を週刊誌から受けとる。記事の発売までは72時間。芸能事務所VS週刊誌の熾烈な争いが火蓋を切る。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2042_s1_p10/thumb001.png" />
+</programme>
 <programme channel="commercial" start="20261228040000 +0000" stop="20261228050000 +0000" catchup-id="DGzx9ANdf8Fkh5">
   <title>CM</title>
   <desc>ABEMAで掲載されているCMを放送します。</desc>
@@ -27615,6 +27869,15 @@ K-1黄金階級、-70kgの世界一が横浜で決まる!
   <title>ピカチュウたんけんたい【無料ビデオ1週間】</title>
   <desc>ひょんなことがきっかけでポケモンたちだけが暮らす「ポケモン谷」に迷い込んだピカチュウたち。そこでトゲピーがいなくなっちゃったから、さあ大変！みんなでトゲピー探しのたんけんがはじまった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/746-26_s1_p1/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261228043000 +0000" stop="20261228053000 +0000" catchup-id="8j5kGsw8eMjzKy">
+  <title>AQOP シーズン2 #1 開始直後に激突案件!?波乱の幕開け!! 予選第1試合</title>
+  <desc>開始直後から強い役同士の激突事故!?
+
+プロダーツプレイヤーの”まよんぬ”と若手実力派ナンバーワンとの呼び声高い”あお”
+新メンバーを加え、出場者のスキルがさらにパワーアップした「ABEMA Queen Of Poker」
+シーズン2初戦は波乱の幕開け…</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p1/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261228043000 +0000" stop="20261228063500 +0000" catchup-id="9QBhxEgmaitg4o">
   <title>孤独のグルメS7 第1〜4話【無料1週間】</title>
@@ -27724,6 +27987,11 @@ https://abema.tv/video/title/444-15?s=444-15_s40
 12月20日の対戦はKONAMI麻雀格闘倶楽部vs渋谷ABEMASvsセガサミーフェニックスvsU-NEXT Pirates</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-15_s10_p91/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261228053000 +0000" stop="20261228063000 +0000" catchup-id="8conNPvWck2YAb">
+  <title>AQOP シーズン2 #2 激動の初戦を制したのは...!? 予選第1試合</title>
+  <desc>開始10ハンドで1人目が脱落する波乱の第1試合。前半最後のオールイン対決を制した谷口がダントツのチップリーダーとして君臨するなか見事第1試合を制したのは...。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p2/thumb001.png" />
+</programme>
 <programme channel="drama-2" start="20261228053000 +0000" stop="20261228070000 +0000" catchup-id="AFJf3Rz62tez8F">
   <title>静かなるドン 第1章【無料1週間】</title>
   <desc>関東最大規模の暴力団新鮮組のひとり息子近藤静也。けれど、彼は「ヤクザなんて嫌い、カタギとして平和に生きたい」と願い、デザイン会社で働き、イマドキの草食系男子として生きている。仕事ができないと怒られながらも、同僚の秋野さんに淡い恋心を抱き、普通に働く毎日。それが静也の幸せ。
@@ -27830,6 +28098,11 @@ BOYS II PLANETは徹底したランク制で、スターの数でランクが分
 
 NBAへの切符を再び掴みことはできるのか——</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-186_s10_p11/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261228063000 +0000" stop="20261228073000 +0000" catchup-id="8j5kJztaNhubHR">
+  <title>AQOP シーズン2 #3 前日の敗者が怒涛の追い上げを魅せる 予選第2試合</title>
+  <desc>激動の第1試合の翌日に行われた予選第2試合。初戦を下位で終えた選手はこの試合も落とすと決勝進出が厳しくなってしまう中、怒涛の追い上げを魅せていく。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p3/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261228063000 +0000" stop="20261228123000 +0000" catchup-id="8conN5sGyCQvVm">
   <title>薬屋のひとりごと #13〜24</title>
@@ -28053,6 +28326,11 @@ K-1 WORLD MAX 2026 -70kg世界最強決定トーナメント・開幕戦
   <desc>舞台は海辺の洋館。ピカチュウたちはそこで「かくれんぼ」をして遊ぶことに！！みんな上手に隠れることができたかな！？&quot;ポケモン語&quot;だけで展開されるハラハラドキドキのミュージックファンタジー！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/746-27_s1_p1/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261228073000 +0000" stop="20261228083000 +0000" catchup-id="8conPJYaVjkpDM">
+  <title>AQOP シーズン2 #4 圧倒的トップの牙城を崩すのは...!? 予選第2試合</title>
+  <desc>圧倒的チップリーダーが生まれ第2試合が早々に決着するとみられた矢先、あるプレイヤーの華麗なプレイを皮切りに誰もが予想しえなかった結末を迎える...!!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p4/thumb001.png" />
+</programme>
 <programme channel="family-anime-1" start="20261228073000 +0000" stop="20261228110000 +0000" catchup-id="8conQDQ65t3YNb">
   <title>ケロロ軍曹 5thシーズン #230〜236【無料ビデオ1週間】</title>
   <desc>「桃華 愛の節約作戦 であります」桃華は気づいた。愛に大切なのはお金ではないのだ、と…。『桃華と冬樹のラブラブ作戦』の次の予算は、なんと300円に決定！
@@ -28182,6 +28460,11 @@ https://www.winticket.jp/keirin/takeo/racecard/2026122884/races?index=1</desc>
   <desc>トラベルナースの那須田歩(岡田将生)は、アメリカ国内を転々としながら医療活動に従事。手術場で医師を補助し、一定の医療行為を実施できる看護資格「NP(=ナース・プラクティショナー)」を存分に生かし、数々の命を救っていた。そんな折、歩は“ある人物”からの要請で日本へ帰国し、民間病院「天乃総合メディカルセンター」で働くことになる。実は、同院では看護師が次々と辞め、慢性的な人手不足が深刻な問題に...。看護部長・愛川塔子(寺島しのぶ)も日々の激務に加え、院長・天乃隆之介(松平健)や、ナースを下に見ている医師たちへの謝罪に追われ、疲弊していた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-151_s1_p1/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261228083000 +0000" stop="20261228093000 +0000" catchup-id="8conN69iaiJskb">
+  <title>AQOP シーズン2 #5 大混戦のなか予選最終試合が始まる</title>
+  <desc>これまでに予選2試合が終わり残りはこの1試合のみ。誰が勝利してもおかしくないこの状況でポーカーの神様に愛され決勝への切符を掴むのは誰なのか。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p5/thumb001.png" />
+</programme>
 <programme channel="drama-2" start="20261228083000 +0000" stop="20261228100000 +0000" catchup-id="AFJf3jZvzjGKMR">
   <title>極道天下布武 第二幕【無料1週間】</title>
   <desc>現在、ヤクザ社会は戦国時代と化していた――。
@@ -28286,6 +28569,11 @@ J1“初昇格”チーム「FC町田ゼルビア」躍進の裏側に迫る…!
   <desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p2/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261228090000 +0000" stop="20261228142800 +0000" catchup-id="9xmeheGi6gaJhM">
+  <title>スキャンダルイブ【2026年NYフェスティバル銀賞＆アジア国際賞W候補の話題作】</title>
+  <desc>芸能事務所社長の井岡咲は、所属俳優・藤原玖生の&quot;不倫スキャンダル”掲載の告知を週刊誌から受けとる。記事の発売までは72時間。芸能事務所VS週刊誌の熾烈な争いが火蓋を切る。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2042_s1_p10/thumb001.png" />
+</programme>
 <programme channel="mahjong" start="20261228090000 +0000" stop="20261228150300 +0000" catchup-id="FJXJxzhmtV7JPH">
   <title>麻雀 BATTLE ROYAL #1~4</title>
   <desc>-</desc>
@@ -28341,6 +28629,11 @@ J1“初昇格”チーム「FC町田ゼルビア」躍進の裏側に迫る…!
 BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティストが多数出演し、圧巻のパフォーマンスを披露!
 果たして栄光の「大賞」を受賞するのはどのアーティストか?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20020/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261228093000 +0000" stop="20261228103000 +0000" catchup-id="8conNPg5UsubRh">
+  <title>AQOP シーズン2 #6 決勝進出者が出揃う予選最終試合</title>
+  <desc>決勝進出者が決まる予選最終試合。最後の最後まで進出者が決まりきらない大混戦の中、1ポイント差で決勝に駒を進めるプレイヤーは誰か。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p6/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261228094000 +0000" stop="20261228110000 +0000" catchup-id="9B9iJreYhhRx4P">
   <title>兄嫁は19歳 第1話【今日のイチオシ！】</title>
@@ -28467,6 +28760,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
 ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p39/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261228103000 +0000" stop="20261228113000 +0000" catchup-id="8j5kKJEV5rUUJK">
+  <title>AQOP シーズン2 #7 選ばれし6名による決勝戦が始まる</title>
+  <desc>予選3試合の結果で6名に絞られた決勝戦がスタート。予選で圧倒的強さを見せつけたちょめが圧倒的なチップを持つがちょめの牙城を崩す「クイーン」が現れる...?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p7/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261228104500 +0000" stop="20261228130000 +0000" catchup-id="9xmeirBGFKM3E7">
   <title>アナザーゾーン〜リリスの世界へようこそ〜 #4~5</title>
@@ -28629,6 +28927,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
 ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p46/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261228113000 +0000" stop="20261228123000 +0000" catchup-id="8conQWe26Q9gum">
+  <title>AQOP シーズン2 #8 優勝は誰の手に</title>
+  <desc>予選首位通過のちょめが安定したプレイでチップを積み上げていき圧倒的チップリーダーとなる中、ちょめの牙城を崩すプレイヤーが現れるのか。シーズン2の結末を見逃すな。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p8/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261228113000 +0000" stop="20261228130000 +0000" catchup-id="AFJf439mxZseab">
   <title>日本統一61【無料1週間】</title>
@@ -28989,6 +29292,13 @@ K-1 WORLD MAX 2026 -70kg世界最強決定トーナメント・開幕戦
   <desc>比売神君たちを利用して隔離空間を意図的に出現させると、その空間にクラーケンを閉じ込めることに成功する。そして、ピーちゃんが先陣を切ってクラーケンに攻撃を始めると、佐々木や星崎さん、マジカルピンクもあとに続く。順調にクラーケンにダメージを与え続けていたが、一瞬の油断から佐々木はクラーケンに飲み込まれてしまい……！？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-254_s2_p12/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261228133000 +0000" stop="20261228180000 +0000" catchup-id="9B9iFXeAschPGK">
+  <title>ヘッズアップトーナメント 1日目予選B 前編</title>
+  <desc>純粋な1対1のタイマン勝負だけで頂点を決める「ヘッズアップ・チャンピオンシップ」。多人数戦とは全く異なる、目の前の相手をねじ伏せるためだけの特殊なトーナメントが開幕。
+逃げ場のない空間で、3日間にわたり一対一の勝ち抜き戦を戦い抜く過酷なサバイバル。日本が誇る中西翔太とナーツゴンニャー中井がこの容赦なき肉弾戦へ挑む。
+相手の癖を見抜き、裏をかき、最後の一人になるまで続く心理戦の連続。すべてのハンドが勝負どころとなる、息をもつかせぬスリリングな一騎打ちの行方に注目!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s70_p3/thumb001.png" />
+</programme>
 <programme channel="isekai-anime" start="20261228133000 +0000" stop="20261228190000 +0000" catchup-id="Akdcjr6RDLJf4b">
   <title>LV999の村人 #1〜12【無料ビデオ1週間】</title>
   <desc>生まれ持った役割により強さが決まり、人間と魔族が対立している世界。最弱の「村人」でありながらLV999に達した鏡浩二は、モンスター討伐に訪れた洞窟で、魔族の少女アリスを狙う勇者レックス一行と遭遇する。鏡はその常識はずれな強さで勇者たちの攻撃からアリスを守り、彼らを圧倒する。そして鏡はレックスたちに意味深な言葉を残していく。</desc>
@@ -29123,6 +29433,14 @@ MCの藤森慎吾がマスターのボートレース好きが集まるカフェ
 【提供】ダイキン工業</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p82/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261228142800 +0000" stop="20261228144500 +0000" catchup-id="AkdckAR5FPUvYo">
+  <title>BEYOND REVENGE —リベンジの、その先へ。 by MOGURA　前編</title>
+  <desc>『RAPSTAR 2025』優勝から、次なる舞台へ。ラッパー・Pxrge Trxxxper、ドラマ初出演にして初主演。19歳、剥き出しの挑戦。
+
+ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー」の舞台裏、前編。
+ドラマ本編も全話配信中。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p510/thumb001.png" />
+</programme>
 <programme channel="abema-anime" start="20261228143000 +0000" stop="20261228150000 +0000" catchup-id="8conLsXu7qybb5">
   <title>PSYREN -サイレン- #10【最新話】</title>
   <desc>高校一年生・夜科アゲハは、ある日、公衆電話に放置されていた“赤いテレホンカード”を拾う。数日後、同じテレホンカードを持っていた幼馴染みの同級生・雨宮桜子が姿を消す。アゲハは彼女を捜すため、全国規模で起こっている連続“神隠し”失踪事件の黒幕と噂される「秘密結社サイレン」へとアクセスする。そして、命を懸けたゲームが始まってしまった─</desc>
@@ -29224,6 +29542,14 @@ AMAKUSA vs 宮脇純太
 第1試合  シングルマッチ
 矢野安崇 vs 小澤大嗣</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20261228144500 +0000" stop="20261228174000 +0000" catchup-id="9xmejknE9Kh3CT">
+  <title>RAPSTAR 2026 #9~11</title>
+  <desc>次世代ラッパーを発掘するオーディションプロジェクト「RAPSTAR 2026」。 
+
+9回目のシーズンとなる今回の応募者数は過去最多「12,953人」。 オーディション参加者は、人気ビートメイカーたちが制作したビートから1曲を選び、自己紹介のリリックを乗せたパフォーマンス動画を投稿。 
+豪華審査員による厳正な審査のもと、ステージを勝ち上がり、見事“RAPSTAR“に輝いた優勝者には、未来を切り開く活動資金「1000万円」を贈呈。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s2026_p18/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261228144500 +0000" stop="20261228174500 +0000" catchup-id="9xmejTJKdsyXe7">
   <title>ポケットモンスター アドバンスジェネレーション #168〜173【無料1週間】</title>
@@ -29557,6 +29883,11 @@ IVE、aespa、LE SSERAFIM、ENHYPENなどの大ヒット曲を披露する入場
   <desc>ジュンは課題で使うミジン食品の資料を手に入れるため、兄のジュンワンに連絡をする。そしてジュンは資料を取りに行くが、ジュンワンから資料を渡す代わりに家族の集まりには来るなと言われてしまう。大学内ではジュンとソビンがつきあっているという、うわさが広まる。ソビンは、ジュンが誰かに話したのではないかと疑う。人に注目されるのが苦手なソビンはパニックになり、ジュンにもう関わらないでほしいと言ってしまう。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-151_s1_p5/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261228174000 +0000" stop="20261229043000 +0000" catchup-id="AkdcnbFJWCYjPu">
+  <title>RAPSTAR 2026 #1~11</title>
+  <desc>次世代ラッパーを発掘するオーディションプロジェクト「RAPSTAR 2026」。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s2026_p10/thumb001.png" />
+</programme>
 <programme channel="asia-drama" start="20261228175000 +0000" stop="20261228200500 +0000" catchup-id="9B9jc3AwwBGWdD">
   <title>飛べない鳥と優しいキツネ【韓流ミッドナイトシアター】</title>
   <desc>女子中学生のミレが好きな場所はゲームの世界である「ワンダーリング・ワールド」。暴力をふるう父親もいなければ、寂しい学生生活を送る学校にも行かなくてもいいその世界に、ミレは自分だけの世界を夢見る。ある日、現実の友達を作ろうとするものの、思わぬアクシデントで心に傷を負ってしまう。さらにゲームが配信中止することになり、途方に暮れたミレはネット上で出会った友達のジェヒに会いに行くのだが...。</desc>
@@ -29594,6 +29925,13 @@ IVE、aespa、LE SSERAFIM、ENHYPENなどの大ヒット曲を披露する入場
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47924/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261228180000 +0000" stop="20261228220000 +0000" catchup-id="9B9iFXcBTTvFJ7">
+  <title>ヘッズアップトーナメント 1日目予選B 後編</title>
+  <desc>純粋な1対1のタイマン勝負だけで頂点を決める「ヘッズアップ・チャンピオンシップ」。多人数戦とは全く異なる、目の前の相手をねじ伏せるためだけの特殊なトーナメントが開幕。
+逃げ場のない空間で、3日間にわたり一対一の勝ち抜き戦を戦い抜く過酷なサバイバル。日本が誇る中西翔太とナーツゴンニャー中井がこの容赦なき肉弾戦へ挑む。
+相手の癖を見抜き、裏をかき、最後の一人になるまで続く心理戦の連続。すべてのハンドが勝負どころとなる、息をもつかせぬスリリングな一騎打ちの行方に注目!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s70_p4/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261228180000 +0000" stop="20261228221500 +0000" catchup-id="9B9iHMRryYve6s">
   <title>シングルワイフ〜私の幸せはどっち？〜 第1〜4話【日替わり一挙】</title>
@@ -30076,6 +30414,11 @@ K-1 WORLD MAX 2026 -70kg世界最強決定トーナメント・開幕戦
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47928/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261228220000 +0000" stop="20261228230000 +0000" catchup-id="8conQpgkpAUQnj">
+  <title>POKER SONIC２＃1 豪運三浦翔平VS破天荒吉村崇</title>
+  <desc>豪華芸能人16名が賞金100万円と“芸能界ポーカー最強王者”の座をかけて戦う</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p1/thumb001.png" />
+</programme>
 <programme channel="drama-2" start="20261228220000 +0000" stop="20261228233000 +0000" catchup-id="AFJezhjzFXFVcK">
   <title>むこうぶちRAW 高レート裏麻雀列伝 第1話</title>
   <desc>雀荘・東空紅へ現れたプロ雀士の安永萬(藤重政孝)は、麻雀大会準優勝のトロフィーを抱えていた。雀荘仲間たちから、トップをとれない呪いだと揶揄される。それは数年前に、高レート裏麻雀の勝負において、傀(根岸拓哉)と初めて勝負した時のことだった。同じ卓上で、江崎(趙珉和)という不動産営業マンが自分の命を引き換えにするまでの借金を抱え戦いに挑んでいた。オーラス、傀の捨てた牌が、江崎の当たり牌だった。起死回生とばかりに、和了ろうとする江崎だったが、安永が頭ハネで和了りを奪った。安い手だったが、安永は2位をキープしたまま試合を終わらせた。そして、その時から呪いにかかってしまったのだった。
@@ -30191,6 +30534,23 @@ K-1 WORLD MAX 2026 -70kg世界最強決定トーナメント・開幕戦
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47929/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261228230000 +0000" stop="20261229000000 +0000" catchup-id="8conR8Ccq9zdwD">
+  <title>POKER SONIC２＃2 元AKB対決！女同士の意地の張り合い</title>
+  <desc>熾烈極まる元AKB対決！
+大家VS篠崎 大家の決死のオールインに…
+篠崎の決断は？
+
+プロも認める狩野 英孝のプレー
+いつものキャラを封印し
+計算高い思考に皆が惑わされる
+９億男のオールインに狩野は？
+
+鳴物入りで出場！アントニー
+本気を見せつけるプレーに
+三浦翔平が吠える！
+「本気じゃん！」</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p2/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261228230000 +0000" stop="20261229010500 +0000" catchup-id="9QBhyT29S5KzyV">
   <title>孤独のグルメS7 第5〜8話【無料1週間】</title>
@@ -30327,6 +30687,21 @@ https://www.winticket.jp/keirin/nara/racecard/2026122853/races?index=2</desc>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47930/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261229000000 +0000" stop="20261229010000 +0000" catchup-id="8conMBZf8m9CxX">
+  <title>POKER SONIC２＃3 小籔のぼやきVS奇跡の濱家VS踊るDen</title>
+  <desc>小籔…なぜ降りた？
+小籔の決断にモニタリングルームから批判の嵐！
+「俺はなんで小さじ一杯分の評価を得ようとしているんだ・・・」
+
+ギャンブラー岡野！
+ブラフ攻撃に濱家撃沈
+プロ曰く「明らかに上手くなってます」
+
+序盤からフルハウス対決！
+カリスマDenに
+「調子乗ってんな」小籔が嫌味</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p3/thumb001.png" />
+</programme>
 <programme channel="asia-drama" start="20261229000000 +0000" stop="20261229012000 +0000" catchup-id="9B9jcLknu1sqrP">
   <title>オクニョ 運命の女(ひと) 第37話</title>
   <desc>養父を救うためのオクニョの弁護で、被害者の再検視が決まる。オクニョの活躍を見たユン・テウォンは、外知部(ウェジブ)を育てることを決意。再検視の結果、被害者の死因が毒殺であることが判明する。そんなとき、チョン・ナンジョンは明宗(ミョンジョン)とオクニョが密かに会っていたことを知らされる。オクニョは大妃の使いから、大妃が呼んでいるとしてある屋敷に連れていかれる。</desc>
@@ -30421,6 +30796,24 @@ https://www.winticket.jp/keirin/nara/racecard/2026122853/races?index=2</desc>
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47931/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261229010000 +0000" stop="20261229020000 +0000" catchup-id="8conPcARtcvkhD">
+  <title>POKER SONIC２＃4 3人オールイン！起死回生のフルハウス</title>
+  <desc>本郷奏多vs新山
+エースキング同士の対決！
+意外な結末とは？
+
+「舐めやがって
+これがポーカーや！オールのインや！」
+小籔VS新山
+
+本郷奏多が濱家に魂のオールイン！
+「濱家のせいでこの大会に
+呼ばれなかった人物がいるんだ！」
+
+全てを終わらせにきた新山
+女王岡本が…キングオブコント王者が…</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p4/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261229010000 +0000" stop="20261229022000 +0000" catchup-id="9HhvDtuNqoQDRh">
   <title>水の都の護神 ラティアスとラティオス【無料ビデオ1週間】</title>
@@ -30603,6 +30996,24 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=2</de
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47932/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261229020000 +0000" stop="20261229030000 +0000" catchup-id="8conMV2365epYw">
+  <title>POKER SONIC２＃5 敗者復活！8人のうち生き残るのは1人…熾烈な争い</title>
+  <desc>濱家・岡本・吉村・アントニー・岡野・嶋佐・横原・大家…生き残るのは誰だ？
+
+「大家さんって絶対嘘ついている」
+大家の勘！決死の判断に
+アントニー、岡野が…
+まさかの大逆転
+
+ 嶋佐の不気味な初レイズ！
+「お前の初レイズがどんな手か見せてくれよ！」
+吉村の挑発に乗るのか？ 
+すると嶋佐、まさかの大一手！
+
+破天荒吉村vs自称芸人界No.１アントニー
+酔っぱらい嶋佐vs女王岡本</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p5/thumb001.png" />
+</programme>
 <programme channel="chinese-drama" start="20261229020000 +0000" stop="20261229044500 +0000" catchup-id="9B9iJrxh6pGdmH">
   <title>独孤伽羅~皇后の願い~ 第5〜7話</title>
   <desc>政治的に宇文護(うぶんご)と連携を取りたい般若(はんじゃく)は、酒楼で密会。宇文護の正室・清河(せいか)郡主はその現場を押さえようと動くが、気づいた伽羅(から)の機転で二人は難を逃れる。その時、宇文護は宇文毓(うぶんいく)に嫁いで皇后を目指す決意を示した般若に、彼を愛すことは許さないと告げ...。</desc>
@@ -30732,6 +31143,23 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=2</de
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47933/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261229030000 +0000" stop="20261229040000 +0000" catchup-id="8conMBNDBPxPF5">
+  <title>POKER SONIC２＃6 今宵奇跡が起きる？荒れまくった異空間！まさかの展開</title>
+  <desc>敗者復活！
+ファイナルステージに勝ち進むのは一体誰だ
+
+「今日収録来なけりゃよかった」
+濱家のぼやき…一体濱家に何があった？  
+
+小籔激怒！
+「誰かコイツを一回どついて下さい！」
+嶋佐潰し包囲網！
+
+プロvsアイドル
+女性同士の頂上決戦！
+「本当に勝ちたい！」女王が悲痛の叫び</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p6/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261229030000 +0000" stop="20261229041500 +0000" catchup-id="AkdcnaRvXLzvR5">
   <title>しくじり先生 ドンデコルテ #341~342【2026年厳選回】</title>
@@ -30870,6 +31298,22 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=2</de
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47934/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261229040000 +0000" stop="20261229050000 +0000" catchup-id="8conLsit9tLSTq">
+  <title>POKER SONIC２＃7 決勝…生命を削るオールイン合戦！最強は誰だ？</title>
+  <desc>「こんなことある？」
+小藪vs新山
+誰もが驚くまさかの展開とは？ 
+
+「良かったら一緒に踊りませんか？」
+カリスマDenのレイズに三浦翔平が
+「一緒に踊ろうぜ！」
+最後に「ジョーカー」と叫ぶのはどっちだ！？
+
+敗者復活を勝ち残った大家が
+生命を削る連続オールイン！
+「なんか顔老けました？」</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p7/thumb001.png" />
+</programme>
 <programme channel="asia-drama" start="20261229040000 +0000" stop="20261229050500 +0000" catchup-id="9B9jceLdrrVB5Z">
   <title>秘密の家~愛と復讐の迷宮~ 第45話 【平日毎日13時放送】</title>
   <desc>会社の資金横領を疑われるスクジン。部下に罪を着せ自分とテヒョンは逃げきる作戦を立てるが、ジファンはその計画を見抜いていた。一方、テヒはドンチョルの正体をフンシクに明かすとスクジンを脅すが、そこへフンシクが現れ...。</desc>
@@ -30967,6 +31411,16 @@ K-1黄金階級、-70kgの世界一が横浜で決まる!
 RAPSTARが主催するヒップホップフェス『STARZ』『RAPSTAR 2026 FINAL STAGE』独占生中継。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s10001_p10/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261229043000 +0000" stop="20261229130000 +0000" catchup-id="A5XfoqtL5juPiX">
+  <title>STARZ &amp; RAPSTAR 2026 FINAL STAGE</title>
+  <desc>次世代ラッパーを発掘するオーディションプロジェクト「RAPSTAR 2026」。 
+9回目のシーズンとなる今回の応募者数は過去最多「12,953人」。 
+オーディション参加者は、人気ビートメイカーたちが制作したビートから1曲を選び、自己紹介のリリックを乗せたパフォーマンス動画を投稿。 
+豪華審査員による厳正な審査のもと、ステージを勝ち上がり、見事“RAPSTAR“に輝いた優勝者には、未来を切り開く活動資金「1000万円」を贈呈。
+
+RAPSTARが主催するヒップホップフェス『STARZ』『RAPSTAR 2026 FINAL STAGE』独占生中継。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s10001_p11/thumb001.png" />
+</programme>
 <programme channel="keirin-auto" start="20261229043500 +0000" stop="20261229080000 +0000" catchup-id="9xmej9qPj2Bq4s">
   <title>WINTICKETグレードレースSP～ガールズグランプリ2026～</title>
   <desc>ガールズケイリン選手No.1を決める「ガールズグランプリ」を豪華キャストたちが生予想！
@@ -31027,6 +31481,23 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=2</de
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47935/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261229050000 +0000" stop="20261229060000 +0000" catchup-id="8conMnQvyj9pbH">
+  <title>POKER SONIC２＃8 芸能界No.1ポーカー王が決まる！驚愕の結末！</title>
+  <desc>残り5人…一体誰が芸能界No.１ポーカー王になるのか？
+
+みさわが本気に…
+女王も唸るプロの妙技！_x000B_
+みさわに立ち向かう三浦翔平！
+その戦いの行方は？
+
+篠崎のオールインに…
+大家が命を削ってオールイン！
+緊迫する元AKB対決！
+
+名勝負数え唄！わずか数%から逆転へ導いた
+とんでもない手とは？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p8/thumb001.png" />
 </programme>
 <programme channel="monogatari" start="20261229050000 +0000" stop="20261229080000 +0000" catchup-id="AFJf2WNDtaMqjm">
   <title>続・終物語 #1〜6【無料ビデオ1週間】</title>
@@ -31226,6 +31697,14 @@ K-POPデビュー経験者や一般からの参加で、個性豊かな練習生
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47937/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261229070000 +0000" stop="20261229080000 +0000" catchup-id="8j5kJPusSTqNSb">
+  <title>ABEMA POKER INVITATIONAL〜選ばれし者たちの頂上決戦 #1</title>
+  <desc>総獲得賞金10億円超えの8名による頂上決戦
+ABEMAオリジナル招待制トーナメントで優勝賞金1000万円を手にするのは誰だ？
+前回王者が連覇か、屈辱を晴らすリベンジ劇か。
+プレイヤー本人による戦術解説では、世界レベルのスキルと思考、張り詰めた精神状態の裏側にあった驚愕のロジックが明かされる！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s2_p1/thumb001.png" />
+</programme>
 <programme channel="asia-drama-2" start="20261229070000 +0000" stop="20261229081500 +0000" catchup-id="9B9izH59dwcBrf">
   <title>ホン・チョンギ 第21〜22話</title>
   <desc>亮明大君は、御容が完成するまでラムを特殊な獄舎に投獄する。チョンギは帰宅したあと、高熱で倒れてしまう。回復したチョンギはラムを助けるために御容を完成させると誓い、友達のチャ・ヨンウクとチェ・ジョンに協力を頼む。</desc>
@@ -31399,6 +31878,15 @@ K-POPデビュー経験者や一般からの参加で、個性豊かな練習生
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47938/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261229080000 +0000" stop="20261229090000 +0000" catchup-id="8conPcKQT1Wb43">
+  <title>ABEMA POKER INVITATIONAL〜選ばれし者たちの頂上決戦 #2</title>
+  <desc>He is crazy.と世界が唸る中西翔太が暴れ回る中、本物を持ち待ち構える者。
+ブラインドは上がり50BB帯に差し掛かりALL INが入り出す展開にー。
+
+総獲得賞金13億円超えの8名による頂上決戦
+ABEMAオリジナル招待制トーナメントで優勝賞金1000万円を手にするのは誰だ？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s2_p2/thumb001.png" />
+</programme>
 <programme channel="monogatari" start="20261229080000 +0000" stop="20261229110000 +0000" catchup-id="AFJf2pPxqzXaZV">
   <title>暦物語 #1〜12【無料ビデオ1週間】</title>
   <desc>4月。暦は同級生の羽川翼から、直江津高校で噂される「石の怪談」という話を聞く。
@@ -31503,6 +31991,16 @@ K-POPデビュー経験者や一般からの参加で、個性豊かな練習生
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47939/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261229090000 +0000" stop="20261229100000 +0000" catchup-id="8conRRkzAN9xs1">
+  <title>ABEMA POKER INVITATIONAL〜選ばれし者たちの頂上決戦 #3</title>
+  <desc>事故発生…チップリーター同士が激しくぶつかる。
+最初の脱落者は!?
+
+獲得賞金14億円超えの8名による頂上決戦
+ABEMAオリジナル招待制トーナメントで優勝賞金1000万円を手にするのは誰だ？
+前回王者が連覇か、屈辱を晴らすリベンジか。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s2_p3/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20261229090000 +0000" stop="20261229113000 +0000" catchup-id="9B9jemve52hWZV">
   <title>屋根部屋のネコ 第6〜7話</title>
@@ -31666,6 +32164,15 @@ WithUだけを見つめた特別なステージをお楽しみに！</desc>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47940/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261229100000 +0000" stop="20261229110000 +0000" catchup-id="8conQWwyDBKMdR">
+  <title>ABEMA POKER INVITATIONAL〜選ばれし者たちの頂上決戦 #4</title>
+  <desc>脱落者が相次ぎ勝負は佳境に。
+入賞して100万円を獲得するのか、とんでゼロになるのか…。
+バブルライン突入であのプレーヤーが暴れ回る！
+上がるブラインド、削られるスタック、卓上を支配する極限のプレッシャー。
+獲得賞金14億円超えの8名による頂上決戦。優勝賞金1000万円を手にするのは!?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s2_p4/thumb001.png" />
+</programme>
 <programme channel="drama-2" start="20261229100000 +0000" stop="20261229113000 +0000" catchup-id="AFJf2DfD4iJ9kB">
   <title>むこうぶちRAW 高レート裏麻雀列伝 第1話</title>
   <desc>雀荘・東空紅へ現れたプロ雀士の安永萬(藤重政孝)は、麻雀大会準優勝のトロフィーを抱えていた。雀荘仲間たちから、トップをとれない呪いだと揶揄される。それは数年前に、高レート裏麻雀の勝負において、傀(根岸拓哉)と初めて勝負した時のことだった。同じ卓上で、江崎(趙珉和)という不動産営業マンが自分の命を引き換えにするまでの借金を抱え戦いに挑んでいた。オーラス、傀の捨てた牌が、江崎の当たり牌だった。起死回生とばかりに、和了ろうとする江崎だったが、安永が頭ハネで和了りを奪った。安い手だったが、安永は2位をキープしたまま試合を終わらせた。そして、その時から呪いにかかってしまったのだった。
@@ -31768,6 +32275,15 @@ WithUだけを見つめた特別なステージをお楽しみに！</desc>
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47941/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261229110000 +0000" stop="20261229120000 +0000" catchup-id="8conQDJ9JVcvKZ">
+  <title>ABEMA POKER INVITATIONAL〜選ばれし者たちの頂上決戦 #5</title>
+  <desc>逆転が見えてきた…！
+インプライズが確定しバブルがはじけても、なおチップの圧で持たざる者を蹴散らしていく。
+もうオールインするしかない。でも、1つ順位が上がれば賞金が上がる。
+飛ぶか逆転か。緊張の中、次に敗退するのは!?
+優勝賞金1000万円と最強の座をかけた戦い。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s2_p5/thumb001.png" />
 </programme>
 <programme channel="sponge-bob" start="20261229110000 +0000" stop="20261229123000 +0000" catchup-id="9QBhE5yjafQ1uZ">
   <title>スポンジ・ボブ Season3 第17〜19話</title>
@@ -31978,6 +32494,12 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=3</desc>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47942/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261229120000 +0000" stop="20261229130000 +0000" catchup-id="8conPJUP2a9ZaP">
+  <title>ABEMA POKER INVITATIONAL〜選ばれし者たちの頂上決戦 #6</title>
+  <desc>優勝賞金1000万円、そして、今日本で一番強いポーカープレーヤー&quot;2代目ABEMA POKER Invitaitonal&quot;の称号をかけたヘッズアップ。
+一進一退の攻防、こう着状態が続く中、コツコツと攻め続けるあのプレーヤーに兆しが…。どちらが勝利をつかみ撮るのか!?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s2_p6/thumb001.png" />
+</programme>
 <programme channel="doraemon" start="20261229120000 +0000" stop="20261229135000 +0000" catchup-id="Ae7dExPLLssjRR">
   <title>映画ドラえもん のび太の絵世界物語【無料ビデオ1週間】</title>
   <desc>数十億円の価値がある絵画が発見されたニュースを横目に、夏休みの宿題である“絵”に取り組むのび太。その前に、突然絵の切れ端が落ちてきた。
@@ -32143,6 +32665,13 @@ https://abema.tv/video/title/444-15?s=444-15_s40
   <desc>地面に仰向けで倒れている銀時、青空は赤く染まっていく…。銀時はその場で意識を失うと病院へと担ぎ込まれた。ジャンプを買おうとバイクを走らせていた銀時は、携帯電話片手に運転をする車に突っ込まれたのだ。病院に駆けつけた新八たちは意識を取り戻した銀時と対面するが、彼は全ての記憶を失っていた…。それまでとは正反対の誠実な好青年のようになってしまった銀時を、何とか元の死んだ魚のような眼をした銀時に戻そうと、新八と神楽は銀時を連れて万事屋へ戻る。しかし、いっこうに記憶が戻る兆しは見えない。仕方なく、きっかけを求めて江戸市中を彷徨う万事屋一行だが…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-20xc-mkyminy_s0_p31/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261229130000 +0000" stop="20261229173000 +0000" catchup-id="Akdcm5QbtSq6s9">
+  <title>警視庁麻薬取締課 MOGURA【2026年欧州の国際映像祭で銀賞受賞の話題作！】</title>
+  <desc>問題を起こし部署を転々とする元マル暴の警察官・伊弉諾翔吉（般若）が配属されたのは、麻薬取締課。
+そこで上司の草田（吹越満）と同僚の高橋（成海璃子）から命じられたのは、大麻畑の発見とラッパーたちの一斉摘発のための潜入捜査だった。
+ラッパーに扮し、クラブに潜入する伊弉諾。薬物の裏取引を目の当たりにするも、「9門」のリーダー・火薬（Jin Dogg）とOG-T（G-k.i.d）に囲まれてしまう。「お前何者？」火薬に問い詰められる伊奘諾。無事にラッパー集団「9門」に潜り込めるのか。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s1_p1/thumb001.png" />
+</programme>
 <programme channel="hiphop" start="20261229130000 +0000" stop="20261229183000 +0000" catchup-id="AFJf4w5x775MCs">
   <title>警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー</title>
   <desc>名をあげろ、匿名だらけの世の中で。
@@ -32293,6 +32822,13 @@ SEVENTEEN、Stray Kids、NewJeans、ENHYPEN、LE SSERAFIMなど豪華アーテ�
   <desc>4月。暦は同級生の羽川翼から、直江津高校で噂される「石の怪談」という話を聞く。
 祠に祀られお供え物の置かれたそれが何なのか――暦は忍野メメに話をしに行く。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-60_s7_p1/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261229140000 +0000" stop="20261229175500 +0000" catchup-id="8xENdjdVkaLiL7">
+  <title>ヘッズアップトーナメント 2日目 前編</title>
+  <desc>純粋な1対1のタイマン勝負だけで頂点を決める「ヘッズアップ・チャンピオンシップ」。多人数戦とは全く異なる、目の前の相手をねじ伏せるためだけの特殊なトーナメントが開幕。
+逃げ場のない空間で、3日間にわたり一対一の勝ち抜き戦を戦い抜く過酷なサバイバル。DAY1を勝ち上がったナーツゴンニャー中井がブレスレットを目指す。
+相手の癖を見抜き、裏をかき、最後の一人になるまで続く心理戦の連続。すべてのハンドが勝負どころとなる、息をもつかせぬスリリングな一騎打ちの行方に注目!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s70_p5/thumb001.png" />
 </programme>
 <programme channel="dailylife-anime" start="20261229140000 +0000" stop="20261229200000 +0000" catchup-id="8conNPqtSR5Z9q">
   <title>月刊少女野崎くん #1〜12【無料ビデオ2週間】</title>
@@ -32767,6 +33303,16 @@ I-LANDERは運命共同体となり、12人の個人点数の平均点により�
 前代未聞のセクシー商品は、果たしていくらで売れるのか...!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2071_s1_p4/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261229173000 +0000" stop="20261229230000 +0000" catchup-id="AkdckAR8X9tzgo">
+  <title>警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー 全話一挙</title>
+  <desc>名をあげろ、匿名だらけの世の中で。
+
+貧困と暴力がはびこる街・灰島。 若きラッパー・レギオン（Pxrge Trxxxper）は、仲間と音楽で這い上がることを夢見ていた。金も居場所もない彼らに手を差し伸べたのは、SNSで悪をさらし、若者たちの支持を集める男・ドク（池内博之）。その救いの手は、彼らを犯罪の世界へと導いていく。
+一方、元警察官のラッパー・伊弉諾翔吉（般若）には、再び潜入の命が下る。標的は、「闇バイト」で若者を使い捨てる匿名・流動型犯罪グループ〈トクリュウ〉。 組織を追う伊弉諾と、その内側へ呑み込まれていくレギオン。二人の道が交わり、犯罪の脅威は仲間たちの居場所にまで迫っていく。
+
+何者かになるための夢さえ、何者かに利用される街で。 仲間を、未来を、受け継いだ誇りを守るため、彼らは己の“ラップ＝言葉”で巨大な闇に挑む。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p1/thumb001.png" />
+</programme>
 <programme channel="k-world" start="20261229174500 +0000" stop="20261229185000 +0000" catchup-id="9xmehdjRc24Gsh">
   <title>1/9(土)、1/10(日) GDA放送記念!歴代受賞8組のパフォーマンス集!</title>
   <desc>ゴールデンディスクアワード (GDA) は、1年間、ファンたちに多くの愛を受けた大韓民国の大衆音楽を選定、表彰する韓国最大の音楽授賞式であり、1986年の第1回開催以来、公正性と客観性、権威が認められ「歌手たちが最も受賞したがる賞」と言われています。
@@ -32779,6 +33325,13 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>済衆院 / チェジュンウォン 第33〜34話</title>
   <desc>オ主事が読みあげる“皇城(ファンソン)新聞”に載った“是日也放声大哭”を聞きながら、ファン·ジョンとソンナンは悲しみにあふれる。日本公使はドヤンにナオコとの結婚を促す。狂犬病がはびこり、エビソンはワクチンを得るために日本に行こうと、ファン·ジョンに済衆院(チェジュンウォン)の院長代理を任せる。チョン捕校に撃たれた日本の手先、イ·グンテクの命を救ったドヤンは、その功績を認められ日本から勲章をもらうことになる。ドヤンは悩んだ末漢城(ハンソン)病院からの職を辞し、済衆院へ戻ることにする。日本の妨害により、薬品不足に陥っていた済衆院のためにナオコが漢城病院から医薬品を持ち出してくる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-97_s1_p33/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261229175500 +0000" stop="20261229213000 +0000" catchup-id="9B9iHM2GdqryfV">
+  <title>ヘッズアップトーナメント 2日目 後編</title>
+  <desc>純粋な1対1のタイマン勝負だけで頂点を決める「ヘッズアップ・チャンピオンシップ」。多人数戦とは全く異なる、目の前の相手をねじ伏せるためだけの特殊なトーナメントが開幕。
+逃げ場のない空間で、3日間にわたり一対一の勝ち抜き戦を戦い抜く過酷なサバイバル。DAY1を勝ち上がったナーツゴンニャー中井がブレスレットを目指す。
+相手の癖を見抜き、裏をかき、最後の一人になるまで続く心理戦の連続。すべてのハンドが勝負どころとなる、息をもつかせぬスリリングな一騎打ちの行方に注目!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s70_p6/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261229180000 +0000" stop="20261229183000 +0000" catchup-id="9xmfRUjHbMcFcb">
   <title>生徒会にも穴はある！#12・見逃し放送</title>
@@ -33377,6 +33930,15 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 ショートボード男子36名、ショートボード女子18名、ロングボード男子24名、ロングボード女子9名、マスターズ36名の日本のトッププロサーファーが茨城に集結!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/145-33_s10_p12/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261229223000 +0000" stop="20261229233000 +0000" catchup-id="8conQpG8qF6W5V">
+  <title>AQOPシーズン3 #1 下克上！新メンバー躍動上等の玉座争奪戦が開幕 予選A</title>
+  <desc>開始直後は垣間見えていた笑顔も真顔になる大激突のシーズン３
+
+新メンバーマシュマロボディーの西野が躍動し、世界7位のすみれがスキルを見せつける！？
+迎え撃つはずのレジェンドメンバーから笑顔が消える！
+予選ステージ数も増え、よりスキルが反映される今シーズンを見逃すな！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s3_p1/thumb001.png" />
+</programme>
 <programme channel="asia-loveromance" start="20261229223500 +0000" stop="20261230000000 +0000" catchup-id="9B9iGSLw2owQpo">
   <title>クリスマスに雪は降るの? 第1話【今日のイチオシ！】</title>
   <desc>女手ひとつで育ったガンジン(キム・スヒョン)は、暴力沙汰で学校を転々とし、母親の故郷へとやってくる。綺麗な顔立ちと頭の良さで、すぐに学校中の人気者となったガンジン。
@@ -33457,6 +34019,13 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 ホテル側の過失なのか、熱による自然死か、それとも...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-19_s2_p6/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261229230000 +0000" stop="20261230033000 +0000" catchup-id="Akdckkr18c7WT9">
+  <title>警視庁麻薬取締課 MOGURA【2026年欧州の国際映像祭で銀賞受賞の話題作！】</title>
+  <desc>問題を起こし部署を転々とする元マル暴の警察官・伊弉諾翔吉（般若）が配属されたのは、麻薬取締課。
+そこで上司の草田（吹越満）と同僚の高橋（成海璃子）から命じられたのは、大麻畑の発見とラッパーたちの一斉摘発のための潜入捜査だった。
+ラッパーに扮し、クラブに潜入する伊弉諾。薬物の裏取引を目の当たりにするも、「9門」のリーダー・火薬（Jin Dogg）とOG-T（G-k.i.d）に囲まれてしまう。「お前何者？」火薬に問い詰められる伊奘諾。無事にラッパー集団「9門」に潜り込めるのか。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s1_p1/thumb001.png" />
+</programme>
 <programme channel="conan" start="20261229230000 +0000" stop="20261230040000 +0000" catchup-id="8j5kKbJNi7ftrB">
   <title>名探偵コナンseason21 #833〜844【無料ビデオ12/31まで】</title>
   <desc>小五郎は拳銃を持った強盗犯を追って建物の屋上へ。結局、警察が強盗犯を逮捕するが、強盗犯は逃走中に拳銃を捨てた事が判明する。高い所がダメな小五郎は発砲された恐怖も重なり、軽いショック状態に。2日後、詐欺容疑の先物取引グループ代表の榊が保釈直後に肩と足を撃たれる。この拳銃は強盗犯が捨てたものだった。</desc>
@@ -33513,6 +34082,16 @@ https://www.winticket.jp/keirin/nara/predictions/
 ▼奈良 F2 最終日(モーニング)
 https://www.winticket.jp/keirin/nara/racecard/2026122853/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-1_s1_p2813/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261229233000 +0000" stop="20261230003000 +0000" catchup-id="8j5kHUeixV8jmh">
+  <title>AQOPシーズン3 #2 涙が頬を伝うオールイン不可避の波乱決着 予選A</title>
+  <desc>予選A卓1日目が一気に動き出す！ファーストハンドでオールイン！
+躍動の新メンバーに対して意地を見せる既存メンバー。
+そして溢れる涙...。
+世界を相手に戦うちょめとすみれがぶつかり合う！
+度重なるオールインでプレッシャーを受け続ける新メンバー西野夢菜！
+激動の予選A卓1日目を決着までお届け！！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s3_p2/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261229233000 +0000" stop="20261230010000 +0000" catchup-id="AFJf43AGqjx97D">
   <title>日本統一63【無料1週間】</title>
@@ -33616,6 +34195,15 @@ Mリーグの歴史にも残るオーラス大逆転の国士無双！
 
 全試合、本編を丸ごと放送します。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s90_p2/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261230003000 +0000" stop="20261230013000 +0000" catchup-id="8conMnJj5Wyxhd">
+  <title>AQOPシーズン3 #3 過激卓！新メンバー4名大暴れ!!序盤で敗退者が…予選B</title>
+  <desc>実力と美貌を兼ね備えた新メンバーが牙を剥く！
+迎え撃つのは、谷口彩菜と廣井佑果子。経験と意地がぶつかり合う中、規格外なプレーが卓を支配する。
+
+実力と狂気、そして祈り。四者四様の猛攻が、谷口と廣井を追い詰めていく！
+ 一瞬の油断が命取りとなる、激動の予選B卓・前半戦をその目に焼き付けろ！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s3_p3/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261230003000 +0000" stop="20261230025500 +0000" catchup-id="9xmejT7rfG5nEj">
   <title>市子</title>
@@ -33750,6 +34338,14 @@ Mリーグの歴史にも残るオーラス大逆転の国士無双！
   <title>猟奇的な彼女 第5話【チュウォン出演】</title>
   <desc>天灯祭で傍若無人に酒に興じるヘミョン。呆れたキョン・ウは、祭りの雑踏の中、彼女を置き去りにしてしまう。そこへ、以前の悪徳高利貸し達の魔の手が忍びより、ヘミョンは捕らえられてしまう。消えたヘミョンをめぐり、カン従事官はキョン・ウを責めるが、そんな中、王様のもとに不吉な内容の落とし文が。ヘミョンに恨みのある高利貸しであったが、今回の事件には黒幕の影がちらつき...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-8_s1_p5/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261230013000 +0000" stop="20261230023000 +0000" catchup-id="8conQp5Bm3zAtf">
+  <title>AQOPシーズン3 #4 エグい..騙し合いの極致！解説陣も脱帽のブラフ 予選B</title>
+  <desc>過激卓の予選B！ファーストハンドからKKが飛び出し、プレミアハンドが正面衝突！
+
+大暴れの新メンバーがブラフとトークで場をかき乱す！意地を見せる廣井佑果子と谷口彩菜。プライドを懸けた攻防がついに決着！
+自らのプレイを悔やみ、思わず涙する場面も…。厳しさと美しさが交差する、剥き出しの感情に注目！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s3_p4/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261230013000 +0000" stop="20261230025000 +0000" catchup-id="8xEPMZeozGQ89D">
   <title>太王四神記 第9話</title>
@@ -33896,6 +34492,14 @@ HAYATA&amp;YO-HEY vs AMAKUSA&amp;宮脇純太 vs アレハンドロ&amp;カイ�
   <title>ABEMA NEWS　最新ニュース＆注目会見を速報</title>
   <desc>緊急ニュースは最速でジャストイン！注目会見は生中継でお届けします</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p319/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261230023000 +0000" stop="20261230033000 +0000" catchup-id="8conQp2hTj8YPq">
+  <title>AQOPシーズン3 #5 脱落の恐怖！崖っぷちの猛攻を嘲笑う上位陣の罠 予選C</title>
+  <desc>予選A・Bが終了し残酷な格差が浮き彫りに。上位と下位が混ざり合い、生き残りを懸けた2次予選が開幕！
+後がない下位陣の特攻と、迎え撃つ上位陣の包囲網が激突する予選C卓。
+
+刻一刻と変わる状況に知略を尽くすクイーンたちを見逃すな！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s3_p5/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261230023000 +0000" stop="20261230040000 +0000" catchup-id="9QBhGDgSgzjky5">
   <title>日本統一41</title>
@@ -34055,6 +34659,25 @@ Rd.13 ラリー・イタリア・サルディニア厳選SSを10月3日(土)〜4
   <desc>山奥の小さな村で暮らす、狩人の少年・ユル。彼は、野鳥を狩り、双子の妹・アサや村人たちと共に慎ましく日々を過ごしていた。しかし、そんな平穏な日常を切り裂く“竜の鳴き声”が空に響いて――穏やかな村に潜む伝承と謎、この村に隠された秘密とは？そして、ユルの運命は？謎と怪奇が交錯する新感覚ツガイバトル――息もつかせぬ幻怪ファンタジーが、今動き始める。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-263_s1_p1/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261230033000 +0000" stop="20261230043000 +0000" catchup-id="8conMn8mmg2ca3">
+  <title>AQOPシーズン3 #6 執念の逆転 冷静なブラフで掴む決勝への切符 予選C</title>
+  <desc>シーズン3中盤戦、ついに明暗が分かれる！
+特攻する下位陣と迎え撃つ上位陣が激突。卓を翻弄し、決勝の切符を掴むのは誰か。
+一方、避けられぬ衝突と非情な捲り合いが、一を絶望へ突き落とす。一手のミスも許されない当落線上の極限状態。
+
+歓喜か涙か。決勝へ駒を進めるクイーンの候補者たちが、ついに確定する。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s3_p6/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20261230033000 +0000" stop="20261230090000 +0000" catchup-id="AkdcnHd2QFy1fd">
+  <title>警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー 全話一挙</title>
+  <desc>名をあげろ、匿名だらけの世の中で。
+
+貧困と暴力がはびこる街・灰島。 若きラッパー・レギオン（Pxrge Trxxxper）は、仲間と音楽で這い上がることを夢見ていた。金も居場所もない彼らに手を差し伸べたのは、SNSで悪をさらし、若者たちの支持を集める男・ドク（池内博之）。その救いの手は、彼らを犯罪の世界へと導いていく。
+一方、元警察官のラッパー・伊弉諾翔吉（般若）には、再び潜入の命が下る。標的は、「闇バイト」で若者を使い捨てる匿名・流動型犯罪グループ〈トクリュウ〉。 組織を追う伊弉諾と、その内側へ呑み込まれていくレギオン。二人の道が交わり、犯罪の脅威は仲間たちの居場所にまで迫っていく。
+
+何者かになるための夢さえ、何者かに利用される街で。 仲間を、未来を、受け継いだ誇りを守るため、彼らは己の“ラップ＝言葉”で巨大な闇に挑む。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p1/thumb001.png" />
+</programme>
 <programme channel="abema-news" start="20261230040000 +0000" stop="20261230050000 +0000" catchup-id="91MzD2Ud4nxyFm">
   <title>ABEMA NEWS　最新ニュース＆注目会見を速報</title>
   <desc>13時には最新ニュースをお届け。緊急ニュースは最速でジャストイン！注目会見は生中継でまるっとお届けします</desc>
@@ -34136,6 +34759,14 @@ Rd.13 ラリー・イタリア・サルディニア厳選SSを10月3日(土)〜4
   <title>悪の心を読む者たち 第5〜6話</title>
   <desc>元鑑識係長クク・ヨンスの強い希望で、ソウル地方警察庁に犯罪行動分析チームが設置される。ヨンスとハヨンの他、統計分析官チョン・ウジュがチームに配属された。そんな時、チャンイ洞で切断された女児の遺体が発見される。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-135_s1_p5/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261230043000 +0000" stop="20261230053000 +0000" catchup-id="8conNgppbWqzhV">
+  <title>AQOPシーズン3 #7 大波乱！実力者たちが敗退の危機...大混戦必至 予選D</title>
+  <desc>運命の予選最終戦D卓！計算と心理が交錯するD卓が開幕。最初の犠牲者は、まさかの――。
+
+予選A、B、Cすが終了し、残酷なまでの明暗が分かれた。
+すでに決勝進出を確定させ高みの見物を決め込む者、敗退が決まり涙をのんだ者。そして、予選D卓の結末次第という、当落線上のクイーンたちが息を潜めてその時を待つ。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s3_p7/thumb001.png" />
 </programme>
 <programme channel="doraemon" start="20261230043000 +0000" stop="20261230062000 +0000" catchup-id="Ae7dDSo5FzaEjq">
   <title>映画ドラえもん のび太の宝島【無料ビデオ1週間】</title>
@@ -34246,6 +34877,13 @@ Rd.13 ラリー・イタリア・サルディニア厳選SSを10月3日(土)〜4
   <desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p4/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261230053000 +0000" stop="20261230063000 +0000" catchup-id="8conMURxgVQ4Ej">
+  <title>AQOPシーズン3 #8 全員が当落線上！運命を分ける最後の審判 予選D</title>
+  <desc>予選はいよいよ最終盤！一人の脱落で卓上のパワーバランスは完全に崩壊。
+わずか1点差が命運を分ける、全員が当落線上のデッドヒートへ突入する。
+1枚のカード、1つのチップに全神経を注ぎ、ミリ単位で思惑が交錯する息詰まる終盤戦。一瞬の隙も許されない極限の状況を制し、決勝へ生き残るクイーンは誰だ！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s3_p8/thumb001.png" />
+</programme>
 <programme channel="drama-2" start="20261230053000 +0000" stop="20261230070000 +0000" catchup-id="AFJf4wuojFn8nj">
   <title>静かなるドン 第3章【無料1週間】</title>
   <desc>新鮮組との抗争で組長の坂本(寺島進)が死亡し、鬼州組内部では次期組長の座を巡って混乱が広がっていた。坂本と妻・龍子(筒井真理子)の寵愛を受けていた若頭の沢木(朝井大智)は幹部の座から追われ・・・。一方、静也は好意を寄せる秋野との関係を続ける為には、日本から抗争をなくし、ヤクザの世界から身を引かなくてはと考えていた。その為に静也が提案したのはとんでもない提案だった!!そのことで双方の組には動揺が広がり、龍子は一人思い悩む。そして迎えた運命の日―。</desc>
@@ -34332,6 +34970,13 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>私はチャン・ボリ！ 第46話</title>
   <desc>20年前の事故の真相を明らかにするためにヘオクを証人として呼んだオクスだが、ヘオクはミンジョンにそそのかされオクスとヒボンがボリを捨てたと証言する。何としても真実を明らかにしたいオクスは競技会で決着をつけることを決心する。また、スミがボリの味方であることを懸念したミンジョンは競技会に大統領夫人を招待する。一方、ボリが他人の子を育てているとヘオクが話すのを耳にしたビダンは車道に飛び出し...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-55_s1_p46/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261230063000 +0000" stop="20261230073000 +0000" catchup-id="8j5kLCUwBKYRwm">
+  <title>AQOPシーズン3 #9 運命の時が訪れる 涙のオールイン 敗者復活戦 前半</title>
+  <desc>一度は終焉を迎えたクイーンたちに救済が舞い降りる！
+這い上がるチャンスを賭けた敗者復活戦がスタート。だが、海外でも活動する実力者がまさかの序盤で姿を消す大荒れの展開へ。プロの矜持が詰まった美しすぎる去り際にスタジオは涙。
+ポーカーフェイスが決壊し、剥き出しの感情でぶつかり合う激闘を制するのは誰だ！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s3_p9/thumb001.png" />
 </programme>
 <programme channel="rizin" start="20261230063000 +0000" stop="20261230083000 +0000" catchup-id="AkdcmfoLieXUX9">
   <title>超RIZIN.6 前日公開計量</title>
@@ -34563,6 +35208,14 @@ LUCHA LIBREスペシャルタッグマッチ
   <desc>大島社長たちの画策により、金太郎は半グレ集団を相手に大立ち回りをし、半グレとは和解し仲間となるものの会社では大問題になる。そのことで黒川専務、大和会長は退陣に追い込まれてしまう。金太郎は、社員たちと半グレ集団の仲間たちと共に大和会長を守れるのか。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-1266_s1_p1/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261230073000 +0000" stop="20261230083000 +0000" catchup-id="8conPJuJGhLTQB">
+  <title>AQOPシーズン3 #10 決勝進出者と散りゆく美しきクイーン 敗者復活戦 後半</title>
+  <desc>生き残りを懸けた敗者復活戦が運命のフィナーレ！
+ここで負ければ本当の終わり、決勝卓へのラストピースを掴むのは誰だ。
+全てを捧げてきたからこそ、夢破れたクイーンの目からは本気の涙が溢れ出す。
+残酷で美しい敗者たちの散り様。プライドが交錯する極限のラストチャンス、奇跡の切符を掴む勝者を見届けよ！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s3_p10/thumb001.png" />
+</programme>
 <programme channel="asia-historical" start="20261230074000 +0000" stop="20261230102000 +0000" catchup-id="8xEPMsEex71TNP">
   <title>トキメキ☆成均館スキャンダル 第18〜19話</title>
   <desc>幸せなソンジュンとユニの前に立ちはだかる、10年前の夜に起きたあの事件の秘密。この秘密を解き明かそうと、唯一の証人であるユン・チャムグンの行方を追うも、すでに足跡は途絶えていた。そしてなんと、この事件の背後にソンジュンの父が関わっていたという疑いが浮上する。これを知ってしまったソンジュンは果たして...</desc>
@@ -34661,6 +35314,14 @@ https://www.winticket.jp/keirin/takeo/racecard/2026122884/races?index=3</desc>
   <desc>WRC世界ラリー選手権 2026 ABEMAモータースポーツで全14戦&quot;無料&quot;生中継決定! 世界最高峰 WRCラリー・ジャパン 5/25(月)〜31(日) 期間限定Ch開設!  &lt;生中継予定ステージ&gt; 5/28(土) 10:30頃〜(日本時間) SS9 開始予定 5/31(日) 12:45頃〜(日本時間) SS16 開始予定 5/31(日) 13:30頃〜(日本時間) SS20 開始予定  番組ではラリー初心者の方にも楽しんでいただくべく、WRCとは何か、注目ポイントを分かりやすくお伝え! 注目チームは日本メーカーのTOYOTA GAZOO Racing ! さらには、初優勝を狙う日本人唯一出場の勝田貴元(かつたたかもと)にも期待が高まる! 最高時速200キロ オーバー! 神技テクニックや衝撃のクラッシュにも注目!  ▼WRC 世界ラリー選手権とは▼ 1973年に創設され40年以上の歴史を誇るスプリントラリーの世界最高峰。 交通が遮断された一般道を市販車ベースのマシンで走り、 スペシャルステージの区間タイムを競うタイムアタック競技です。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-98_s70_p100/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261230083000 +0000" stop="20261230093000 +0000" catchup-id="8conNQ6HKWVrAb">
+  <title>AQOPシーズン3 #11 頂上決戦開幕！AA炸裂 クワッズの衝撃 決勝 前半</title>
+  <desc>3代目クイーンの座を懸けた決勝がついに開幕！
+幾多の死線を潜り抜けた8名が、純粋な実力とプライドを懸けて激突する。
+前半戦からAAやKKといった最強ハンドが火花を散らす中、「クワッズ vs AK」という驚愕の対決が勃発！
+ゲストのレインボー・池田直人も大興奮の、極上の心理戦を見逃すな。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s3_p11/thumb001.png" />
+</programme>
 <programme channel="drama-2" start="20261230083000 +0000" stop="20261230100000 +0000" catchup-id="AFJezQAeArieum">
   <title>極道天下布武 第四幕【無料1週間】</title>
   <desc>尾張統一を目指す織木組。組長・織木信秀(西岡徳馬)の死によって長男・織木信長(小沢仁志)と次男・信行による壮絶な跡目争いが勃発、入り札投票により信長が二代目組長に選ばれた。それにより命を狙われた信長は、血縁関係にある岩崎信安(松田一三)、さらには信行までもを苦渋の決断の末殺害。そして時を同じくして、腹心・平子政秀(岡崎二朗)の自害、美濃・斉門組のクーデターによる義理の父・斉門道三(堀田眞三)の暗殺といった、多くの悲劇を生むこととなる...。
@@ -34691,6 +35352,14 @@ https://www.winticket.jp/keirin/takeo/racecard/2026122884/races?index=3</desc>
   <title>ワカコ酒 S7 第3〜4話【無料1週間】</title>
   <desc>会社からの帰り道、取り壊しが決まっているビルの中にハマグリ専門店を見つけたワカコは早速入ってみる。ハマグリしゃぶしゃぶと日本酒を堪能したワカコは、鍋の中で口を開くハマグリを見て誰かと話したくなり...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s7_p3/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20261230090000 +0000" stop="20261230091500 +0000" catchup-id="AkdciLk7zzwouZ">
+  <title>BEYOND REVENGE —リベンジの、その先へ。 by MOGURA　前編</title>
+  <desc>『RAPSTAR 2025』優勝から、次なる舞台へ。ラッパー・Pxrge Trxxxper、ドラマ初出演にして初主演。19歳、剥き出しの挑戦。
+
+ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー」の舞台裏、前編。
+ドラマ本編も全話配信中。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p510/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261230090000 +0000" stop="20261230100000 +0000" catchup-id="9HhvG176TGSyu1">
   <title>#アベモニ にゃんですか【傑作選】見逃し配信　ほか</title>
@@ -34795,6 +35464,16 @@ KENTA 佐々木憂流迦 遠藤哲哉 HAYATA vs 小峠篤司 モハメド ヨネ
 (王者組)ダガ 小田嶋大樹 vs アレハンドロ カイ・フジムラ vs Eita 近藤修司</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p1/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261230091500 +0000" stop="20261230144500 +0000" catchup-id="9xmemb1gyh4iaB">
+  <title>警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー 全話一挙</title>
+  <desc>名をあげろ、匿名だらけの世の中で。
+
+貧困と暴力がはびこる街・灰島。 若きラッパー・レギオン（Pxrge Trxxxper）は、仲間と音楽で這い上がることを夢見ていた。金も居場所もない彼らに手を差し伸べたのは、SNSで悪をさらし、若者たちの支持を集める男・ドク（池内博之）。その救いの手は、彼らを犯罪の世界へと導いていく。
+一方、元警察官のラッパー・伊弉諾翔吉（般若）には、再び潜入の命が下る。標的は、「闇バイト」で若者を使い捨てる匿名・流動型犯罪グループ〈トクリュウ〉。 組織を追う伊弉諾と、その内側へ呑み込まれていくレギオン。二人の道が交わり、犯罪の脅威は仲間たちの居場所にまで迫っていく。
+
+何者かになるための夢さえ、何者かに利用される街で。 仲間を、未来を、受け継いだ誇りを守るため、彼らは己の“ラップ＝言葉”で巨大な闇に挑む。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p1/thumb001.png" />
+</programme>
 <programme channel="world-sports" start="20261230092000 +0000" stop="20261230100500 +0000" catchup-id="9HnMB8xvNbrjwu">
   <title>【再】ABEMAスポーツタイム#141</title>
   <desc>毎週日曜よる10時から生放送
@@ -34814,6 +35493,14 @@ KENTA 佐々木憂流迦 遠藤哲哉 HAYATA vs 小峠篤司 モハメド ヨネ
   <title>マイ・ファーストラブ 第22〜23話</title>
   <desc>「斉寧を観光したい」という段柔を秦明宇が案内することに。ラクダ乗り体験を楽しみ、2人は交流を深めていく。ほどなくして路炎晨と帰暁も合流し、4人は大峡谷を訪れる。秦明宇は高所が苦手な段柔をサポートしてつり橋を渡り、美しい峡谷を披露する。その後、斉寧のSWAT部隊の隊員たちも駆けつけ、皆でバーベキューを楽しむ。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-238_s1_p22/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261230093000 +0000" stop="20261230103000 +0000" catchup-id="8conN6SxHzsuPM">
+  <title>AQOPシーズン3 #12 ３代目に君臨する栄光の新女王誕生 決勝 後半</title>
+  <desc>ついに3代目の新女王が誕生する運命の最終決戦！
+栄冠をかけた戦いは、チップが目まぐるしく行き交う一進一退のシーソーゲームへ。
+極限のプレッシャーの中でも決して臆することなく、前を向いて積極果敢に攻め続けるクイーンたち。
+最後の1枚まで予測不能なデッドヒートを制し、栄光の戴冠を果たすのは一体誰だ！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s3_p12/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261230094500 +0000" stop="20261230112000 +0000" catchup-id="9HhvC5LNbtMP83">
   <title>ディアルガＶＳパルキアＶＳダークライ【無料ビデオ1週間】</title>
@@ -35020,6 +35707,20 @@ KENTA 佐々木憂流迦 遠藤哲哉 HAYATA vs 小峠篤司 モハメド ヨネ
   <desc>ヘミルの誕生日にネックレスをプレゼントするため、自分の能力を生かして犬捜しに励むグナム。無事に犬を見つけて謝礼金50万ウォンを受け取り、ネックレスを買うことができた。誕生日当日、グナムがプレゼントを渡そうとした時、ヒヨルが現れてヘミルに花束を渡す。ポドゥルからヘミルは花が嫌いだと聞いていたグナムは、ヘミルが喜んでいる姿を見て驚く。グナムはヘミルに好きだと告げるが、まったく取り合ってもらえず...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-282_s1_p4/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261230113000 +0000" stop="20261230123000 +0000" catchup-id="8conQCt2CkKW8w">
+  <title>POKER SONIC＃1 史上初のフォーカード？ 引き当てたのは一体誰？</title>
+  <desc>「引っかかったな・・・」濱家の頭脳戦＆山内も驚愕する濱家の引きの強さとは？
+
+「今リスペクトしかないよね？」
+ずっと逆をいく男、すがちゃんの逆襲とは？
+
+「これは超高等テクニックです」
+アントニーが驚くDenの成長
+すがちゃん・Den…令和のカリスマたちがのダンス合戦
+
+黙ってられないカリスマキャラの先駆者狩野英孝は1人なぜか・・・日本の未来を憂う表情に</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s3_p1/thumb001.png" />
+</programme>
 <programme channel="drama-2" start="20261230113000 +0000" stop="20261230130000 +0000" catchup-id="AFJffWSYMyJRD1">
   <title>日本統一63【無料1週間】</title>
   <desc>カモメ教会を壊滅に追いやった氷室(本宮泰風)と田村(山口祥行)たち。
@@ -35170,6 +35871,18 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=1</des
   <title>SAKAMOTO DAYS【試し見#1 続きはABEMAビデオへ】</title>
   <desc>最強の殺し屋がいた、その名も坂本太郎――。全ての悪党が恐れる凄腕の殺し屋だった坂本は、ある日コンビニで働く女性、葵に一目惚れをしてあっさり殺し屋を引退。結婚、娘の誕生を経て、のどかな町で個人商店を営む坂本は、かつての面影が無いほど太っていた……‼そこへ、昔の後輩シンが現れ、また殺し屋に戻って欲しいと頼まれるが……。愛する家族を守る為、元殺し屋・坂本の伝説バトルが、遂に動き出す‼</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/172-61_s1_p1/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261230123000 +0000" stop="20261230133000 +0000" catchup-id="8conQWPtDjqjHR">
+  <title>POKER SONIC＃2 哀れな転落ポーカー人生…脱落するのは誰だ？</title>
+  <desc>飛び寸前のアイツが大逆襲！決死のオールインにフルハウス…僅か４ハンドの奇跡
+脱落するのは誰だ？
+
+あんなに紳士で余裕があり強かった男が
+メンチ切って会場を去る？哀れな転落ポーカー人生
+
+まさかまさかの結末！奇跡は生きていた！
+一体何が起こったのか？静寂の後の歓喜…やっぱりあの男は持っていた！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s3_p2/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261230123000 +0000" stop="20261230143500 +0000" catchup-id="9QBhH8RNGnPQJB">
   <title>孤独のグルメS7 第9〜12話【無料1週間】</title>
@@ -35372,6 +36085,13 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=1</des
   <desc>スンジョンの結婚式の日が訪れた。母の再婚を心から喜ぶヨンジェ。ヨンジェも残り僅かな日々を愛するジウクとともに過ごしていた。そんなヨンジュエにジウクは職場に復帰し、やりかけだったワンドツアーの企画を仕上げてはどうか?と提案する。ヨンジェは仕事に復帰。ヨンジェの旅行企画は発表と同時に盛況を呼ぶが、その矢先ヨンジェは発熱し倒れてしまう。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-167_s1_p16/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261230133000 +0000" stop="20261230185000 +0000" catchup-id="9B9iHLynLX1MAf">
+  <title>ヘッズアップトーナメント 決勝戦</title>
+  <desc>賞金総額約720億円という圧倒的なスケールを誇る世界最大のポーカートーナメント『ワールドシリーズオブポーカー(WSOP)2026』。ABEMAポーカーチャンネルでは、聖地ラスベガスを舞台に繰り広げられる世界最高峰の頭脳戦の模様を、国内独占・無料放送でお届けいたします。
+
+世界の頂点を目指し並み居る海外の強豪プロたちを相手に、緻密な戦略と大胆な心理戦で挑む世界のヨコサワや岡本詩菜をはじめとした、日本のトッププレイヤーたちの激闘の軌跡を中継。いま最も勢いのある日本人選手たちが、世界のポーカー史にその名を刻むため限界へ挑む姿、そして運命の「ファイナルテーブル」へ向かう興奮とドラマのすべてを余すところなくリアルに伝えます。世界一をかけた、最も熱く、最もヒリヒリする至高のマインドスポーツの闘いをお見逃しなく。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s70_p7/thumb001.png" />
+</programme>
 <programme channel="hiphop" start="20261230133000 +0000" stop="20261230203000 +0000" catchup-id="AFJezPZnRMrEmD">
   <title>【一挙放送】RAPSTAR SEASON3</title>
   <desc>「ラップスタア誕生！」とは まだ日の目を見ぬ、次世代を担うラッパーが日本のどこかに存在する…。 昨今のフリースタイルブームにメスを入れるべく、その、完全なる“カウンター”として、次世代ラッパーを発掘する新たなオーディションプロジェクトが発足! オーディション参加者は、番組公式サイト上にある「トラック(音源)」から1曲選び、 即興フリースタイルではなく、自らのLIFE(生い立ち)を投影し練り上げられた 『自己紹介リリック』を乗せ、そのパフォーマンス動画を投稿! 優勝を手にした栄えある1名のラッパーには、未来を切り開く活動資金『300万円』を贈呈!</desc>
@@ -35551,6 +36271,14 @@ HAYATA&amp;YO-HEY vs AMAKUSA&amp;宮脇純太 vs アレハンドロ&amp;カイ�
   <desc>改めてつきあうことになったミンソクとスヨン。しかし、浮かれて出勤したミンソクはスヨンに成人するまでスキンシップは禁止だと宣言されてしまう。スヨンは何とかミンソクにもう一度ホッケーをやってもらおうと画策するが、それがかえってミンソクの神経を逆なでる結果になってしまう。一方、チェ・ジャンホと父親の過去を知ったジヌは、彼が引き取って育てている息子がイ・ミンソクだと知り、ジェグクにその事実を伝えるが...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-36_s1_p13/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261230144500 +0000" stop="20261230150000 +0000" catchup-id="AkdcmNCAGC9UrB">
+  <title>BEYOND REVENGE —リベンジの、その先へ。 by MOGURA　前編</title>
+  <desc>『RAPSTAR 2025』優勝から、次なる舞台へ。ラッパー・Pxrge Trxxxper、ドラマ初出演にして初主演。19歳、剥き出しの挑戦。
+
+ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー」の舞台裏、前編。
+ドラマ本編も全話配信中。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p510/thumb001.png" />
+</programme>
 <programme channel="asia-loveromance" start="20261230145000 +0000" stop="20261230165000 +0000" catchup-id="A5XfpkgEVhsLWs">
   <title>スカーレットレター‐裏切りの代償‐ 第1〜3話【今日のイチオシ！】</title>
   <desc>チャ・ヘランは妊娠に気づき、長年の恋人であるチャン・ジェヨンに、女優として成功したいから子供を産まないと告げる。子供を諦めたら別れると言うジェヨンのもとを、ヘランは去ってしまうのだった。ドラマ演出家のイ・ドンジュは脚本家のハン・ギョンソに、1週間以内に原稿を書くように言う。筆が進まず悶々としていたギョンソは先輩のジェヨンからもらった帽子をかぶり、旅に出る。</desc>
@@ -35635,6 +36363,11 @@ HAYATA&amp;YO-HEY vs AMAKUSA&amp;宮脇純太 vs アレハンドロ&amp;カイ�
   <title>スポンジ・ボブ Season4 第6〜13話</title>
   <desc>中世時代を再現したスタジアムに、馬上槍試合を見に行ったスポンジ・ボブとパトリック。そこで運良く試合を体験できることになった。だが試合中に激しくぶつかり合い、2人は空遠くへと飛ばされてしまう。目が覚めるとそこは本当の中世時代。すぐさま騎士に捕まり牢屋に入れられてしまった1人だが、何の疑いも抱かず、よくできた中世時代だと関心し、ビキニタウンの仲間たちによく似た人物に出会う。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s4_p6/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20261230150000 +0000" stop="20261230210000 +0000" catchup-id="9xmeiYCV78jpYX">
+  <title>インフォーマ -闇を生きる獣たち-【ATP賞ドラマ奨励賞＆2027年続編決定！】</title>
+  <desc>週刊タイムズの記者・三島（佐野玲於）は、２年前の特大スクープを超える記事を書くことができていなかった。そんな中、編集長の長澤（MEGUMI）から都内で起きた〈闇バイト殺人事件〉の黒幕を調べるよう命じられ、バンコクへ飛ぶ。そこで待っていたのは…２年前に三島に地獄を味わせた&quot;インフォーマ&quot;・木原（桐谷健太）だった。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2007_s1_p1/thumb001.png" />
 </programme>
 <programme channel="onepiece" start="20261230150000 +0000" stop="20261230230000 +0000" catchup-id="8coo3nzkRUfbFm">
   <title>ワンピース パンクハザード編 #575〜589</title>
@@ -36009,6 +36742,14 @@ HAYATA&amp;YO-HEY vs AMAKUSA&amp;宮脇純太 vs アレハンドロ&amp;カイ�
 果たして、栗は何袋売れたのか?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-72_s1_p4/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261230185000 +0000" stop="20261230224500 +0000" catchup-id="A5XfnL8yZpEr8F">
+  <title>WSOP Mainトーナメント 1日目 予選D 前編</title>
+  <desc>「$10,000 WSOP No-Limit Hold&#x27;em Main Event - Flight D」を配信!優勝賞金15億円をかけた戦いが始まる
+
+賞金総額約720億円という圧倒的なスケールを誇る世界最大のポーカートーナメント『ワールドシリーズオブポーカー(WSOP)2026』。ABEMAポーカーチャンネルでは、聖地ラスベガスを舞台に繰り広げられる世界最高峰の頭脳戦の模様を、国内独占・無料放送でお届けいたします。
+世界の頂点を目指し並み居る海外の強豪プロたちを相手に、緻密な戦略と大胆な心理戦で挑む世界のヨコサワや岡本詩菜をはじめとした、日本のトッププレイヤーたちの激闘の軌跡を中継。いま最も勢いのある日本人選手たちが、世界のポーカー史にその名を刻むため限界へ挑む姿、そして運命の「ファイナルテーブル」へ向かう興奮とドラマのすべてを余すところなくリアルに伝えます。世界一をかけた、最も熱く、最もヒリヒリする至高のマインドスポーツの闘いをお見逃しなく。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s20_p7/thumb001.png" />
+</programme>
 <programme channel="asia-drama-4" start="20261230185500 +0000" stop="20261230191500 +0000" catchup-id="Ae7dE4PmZQFHcs">
   <title>マイ・ドリーム ザ・ミラクル ~姉⇔妹!?~ 第2話【今日のイチオシ！】</title>
   <desc>シヨンは1年前からギョソクに振られたことをネタに学校でいじめを受けていた。そんなある日、シヨンは道端で倒れている人を助ける。その人は自らをタロットマスターと名乗り、助けてくれたお礼にタロット占いをしてあげると言われ...。</desc>
@@ -36370,6 +37111,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 「超絶トサカにくるぜ！！テメーを、 ブッ倒す！！！」</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/283-36_s1_p1/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261230210000 +0000" stop="20261231030000 +0000" catchup-id="Akdcm4eKAgScAK">
+  <title>インフォーマ -闇を生きる獣たち-【ATP賞ドラマ奨励賞＆2027年続編決定！】</title>
+  <desc>週刊タイムズの記者・三島（佐野玲於）は、２年前の特大スクープを超える記事を書くことができていなかった。そんな中、編集長の長澤（MEGUMI）から都内で起きた〈闇バイト殺人事件〉の黒幕を調べるよう命じられ、バンコクへ飛ぶ。そこで待っていたのは…２年前に三島に地獄を味わせた&quot;インフォーマ&quot;・木原（桐谷健太）だった。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2007_s1_p1/thumb001.png" />
+</programme>
 <programme channel="lovecomedy-anime" start="20261230210000 +0000" stop="20261231033000 +0000" catchup-id="8coo2u24QkAcnj">
   <title>君に届け 2ND SEASON #0〜12【無料ビデオ1週間】</title>
   <desc>降り続く雪の中、バレンタインデーの飾りつけがされた街の喫茶店で、くるみが１人お茶を飲んでいる。中学の時のことや風早のこと、そして爽子のことを思い返していた。いよいよ、明日はバレンタインデー。くるみは、ある決意をもって準備を始めたのだった。（1ST SEASON総集編）</desc>
@@ -36567,6 +37313,14 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 表の現実世界とは似ているようでどこか違う、不思議なもう１つの世界「アナザーゾーン」
 案内人の“リリス”に導かれ、アナザーゾーンに誘われた人たちの行く末を見届ける異世界転生ドッキリ番組</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2074_s1_p2/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261230224500 +0000" stop="20261231020000 +0000" catchup-id="AFJf3jes6Vum4b">
+  <title>WSOP Mainトーナメント 1日目 予選D 後編</title>
+  <desc>「$10,000 WSOP No-Limit Hold&#x27;em Main Event - Flight D」を配信!優勝賞金15億円をかけた戦いが始まる
+
+賞金総額約720億円という圧倒的なスケールを誇る世界最大のポーカートーナメント『ワールドシリーズオブポーカー(WSOP)2026』。ABEMAポーカーチャンネルでは、聖地ラスベガスを舞台に繰り広げられる世界最高峰の頭脳戦の模様を、国内独占・無料放送でお届けいたします。
+世界の頂点を目指し並み居る海外の強豪プロたちを相手に、緻密な戦略と大胆な心理戦で挑む世界のヨコサワや岡本詩菜をはじめとした、日本のトッププレイヤーたちの激闘の軌跡を中継。いま最も勢いのある日本人選手たちが、世界のポーカー史にその名を刻むため限界へ挑む姿、そして運命の「ファイナルテーブル」へ向かう興奮とドラマのすべてを余すところなくリアルに伝えます。世界一をかけた、最も熱く、最もヒリヒリする至高のマインドスポーツの闘いをお見逃しなく。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s20_p8/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20261230225000 +0000" stop="20261231000000 +0000" catchup-id="A5XfkWWuu9RBs5">
   <title>僕には愛しすぎる彼女 第1話【今日のイチオシ！】</title>
@@ -37013,6 +37767,21 @@ https://www.winticket.jp/autorace/kawaguchi/racecard/2026122702?index=5</desc>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47980/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261231020000 +0000" stop="20261231030000 +0000" catchup-id="8conMAvcT2Cxm5">
+  <title>POKER SONIC＃3史上最悪！こんな煽りポーカーここでしか見られない</title>
+  <desc>ファーストハンドから小籔vs山内のぶつかり合い
+出鼻をくじかれたのは？
+
+手加減してあげればよかった…
+山添の煽りまくり作戦
+
+横原の超強気なプレーに
+師匠みさわも「こんなこと出来るの？」
+
+岡本詩菜vsアントニーの驚愕ブラフ対決
+制するのはどっちだ？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s3_p3/thumb001.png" />
+</programme>
 <programme channel="chinese-drama" start="20261231020000 +0000" stop="20261231044500 +0000" catchup-id="9B9jbjqXmaBdi7">
   <title>独孤伽羅~皇后の願い~ 第11〜13話</title>
   <desc>李澄(りちょう)が伽羅(から)と宇文邕(うぶんよう)の仲を疑って大騒ぎし、酔いつぶれた晩。曼陀(ばんた)は乳母にそそのかされて李澄の寝所に忍びこむ。だが、そこに寝ていたのは父親の李昞(りへい)だった。翌朝、曼陀は乳母に言われた通りに憐れな娘を演じ、全ては伽羅の陰謀だと訴えると...。</desc>
@@ -37164,6 +37933,15 @@ https://www.winticket.jp/autorace/kawaguchi/racecard/2026122702?index=5</desc>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47981/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261231030000 +0000" stop="20261231040000 +0000" catchup-id="8conQWGv6PpWBH">
+  <title>POKER SONIC＃4感情崩壊の泥沼劇！あまりの捲り合いに現場もパニック</title>
+  <desc>「もう弱原とは言わせない！」世界女王に挑む横原の極限ブラフに師匠みさわも歓喜！
+
+勇気を見せるアントニーvs山添の心理戦や、追い詰められた新山に訪れるスタジオ大沸きの衝撃結末とは！？
+
+息つく暇一切なし！全員の感情がぐちゃぐちゃになる、B卓終盤の奇跡の捲り合いを見逃すな！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s3_p4/thumb001.png" />
+</programme>
 <programme channel="atashinchi" start="20261231030000 +0000" stop="20261231050000 +0000" catchup-id="9xmehKyXRcXxXR">
   <title>あたしンち #119〜131【無料ビデオ1週間】</title>
   <desc>週末から、みかんはベア研の合宿で高原に行く。
@@ -37207,6 +37985,11 @@ https://www.winticket.jp/autorace/kawaguchi/racecard/2026122702?index=5</desc>
   <title>オーバーロード #1〜13【無料ビデオ2週間】</title>
   <desc>広大な世界と高い自由度を誇るDMMO-RPG《ユグドラシル》。一時は爆発的な人気を博すが次第に低迷し、ついにサービス終了が決定した。そして最終日、ギルド《アインズ・ウール・ゴウン》の長・モモンガは、本拠地のナザリック地下大墳墓で仲間の訪れを待ちわびていた。しかし、すでにほとんどのギルドメンバーは引退し、久しぶりにログインしてきた仲間もすぐに帰ってしまう。モモンガは１人で最後の時を迎えるのだが……。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-6_s1_p1/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20261231030000 +0000" stop="20261231090000 +0000" catchup-id="AkdcnHV55HSxDd">
+  <title>インフォーマ -闇を生きる獣たち-【ATP賞ドラマ奨励賞＆2027年続編決定！】</title>
+  <desc>週刊タイムズの記者・三島（佐野玲於）は、２年前の特大スクープを超える記事を書くことができていなかった。そんな中、編集長の長澤（MEGUMI）から都内で起きた〈闇バイト殺人事件〉の黒幕を調べるよう命じられ、バンコクへ飛ぶ。そこで待っていたのは…２年前に三島に地獄を味わせた&quot;インフォーマ&quot;・木原（桐谷健太）だった。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2007_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime-2" start="20261231030000 +0000" stop="20261231161500 +0000" catchup-id="8fry2ZowcaufmZ">
   <title>葬送のフリーレン #1〜28【無料ビデオ1週間】</title>
@@ -37263,6 +38046,17 @@ https://www.winticket.jp/autorace/kawaguchi/racecard/2026122702?index=5</desc>
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47982/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261231040000 +0000" stop="20261231050000 +0000" catchup-id="8conQWDS2iotdD">
+  <title>POKER SONIC＃5かまいたち無双から一転！女王も巻き込まれる敗者復活戦</title>
+  <desc>山内の狂気ブラフ＆濱家の読みでかまいたちが上位独占！？
+絶好調の2人にスタジオ大熱狂！
+
+だが初手から世界女王・岡本と山内が正面衝突、女王の執念がAKB勢を襲うオールイン合戦へ。
+
+前半の勢いから一転、後半は誰が落ちてもおかしくない完全な混沌状態に！
+敗者復活のサバイバルを生き残るのは一体誰だ！？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s3_p5/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261231040000 +0000" stop="20261231051000 +0000" catchup-id="9B9iKAdKq93XZy">
   <title>秘密の家~愛と復讐の迷宮~ 第47話 【平日毎日13時放送】</title>
@@ -37373,6 +38167,17 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47983/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261231050000 +0000" stop="20261231060000 +0000" catchup-id="8conQCabtPGSNb">
+  <title>POKER SONIC＃6生き残りをかけた怒涛のオールイン戦！決勝進出するのは？</title>
+  <desc>毎ハンド誰かがオールインする異様な展開！
+張り詰めた敗者復活卓で「かまいたち同士のガチンコ勝負」が勃発！互いに引けないコンビ対決の行方は？
+
+「気持ち悪！」女王もドン引きの新山が1BBの崖っぷちから奇跡を起こす！？
+
+祈る篠崎、ダンスを忘れたDen、女王にも最大の危機が！
+決勝へ進むのは誰だ！？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s3_p6/thumb001.png" />
+</programme>
 <programme channel="atashinchi" start="20261231050000 +0000" stop="20261231063000 +0000" catchup-id="9xmejm3kf4BcHu">
   <title>あたしンち #103〜518【無料ビデオ1週間】</title>
   <desc>珍しく机に向かって勉強中のユズ。
@@ -37479,6 +38284,17 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47984/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261231060000 +0000" stop="20261231070000 +0000" catchup-id="8conRRxEVm5HAP">
+  <title>POKER SONIC＃7頂上決戦が開幕！ブラフの応酬と容赦なきピンチの連続</title>
+  <desc>ついに始まった頂上決戦！
+首位の「神の子」狩野英孝がブラフと豪運で卓を支配し、アントニーを圧倒！？
+
+初優勝に向けてオールインを放つ小籔に、AKの和田まんじゅうが立ちはだかる！
+さらに山添の勝負手やすがちゃんの奇跡の引きに濱家が窮地に…！？
+
+油断一切無用の決勝卓、開幕から主導権を握るのは誰だ！？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s3_p7/thumb001.png" />
 </programme>
 <programme channel="abema-anime-3" start="20261231060000 +0000" stop="20261231071000 +0000" catchup-id="9QBhJLAqr1uNfq">
   <title>劇場版「空の境界」第二章 殺人考察（前）【無料ビデオ1週間】</title>
@@ -37614,6 +38430,16 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47985/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261231070000 +0000" stop="20261231080000 +0000" catchup-id="8conMVKmgYJLiK">
+  <title>POKER SONIC＃8運命の最終決戦！16名の頂点へ…逆転に次ぐ逆転の結末は</title>
+  <desc>状況が激変するかつてないシーソーゲーム！
+
+小籔らの意地のオールインや1BB未満からの奇跡の粘りに加え、執念のAKで復活する横原に、
+プロも唸るプレーの「神の子」狩野英孝が噛み付き一騎打ちへ！
+
+山添も好機を窺う壮絶な捲り合いの果て、芸能界No.1の座を掴むのは誰だ！？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s3_p8/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261231070000 +0000" stop="20261231083000 +0000" catchup-id="9QBhF1MZipNvb1">
   <title>日本統一42</title>
@@ -37904,6 +38730,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47987/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261231090000 +0000" stop="20261231100000 +0000" catchup-id="8conQCvXWxxbvF">
+  <title>INVITATIONAL #1 日本最強の8名が集結 ポーカートーナメント開幕</title>
+  <desc>岡本詩菜、みさわら総獲得賞金10億円以上を誇る日本最強の8名がファイナルテーブルに集結。優勝賞金1000万円と最強の称号をかけ、究極のマインドスポーツが今、始まる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s1_p1/thumb001.png" />
+</programme>
 <programme channel="atashinchi" start="20261231090000 +0000" stop="20261231103000 +0000" catchup-id="AkdcieDWvz6gHm">
   <title>あたしンち #103〜518【無料ビデオ1週間】</title>
   <desc>珍しく机に向かって勉強中のユズ。
@@ -37933,6 +38764,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>オーバーロード #1〜13【無料ビデオ2週間】</title>
   <desc>広大な世界と高い自由度を誇るDMMO-RPG《ユグドラシル》。一時は爆発的な人気を博すが次第に低迷し、ついにサービス終了が決定した。そして最終日、ギルド《アインズ・ウール・ゴウン》の長・モモンガは、本拠地のナザリック地下大墳墓で仲間の訪れを待ちわびていた。しかし、すでにほとんどのギルドメンバーは引退し、久しぶりにログインしてきた仲間もすぐに帰ってしまう。モモンガは１人で最後の時を迎えるのだが……。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-6_s1_p1/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20261231090000 +0000" stop="20261231150000 +0000" catchup-id="AkdcieB2tQfZuy">
+  <title>インフォーマ -闇を生きる獣たち-【ATP賞ドラマ奨励賞＆2027年続編決定！】</title>
+  <desc>週刊タイムズの記者・三島（佐野玲於）は、２年前の特大スクープを超える記事を書くことができていなかった。そんな中、編集長の長澤（MEGUMI）から都内で起きた〈闇バイト殺人事件〉の黒幕を調べるよう命じられ、バンコクへ飛ぶ。そこで待っていたのは…２年前に三島に地獄を味わせた&quot;インフォーマ&quot;・木原（桐谷健太）だった。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2007_s1_p1/thumb001.png" />
 </programme>
 <programme channel="family-anime-3" start="20261231090000 +0000" stop="20261231210000 +0000" catchup-id="8cZ21oGjXnwPbu">
   <title>グリム名作劇場 #1〜24【無料ビデオ1週間】</title>
@@ -38032,6 +38868,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47988/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261231100000 +0000" stop="20261231110000 +0000" catchup-id="8conQp2jNyAepX">
+  <title>INVITATIONAL #2 最初の脱落者が。静寂を破るぶつかり合い</title>
+  <desc>誰もが脱落候補となりうる緊張感の中、最初にこのテーブルを去る非情の宣告を受けるのは誰か。トーナメントの運命を左右する、最初にして最大のクライマックスが訪れる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s1_p2/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261231100000 +0000" stop="20261231113000 +0000" catchup-id="AFJf3javm5RJQf">
   <title>むこうぶちRAW 高レート裏麻雀列伝 第3話</title>
@@ -38194,6 +39035,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47989/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261231110000 +0000" stop="20261231120000 +0000" catchup-id="8conMAy7mEr4YP">
+  <title>INVITATIONAL #3 生き残りを賭けた究極の読み合い</title>
+  <desc>プレイヤーが一人、また一人と姿を消していくトーナメントゲーム。残された者たちの間では、より深く、より熾烈な読み合いが繰り広げられる。相手の思考の裏をかく究極の心理戦。一瞬の油断が命取りになる中盤戦、勝負を分ける選択が続く。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s1_p3/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261231110000 +0000" stop="20261231130000 +0000" catchup-id="AFJf1uj52yWxab">
   <title>警視庁・捜査一課長 S6 第7〜8話【無料2日間】</title>
@@ -38382,6 +39228,11 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=2</des
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47990/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261231120000 +0000" stop="20261231130000 +0000" catchup-id="8conRR4xJ8Hbe7">
+  <title>INVITATIONAL #4 強者たちの激突。残るのは一体誰だ？</title>
+  <desc>戦いは折り返し地点へ。優勝賞金1000万円が現実味を帯びる中、プレイヤーたちの勝負はさらに激しさを増す。プライドと戦略がぶつかり合うアクションの応酬。頂点に立つ資格を持つ、最後の数名に残るのは一体誰なのか。生き残りをかけた激闘を見逃すな。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s1_p4/thumb001.png" />
+</programme>
 <programme channel="asia-drama" start="20261231120000 +0000" stop="20261231143500 +0000" catchup-id="9B9kKtHLUoaA1M">
   <title>太陽を抱く月 第17〜18話【キム・スヒョン主演】</title>
   <desc>イ・フォン(王)はウォルがホ・ヨヌであることを知り、彼女のもとを訪れるが、2人はそこでユン・デヒョンが送った刺客に襲われる。フォンとヨヌは陽明君とウンゴムに助けられるが、陽明君が腕にけがを負い、代わりにフォンが刺客に立ち向かう。そのすきに陽明君はヨヌの手を取りその場を逃げ出す。行き先を問うヨヌに陽明君は黙したまま二人は走り続ける。一方刺客を振り払ったフォンとウンゴムは、ヨヌと陽明君を追うが...</desc>
@@ -38470,6 +39321,11 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=2</des
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47991/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261231130000 +0000" stop="20261231140000 +0000" catchup-id="8conNgksZuo13V">
+  <title>INVITATIONAL #5 日本最強プレイヤー誕生！優勝を掴むのは誰だ</title>
+  <desc>宿命のヘッズアップ、ついに決着の時。互いの全てを懸けた激闘の末、賞金1000万円と「日本最強」の称号を手にする者が決まる。ポーカー史に残る名勝負のフィナーレ。栄光のトロフィーを掲げる、ただ一人の勝者が誕生する瞬間を見逃すな。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s1_p5/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261231130000 +0000" stop="20261231143000 +0000" catchup-id="9rHsgXJjGWswBd">
   <title>声優と夜あそび 水【小野賢章×畠中祐】#22・再放送</title>
@@ -38707,6 +39563,14 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=2</des
 藤田晋.多井隆晴.白鳥翔.滝沢和典</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/137-20_s1_p81/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20261231150000 +0000" stop="20261231152000 +0000" catchup-id="9xmej9z3uquris">
+  <title>BEYOND REVENGE —リベンジの、その先へ。 by MOGURA　前編</title>
+  <desc>『RAPSTAR 2025』優勝から、次なる舞台へ。ラッパー・Pxrge Trxxxper、ドラマ初出演にして初主演。19歳、剥き出しの挑戦。
+
+ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー」の舞台裏、前編。
+ドラマ本編も全話配信中。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p510/thumb001.png" />
+</programme>
 <programme channel="abema-anime" start="20261231150000 +0000" stop="20261231153000 +0000" catchup-id="9FgXvH43bWakto">
   <title>SAKAMOTO DAYS【試し見#1 続きはABEMAビデオへ】</title>
   <desc>最強の殺し屋がいた、その名も坂本太郎――。全ての悪党が恐れる凄腕の殺し屋だった坂本は、ある日コンビニで働く女性、葵に一目惚れをしてあっさり殺し屋を引退。結婚、娘の誕生を経て、のどかな町で個人商店を営む坂本は、かつての面影が無いほど太っていた……‼そこへ、昔の後輩シンが現れ、また殺し屋に戻って欲しいと頼まれるが……。愛する家族を守る為、元殺し屋・坂本の伝説バトルが、遂に動き出す‼</desc>
@@ -38764,6 +39628,14 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=2</des
 実は、愛人の身代金として100万ドルを渡しに行こうとしていたのだ。
 キャサリンがともに行動をとるはめに...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-19_s2_p14/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261231150000 +0000" stop="20261231192500 +0000" catchup-id="A5Xfnddqw18vMm">
+  <title>WSOP Mainトーナメント 2日目 予選D 前編</title>
+  <desc>「$10,000 WSOP No-Limit Hold&#x27;em Main Event Day2- Flight D」を配信!優勝賞金15億円をかけた戦いが始まる
+
+賞金総額約720億円という圧倒的なスケールを誇る世界最大のポーカートーナメント『ワールドシリーズオブポーカー(WSOP)2026』。ABEMAポーカーチャンネルでは、聖地ラスベガスを舞台に繰り広げられる世界最高峰の頭脳戦の模様を、国内独占・無料放送でお届けいたします。
+世界の頂点を目指し並み居る海外の強豪プロたちを相手に、緻密な戦略と大胆な心理戦で挑む世界のヨコサワや岡本詩菜をはじめとした、日本のトッププレイヤーたちの激闘の軌跡を中継。いま最も勢いのある日本人選手たちが、世界のポーカー史にその名を刻むため限界へ挑む姿、そして運命の「ファイナルテーブル」へ向かう興奮とドラマのすべてを余すところなくリアルに伝えます。世界一をかけた、最も熱く、最もヒリヒリする至高のマインドスポーツの闘いをお見逃しなく。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s20_p11/thumb001.png" />
 </programme>
 <programme channel="isekai-anime-2" start="20261231150000 +0000" stop="20261231210000 +0000" catchup-id="8fwQcVEwq5Jv3q">
   <title>オーバーロードⅡ #1〜13【無料ビデオ2週間】</title>
@@ -38825,6 +39697,16 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=2</des
   <title>出張！アベプラ ～熊本のみんなとしゃべってみる編～</title>
   <desc>キャッチコピーは｢みんなでしゃべるとニュースはおもしろい｣。これまでの常識や価値観が大きく変わる中、今の時代らしい新しいネット言論に挑戦します。レギュラーメンバーは70人。色んなバックグラウンドをもつ論客たちと多様で新しい議論をお届けします。テーマ楽曲はKREVAの｢Expert｣です。（MC）EXIT、岸谷蘭丸、午前0時のプリンセス、松陰寺太勇、田村淳、ひろゆき、益若つばさ（コメンテーター）あおちゃんぺ、アレン様、安部敏樹、安藤美姫、池澤あやか、岩澤直美、岩田温、宇佐美典也、ウスビ・サコ、大槻奈那、小澤健祐、小原ブラス、カマたく、河崎環、国山ハセン、後藤寛勝、佐々木俊尚、柴田阿弥、鈴木涼美、孫辰洋、たかまつなな、竹中平蔵、武井亜樹、田端信太郎、辻伸弘、てぃ先生、當間ローズ、Tehu、中川淳一郎、長谷川ミラ、夏野剛、成田修造、西岡壱誠、ネルソン・バビンコイ、はましゃか、パックン、速水健朗、堀潤、松尾潔、南和行、室井佑月、茂木健一郎、森脇透青、ヤマトパンクス、山田邦子、山田俊浩、山田真央、山内萌、山本昌子、山本康二、Yuna、ヨッピー、呂布カルマ、若新雄純（進行）平石直之、小松靖（ナレーター）新井里美、榎本温子、篠田みなみ、田所あずさ</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-6umtaxzfzfx_s0_p7293/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20261231152000 +0000" stop="20261231160500 +0000" catchup-id="8g5WvHvG2DZBzF">
+  <title>警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー　EP01</title>
+  <desc>名をあげろ、匿名だらけの世の中で。
+
+貧困と暴力がはびこる街・灰島。 若きラッパー・レギオン（Pxrge Trxxxper）は、仲間と音楽で這い上がることを夢見ていた。金も居場所もない彼らに手を差し伸べたのは、SNSで悪をさらし、若者たちの支持を集める男・ドク（池内博之）。その救いの手は、彼らを犯罪の世界へと導いていく。
+一方、元警察官のラッパー・伊弉諾翔吉（般若）には、再び潜入の命が下る。標的は、「闇バイト」で若者を使い捨てる匿名・流動型犯罪グループ〈トクリュウ〉。 組織を追う伊弉諾と、その内側へ呑み込まれていくレギオン。二人の道が交わり、犯罪の脅威は仲間たちの居場所にまで迫っていく。
+
+何者かになるための夢さえ、何者かに利用される街で。 仲間を、未来を、受け継いだ誇りを守るため、彼らは己の“ラップ＝言葉”で巨大な闇に挑む。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p1/thumb001.png" />
 </programme>
 <programme channel="lovecomedy-anime" start="20261231153000 +0000" stop="20261231160000 +0000" catchup-id="9xmejmJiQt3tF9">
   <title>School Days OVAスペシャル ～マジカルハート☆こころちゃん～</title>
@@ -38911,6 +39793,14 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=2</des
   <desc>数々の難事件を解決する高校生探偵・工藤新一は、ガールフレンドの毛利蘭と遊園地でデート中、ジェットコースターで殺人事件にまき込まれた。
 ズバ抜けた推理力で事件を解決したが乗客の中にいた怪しげな黒服の男たちが現金受け渡しする犯罪現場に遭遇。現場の証拠を押さえようとするが背後から襲われ気を失ってしまい･･･。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s1_p1/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20261231160500 +0000" stop="20261231200000 +0000" catchup-id="AkdcjYg96EVwRh">
+  <title>「山本裕典、ホストになる。 」最強カリスマ集団衝突編【2026年人気バラエティ】</title>
+  <desc>「山本裕典、ホストになる。」新章開幕
+エリートホスト集う“最強”店舗 club Leo
+軍神も敵わなかったカリスマホストと対峙し
+店舗の一致団結を目指すも、またもや波乱の展開が―</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1833_s5_p2001/thumb001.png" />
 </programme>
 <programme channel="abema-anime-2" start="20261231161500 +0000" stop="20261231210000 +0000" catchup-id="8cZ21oDGA9bPMq">
   <title>葬送のフリーレン 第2期 #29〜38【無料ビデオ1週間】</title>
@@ -39345,6 +40235,14 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 その中に収録された、武内崇による漫画『1998年』3作をアニメ化。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-36_s1_p10/thumb001.png" />
 </programme>
+<programme channel="poker" start="20261231192500 +0000" stop="20261231215000 +0000" catchup-id="8xENhyYPSMjaXZ">
+  <title>WSOP Mainトーナメント 2日目 予選D 後編</title>
+  <desc>「$10,000 WSOP No-Limit Hold&#x27;em Main Event Day2- Flight D」を配信!優勝賞金15億円をかけた戦いが始まる
+
+賞金総額約720億円という圧倒的なスケールを誇る世界最大のポーカートーナメント『ワールドシリーズオブポーカー(WSOP)2026』。ABEMAポーカーチャンネルでは、聖地ラスベガスを舞台に繰り広げられる世界最高峰の頭脳戦の模様を、国内独占・無料放送でお届けいたします。
+世界の頂点を目指し並み居る海外の強豪プロたちを相手に、緻密な戦略と大胆な心理戦で挑む世界のヨコサワや岡本詩菜をはじめとした、日本のトッププレイヤーたちの激闘の軌跡を中継。いま最も勢いのある日本人選手たちが、世界のポーカー史にその名を刻むため限界へ挑む姿、そして運命の「ファイナルテーブル」へ向かう興奮とドラマのすべてを余すところなくリアルに伝えます。世界一をかけた、最も熱く、最もヒリヒリする至高のマインドスポーツの闘いをお見逃しなく。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s20_p12/thumb001.png" />
+</programme>
 <programme channel="asia-drama" start="20261231193000 +0000" stop="20261231220000 +0000" catchup-id="9B9iFE3rCRCi9M">
   <title>限りない愛 第1〜2話【日替わり一挙】</title>
   <desc>アン家の三男の嫁シン・セロムは、長男の嫁イ・ジエ、次男の嫁チ・ユジョンと3人でショッピングに出かける。セロムはアウトレットのトイレで長男夫婦の娘アン・ソヨンに出くわすが、独身のソヨンは妊娠していた。</desc>
@@ -39436,6 +40334,12 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>とんでもスキルで異世界放浪メシ 2 #13〜24【無料ビデオ1週間】</title>
   <desc>ムコーダは次の街を目指し、従魔のフェル、スイと共に旅を続けていた。その道中、いつものようにムコーダが作った食事をみんなで堪能していると、突然小さなドラゴンが、ムコーダの顔に張り付いてきて……？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/536-6_s2_p13/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20261231200000 +0000" stop="20270101053000 +0000" catchup-id="9xmemakKMFCrv3">
+  <title>世界の果てに、ひろゆき置いてきた【1/1~3 全3シーズン一挙放送】</title>
+  <desc>とりあえず、ひろゆきをナミビアの砂漠に置き去りにしました。
+アフリカ大陸脱出リアリティショー</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1845_s1_p2/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261231201000 +0000" stop="20261231203000 +0000" catchup-id="9xmeiqycuCNJns">
   <title>BEYOND REVENGE —リベンジの、その先へ。 by MOGURA　前編</title>
@@ -39601,6 +40505,11 @@ LTに入れて後を追う天羽希純
   <desc>S.LEAGUEのトップカテゴリ S.ONE 26-27シーズンの開幕戦DAY4。
 ショートボード男子36名、ショートボード女子18名、ロングボード男子24名、ロングボード女子9名、マスターズ36名の日本のトッププロサーファーが茨城に集結!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/145-33_s10_p17/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261231215000 +0000" stop="20261231230000 +0000" catchup-id="9B9iFWwtZiLow5">
+  <title>AQOP #1：予選ステージ第1試合 Sashimi＆ちょめ参戦!!</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p1/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261231220000 +0000" stop="20261231223000 +0000" catchup-id="9CRYAzZwvvWzRM">
   <title>落第騎士の英雄譚（キャバルリィ）【試し見#1 続きはABEMAビデオへ】</title>
@@ -39780,6 +40689,11 @@ supported by 株式会社スヴェンソン</desc>
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48001/thumb001.png" />
+</programme>
+<programme channel="poker" start="20261231230000 +0000" stop="20270101000000 +0000" catchup-id="8conNhagqJtNST">
+  <title>AQOP #2：予選ステージ第1試合 波乱の初戦を制するのは…!?</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p2/thumb001.png" />
 </programme>
 <programme channel="doraemon" start="20261231230000 +0000" stop="20270101005000 +0000" catchup-id="8g5WvJU5nKEjdh">
   <title>ドラえもん #1109〜1114【無料ビデオ1週間】</title>
@@ -39970,6 +40884,11 @@ https://www.winticket.jp/keirin/matsuyama/racecard/2027010175/races?index=1</des
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48002/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270101000000 +0000" stop="20270101010000 +0000" catchup-id="8conQpbcdL4awy">
+  <title>AQOP #3：予選ステージ第2試合 ポーカー女子の騙し合いバトル</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p3/thumb001.png" />
+</programme>
 <programme channel="abema-anime-3" start="20270101000000 +0000" stop="20270101020000 +0000" catchup-id="EoYHKgHNVmpqiX">
   <title>劇場版「空の境界」第五章 矛盾螺旋【無料ビデオ1週間】</title>
   <desc>「アラヤ、何を求める」
@@ -40052,6 +40971,11 @@ https://www.winticket.jp/keirin/matsuyama/racecard/2027010175/races?index=1</des
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48003/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270101010000 +0000" stop="20270101020000 +0000" catchup-id="8conMBYzmwtyj5">
+  <title>AQOP#4：予選ステージ第2試合 大混戦の結果は…!?</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p4/thumb001.png" />
 </programme>
 <programme channel="pokemon-2" start="20270101010000 +0000" stop="20270101024000 +0000" catchup-id="9HhvF6SbKrZiDu">
   <title>ビクティニと黒き英雄 ゼクロム【無料ビデオ1週間】</title>
@@ -40173,6 +41097,11 @@ AGFCからは会長・井阪が参加。強いうねりと強風に耐えつつ�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48004/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270101020000 +0000" stop="20270101030000 +0000" catchup-id="8conN6F3bniMrX">
+  <title>AQOP#5：予選ステージ第3試合 意地と意地のぶつかり合い!!</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p5/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20270101020000 +0000" stop="20270101030000 +0000" catchup-id="9xmeh2pdtqRh6X">
   <title>アナザーゾーン #6：時が早く進む世界ドッキリ完結編</title>
@@ -40324,6 +41253,11 @@ AGFCからは会長・井阪が参加。強いうねりと強風に耐えつつ�
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48005/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270101030000 +0000" stop="20270101040000 +0000" catchup-id="8conPJWwPU95D9">
+  <title>AQOP#6：予選ステージ第3試合 遂にファイナリスト6名が決定!!</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p6/thumb001.png" />
+</programme>
 <programme channel="special-plus" start="20270101030000 +0000" stop="20270101044700 +0000" catchup-id="8g5WxRMXTFQWfR">
   <title>しくじり先生 元サッカー日本代表柿谷曜一朗 #330~331【2026年厳選回】</title>
   <desc>過去に大きな失敗を体験した“しくじり先生”が生徒たちにしくじった経験を教える反面教師バラエティ番組「しくじり先生」！今回も“しくじり先生”による熱血授業を開講します！次々飛び出す驚愕エピソードに教室が震撼！そして授業の最後には先生による熱いメッセージで教室は感動の嵐に！</desc>
@@ -40446,6 +41380,11 @@ CSIのメンバー全員で現場に向かう。ハイウエイをくまなく�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48006/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270101040000 +0000" stop="20270101050000 +0000" catchup-id="8conPc3JHdjntF">
+  <title>AQOP#7：FINALテーブル 負けたら終わりのポーカーサバイバル!!</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p7/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20270101040000 +0000" stop="20270101051000 +0000" catchup-id="9B9ivLKkPXnUSb">
   <title>秘密の家~愛と復讐の迷宮~ 第48話 【平日毎日13時放送】</title>
@@ -40607,6 +41546,11 @@ AGFCからは会長・井阪が参加。強いうねりと強風に耐えつつ�
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48007/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270101050000 +0000" stop="20270101060000 +0000" catchup-id="8conMnUkSw5By9">
+  <title>AQOP#8：FINALテーブル ついに決着!!初代女王の座を射止めるのは…⁉︎</title>
+  <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p8/thumb001.png" />
+</programme>
 <programme channel="drama-4" start="20270101050000 +0000" stop="20270101070000 +0000" catchup-id="AFJf4wZWfMcGrK">
   <title>新春ドラマSP 緊急取調室 特別招集2022～8億円のお年玉～【無料2日間】</title>
   <desc>キントリ解散後、有希子は警視庁「特殊犯捜査係」へ異動。管理官・梶山勝利(田中哲司)は捜査一課の管理官、菱本進(でんでん)は運転免許試験場の免許課主任、小石川春夫(小日向文世)は警察学校の教官となり、それぞれの道で正義を貫いていたキントリ・メンバー。そんな中、新春スペシャルでは《史上最悪の事件》が発生することに...!?なんと年の瀬も迫ったある日、梶山が捜査に尽力していた8億円強奪事件の被疑者とみられる男の遺体が、ある民家の敷地内から発見されます。この事態を受け、警視庁は騒然...。一刻も早い事件解決を目指し、特別措置として《キントリの臨時運用および、必要人員の非常招集》を決定します。
@@ -40633,6 +41577,12 @@ AGFCからは会長・井阪が参加。強いうねりと強風に耐えつつ�
   <title>高レート裏麻雀列伝 むこうぶち 第1話【無料1週間】</title>
   <desc>“むこうぶち”—それは、一匹狼の真のギャンブラーを意味する。バブルと呼ばれた1980年代、高騰しつづける地価と同様、史上最高レートになった麻雀界に、人鬼と呼ばれる強者“傀”(袴田吉彦)がいた。裏麻雀でも桁外れの強さを誇るプロ雀士“安永萬”(高田延彦)でさえ、傀の強さと捨て台詞に翻弄された。「だから、あなたは一位になれないんです。」流れを見失い、焦りと欲に飲まれた時、博打師たちの人生は「御無礼」の声とともに深く沈んでゆく。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-6_s1_p1/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20270101053000 +0000" stop="20270101150000 +0000" catchup-id="AkdcnazFq7UJzT">
+  <title>世界の果てに、ひろゆき置いてきた【1/1~3 全3シーズン一挙放送】</title>
+  <desc>とりあえず、ひろゆきをナミビアの砂漠に置き去りにしました。
+アフリカ大陸脱出リアリティショー</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1845_s1_p2/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20270101053500 +0000" stop="20270101065000 +0000" catchup-id="8xEQhV9zz16Ne3">
   <title>ラブストーリー・イン・ハーバード 第12話</title>
@@ -40771,6 +41721,19 @@ AGFCからは会長・井阪が参加。強いうねりと強風に耐えつつ�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48009/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270101070000 +0000" stop="20270101080000 +0000" catchup-id="8j5kJPyC2VgFHq">
+  <title>POKER SONIC＃1 「お前は向いてない！」小籔VS岡田！ 予選A卓</title>
+  <desc>岡田紗佳の喋りに小籔がキレる？
+クズ男・岡野の手の震えにプロポーカーが騙される？
+アカギを演じた本郷奏多VSはんにゃ.金田の睨み合い！
+
+プレイ中、喋ってもあり！
+表情だけでなく喋りで相手を揺さぶる、舌戦バトル
+
+賞金100万円と“芸能界ポーカー最強王者”の座をかけて戦う
+『POKER SONIC』</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s1_p1/thumb001.png" />
 </programme>
 <programme channel="00s-anime-1" start="20270101070000 +0000" stop="20270101100000 +0000" catchup-id="8coo3W9Q3hGasq">
   <title>アイシールド２１ #31〜36【無料ビデオ1週間】</title>
@@ -40925,6 +41888,23 @@ https://www.winticket.jp/keirin/nagoya/racecard/2026123042/races?index=3</desc>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48010/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270101080000 +0000" stop="20270101090000 +0000" catchup-id="8conNQ3MBgv8zb">
+  <title>POKER SONIC＃2小籔！そんなに言うならいけよ！嘘は見抜いた！ 予選A卓</title>
+  <desc>「これで散るのもいいよね」
+岡田紗佳VS中田花奈
+雀士同士のオールイン対決！
+
+ファイナルテーブルに進むのは誰だ？
+舌戦から一転！
+静かすぎる異様な空間で繰り広げられる名勝負
+
+まさかの引きにプロみさわが
+プライドを捨てて本気ガッツポーズ
+
+これがギャンブラー！
+岡野のあり得ない連続ツキ</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s1_p2/thumb001.png" />
+</programme>
 <programme channel="chibimaruko" start="20270101080000 +0000" stop="20270101110000 +0000" catchup-id="9QBhE6D9VEsTdH">
   <title>ちびまる子ちゃん 1期 #137〜142【無料ビデオ1週間】</title>
   <desc>今日は巴川の花火大会だ。これから花火大会へ行くというのに、まる子たちは花火を見に行く前に家でも花火をすることにした。みんなで盛り上がって、いざ川岸へ向かう。沢山の人たちが花火の魅力に酔いしれていたところに、フィナーレの仕掛け花火が点火されるが…。</desc>
@@ -41068,6 +42048,24 @@ YouTubeで「【アニメ】あたしンち公式チャンネル」と検索！<
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48011/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270101090000 +0000" stop="20270101100000 +0000" catchup-id="8j5kGsvWCnXsXD">
+  <title>POKER SONIC＃3「何でわかる？」IMP.横原の神フォールド 予選B卓</title>
+  <desc>「楽しけりゃいいんだから」
+吉村の誘いに後輩Denは？_x000B_
+破天荒VSカリスマのバチバチ対決！
+
+ビビりまくるIMP.横原
+世界No.１ポーカープレイヤーに
+軽く捻られてしまうのか？
+
+なぜ揺れる？
+マイファスHiroの不可思議な仕草
+緊張？ブラフ？
+
+無口で相手を睨む
+キャラ変で挑む大家志津香</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s1_p3/thumb001.png" />
+</programme>
 <programme channel="drama-4" start="20270101090000 +0000" stop="20270101110000 +0000" catchup-id="AFJezhQC4oA8CX">
   <title>新春ドラマSP 緊急取調室 特別招集2022～8億円のお年玉～【無料2日間】</title>
   <desc>キントリ解散後、有希子は警視庁「特殊犯捜査係」へ異動。管理官・梶山勝利(田中哲司)は捜査一課の管理官、菱本進(でんでん)は運転免許試験場の免許課主任、小石川春夫(小日向文世)は警察学校の教官となり、それぞれの道で正義を貫いていたキントリ・メンバー。そんな中、新春スペシャルでは《史上最悪の事件》が発生することに...!?なんと年の瀬も迫ったある日、梶山が捜査に尽力していた8億円強奪事件の被疑者とみられる男の遺体が、ある民家の敷地内から発見されます。この事態を受け、警視庁は騒然...。一刻も早い事件解決を目指し、特別措置として《キントリの臨時運用および、必要人員の非常招集》を決定します。
@@ -41160,6 +42158,23 @@ YouTubeで「【アニメ】あたしンち公式チャンネル」と検索！<
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48012/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270101100000 +0000" stop="20270101110000 +0000" catchup-id="8fwPwzs5h2DqUs">
+  <title>POKER SONIC＃4大事故…あり得ない大物手同士の争い</title>
+  <desc>「こんなことある？」
+横原・Hiro・大家
+まさかのクィーン地獄！
+女神が微笑むのは誰の手だ！？
+
+「踊らなきゃ…いつ踊る？」
+Den決死の見せ場に
+大家がまさかのオールイン！
+果たして決着は？
+
+「お前、俺を越えようとしてるのか？」
+吉村vs新山！芸人同士の争いに
+ 女王岡本がけしかける！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s1_p4/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20270101100000 +0000" stop="20270101113000 +0000" catchup-id="AFJf2DgCq4T8oR">
   <title>日本統一 関東編 ノーカット完全版 第1〜2話【無料1週間】</title>
@@ -41363,6 +42378,23 @@ K-1 WORLD MAX 2026 -70kg世界最強決定トーナメント・開幕戦
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48013/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270101110000 +0000" stop="20270101120000 +0000" catchup-id="8conMV6sDyyp8F">
+  <title>POKER SONIC＃5 ギャンブラー岡野の嗅覚…本郷・横原に立ち向かう</title>
+  <desc>岡野が！岡野が！
+ギャンブラーの本領発揮
+強敵をなぎ倒す中…刺客横原がオールイン！
+果たして岡野は？
+
+みさわ 3%からの神がかり大逆転劇
+エーシーズ吉村が・・・
+
+攻めまくり岡田紗佳が
+クイーンズで何故かフォールド…
+驚くべき嗅覚とは？
+
+芸能界No.１のポーカープレイヤーは一体誰だ？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s1_p5/thumb001.png" />
+</programme>
 <programme channel="asia-love-comedy" start="20270101110000 +0000" stop="20270101135000 +0000" catchup-id="9B9iHeknNXTrdd">
   <title>だから俺はアンチと結婚した 第11〜13話</title>
   <desc>グニョンがフジュンの情報を流すことを条件に記者の面接を受けたことを鵜呑みしたフジュンは、リアリティー番組を降板するとスタッフに話す。しかし、事実確認をした記者から、グニョンが採用を断ったことを知ったフジュンは、誕生日会をやり直そうと...。一方、イニョンとジェジュンの関係は、フジュンのことでどんどん悪化していく。</desc>
@@ -41546,6 +42578,21 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48014/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270101120000 +0000" stop="20270101130000 +0000" catchup-id="8conNPnv3poCFh">
+  <title>POKER SONIC＃6 遂に芸能界No.１が決定…二転三転の大どんでん返し</title>
+  <desc>岡野の悪魔的強運！
+プロも驚く成長具合はまさにギャンブラー
+しかし…まさかのフルハウスに「俺…死んだ？」
+
+運を天に任せたHiroのブラインドオールイン！
+するとまさかの大物手！
+小籔「やっぱりええとこの子や」
+
+
+大どんでん返しのファイナルテーブル！
+誰が”芸能界ポーカー最強王者”を名乗るのか？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s1_p6/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20270101120000 +0000" stop="20270101133000 +0000" catchup-id="AFJf3RaLbYuG6s">
   <title>映画 この素晴らしい世界に祝福を！紅伝説【無料ビデオ2週間】</title>
@@ -41752,6 +42799,14 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 「予選第10戦」 対局者:金子正輝×土田浩翔×前原雄大×森山茂和</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/726-2_s7_p10/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270101140000 +0000" stop="20270101201500 +0000" catchup-id="8xENe2vRWK38c7">
+  <title>WSOP Mainトーナメント 5日目 前編</title>
+  <desc>「$10,000 WSOP No-Limit Hold&#x27;em Main Event Day5」を配信!優勝賞金15億円をかけた戦いが始まる
+
+賞金総額約720億円という圧倒的なスケールを誇る世界最大のポーカートーナメント『ワールドシリーズオブポーカー(WSOP)2026』。ABEMAポーカーチャンネルでは、聖地ラスベガスを舞台に繰り広げられる世界最高峰の頭脳戦の模様を、国内独占・無料放送でお届けいたします。
+世界の頂点を目指し並み居る海外の強豪プロたちを相手に、緻密な戦略と大胆な心理戦で挑む世界のヨコサワや岡本詩菜をはじめとした、日本のトッププレイヤーたちの激闘の軌跡を中継。いま最も勢いのある日本人選手たちが、世界のポーカー史にその名を刻むため限界へ挑む姿、そして運命の「ファイナルテーブル」へ向かう興奮とドラマのすべてを余すところなくリアルに伝えます。世界一をかけた、最も熱く、最もヒリヒリする至高のマインドスポーツの闘いをお見逃しなく。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s20_p17/thumb001.png" />
+</programme>
 <programme channel="k-world" start="20270101141500 +0000" stop="20270101175000 +0000" catchup-id="Akdcix1g6YGh1y">
   <title>LE SSERAFIM東京ドーム公演</title>
   <desc>日本の4都市 (名古屋・大阪・北九州・さいたま) と、台北・香港・マニラ・バンコク・シンガポール、そして北米地域を含む合計10以上の都市で開催したワールドツアーの日本公演『2025 LE SSERAFIM TOUR ‘EASY CRAZY HOT’ IN JAPAN』。
@@ -41842,6 +42897,14 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48017/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20270101150000 +0000" stop="20270101183200 +0000" catchup-id="AkdcmgMCdwiNTZ">
+  <title>「山本裕典、ホストになる。 」波乱の大阪統一抗争編【2026年人気バラエティ】</title>
+  <desc>「山本裕典、ホストになる。」新章開幕。
+ホスト大量引き抜きで壊滅危機!?
+かつての大阪最強店舗 CLUB LOX を救うため、軍神が 3 店舗を強制合併
+右腕・山本裕典にシリーズ史上最大の波乱が襲う</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1833_s6_p2001/thumb001.png" />
 </programme>
 <programme channel="motor-sport" start="20270101150000 +0000" stop="20270101184000 +0000" catchup-id="9xmemGRz8uXjRR">
   <title>【再】スーパーフォーミュラ2026 Rd.1 モビリティリゾートもてぎ</title>
@@ -42336,6 +43399,21 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <desc>病死した末に転生したのは、人気小説の悪役令嬢・我儘でおデブな嫌われ者のセリーヌだった。このままでは、物語の通りに王子に殺される惨めな死が待っている……！「今世は平穏な生活を送りたい」と、全力で更生を誓い奮闘するセリーヌ。努力は実を結ぶ…はずが、気づけば予想外の溺愛や執着に巻き込まれることに！？ヤンデレに愛されすぎちゃう♡おデブ悪女の転生ファンタジー、開幕です！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-133_s1_p1/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20270101183200 +0000" stop="20270101202400 +0000" catchup-id="Akdci379xdgEwy">
+  <title>東出昌大の野営デトックス #1~4【2026年人気バラエティ】</title>
+  <desc>東出昌大のもとへやってきた“都会を生きる芸能人”は
+柔道金メダリストからプロレス界へ飛び込んだウルフアロン。
+そして同じくプロレスラーへの転身を果たしたフワちゃん。
+
+野営地へ向かう三人を待っていたのは、道すらない急斜面。
+アスリートの二人も弱音を漏らす過酷な道中を
+東出は確かな足取りで先導し、三人には連帯感が生まれていく。
+
+ウルフが振り返る金メダル獲得後の葛藤。フワちゃんが明かすプロレス転向の理由。
+
+異質な３人が出会い、山で共に過ごし、焚火の前で語られる本音とは…</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/534-20_s1_p1/thumb001.png" />
+</programme>
 <programme channel="motor-sport" start="20270101184000 +0000" stop="20270101210500 +0000" catchup-id="9xmemavcxnwh3D">
   <title>【再】スーパーフォーミュラ2026 Rd.2 モビリティリゾートもてぎ</title>
   <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
@@ -42553,6 +43631,20 @@ CSIのメンバー全員で現場に向かう。ハイウエイをくまなく�
   <desc>モンドTV麻雀プロリーグの3大タイトル戦のひとつ「名人戦」。 選抜された百戦錬磨のベテランプロ(over50age)8名による、円熟の技と巧みな心理戦。それぞれの個性にあふれた戦術が、競技の枠を超えたドラマを生み出す。 予選14戦(各自7戦)の、合計獲得ポイント上位4名が決勝進出!決勝はスコアー持越しなしの2戦勝負で争われ、『第7回名人戦』の覇者を決める!!優勝者には、麻雀プロリーグの最高タイトル戦、『王座決定戦』の出場権が与えられます。
 「予選第14戦」 対局者:荒正義×土田浩翔×前原雄大×近藤誠一</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/726-2_s7_p14/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270101201500 +0000" stop="20270102003000 +0000" catchup-id="AFJf1JEJYJwdnX">
+  <title>WSOP Mainトーナメント 5日目 後編</title>
+  <desc>「$10,000 WSOP No-Limit Hold&#x27;em Main Event Day5」を配信!優勝賞金15億円をかけた戦いが始まる
+
+賞金総額約720億円という圧倒的なスケールを誇る世界最大のポーカートーナメント『ワールドシリーズオブポーカー(WSOP)2026』。ABEMAポーカーチャンネルでは、聖地ラスベガスを舞台に繰り広げられる世界最高峰の頭脳戦の模様を、国内独占・無料放送でお届けいたします。
+世界の頂点を目指し並み居る海外の強豪プロたちを相手に、緻密な戦略と大胆な心理戦で挑む世界のヨコサワや岡本詩菜をはじめとした、日本のトッププレイヤーたちの激闘の軌跡を中継。いま最も勢いのある日本人選手たちが、世界のポーカー史にその名を刻むため限界へ挑む姿、そして運命の「ファイナルテーブル」へ向かう興奮とドラマのすべてを余すところなくリアルに伝えます。世界一をかけた、最も熱く、最もヒリヒリする至高のマインドスポーツの闘いをお見逃しなく。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s20_p18/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20270101202400 +0000" stop="20270102140500 +0000" catchup-id="9xmejTSmGhLE95">
+  <title>世界の果てに、東出・ひろゆき置いてきた【1/1~3 全3シーズン一挙放送】</title>
+  <desc>とりあえず、東出昌大をエクアドルの無人島に置き去りにしました。
+南米大陸脱出リアリティショー</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1845_s2_p2/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20270101203000 +0000" stop="20270101220100 +0000" catchup-id="AFJfiEhdugrtnB">
   <title>極道黙示録 第二章【無料1週間】</title>
@@ -43197,6 +44289,14 @@ Episode 1ではTOYOTA ARENA TOKYOまでの軌跡を追う。</desc>
   <desc>会社からの帰り道、取り壊しが決まっているビルの中にハマグリ専門店を見つけたワカコは早速入ってみる。ハマグリしゃぶしゃぶと日本酒を堪能したワカコは、鍋の中で口を開くハマグリを見て誰かと話したくなり...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s7_p9/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270102013000 +0000" stop="20270102023000 +0000" catchup-id="8j5kHUnmp6hUDD">
+  <title>ABEMA POKER INVITATIONAL〜選ばれし者たちの頂上決戦 #1</title>
+  <desc>総獲得賞金10億円超えの8名による頂上決戦
+ABEMAオリジナル招待制トーナメントで優勝賞金1000万円を手にするのは誰だ？
+前回王者が連覇か、屈辱を晴らすリベンジ劇か。
+プレイヤー本人による戦術解説では、世界レベルのスキルと思考、張り詰めた精神状態の裏側にあった驚愕のロジックが明かされる！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s2_p1/thumb001.png" />
+</programme>
 <programme channel="asia-drama" start="20270102013000 +0000" stop="20270102060500 +0000" catchup-id="8xENfrWz3XCrGX">
   <title>奇皇后-ふたつの愛 涙の誓い 第13〜16話</title>
   <desc>タファンはヨンチョルと皇太后の板挟みでなにもできない自分をひとり嘆く。その様子を見ていたヤンに対して、「愚か者と罵ればよい」とタファンは声を荒げる。ヤンは冷静な口調で「私になにも期待しないでください。陛下のためにはなにもしません」と突き放す。一方、オジンは、尋問の場で本当に懐妊しているのかを再度調べられることに。一方、ワン・ユたちのいる西の辺境では、戦いの決着がつこうとしていた。</desc>
@@ -43319,6 +44419,15 @@ https://www.winticket.jp/keirin/kishiwada/racecard/2026123156/races?index=3</des
   <title>仮面の秘密 第1話【今日のイチオシ！】</title>
   <desc>形成外科医のハン・ガンウは、昔の恋人ソン・チェヨンの母の葬儀に参列した帰り道、複数の男に追われている女性と遭遇する。切実に助けを求める彼女の訴えを無視できず車に乗せたが、女性はガンウが薬を買っている間に姿を消す。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-74_s1_p1/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270102023000 +0000" stop="20270102033000 +0000" catchup-id="8conR7rZeBAr7R">
+  <title>ABEMA POKER INVITATIONAL〜選ばれし者たちの頂上決戦 #2</title>
+  <desc>He is crazy.と世界が唸る中西翔太が暴れ回る中、本物を持ち待ち構える者。
+ブラインドは上がり50BB帯に差し掛かりALL INが入り出す展開にー。
+
+総獲得賞金13億円超えの8名による頂上決戦
+ABEMAオリジナル招待制トーナメントで優勝賞金1000万円を手にするのは誰だ？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s2_p2/thumb001.png" />
 </programme>
 <programme channel="motor-sport" start="20270102023000 +0000" stop="20270102035000 +0000" catchup-id="AkdcmgSHKmkYBh">
   <title>【再】#6 スポーツランドSUGO 笑って学べる!!超GTぱーてぃー</title>
@@ -43503,6 +44612,16 @@ https://abema.tv/video/title/634-4
   <desc>過去のRIZINの試合をお届けします</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s190_p500/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270102033000 +0000" stop="20270102043000 +0000" catchup-id="8conRRNvYLmZnX">
+  <title>ABEMA POKER INVITATIONAL〜選ばれし者たちの頂上決戦 #3</title>
+  <desc>事故発生…チップリーター同士が激しくぶつかる。
+最初の脱落者は!?
+
+獲得賞金14億円超えの8名による頂上決戦
+ABEMAオリジナル招待制トーナメントで優勝賞金1000万円を手にするのは誰だ？
+前回王者が連覇か、屈辱を晴らすリベンジか。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s2_p3/thumb001.png" />
+</programme>
 <programme channel="asia-love-comedy" start="20270102033000 +0000" stop="20270102080000 +0000" catchup-id="9B9jdsJakkdPE7">
   <title>ショッピング王ルイ 第13〜最終話【ソ・イングク主演】【後編一挙】</title>
   <desc>チェ会長の家にかかってきた電話をルイが取り、ペク社長はうろたえる。手先のク室長から策略をばらすと脅されて、国外逃亡資金10億ウォンを用意するように言われていたからだった。ボクナムとルイは調書を取るため警察へ出向き、事件は一見解決したかのように見えた。ルイは、ボクシルがお金を騙し取られた不良女子高生3人を懲らしめようと考える。そしてボクシルとジュンウォンに、ゴールドライン社の傘下に入ってほしいと頼む。</desc>
@@ -43623,6 +44742,15 @@ https://abema.tv/video/title/634-4
 果たして勝利を手にするのは!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2028_s3_p1/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270102043000 +0000" stop="20270102053000 +0000" catchup-id="8j5kJ5mWfaooUj">
+  <title>ABEMA POKER INVITATIONAL〜選ばれし者たちの頂上決戦 #4</title>
+  <desc>脱落者が相次ぎ勝負は佳境に。
+入賞して100万円を獲得するのか、とんでゼロになるのか…。
+バブルライン突入であのプレーヤーが暴れ回る！
+上がるブラインド、削られるスタック、卓上を支配する極限のプレッシャー。
+獲得賞金14億円超えの8名による頂上決戦。優勝賞金1000万円を手にするのは!?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s2_p4/thumb001.png" />
+</programme>
 <programme channel="doraemon" start="20270102043000 +0000" stop="20270102062000 +0000" catchup-id="9rFfGPeHPfw7vP">
   <title>映画ドラえもん のび太と空の理想郷</title>
   <desc>空に謎の三日月型の島を見つけたのび太は「あれこそ僕が探していたユートピアだ！」と言い張り、
@@ -43722,6 +44850,15 @@ https://abema.tv/video/title/634-4
   <desc>会社からの帰り道、取り壊しが決まっているビルの中にハマグリ専門店を見つけたワカコは早速入ってみる。ハマグリしゃぶしゃぶと日本酒を堪能したワカコは、鍋の中で口を開くハマグリを見て誰かと話したくなり...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s7_p9/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270102053000 +0000" stop="20270102063000 +0000" catchup-id="8j5kGsNekZMs1y">
+  <title>ABEMA POKER INVITATIONAL〜選ばれし者たちの頂上決戦 #5</title>
+  <desc>逆転が見えてきた…！
+インプライズが確定しバブルがはじけても、なおチップの圧で持たざる者を蹴散らしていく。
+もうオールインするしかない。でも、1つ順位が上がれば賞金が上がる。
+飛ぶか逆転か。緊張の中、次に敗退するのは!?
+優勝賞金1000万円と最強の座をかけた戦い。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s2_p5/thumb001.png" />
+</programme>
 <programme channel="drama-2" start="20270102053000 +0000" stop="20270102071500 +0000" catchup-id="AFJfjT31m3JDgs">
   <title>高レート裏麻雀列伝 むこうぶち 第2話【無料1週間】</title>
   <desc>バブル全盛の1980年代、不動産販売会社社員、江崎(加勢大周)は地価の高騰を利用して身を立てようと野心を燃やしていた。麻雀好きの顧客に接待麻雀で機嫌を取るかたわら、マンション麻雀では冷静に勝ち続ける江崎だったが、ある時ついに傀と出会ってしまう。安永(高田延彦)も腕を認める江崎は初戦を捨てて傀の癖を見破った。個性豊かな原作登場人物の中でも人気の高いキャラクター、江崎が初登場。</desc>
@@ -43800,6 +44937,12 @@ AGFCからは会長・井阪が参加。強いうねりと強風に耐えつつ�
 　ところが、のび太とママが話をしている間に、勝手にルームガードセットのパスワードが登録（とうろく）されてしまったから大変！　合言葉を言わないと、台所のドアが開かないよう、設定（せってい）されてしまったのだ。
 　あげたてのエビフライを食べるため、一刻（いっこく）も早く台所に入らなければ!!　ドラえもん、のび太、ママはルームガードセットを相手に、命がけの戦いに挑んでいく…！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-53_s1_p1138/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270102063000 +0000" stop="20270102073000 +0000" catchup-id="8conRRByU9fEbh">
+  <title>ABEMA POKER INVITATIONAL〜選ばれし者たちの頂上決戦 #6</title>
+  <desc>優勝賞金1000万円、そして、今日本で一番強いポーカープレーヤー&quot;2代目ABEMA POKER Invitaitonal&quot;の称号をかけたヘッズアップ。
+一進一退の攻防、こう着状態が続く中、コツコツと攻め続けるあのプレーヤーに兆しが…。どちらが勝利をつかみ撮るのか!?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s2_p6/thumb001.png" />
 </programme>
 <programme channel="abema-anime-3" start="20270102063000 +0000" stop="20270102132800 +0000" catchup-id="9B9ivdKiJBY69d">
   <title>追放された転生重騎士はゲーム知識で無双する #14〜26</title>
@@ -44032,6 +45175,15 @@ https://www.winticket.jp/keirin/hiroshima/racecard/2027010162/races?index=2</des
   <desc>-</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/111-1yyirbkzgnz_s100_p21/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270102083000 +0000" stop="20270102093000 +0000" catchup-id="8j5kHBMuQefyLs">
+  <title>AQOP シーズン2 #1 開始直後に激突案件!?波乱の幕開け!! 予選第1試合</title>
+  <desc>開始直後から強い役同士の激突事故!?
+
+プロダーツプレイヤーの”まよんぬ”と若手実力派ナンバーワンとの呼び声高い”あお”
+新メンバーを加え、出場者のスキルがさらにパワーアップした「ABEMA Queen Of Poker」
+シーズン2初戦は波乱の幕開け…</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p1/thumb001.png" />
+</programme>
 <programme channel="pokemon-2" start="20270102083000 +0000" stop="20270102095000 +0000" catchup-id="8v6M2h8h62hE23">
   <title>破壊の繭とディアンシー【無料ビデオ1週間】</title>
   <desc>&quot;ほうせきポケモン&quot;メレシーたちが平和に暮らす、美しい国&quot;ダイヤモンド鉱国&quot;。巨大なダイヤモンド&quot;聖なるダイヤ&quot;は、鉱国を維持する大切なエネルギー源だが、今まさにその命が尽きようとしていた。ディアンシーはサトシたちに出会い、聖なる力を求めて&quot;生命のポケモン&quot;ゼルネアスを探す旅に出る。</desc>
@@ -44163,6 +45315,11 @@ https://abema.tv/video/title/634-4
   <title>アイドルたちの売店歌謡 #7</title>
   <desc>RIIZEが「アイドルたちの売店歌謡」に来店!アルバイトのソンチャンとともに定番のイチ押しメニュー作りを開始。ウンソクは王道の麺料理、アントンはこれまで登場していないヨーグルトのメニューで対決に挑む!さらに“風船割りゲーム”、“卵トレービンゴゲーム”に挑戦するメンバーたち。“風船割りゲーム”では記録更新なるか?RIIZEの仲のよさと魅力がたっぷり詰まった特別なひとときをお届け!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-74_s1_p90/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270102093000 +0000" stop="20270102103000 +0000" catchup-id="8j5kJ63xEVVMUK">
+  <title>AQOP シーズン2 #2 激動の初戦を制したのは...!? 予選第1試合</title>
+  <desc>開始10ハンドで1人目が脱落する波乱の第1試合。前半最後のオールイン対決を制した谷口がダントツのチップリーダーとして君臨するなか見事第1試合を制したのは...。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p2/thumb001.png" />
 </programme>
 <programme channel="conan" start="20270102093000 +0000" stop="20270102133000 +0000" catchup-id="Ae7dGBFXjoiJMD">
   <title>名探偵コナンseason1 #17〜22</title>
@@ -44343,6 +45500,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>ポケモンリーグの大ファンである少年ジョンとトミーの元に、リーグ委員長のローズが訪れる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-42_s1_p1/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270102103000 +0000" stop="20270102113000 +0000" catchup-id="8conNzseHCZErb">
+  <title>AQOP シーズン2 #3 前日の敗者が怒涛の追い上げを魅せる 予選第2試合</title>
+  <desc>激動の第1試合の翌日に行われた予選第2試合。初戦を下位で終えた選手はこの試合も落とすと決勝進出が厳しくなってしまう中、怒涛の追い上げを魅せていく。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p3/thumb001.png" />
+</programme>
 <programme channel="anime-live2" start="20270102103000 +0000" stop="20270102120000 +0000" catchup-id="9xmekNhNwN2gzb">
   <title>「進撃の巨人」 The Final Season #88〜90【無料1週間】</title>
   <desc>マーレ潜入作戦を経て、異母兄のジークと接触し、ついに“始祖の巨人”の力に目覚めたエレン。あわせ持つ“進撃の巨人”の力によって断片的な未来を観測できる彼は、苦悩と葛藤の果てにパラディ島の外にある世界を滅ぼす“地鳴らし”を発動させる道を選んだ。エレンの力で動き出した壁の巨人の行進は、進路上にある一切を踏み潰し、焼き尽くし、無数の生命を奪っていく。その頃、ハンジたち一行はイェーガー派の妨害を振りきり、地鳴らしを先回りする形で海路を進んでいた。洋上での穏やかな時間の中、アルミンはアニと言葉を交わし、これまでの自分の歩みを見つめ直す。</desc>
@@ -44477,6 +45639,11 @@ MCに小籔千豊を迎えABEMAのバラエティ番組に初登場！
   <title>ヤンキーハムスター シーズン2 #21〜50【無料ビデオ1週間】</title>
   <desc>一刻も早くお昼寝したい！誰か寝てくれー！！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-86_s2_p21/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270102113000 +0000" stop="20270102123000 +0000" catchup-id="8conPuZCDsJ8TR">
+  <title>AQOP シーズン2 #4 圧倒的トップの牙城を崩すのは...!? 予選第2試合</title>
+  <desc>圧倒的チップリーダーが生まれ第2試合が早々に決着するとみられた矢先、あるプレイヤーの華麗なプレイを皮切りに誰もが予想しえなかった結末を迎える...!!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p4/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20270102113000 +0000" stop="20270102130000 +0000" catchup-id="AFJezhmUu3UyCB">
   <title>日本統一66【無料1週間】</title>
@@ -44687,6 +45854,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 時崎狂三の《戦争》（デート）、その先にあるものとは——</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-169_s0_p1/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270102123000 +0000" stop="20270102133000 +0000" catchup-id="8conRRQvyPLB3D">
+  <title>AQOP シーズン2 #5 大混戦のなか予選最終試合が始まる</title>
+  <desc>これまでに予選2試合が終わり残りはこの1試合のみ。誰が勝利してもおかしくないこの状況でポーカーの神様に愛され決勝への切符を掴むのは誰なのか。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p5/thumb001.png" />
+</programme>
 <programme channel="drama" start="20270102123000 +0000" stop="20270102144000 +0000" catchup-id="9QBhuCtpNDBpSB">
   <title>孤独のグルメS8 第9〜12話【無料1週間】</title>
   <desc>井之頭五郎(松重豊)は「壊れたバイオリンを修理しインテリアにしたい」という得意先の要望で、御茶ノ水にある下倉(近藤公園)のバイオリン店を訪ね修理の依頼をする。ところが、工房で弦に使う馬の尾がある食べ物に見えて...。そのせいで空腹を覚えた五郎は、土地勘のない路地でお店を探すがことごとく準備中。  
@@ -44848,6 +46020,11 @@ https://abema.tv/video/title/634-4
   <desc>八方弁護士殺害事件を追う小五郎を残し、コナンと蘭は三十一島へ。しかし船が破壊され、招待客は孤島に閉じ込められてしまう。さらに、島の所有者・花野会長が殺害され……</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s31_p1225/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270102133000 +0000" stop="20270102143000 +0000" catchup-id="8conN5wfCfhQWs">
+  <title>AQOP シーズン2 #6 決勝進出者が出揃う予選最終試合</title>
+  <desc>決勝進出者が決まる予選最終試合。最後の最後まで進出者が決まりきらない大混戦の中、1ポイント差で決勝に駒を進めるプレイヤーは誰か。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p6/thumb001.png" />
+</programme>
 <programme channel="lovecomedy-anime" start="20270102133000 +0000" stop="20270102193000 +0000" catchup-id="9QBhHRSXNgdCw9">
   <title>その着せ替え人形は恋をする Season 2 #13〜24【無料ビデオ1週間】</title>
   <desc>雛人形の頭師を目指す五条新菜と、アニメやゲームが大好きなギャル・喜多川海夢。さまざまな作品のコスプレを通して距離を縮めてきた二人は、次に海夢の好きなアニメ『こちカン』に登場する殺し屋・十六夜ありさのバニーガール衣装を作ることに。衣装作りに慣れてきたという新菜だったが……。</desc>
@@ -44916,6 +46093,14 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 *Wi-fi環境下でのご利用をおすすめします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/154-9_s63_p63/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20270102140500 +0000" stop="20270102175000 +0000" catchup-id="8g5WvJEaEgc4fq">
+  <title>「山本裕典、ホストになる。 」最強カリスマ集団衝突編【2026年人気バラエティ】</title>
+  <desc>「山本裕典、ホストになる。」新章開幕
+エリートホスト集う“最強”店舗 club Leo
+軍神も敵わなかったカリスマホストと対峙し
+店舗の一致団結を目指すも、またもや波乱の展開が―</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1833_s5_p2001/thumb001.png" />
+</programme>
 <programme channel="asia-drama" start="20270102141500 +0000" stop="20270102164000 +0000" catchup-id="8xENh4rMtseBBD">
   <title>ファーストレディ 第5〜6話</title>
   <desc>ジョンヨンからの電話で、ミンチョルは、娘の暴力事件の映像流出はジョンヨンがたくらんだことで、さらに裏にはジョンヨンを長官の座に着けると勝手に約束したシン秘書がいたことを知る。特別法の成立に合意した平和自由党のペ候補は、党内に異論が出て、背後にスヨンがいることをミンチョルにほのめかす。</desc>
@@ -44952,6 +46137,11 @@ https://abema.tv/video/title/634-4
   <title>ファッションで振り返る皇室2026 家族のリンクコーデ</title>
   <desc>2026年、たびたび話題になった天皇ご一家の「リンクコーデ」。WBC観戦や那須御用邸でのご静養、青森で母娘が日をずらして同じ色をまとった装い、そして秋の園遊会での愛子さまと佳子さまの“双子コーデ”まで。おそろいの装いに込められた家族のかたちを、放送作家で皇室ジャーナリストのつげのり子さんが読み解きます。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-21_s0_p431/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270102143000 +0000" stop="20270102153000 +0000" catchup-id="8conPJE3sXCcQ7">
+  <title>AQOP シーズン2 #7 選ばれし6名による決勝戦が始まる</title>
+  <desc>予選3試合の結果で6名に絞られた決勝戦がスタート。予選で圧倒的強さを見せつけたちょめが圧倒的なチップを持つがちょめの牙城を崩す「クイーン」が現れる...?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p7/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20270102143000 +0000" stop="20270102154500 +0000" catchup-id="9xmehLets5MgMV">
   <title>チャンスの時間#391：「史上最低の回」ノブ大暴走！好感度爆下げ拡大SP</title>
@@ -45084,6 +46274,14 @@ Part.2進出か、脱落か。運命がかかったPart.1最後のバトルの�
 その頃、社運を賭けたイベントである自然博覧会の責任者・中山(中倉健太郎)が、正体不明の仮面の男につきまとわれてノイローゼになりかけているという事件が発生。
 黒川会長(梅宮辰夫)は只野に仮面の男の正体を探るよう命じるが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-17rmrd-czaku_s0_p4/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270102153000 +0000" stop="20270102194500 +0000" catchup-id="AFJf2WcEs6uJUF">
+  <title>WSOP Mainトーナメント 6日目 前編</title>
+  <desc>「$10,000 WSOP No-Limit Hold&#x27;em Main Event Day6」を配信!優勝賞金15億円をかけた戦いが始まる
+
+賞金総額約720億円という圧倒的なスケールを誇る世界最大のポーカートーナメント『ワールドシリーズオブポーカー(WSOP)2026』。ABEMAポーカーチャンネルでは、聖地ラスベガスを舞台に繰り広げられる世界最高峰の頭脳戦の模様を、国内独占・無料放送でお届けいたします。
+世界の頂点を目指し並み居る海外の強豪プロたちを相手に、緻密な戦略と大胆な心理戦で挑む世界のヨコサワや岡本詩菜をはじめとした、日本のトッププレイヤーたちの激闘の軌跡を中継。いま最も勢いのある日本人選手たちが、世界のポーカー史にその名を刻むため限界へ挑む姿、そして運命の「ファイナルテーブル」へ向かう興奮とドラマのすべてを余すところなくリアルに伝えます。世界一をかけた、最も熱く、最もヒリヒリする至高のマインドスポーツの闘いをお見逃しなく。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s20_p19/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20270102153000 +0000" stop="20270102223000 +0000" catchup-id="9rFfDMJyzuZNCo">
   <title>【見逃し】Kamui’s HYPE THE HOPE #1~#8</title>
@@ -45322,6 +46520,14 @@ https://abema.tv/video/title/634-4
   <title>名探偵コナンseason1 #30〜42【無料ビデオ1週間】</title>
   <desc>小五郎に高名な弁護士・巽から妻の浮気調査の依頼があった。しかし、その日、自宅で縛り上げられて空の浴槽に押し込まれていた巽の妻の遺体が発見された。死亡推定時刻に小五郎と一緒にいた巽には完璧なアリバイがあるはずだが、コナンは、何か釈然としないものを感じる。全ての推理の出発点は、あのホテルだ。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s1_p30/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20270102175000 +0000" stop="20270102212500 +0000" catchup-id="8g5WyvcMc9Ko99">
+  <title>「山本裕典、ホストになる。 」波乱の大阪統一抗争編【2026年人気バラエティ】</title>
+  <desc>「山本裕典、ホストになる。」新章開幕。
+ホスト大量引き抜きで壊滅危機!?
+かつての大阪最強店舗 CLUB LOX を救うため、軍神が 3 店舗を強制合併
+右腕・山本裕典にシリーズ史上最大の波乱が襲う</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1833_s6_p2001/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20270102175500 +0000" stop="20270102230000 +0000" catchup-id="9B9iyMrKdy2yzF">
   <title>天使の誘惑 第1〜4話【日替わり一挙】</title>
@@ -45600,6 +46806,14 @@ https://abema.tv/video/title/634-4
 初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s80_p1/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270102194500 +0000" stop="20270103020000 +0000" catchup-id="A5XfpkWp4RCazT">
+  <title>WSOP Mainトーナメント 6日目 後編</title>
+  <desc>「$10,000 WSOP No-Limit Hold&#x27;em Main Event Day6」を配信!優勝賞金15億円をかけた戦いが始まる
+
+賞金総額約720億円という圧倒的なスケールを誇る世界最大のポーカートーナメント『ワールドシリーズオブポーカー(WSOP)2026』。ABEMAポーカーチャンネルでは、聖地ラスベガスを舞台に繰り広げられる世界最高峰の頭脳戦の模様を、国内独占・無料放送でお届けいたします。
+世界の頂点を目指し並み居る海外の強豪プロたちを相手に、緻密な戦略と大胆な心理戦で挑む世界のヨコサワや岡本詩菜をはじめとした、日本のトッププレイヤーたちの激闘の軌跡を中継。いま最も勢いのある日本人選手たちが、世界のポーカー史にその名を刻むため限界へ挑む姿、そして運命の「ファイナルテーブル」へ向かう興奮とドラマのすべてを余すところなくリアルに伝えます。世界一をかけた、最も熱く、最もヒリヒリする至高のマインドスポーツの闘いをお見逃しなく。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s20_p20/thumb001.png" />
+</programme>
 <programme channel="special-plus" start="20270102195500 +0000" stop="20270102210000 +0000" catchup-id="AkdcnGrBKTqp15">
   <title>裏垢ウララカ#6：リュウジ&amp;あの激白！最悪な飲食店&amp;ラジオはギャラ激安</title>
   <desc>麒麟川島MC！&quot;&quot;SNS&quot;&quot;トークバラエティ
@@ -45753,6 +46967,27 @@ https://abema.tv/video/title/634-4
 「SUPER FORMULA」2026年シーズンの決勝を全戦アベマで無料生中継! 最高時速300Km! 全マシン同一車両で争われるワンメイクレース! ドライバーのテクニックやチーム戦略が勝敗のカギ!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/634-4_s50_p1/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20270102212500 +0000" stop="20270102224500 +0000" catchup-id="8g5WydJTSarMXD">
+  <title>東出昌大の野営デトックス #5~6【2026年人気バラエティ】</title>
+  <desc>東出昌大のもとへやってきた“都会を生きる芸能人”は
+戦場を渡り歩き、レンズを通して数々の命と向き合ってきた渡部陽一。
+数々のベストセラーを世に送り出し、都会の荒波を生き抜いてきた箕輪厚介。
+
+集合して早々、雨予報なので今日は入山できないと告げる東出。
+そして取り出したのは、自身が昨日狩ってきた鹿。
+
+鹿の解体――
+
+生きるため、他の命を奪うこと。
+奪った命を頂き、生きていくこと。
+初めての体験にたじろぎながらも、真剣に命と向き合う渡部と箕輪。
+
+そして渡部の口から語られる、戦場での命のやり取り。
+東出は絶句し、ある言葉を口にする。
+
+※当番組では狩猟免許を所持し、適法な期間・区域で捕獲・解体を行っています</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/534-20_s1_p5/thumb001.png" />
+</programme>
 <programme channel="world-sports" start="20270102212500 +0000" stop="20270103021000 +0000" catchup-id="8conNhGQq7FhM9">
   <title>【再】S.ONE26-27 ショートボード第二戦 DAY2_R1</title>
   <desc>S.LEAGUEのトップカテゴリ S.ONE 26-27シーズンの第二戦DAY2。
@@ -45858,6 +47093,17 @@ HIPHOP界隈で今注目のトピックスについて深堀り！</desc>
   <title>ドキドキ社内恋愛 シーズン1 第1話【今日のイチオシ！】</title>
   <desc>バスに乗れず、会社までジェフンに送ってもらうことにしたウンジョン。しかし、会社の人や彼女に見つかったら大変だと、会社の近くで下ろしてもらうことに。だが、ジェフンの車から降りるウンジョンの姿を、会社の先輩であるジェヒが目撃したというのだ。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-55_s1_p1/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20270102224500 +0000" stop="20270103120000 +0000" catchup-id="8g5WwWBZWesZFM">
+  <title>世界の果てに、くるま置いてきた【1/1~3 全3シーズン一挙放送】</title>
+  <desc>東出昌大とひろゆきの南米大陸横断旅が完結してから約1年。
+今回新たに置き去りにされるのは、令和ロマン・くるま。
+
+人生初海外のくるまが、挑むのは南アジア縦断の旅
+バングラデシュの孤島からインドを経て、「幸せの国・ブータン」を目指す。
+
+くるまの新たな”舞台”を見つける旅が、今始まる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1845_s3_p101/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20270102230000 +0000" stop="20270103000000 +0000" catchup-id="DGzv93uJhV6mmH">
   <title>CM</title>
@@ -46315,6 +47561,11 @@ https://www.winticket.jp/keirin/kumamoto/racecard/2027010387/races?index=1</desc
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48052/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270103020000 +0000" stop="20270103030000 +0000" catchup-id="8conLsVp79KM2f">
+  <title>AQOP シーズン2 #8 優勝は誰の手に</title>
+  <desc>予選首位通過のちょめが安定したプレイでチップを積み上げていき圧倒的チップリーダーとなる中、ちょめの牙城を崩すプレイヤーが現れるのか。シーズン2の結末を見逃すな。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s2_p8/thumb001.png" />
+</programme>
 <programme channel="hiphop" start="20270103020000 +0000" stop="20270103140000 +0000" catchup-id="EoYHKgGQUeYV8s">
   <title>【一挙放送】RAPSTAR 2025</title>
   <desc>次世代ラッパーを発掘するオーディションプロジェクト「RAPSTAR 2025」。 
@@ -46528,6 +47779,11 @@ KYOUSUKI MUSIC STAGE 2026
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48054/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270103040000 +0000" stop="20270103050000 +0000" catchup-id="8j5kJzuUVty4VD">
+  <title>POKER SONIC２＃1 豪運三浦翔平VS破天荒吉村崇</title>
+  <desc>豪華芸能人16名が賞金100万円と“芸能界ポーカー最強王者”の座をかけて戦う</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p1/thumb001.png" />
+</programme>
 <programme channel="drama-2" start="20270103040000 +0000" stop="20270103053000 +0000" catchup-id="AFJf2prPdukHnP">
   <title>日本統一67【無料1週間】</title>
   <desc>岡田(松村雄基)と対決すべく東京へ戻った氷室(本宮泰風)と田村(山口祥行)。そんな二人を待ち受けていたのは、侠和会が傘下に収めたはずの八誠会からの代替わり通告だった。岡田連合会の息のかかった人間が八誠会の跡目と知った氷室は即刻絶縁処分を下し、いよいよ侠和会と丸神会の直接対決の時が目前に迫る。一方、源治(黒石高大)と共に姿をくらましていた玲子(荒井玲良)は、源治たちへ不信感を抱きながらも、侠和会への復讐のため身を潜める生活を続けていた。美南(飛鳥凛)のために玲子の誤解を解こうとする氷室たちだが聞き耳を持たない玲子。玲子は侠和会との戦争のためなら何でも利用しようと考える岡田連合会に次第に巻き込まれていく。</desc>
@@ -46646,6 +47902,23 @@ KYOUSUKI MUSIC STAGE 2026
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48055/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270103050000 +0000" stop="20270103060000 +0000" catchup-id="8conQWuMMTL6rT">
+  <title>POKER SONIC２＃2 元AKB対決！女同士の意地の張り合い</title>
+  <desc>熾烈極まる元AKB対決！
+大家VS篠崎 大家の決死のオールインに…
+篠崎の決断は？
+
+プロも認める狩野 英孝のプレー
+いつものキャラを封印し
+計算高い思考に皆が惑わされる
+９億男のオールインに狩野は？
+
+鳴物入りで出場！アントニー
+本気を見せつけるプレーに
+三浦翔平が吠える！
+「本気じゃん！」</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p2/thumb001.png" />
+</programme>
 <programme channel="drama-4" start="20270103050000 +0000" stop="20270103070000 +0000" catchup-id="AFJf2DKumAHGs1">
   <title>警視庁・捜査一課長 スペシャル（2020年1月3日放送）【無料2日間】</title>
   <desc>“自殺ではないと言い張る遺体”が見つかった――! そんな奇妙な知らせを受けた警視庁捜査一課長・大岩純一(内藤剛志)は、現場に急行する。被害者は、新宿の廃ビルの屋上から転落死したようだったが、遺体のそばに落ちていたスマートフォンに「自殺ではない。殺された」と書き残されていたという。
@@ -46713,6 +47986,21 @@ KYOUSUKI MUSIC STAGE 2026
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48056/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270103060000 +0000" stop="20270103070000 +0000" catchup-id="8conPJWVSRtAPh">
+  <title>POKER SONIC２＃3 小籔のぼやきVS奇跡の濱家VS踊るDen</title>
+  <desc>小籔…なぜ降りた？
+小籔の決断にモニタリングルームから批判の嵐！
+「俺はなんで小さじ一杯分の評価を得ようとしているんだ・・・」
+
+ギャンブラー岡野！
+ブラフ攻撃に濱家撃沈
+プロ曰く「明らかに上手くなってます」
+
+序盤からフルハウス対決！
+カリスマDenに
+「調子乗ってんな」小籔が嫌味</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p3/thumb001.png" />
 </programme>
 <programme channel="drama" start="20270103060000 +0000" stop="20270103071500 +0000" catchup-id="9QBhFv7yx8G3Vy">
   <title>ドクターX～外科医・大門未知子～（2012） 第7話【無料2日間】</title>
@@ -46784,6 +48072,24 @@ TOP8の席に座る参加者はいったい誰か?
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48057/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270103070000 +0000" stop="20270103080000 +0000" catchup-id="8j5kHUqJ9D83H1">
+  <title>POKER SONIC２＃4 3人オールイン！起死回生のフルハウス</title>
+  <desc>本郷奏多vs新山
+エースキング同士の対決！
+意外な結末とは？
+
+「舐めやがって
+これがポーカーや！オールのインや！」
+小籔VS新山
+
+本郷奏多が濱家に魂のオールイン！
+「濱家のせいでこの大会に
+呼ばれなかった人物がいるんだ！」
+
+全てを終わらせにきた新山
+女王岡本が…キングオブコント王者が…</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p4/thumb001.png" />
 </programme>
 <programme channel="sponge-bob" start="20270103070000 +0000" stop="20270103083000 +0000" catchup-id="9QBhEPa5Rg5qfM">
   <title>スポンジ・ボブ Season5 第18〜20話</title>
@@ -46939,6 +48245,24 @@ https://www.winticket.jp/keirin/gifu/racecard/2027010343/races?index=1</desc>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48058/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270103080000 +0000" stop="20270103090000 +0000" catchup-id="8conNPeVJk7S8f">
+  <title>POKER SONIC２＃5 敗者復活！8人のうち生き残るのは1人…熾烈な争い</title>
+  <desc>濱家・岡本・吉村・アントニー・岡野・嶋佐・横原・大家…生き残るのは誰だ？
+
+「大家さんって絶対嘘ついている」
+大家の勘！決死の判断に
+アントニー、岡野が…
+まさかの大逆転
+
+ 嶋佐の不気味な初レイズ！
+「お前の初レイズがどんな手か見せてくれよ！」
+吉村の挑発に乗るのか？ 
+すると嶋佐、まさかの大一手！
+
+破天荒吉村vs自称芸人界No.１アントニー
+酔っぱらい嶋佐vs女王岡本</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p5/thumb001.png" />
+</programme>
 <programme channel="lovecomedy-anime" start="20270103080000 +0000" stop="20270103143000 +0000" catchup-id="8coo3o4qoN1z2s">
   <title>ホリミヤ-piece- #1〜13【無料ビデオ1週間】</title>
   <desc>高校二年生の堀京子と宮村伊澄はお互いの“秘密”の共有者。
@@ -47060,6 +48384,23 @@ https://abema.tv/video/title/634-4
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48059/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270103090000 +0000" stop="20270103100000 +0000" catchup-id="8conQpFkwmyUPy">
+  <title>POKER SONIC２＃6 今宵奇跡が起きる？荒れまくった異空間！まさかの展開</title>
+  <desc>敗者復活！
+ファイナルステージに勝ち進むのは一体誰だ
+
+「今日収録来なけりゃよかった」
+濱家のぼやき…一体濱家に何があった？  
+
+小籔激怒！
+「誰かコイツを一回どついて下さい！」
+嶋佐潰し包囲網！
+
+プロvsアイドル
+女性同士の頂上決戦！
+「本当に勝ちたい！」女王が悲痛の叫び</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p6/thumb001.png" />
+</programme>
 <programme channel="drama-4" start="20270103090000 +0000" stop="20270103110000 +0000" catchup-id="AFJfhdBev7UNPR">
   <title>警視庁・捜査一課長 スペシャル（2020年1月3日放送）【無料2日間】</title>
   <desc>“自殺ではないと言い張る遺体”が見つかった――! そんな奇妙な知らせを受けた警視庁捜査一課長・大岩純一(内藤剛志)は、現場に急行する。被害者は、新宿の廃ビルの屋上から転落死したようだったが、遺体のそばに落ちていたスマートフォンに「自殺ではない。殺された」と書き残されていたという。
@@ -47162,6 +48503,22 @@ https://abema.tv/video/title/634-4
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48060/thumb001.png" />
+</programme>
+<programme channel="poker" start="20270103100000 +0000" stop="20270103110000 +0000" catchup-id="8conLscoFP83RH">
+  <title>POKER SONIC２＃7 決勝…生命を削るオールイン合戦！最強は誰だ？</title>
+  <desc>「こんなことある？」
+小藪vs新山
+誰もが驚くまさかの展開とは？ 
+
+「良かったら一緒に踊りませんか？」
+カリスマDenのレイズに三浦翔平が
+「一緒に踊ろうぜ！」
+最後に「ジョーカー」と叫ぶのはどっちだ！？
+
+敗者復活を勝ち残った大家が
+生命を削る連続オールイン！
+「なんか顔老けました？」</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p7/thumb001.png" />
 </programme>
 <programme channel="doraemon" start="20270103100000 +0000" stop="20270103115000 +0000" catchup-id="AkdcjF9EpnEYPq">
   <title>映画ドラえもん のび太の絵世界物語【無料ビデオ1週間】</title>
@@ -47385,6 +48742,23 @@ https://abema.tv/video/title/634-4
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48061/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270103110000 +0000" stop="20270103120000 +0000" catchup-id="8j5kGsRfxqrvcP">
+  <title>POKER SONIC２＃8 芸能界No.1ポーカー王が決まる！驚愕の結末！</title>
+  <desc>残り5人…一体誰が芸能界No.１ポーカー王になるのか？
+
+みさわが本気に…
+女王も唸るプロの妙技！_x000B_
+みさわに立ち向かう三浦翔平！
+その戦いの行方は？
+
+篠崎のオールインに…
+大家が命を削ってオールイン！
+緊迫する元AKB対決！
+
+名勝負数え唄！わずか数%から逆転へ導いた
+とんでもない手とは？</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p8/thumb001.png" />
+</programme>
 <programme channel="world-sports" start="20270103110000 +0000" stop="20270103120000 +0000" catchup-id="8coogn7K3vrNdm">
   <title>【再】ABEMAスポーツタイム#130</title>
   <desc>毎週日曜よる10時から生放送
@@ -47573,6 +48947,27 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 【提供】BOATRACE振興会</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-228_s10000_p69/thumb001.png" />
 </programme>
+<programme channel="special-plus-2" start="20270103120000 +0000" stop="20270103140000 +0000" catchup-id="9xmeiqwf4Uesr7">
+  <title>『スナックさざなみ』#69</title>
+  <desc>来店したゲストが、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画など、
+様々な企画で大盛りあがり！
+
+さらに、ここでしか見れないゲストのディープな1面も！？
+
+ボートレースを知り尽くした講師のレクチャーを参考にして、みんなで予想してみよう!
+ボートレースの基礎からレース直前の最新情報まで全てをお届け!
+
+今後の「スナックさざなみ」開店予定
+
+1/3 （日）放送時間21:00～23:00
+1/10（日）放送時間21:00～23:00
+1/17（日）放送時間21:00～23:00
+1/31（日）放送時間21:00～23:00
+
+
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-228_s1_p1069/thumb001.png" />
+</programme>
 <programme channel="drama-3" start="20270103120000 +0000" stop="20270103144000 +0000" catchup-id="AFJf4Kzoisuax7">
   <title>アベンジャーズ/エイジ・オブ・ウルトロン</title>
   <desc>史上空前の戦いが始まる
@@ -47674,6 +49069,11 @@ https://abema.tv/video/title/634-4
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48063/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270103130000 +0000" stop="20270103140000 +0000" catchup-id="8j5kGstZimaKGB">
+  <title>INVITATIONAL #1 日本最強の8名が集結 ポーカートーナメント開幕</title>
+  <desc>岡本詩菜、みさわら総獲得賞金10億円以上を誇る日本最強の8名がファイナルテーブルに集結。優勝賞金1000万円と最強の称号をかけ、究極のマインドスポーツが今、始まる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s1_p1/thumb001.png" />
+</programme>
 <programme channel="asia-loveromance" start="20270103130000 +0000" stop="20270103142500 +0000" catchup-id="9B9iwEUuA6uPQb">
   <title>交渉の技術 第15〜16話</title>
   <desc>ソン会長の娘であるソン・ジオは、絶対にタドリゾートを売らないと言い放つ。リゾート売却を拒まれ、苦境に立たされるジュノ。一方のハ専務も、唯一の頼み綱であるサモエル側から利息15%という厳しい条件を突きつけられる。</desc>
@@ -47770,6 +49170,11 @@ https://abema.tv/video/title/634-4
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48064/thumb001.png" />
 </programme>
+<programme channel="poker" start="20270103140000 +0000" stop="20270103150000 +0000" catchup-id="8j5kJ69xdGvY6B">
+  <title>INVITATIONAL #2 最初の脱落者が。静寂を破るぶつかり合い</title>
+  <desc>誰もが脱落候補となりうる緊張感の中、最初にこのテーブルを去る非情の宣告を受けるのは誰か。トーナメントの運命を左右する、最初にして最大のクライマックスが訪れる。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s1_p2/thumb001.png" />
+</programme>
 <programme channel="hiphop" start="20270103140000 +0000" stop="20270103153000 +0000" catchup-id="9xmehwF55A76ZD">
   <title>「ラッパー、井戸を掘る。」カンボジア 般若の記録</title>
   <desc>昨年の夏に開催された過去最大級のMCバトル『BATTLE SUMMIT II』で優勝したラッパー・般若。
@@ -47790,6 +49195,16 @@ https://abema.tv/video/title/634-4
   <title>赤い月青い太陽 第22〜28話</title>
   <desc>秘密サイトへのログインに成功したジホンたち。ジホンはサイトの情報から、“赤い涙”はウギョンの勤務するハヌルセンターに関心があると考える。ウギョンは“赤い涙”の関心を引くために、架空の虐待事例を作り上げる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-105_s1_p22/thumb001.png" />
+</programme>
+<programme channel="special-plus-2" start="20270103140000 +0000" stop="20270103193000 +0000" catchup-id="Akdci3Nn9D7B1h">
+  <title>警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー 全話一挙</title>
+  <desc>名をあげろ、匿名だらけの世の中で。
+
+貧困と暴力がはびこる街・灰島。 若きラッパー・レギオン（Pxrge Trxxxper）は、仲間と音楽で這い上がることを夢見ていた。金も居場所もない彼らに手を差し伸べたのは、SNSで悪をさらし、若者たちの支持を集める男・ドク（池内博之）。その救いの手は、彼らを犯罪の世界へと導いていく。
+一方、元警察官のラッパー・伊弉諾翔吉（般若）には、再び潜入の命が下る。標的は、「闇バイト」で若者を使い捨てる匿名・流動型犯罪グループ〈トクリュウ〉。 組織を追う伊弉諾と、その内側へ呑み込まれていくレギオン。二人の道が交わり、犯罪の脅威は仲間たちの居場所にまで迫っていく。
+
+何者かになるための夢さえ、何者かに利用される街で。 仲間を、未来を、受け継いだ誇りを守るため、彼らは己の“ラップ＝言葉”で巨大な闇に挑む。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p1/thumb001.png" />
 </programme>
 <programme channel="motor-sport" start="20270103141000 +0000" stop="20270103154000 +0000" catchup-id="AkdckmVssp5R2P">
   <title>【再】#8 モビリティリゾートもてぎ 笑って学べる!超GTぱーてぃー</title>
