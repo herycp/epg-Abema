@@ -1,50 +1,50 @@
 {
-  "generated_at_utc": "2026-12-27T03:00:59.515337+00:00",
+  "generated_at_utc": "2026-12-27T05:01:04.888200+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
   "channels": 68,
   "catchup_slots": {
     "file": "catchup_slots.json",
-    "updated": false,
-    "slots_count": 7507,
+    "updated": true,
+    "slots_count": 7511,
     "channels_count": 66,
-    "slots_hash": "8a721b600e5f9f3e9acc53aed1e8549a8895eb36927a12800dc1de56c094435e"
+    "slots_hash": "e57c12cf65732de08b726552b2ed642f17b6db6b9c852fd17d97913b0a352047"
   },
   "languages": {
     "ja": {
       "file": "abema.xml",
-      "slots": 7507,
+      "slots": 7511,
       "mode": "full"
     },
     "en": {
       "file": "abema-en.xml",
-      "slots": 7507,
-      "raw_total": 15014,
-      "unique_after_dedup": 7451,
-      "dedup_removed": 7563,
+      "slots": 7511,
+      "raw_total": 15022,
+      "unique_after_dedup": 7455,
+      "dedup_removed": 7567,
       "dedup_percent": 50.4,
-      "total_unique": 7451,
+      "total_unique": 7455,
       "cached_before": 7446,
-      "batch_budget": 5,
-      "translated_now": 0,
-      "remaining_after_run": 5,
-      "coverage_pct": 99.9,
-      "elapsed_sec": 2.1
+      "batch_budget": 9,
+      "translated_now": 9,
+      "remaining_after_run": 0,
+      "coverage_pct": 100.0,
+      "elapsed_sec": 6.9
     },
     "id": {
       "file": "abema-id.xml",
-      "slots": 7507,
-      "raw_total": 15014,
-      "unique_after_dedup": 7451,
-      "dedup_removed": 7563,
+      "slots": 7511,
+      "raw_total": 15022,
+      "unique_after_dedup": 7455,
+      "dedup_removed": 7567,
       "dedup_percent": 50.4,
-      "total_unique": 7451,
+      "total_unique": 7455,
       "cached_before": 7446,
-      "batch_budget": 5,
-      "translated_now": 0,
-      "remaining_after_run": 5,
-      "coverage_pct": 99.9,
-      "elapsed_sec": 2.0
+      "batch_budget": 9,
+      "translated_now": 9,
+      "remaining_after_run": 0,
+      "coverage_pct": 100.0,
+      "elapsed_sec": 11.9
     }
   }
 }
