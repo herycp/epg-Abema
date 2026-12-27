@@ -204,10 +204,6 @@
   <display-name>物語シリーズチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/monogatari/logo.png" />
 </channel>
-<channel id="motor-sport">
-  <display-name>MOTOR SPORTチャンネル</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/motor-sport/logo.png" />
-</channel>
 <channel id="news-plus">
   <display-name>ABEMA NEWS会見チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/news-plus/logo.png" />
@@ -510,23 +506,6 @@ MCの藤森慎吾がマスターのボートレース好きが集まるカフェ
   <desc>昨年の夏に開催された過去最大級のMCバトル『BATTLE SUMMIT II』で優勝したラッパー・般若。
 優勝賞金2000万で、水に困っているカンボジアの地域に井戸を掘ることを決意。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-214_s1_p1/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20261220143000 +0000" stop="20261220160000 +0000" catchup-id="8conR7ieoPgwLb">
-  <title>【再】#8 モビリティリゾートもてぎ 笑って学べる!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s80_p1/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20261220143000 +0000" stop="20261220163000 +0000" catchup-id="9HhvCz8SpWVWoq">
   <title>X-ファイル Season 3 第5話・第1話</title>
@@ -15910,11 +15889,6 @@ Episode 1ではTOYOTA ARENA TOKYOまでの軌跡を追う。</desc>
   <desc>&lt;イモムシちゃん&gt;ペットのイモムシを世話するようにサンディに頼まれたスポンジ・ボブとパトリックは翌日、イモムシちゃんの代わりに蝶々がいるのをみて、イモムシちゃんが襲われたと勘違いして、びっくりする。&lt;バーガー売り込み作戦&gt;カニカーニに来るお客さんを増やそうと、スポンジ・ボブは&quot;カラフル・バーガー&quot;を考案。しかし、カーニさんに笑われてしまう。そこでスポンジ・ボブは自分で売ることにする。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s2_p5/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20261225150000 +0000" stop="20261225220000 +0000" catchup-id="A5Xfq3tCDaxcMd">
-  <title>12月ABEMAモータースポーツ放送予定</title>
-  <desc>-</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-98_s20000_p289/thumb001.png" />
-</programme>
 <programme channel="onepiece" start="20261225150000 +0000" stop="20261225230000 +0000" catchup-id="8cZmSngjo1WHR9">
   <title>ワンピース マリンフォード編 #494〜509</title>
   <desc>ルフィが友達になりたい一心でエースを追うと、ゴミの山「不確かな物の終着駅」に出る。エースはチンピラから大金を奪い、「中間の森」で親友のサボと合流。ルフィも追いつく。そこへチンピラの兄貴分ポルシェーミがやって来て、ルフィが捕まってしまう。</desc>
@@ -16776,22 +16750,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>日本橋の船着き場で派手なドレスを着た“スーパーモデル”の遺体が発見されたという知らせを受け、捜査一課長・大岩純一(内藤剛志)は臨場する。だが、“スーパー”とは“スーパーマーケット”のことで、被害者・和泉礼香(佐藤乃莉)は長年、ファッション雑誌のモデルとして活躍してきたが、最近ではスーパーのチラシ広告にも出演。チラシモデルのカリスマとして、業界では有名な存在だった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-154_s3_p8/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20261225220000 +0000" stop="20261226004000 +0000" catchup-id="AFJf4wYaHDUEwy">
-  <title>【再】スーパーフォーミュラ2026 Rd.4 鈴鹿サーキット</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-
-「SUPER FORMULA」2026年シーズンの決勝を全戦アベマで無料生中継! 最高時速300Km! 全マシン同一車両で争われるワンメイクレース! ドライバーのテクニックやチーム戦略が勝敗のカギ!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/634-4_s40_p1/thumb001.png" />
-</programme>
 <programme channel="abema-news" start="20261225220000 +0000" stop="20261226010000 +0000" catchup-id="Ah7rbEJZmX2D6f">
   <title>ABEMA NEWS　すきま時間に最新ニュースをチェック</title>
   <desc>7時・8時・9時にはコンパクトに最新ニュースをお届け。ホットな芸能情報満載のエンタメニュースも。キャスターには現役大学生らも登場します。お出かけ前に、すきま時間に、手軽にチェック！</desc>
@@ -17095,22 +17053,6 @@ https://www.winticket.jp/keirin/sasebo/racecard/2026122685/races?index=1</desc>
   <title>ちびまる子ちゃん 1期 #40〜55【無料ビデオ1週間】</title>
   <desc>男の子たちはスナックに付くおまけのカード集めに夢中だ。ところがそのカード集めに熱中するあまり、おまけのカードだけを抜いてスナックを捨ててしまう子供が続出。クラスの男の子たちがスナックを捨てているのを見たまる子は、それを学級会で先生に報告する。おもしろくない男の子たちと女の子たちとで放課後のもぐら山で男子対女子の決闘となった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-109_s1_p40/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20261226004000 +0000" stop="20261226031000 +0000" catchup-id="9QBibE5q5fSCas">
-  <title>【再】スーパーフォーミュラ2026 Rd.5 鈴鹿サーキット</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-
-「SUPER FORMULA」2026年シーズンの決勝を全戦アベマで無料生中継! 最高時速300Km! 全マシン同一車両で争われるワンメイクレース! ドライバーのテクニックやチーム戦略が勝敗のカギ!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/634-4_s50_p1/thumb001.png" />
 </programme>
 <programme channel="mahjong" start="20261226004700 +0000" stop="20261226030000 +0000" catchup-id="9QBhHRnKRfVzUX">
   <title>麻雀最強戦2022 全国アマチュア最強位決定戦 決勝戦</title>
@@ -17430,23 +17372,6 @@ https://www.winticket.jp/keirin/toride/racecard/2026122523/races?index=2</desc>
 2023年2月21日に開催された「KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~」の模様をお届け!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20261226031000 +0000" stop="20261226043000 +0000" catchup-id="9xmeiEqaxUeqAX">
-  <title>【再】#6 スポーツランドSUGO 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s60_p1/thumb001.png" />
-</programme>
 <programme channel="drama" start="20261226031500 +0000" stop="20261226052000 +0000" catchup-id="8fwQdiBdHLidQb">
   <title>孤独のグルメS6 第5〜8話【無料1週間】</title>
   <desc>井之頭五郎(松重豊)は三軒茶屋にあるステンドグラス店へ。店に到着すると店長の彩(山下リオ)が泣いていた。彩の涙には意外な理由が――。そこに現れた彩の祖父・次郎(若林豪)は熱心に五郎を釣りに誘う。それを見た彩は...。店を後にした五郎は、釣りの話で、すっかり腹が減ってしまう。店を探し歩いていると、≪回転寿司屋≫を発見。レーンの上を回る多彩な寿司に五郎は――。</desc>
@@ -17561,23 +17486,6 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 普段は言えない思いを吐き出して、最後は必ずウララカな気持ちになるトークバラエティ番組、開宴！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2067_s1_p8/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20261226043000 +0000" stop="20261226055000 +0000" catchup-id="9xmej9m5VU2fQT">
-  <title>【再】#7 オートポリス 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s70_p1/thumb001.png" />
-</programme>
 <programme channel="asia-drama-4" start="20261226043000 +0000" stop="20261226082500 +0000" catchup-id="9LvhYS53nMCGFZ">
   <title>美男&lt;イケメン&gt;ですね 第7〜9話【チャン・グンソク主演】</title>
   <desc>テギョンとヘイの関係に傷つくミナム。
@@ -17688,23 +17596,6 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <title>釣りバカ日誌19 ようこそ!鈴木建設御一行様</title>
   <desc>会長になって相変わらず多忙なスーさんこと鈴木一之助(三國連太郎)。一方、相変わらず会社より釣りが命、元気が取り柄のハマちゃんこと浜崎伝助(西田敏行)。ある日、ハマちゃんが会社の健康診断にひっかかった。胃カメラを飲む、飲まないの大騒ぎとなり、総務部の派遣社員、河井波子(常盤貴子)はお手上げ。そんなやりとりを見過ごせず声をかけたのが、伝助の新しい部下・高田大輔(山本太郎)だった。実は大輔は大企業・高田製薬の御曹司なのだが、親の七光りを嫌う生真面目な若者で、一之助も大いに期待している存在だった。そんな中、ハマちゃんは部下の大輔ら営業三課の仲間たちと大分県へ社員旅行に出かける。旅行の幹事は波子。ハマちゃんは波子の兄、康平(竹内 力)が漁師だと知り、「釣りのついでに社員旅行に参加する」という本末転倒な誓いを胸にさっそく釣りの手配を頼むのだが・・・!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/319-64_s1_p1/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20261226055000 +0000" stop="20261226072000 +0000" catchup-id="9xmeh2vcLe1c8F">
-  <title>【再】#8 モビリティリゾートもてぎ 笑って学べる!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s80_p1/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261226060000 +0000" stop="20261226070000 +0000" catchup-id="Ah7rbY1tJbPQfy">
   <title>ABEMA NEWS　最新ニュース＆アベプラ傑作選</title>
@@ -17854,25 +17745,6 @@ https://abema.tv/video/title/634-4
   <title>宇宙兄弟#0【無料ビデオ1週間】</title>
   <desc>「約束だ。俺らは二人で宇宙飛行士になるぞ。」幼い頃に誓った、宇宙飛行士への夢。兄・南波六太と弟・日々人は、二人揃って月に立つために幾多の苦難を乗り越え、果てしない夢に一歩ずつ近づいていく。そんな兄弟の夢の「原点」とは…。劇場公開版より一部シーンの追加・変更を加えた「小山宙哉Special Edition」</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-77_s1_p1/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20261226072000 +0000" stop="20261226085000 +0000" catchup-id="9B9iG97VuYMifH">
-  <title>これを見れば誰でも楽しめる!ABEMAモータースポーツ完全ガイド2026</title>
-  <desc>チョコプラ長田&amp;ぱーてぃーちゃん&amp;マギーがモータースポーツの魅力をプレゼン!
-
-2026年、ABEMAでは5つのモータースポーツカテゴリーを無料放送!
-
-ラインナップは
-アジア最高峰のフォーミュラレースSUPER FORMULA(スーパーフォーミュラ)、
-国内人気No.1 SUPER GT、
-公道の世界最速を決めるWRC(世界ラリー選手権)、
-アメリカ人気でNo.1モータースポーツNASCAR(ナスカー)、
-そして、究極の持久戦、WEC(ウェック)
-
-「モータースポーツって見始めるハードルがちょっぴり高い...」
-そんなあなたのため、カテゴリー別の見どころや注目ポイントを徹底解剖!
-ビギナーも楽しめる90分の特別番組です!
-これを見れば、絶対にあなたもモータースポーツの虜になること間違いなし!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-181_s10_p1/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261226072000 +0000" stop="20261226115500 +0000" catchup-id="9HhvC54v1Hm7ef">
   <title>度華年 The Princess Royal 第11〜15話</title>
@@ -18056,23 +17928,6 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <title>ワカコ酒 S6 第7〜8話【無料1週間】</title>
   <desc>せっかく半休を取ったのに打ち合わせが長引き、ふらふらと彷徨うワカコ。昼時はとうに過ぎ、中途半端な時間帯で空いているお店が見当たらない。ふと喫茶店のサンプルケースが目に留まる。何とビールもあった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s6_p7/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20261226085000 +0000" stop="20261226111500 +0000" catchup-id="Akdci3XEgkxKt3">
-  <title>【再】Rd.13 ラリー・イタリア・サルディニア SS11|世界ラリー選手権</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-
-▼WRC 世界ラリー選手権とは▼
-1973年に創設され40年以上の歴史を誇るスプリントラリーの世界最高峰。 交通が遮断された一般道を市販車ベースのマシンで走り、 スペシャルステージの区間タイムを競うタイムアタック競技です。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-98_s130_p100/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261226085400 +0000" stop="20261226092400 +0000" catchup-id="AFJf2WnKyKwqWX">
   <title>ももいろ歌合戦2025 振り返りダイジェスト｜今年も大晦日に無料生放送が決定！</title>
@@ -18473,23 +18328,6 @@ K-1アマチュア~THE MASTERS~ -60kgスペシャルファイト
   <desc>&amp;TEAMのEJを店長に迎えた「売店歌謡」シーズン2。記念すべき初回のお客様はALPHA DRIVE ONE。メンバーが売店に並ぶイチ押しの商品紹介や、チーム対抗でカラオケやクイズに挑戦する。棒状のお菓子を両端からかじり、より短く残した方が勝利となるゲームでは、メンバーが新記録を目指して大盛り上がり!メンバー同士の絆を深めていく。果たしてゲームの結果は?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-74_s1_p1000/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20261226111500 +0000" stop="20261226123500 +0000" catchup-id="Akdci33rGkE6zB">
-  <title>【再】#6 スポーツランドSUGO 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s60_p1/thumb001.png" />
-</programme>
 <programme channel="rizin" start="20261226112000 +0000" stop="20261226130000 +0000" catchup-id="9xmg5NYBaGVhGB">
   <title>YA-MAN【超RIZIN.6出場選手】</title>
   <desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
@@ -18689,23 +18527,6 @@ MCは昨年に引き続き、ソン・シギョン、ムン・ガヨンが就任
   <desc>全国大会決勝戦への出場が決まり、焼肉パーティを開く青学のメンバー。大石の思わぬ焼肉奉行ぶりに一同は圧倒されてしまう。そこへ騒ぎを聞きつけた四天宝寺・六角・比嘉が加わり大賑わいとなったところへ奥座敷の特別VIPルームで焼肉を楽しんでいた氷帝が参戦、ついに焼肉大食いバトルが勃発！果たして勝負の行方は?!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-21_s1_p20/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20261226123500 +0000" stop="20261226135500 +0000" catchup-id="AkdckkoZskkPZ1">
-  <title>【再】#7 オートポリス 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s70_p1/thumb001.png" />
-</programme>
 <programme channel="boatrace" start="20261226124000 +0000" stop="20261226130000 +0000" catchup-id="AkdcnaKbjBSp5u">
   <title>A DAY #1 清水愛海</title>
   <desc>ボートレーサーの「ある一日」に密着!
@@ -18904,23 +18725,6 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <title>【再】第51期棋王戦コナミグループ杯五番勝負第5局藤井聡太棋王対増田康宏八段</title>
   <desc>棋王戦は、全棋士と女流名人、アマ名人で行います。予選をトーナメントで行い、その通過者とシード者で本戦トーナメントを行います。なお、本戦はベスト4以上は2敗失格制となり、敗者復活戦があります。挑戦者決定戦は変則2番勝負で、勝者組優勝者は2局のうち1回勝てば挑戦権を得ますが、敗者復活戦優勝者は2連勝が挑戦の条件となります。棋王とその優勝者が、例年2月から3月にかけて五番勝負を行います。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/268-31_s51_p37/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20261226135500 +0000" stop="20261226152500 +0000" catchup-id="AkdckUBzcYtdyy">
-  <title>【再】#8 モビリティリゾートもてぎ 笑って学べる!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s80_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime-2" start="20261226135800 +0000" stop="20261226140000 +0000" catchup-id="9QBhJ3XvkHNc8P">
   <title>アニメのトリこ #4</title>
@@ -19195,11 +18999,6 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <desc>2016年6月21日に開催されたKrush.66を放送!今大会の目玉は-53kg級王座決定トーナメント&amp;-63kg王「K-1の申し子」史上最年少の平本蓮の活躍に大注目!(この番組は生中継された映像です)*スマートフォンをご利用の方はブラウザでもご覧いただけますが、スマートフォンアプリでのご視聴をおすすめします。
 *Wi-fi環境下でのご利用をおすすめします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/154-12s--nnmpn2_s0_p1/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20261226152500 +0000" stop="20261226220000 +0000" catchup-id="A5Xfq4cXtcjQ63">
-  <title>12月ABEMAモータースポーツ放送予定</title>
-  <desc>-</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-98_s20000_p290/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261226153000 +0000" stop="20261226153200 +0000" catchup-id="9HnM8QaKoFBHVy">
   <title>アニメのトリこ #4</title>
@@ -19893,25 +19692,6 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <desc>はっくしょん！はっくしょん！くしゃみが止まらないモヒカン。リーゼントいわく、このままだとハゲるらしい。あー！あー！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-86_s1_p52/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20261226220000 +0000" stop="20261226233000 +0000" catchup-id="9B9iGkHBqDaP7d">
-  <title>これを見れば誰でも楽しめる!ABEMAモータースポーツ完全ガイド2026</title>
-  <desc>チョコプラ長田&amp;ぱーてぃーちゃん&amp;マギーがモータースポーツの魅力をプレゼン!
-
-2026年、ABEMAでは5つのモータースポーツカテゴリーを無料放送!
-
-ラインナップは
-アジア最高峰のフォーミュラレースSUPER FORMULA(スーパーフォーミュラ)、
-国内人気No.1 SUPER GT、
-公道の世界最速を決めるWRC(世界ラリー選手権)、
-アメリカ人気でNo.1モータースポーツNASCAR(ナスカー)、
-そして、究極の持久戦、WEC(ウェック)
-
-「モータースポーツって見始めるハードルがちょっぴり高い...」
-そんなあなたのため、カテゴリー別の見どころや注目ポイントを徹底解剖!
-ビギナーも楽しめる90分の特別番組です!
-これを見れば、絶対にあなたもモータースポーツの虜になること間違いなし!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-181_s10_p1/thumb001.png" />
-</programme>
 <programme channel="drama-4" start="20261226220000 +0000" stop="20261227000000 +0000" catchup-id="8coo4QNywAMDBV">
   <title>警視庁・捜査一課長 S3 第10話【無料2日間】</title>
   <desc>北区の荒川沿いで、両手指すべての指紋がない男性の遺体が発見された。臨場した捜査一課長・大岩純一(内藤剛志)は、遺体の顔を見て驚く。実は34年前、谷中萌奈佳(安達祐実)の父・明彦(中村梅雀)が重要参考人の男を取り逃がしたことがあり、その男とよく似ていたのだ。
@@ -20156,23 +19936,6 @@ https://www.winticket.jp/keirin/sasebo/racecard/2026122685/races?index=2</desc>
   <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p1/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20261226233000 +0000" stop="20261227005000 +0000" catchup-id="A5XgRvrH1Q65y9">
-  <title>【再】#1 笑って学べる!超GTぱーてぃ</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s10_p1/thumb001.png" />
-</programme>
 <programme channel="drama-2" start="20261226233000 +0000" stop="20261227010000 +0000" catchup-id="8fwPwge27YwEwH">
   <title>日本統一60【無料1週間】</title>
   <desc>杉政組の清水(前田恭明)と高橋(合田雅吏)を潰すため、争いを起こした氷室(本宮泰風)。所沢で出回るシャブや、武器の密輸に関わっているのが高橋だと突き止めたが、口を割る前に高橋は自殺。杉政組の抗争のきっかけが侠和会と知った丸神会は介入。東西二大組織が直接対決の時を迎えることとなった。
@@ -20382,23 +20145,6 @@ HAYATA vs 小川良成
   <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p2/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20261227005000 +0000" stop="20261227021000 +0000" catchup-id="A5XfmRk4jxiz8F">
-  <title>【再】#2 富士スピードウェイ 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s20_p1/thumb001.png" />
-</programme>
 <programme channel="abema-news" start="20261227010000 +0000" stop="20261227020000 +0000" catchup-id="Ah7rc9PX4osPNP">
   <title>ABEMA NEWS　最新ニュース＆注目会見を速報</title>
   <desc>10時には最新ニュースをお届け。緊急ニュースは最速でジャストイン！注目会見は生中継でまるっとお届けします。</desc>
@@ -20578,23 +20324,6 @@ https://www.winticket.jp/autorace/kawaguchi/racecard/2026122702?index=1</desc>
   <title>車輪のついた家3 #9</title>
   <desc>2日目の朝を迎えジフンを送り出した一行は湧き水をくみに行く。きれいに色づいた風景を眺めながら爽やかな朝がスタート。食事のあと渓谷まで散歩するが、なぜか水切り対決が始まる。意気揚々と石を投げるドンイルだが結果は振るわない。夕飯の食材をゲットしたあと家へ戻った一行は夕飯の支度を始める。料理が下手だというユイも1品作ることになりレシピを検索しながら四苦八苦。果たして、ユイの料理はうまく出来るのか?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-376_s3_p9/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20261227021000 +0000" stop="20261227033500 +0000" catchup-id="A5XgSES7yEhRCK">
-  <title>【再】#4 富士スピードウェイ 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s40_p1/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20261227021500 +0000" stop="20261227030000 +0000" catchup-id="A5Xfn2t3uPabYj">
   <title>黄金の魚 第1話【今日のイチオシ！】</title>
@@ -20787,23 +20516,6 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <desc>朝日杯は全棋士、アマチュア10人、女流棋士3人によるトーナメントです。 1次予選から本戦まで全てがトーナメントで、決勝も1番勝負となります。優勝者が獲得する賞金は750万円。1次予選、2次予選、本戦(16名)のトーナメント制で持ち時間は40分となります。 朝日アマ名人、朝日アマ名人戦全国大会ベスト8進出者、学生名人の計10名。女流棋士は主催者推薦3名を選抜。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/268-183_s190_p316/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20261227033500 +0000" stop="20261227045500 +0000" catchup-id="A5Xh738BCWfrGP">
-  <title>【再】#5 鈴鹿サーキット 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s50_p1/thumb001.png" />
-</programme>
 <programme channel="poker" start="20261227034000 +0000" stop="20261227044000 +0000" catchup-id="9B9iFDdVX1Gs4s">
   <title>AQOP#5：予選ステージ第3試合 意地と意地のぶつかり合い!!</title>
   <desc>ABEMA Queen Of Poker （AQOP）は、現役最強ポーカー女子8名が”ポーカークイーン”の座を競い合うABEMAオリジナルの新たなポーカートーナメント。予選ステージを3試合競い、ポイント上位6名がFINALステージへ進出。</desc>
@@ -20943,23 +20655,6 @@ chilldspot「Ladyy」
   <title>歩いてチケッティング #15〜16</title>
   <desc>広大なブドウ畑の剪定やワインのテイスティング、樽の洗浄まで、戸惑いながらもそれなりに楽しく仕事を終えた4人。そして最後の夕食は、ワイナリーにある冷蔵庫の食材を自由に使い、ジフンが特製料理をふるまうことに。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/743-30_s1_p15/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20261227045500 +0000" stop="20261227065500 +0000" catchup-id="A5Xfm8ADn87eu5">
-  <title>【再】Rd.5 ラリー・イスラス・カナリアス パワーステージ</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-
-▼WRC 世界ラリー選手権とは▼
-1973年に創設され40年以上の歴史を誇るスプリントラリーの世界最高峰。 交通が遮断された一般道を市販車ベースのマシンで走り、 スペシャルステージの区間タイムを競うタイムアタック競技です。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-98_s50_p101/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261227050000 +0000" stop="20261227055500 +0000" catchup-id="9xmehw4AUfs9h1">
   <title>#1：赤西仁の知られざる素顔が全開!! 三浦翔平ら豪華スターがゴルフで大激突!!</title>
@@ -21208,11 +20903,6 @@ Delgermuru拳信王 vs 相内 誠</desc>
 　福引きで当たった海外旅行、オラとかあちゃんととうちゃんでおバカンスーと思ったら、ホワイトスネーク団て悪いやつらの罠だったんだ。変なオカマにオラが誘拐されて、オラにそっくりのスンノケシ王子なんてのに会わされて、最後はブリブリ魔人が出て、もー、みんな見ればー！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-55_s0_p2/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20261227065500 +0000" stop="20261227075000 +0000" catchup-id="9xmemGW38gh2bR">
-  <title>12月ABEMAモータースポーツ放送予定</title>
-  <desc>-</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-98_s20000_p294/thumb001.png" />
-</programme>
 <programme channel="abema-news" start="20261227070000 +0000" stop="20261227080000 +0000" catchup-id="Ah7rcm17D9i7hq">
   <title>ABEMA NEWS　最新ニュース＆トレンド情報</title>
   <desc>16時には世界のいまがわかるCNNjを放送。緊急ニュースは最速でジャストイン！注目会見は生中継でまるっとお届けします。すきま時間にチェック！</desc>
@@ -21350,23 +21040,6 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026122535/races?index=3</des
   <title>元カレは天才詐欺師♡ 第8〜10話</title>
   <desc>パン社長が手を回したことでカン課長は辞職、チャンホは重体、パクさんは死に追いやられ、怒りを爆発させたソンイルはジョンドの元を訪れる。500億ウォンもの税金を滞納しているパン社長を懲らしめるべく、ソンイルはジョンドらメンバーと共に立ち向かう。チームはまず、パン社長の財産名義となっている娘のミナ、息子のホソクへの接近を開始する。一方で、ジョンドによって身柄を拘束されているサ刑事は、自由の身になる作戦としてソンイルを呼び出す。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-61_s1_p8/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20261227075000 +0000" stop="20261227091000 +0000" catchup-id="AkdcixEHxD7fvP">
-  <title>【再】#6 スポーツランドSUGO 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s60_p1/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261227075500 +0000" stop="20261227090000 +0000" catchup-id="8g5WvtiMe283No">
   <title>1/9(土)、1/10(日) GDA放送記念!歴代受賞8組のパフォーマンス集!</title>
@@ -21630,23 +21303,6 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
 ドラマ本編も全話配信中。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p510/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20261227091000 +0000" stop="20261227103000 +0000" catchup-id="9xmehe1sc73dSw">
-  <title>【再】#7 オートポリス 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s70_p1/thumb001.png" />
-</programme>
 <programme channel="special-plus" start="20261227092200 +0000" stop="20261227120000 +0000" catchup-id="9xmeheFAAT5DYj">
   <title>ROOKIES-卒業-</title>
   <desc>野球部の面々が3年に進級し、川藤(佐藤隆太)が二子玉川学園高校の教師に返り咲いた新学期。ニコガク野球部にはメジャーリーグを目指すという横柄な赤星(山本裕典)と、平塚(桐谷健太)をヒーローとして崇める濱中(石田卓也)という2人の新入生がやって来た。そんな中、不良生徒2人にからまれた赤星を庇い、キャプテン・御子柴(小出恵介)が骨折してしまう。そんな中、ついに迎えた予選大会決勝の相手は、エース・川上(武田航平)をピッチャーに擁する笹﨑高校。笹﨑高校の巧妙な作戦と川上のフォークボールを前に、ニコガクは大苦戦。安仁屋(市原隼人)の闘志も空回りしてしまう。そんな中、若菜(高岡蒼甫)に悲劇が・・・。</desc>
@@ -21852,23 +21508,6 @@ https://abema.tv/video/title/634-4
 「絶対見逃せない戦い」や「いま覚えてほしい注目の選手」などを紹介!
 より一層スポーツが楽しくなる番組!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-152_s10_p109/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20261227103000 +0000" stop="20261227120000 +0000" catchup-id="AkdcidteFRwhNo">
-  <title>【再】#8 モビリティリゾートもてぎ 笑って学べる!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s80_p1/thumb001.png" />
 </programme>
 <programme channel="onepiece" start="20261227103000 +0000" stop="20261227150000 +0000" catchup-id="8cZmUJbxcCYwZ1">
   <title>ワンピース 魚人島編 #517〜525</title>
@@ -22187,13 +21826,6 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=1</desc>
 ターゲットは、最大2m、100キロを超えるモンスターフィッシュ、ターポン。前回の前編、釣り3日目にして遂に巨大魚ターポンをヒット。果たして、キャッチとなるか？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/fv_5640_s1_p10780/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20261227120000 +0000" stop="20261227130000 +0000" catchup-id="9QBhJLcJEoP4e3">
-  <title>チョコプラ長田のどうしても勝田貴元選手と語り合いたいWRC熱血応援SP</title>
-  <desc>ラリーってこんなに面白い!勝田貴元&amp;長田庄平が語り尽くす60分!
-2026年WRCで日本人初の2連勝を飾った&quot;勝田貴元&quot;とお笑い界きってのラリー好き&quot;長田庄平&quot;が夢のタッグ!
-ここでしか聞けない今シーズンの裏話から来季の注目ポイントまで、ラリーの醍醐味をたっぷりお届け。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-98_s140_p1/thumb001.png" />
-</programme>
 <programme channel="news-plus" start="20261227120000 +0000" stop="20261227130000 +0000" catchup-id="ABqrDKeQ1c4PzP">
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
@@ -22359,23 +21991,6 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=1</desc>
 9回目のシーズンとなる今回の応募者数は過去最多「12,953人」。 オーディション参加者は、人気ビートメイカーたちが制作したビートから1曲を選び、自己紹介のリリックを乗せたパフォーマンス動画を投稿。 
 豪華審査員による厳正な審査のもと、ステージを勝ち上がり、見事“RAPSTAR“に輝いた優勝者には、未来を切り開く活動資金「1000万円」を贈呈。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s2026_p20/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20261227130000 +0000" stop="20261227142000 +0000" catchup-id="9xmeirm9F5YQz3">
-  <title>【再】#6 スポーツランドSUGO 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s60_p1/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20261227130000 +0000" stop="20261227142500 +0000" catchup-id="9HhvGK4M1woJsy">
   <title>交渉の技術 第13〜14話</title>
@@ -22607,23 +22222,6 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
   <title>ドクターX~外科医・大門未知子~(2021) 第10話【無料2日間】</title>
   <desc>感染症から“未来の命”を救いたい――純粋かつ崇高な理念を貫き通し、ついに念願の「感染研究センター」を「東帝大学病院」内に設立することになった蜂須賀隆太郎(野村萬斎)。ところが、これからという時に、なんたる不遇か...。蜂須賀は人知れず、自らが推進していたケミカルサージェリーも功を奏しなかったほど重度のがんを患っていた! しかもその病状は、天才外科医である大門未知子(米倉涼子)ですら“厳しい手術”になると予感するほど...。だが、すぐにオペをしなければ、命が危ない。「私、失敗しないので」――蜂須賀から執刀を頼まれた未知子は、100%の成功を誓う。ところが...!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-99_s1_p10/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20261227142000 +0000" stop="20261227154000 +0000" catchup-id="9xmekyAAv7Q7Us">
-  <title>【再】#7 オートポリス 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s70_p1/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20261227142500 +0000" stop="20261227160000 +0000" catchup-id="Akdcjryjs35rMM">
   <title>最高のエンディング 第1〜6話【美女チュセヨ】チェ・ヒジン 出演作</title>
@@ -40567,22 +40165,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 右腕・山本裕典にシリーズ史上最大の波乱が襲う</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1833_s6_p2001/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270101150000 +0000" stop="20270101184000 +0000" catchup-id="9xmemGRz8uXjRR">
-  <title>【再】スーパーフォーミュラ2026 Rd.1 モビリティリゾートもてぎ</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-
-「SUPER FORMULA」2026年シーズンの決勝を全戦アベマで無料生中継! 最高時速300Km! 全マシン同一車両で争われるワンメイクレース! ドライバーのテクニックやチーム戦略が勝敗のカギ!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/634-4_s10_p1/thumb001.png" />
-</programme>
 <programme channel="drama-5" start="20270101150000 +0000" stop="20270101190000 +0000" catchup-id="9HnM871z4TuBb5">
   <title>CSI:科学捜査班 Season2 第18〜21話</title>
   <desc>酒気帯び運転?施された細工!
@@ -41100,22 +40682,6 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 異質な３人が出会い、山で共に過ごし、焚火の前で語られる本音とは…</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/534-20_s1_p1/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270101184000 +0000" stop="20270101210500 +0000" catchup-id="9xmemavcxnwh3D">
-  <title>【再】スーパーフォーミュラ2026 Rd.2 モビリティリゾートもてぎ</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-
-「SUPER FORMULA」2026年シーズンの決勝を全戦アベマで無料生中継! 最高時速300Km! 全マシン同一車両で争われるワンメイクレース! ドライバーのテクニックやチーム戦略が勝敗のカギ!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/634-4_s20_p1/thumb001.png" />
-</programme>
 <programme channel="asia-drama-4" start="20270101185000 +0000" stop="20270101195500 +0000" catchup-id="Ae7dHzJQiCeEHu">
   <title>英雄たち 第7〜8話【今日のイチオシ！】</title>
   <desc>マルジはピョンガンの様子がおかしいことに気付く。もしかして妊娠しているのではないかと尋ねるマルジに、はっきりするまでは黙っていてほしいとピョンガンは頼む。ピョンガンは子供の父親であるオンダルに妊娠の事実を告げるが、何の準備も出来ていないと言われてしまう。それを聞いた友人たちはオンダルに怒る。グナムが入隊する日、みんなでバスターミナルまで送りに行く。グナムは泣くマルジを抱き締めて...</desc>
@@ -41414,23 +40980,6 @@ CSIのメンバー全員で現場に向かう。ハイウエイをくまなく�
   <desc>ある館に、女主人と3人の息子が住んでいた。ところがいつの間にか、美と若さを求める魔女が女主人に成り代わっており、鏡を通して幽閉した黄金城の姫から若さを吸い取っていた。それを知った3人の息子は魔女に追われ、長男はワシに、次男はクジラに変えられてしまう。運良く逃げ延びて黄金城の姫のもとにたどりついた三男は、姫に水晶の王を探して来て欲しいと頼まれる。水晶の王は、森の主である野牛魔人が持っていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-240_s1_p1/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270101210500 +0000" stop="20270101222500 +0000" catchup-id="9xmekfWEuTR9hq">
-  <title>【再】#1 笑って学べる!超GTぱーてぃ</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s10_p1/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20270101212000 +0000" stop="20270101220000 +0000" catchup-id="9xmeir46AF3ssM">
   <title>【独占配信】ウォンヒは20歳~私のバケットリスト~ #6</title>
   <desc>ウォンヒの6つ目のバケットリストはテンプルステイ!20歳を迎え、セルフケアの一環として自分自身と向き合う時間を作ることに。6番目の先輩、i-dleのミヨンと共にお寺を訪れ、境内の見学から仏殿での礼拝、僧侶との茶談、108拝の念珠作りまで、さまざまな修行を体験する。果たして2人は、心を整え自分自身と向き合うことができるのか?</desc>
@@ -41597,23 +41146,6 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <title>サラリーマン金太郎 魁 第2章</title>
   <desc>前社長・大島の下請け料の横領により、今まで支払われていなかったお金が全額支払われたことで、一ツ橋土木とヤマト建設は和解する。地熱発電所建設に向けて勢いづきながら工事を開始したが、町民が連日工事現場に押しかけ、工事に反対するように。しかし、温泉組合が地熱発電所建設に反対している理由の裏に、鷹司・三田が糸を引いていることが発覚。それを知った金太郎は、三田と喧嘩をするため、退職願いを出し、1人で三田の家に出向く。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-1267_s1_p1/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20270101222500 +0000" stop="20270101234500 +0000" catchup-id="9xmeky65sJ2Uw1">
-  <title>【再】#2 富士スピードウェイ 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s20_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20270101222800 +0000" stop="20270102020000 +0000" catchup-id="9xmekfxfASmBRR">
   <title>男磨きハウス2 #6~9【2026年人気バラエティ】</title>
@@ -41807,23 +41339,6 @@ https://www.winticket.jp/keirin/matsuyama/racecard/2027010175/races?index=2</des
   <desc>どこにでもいる普通の女子高生・吉田優子は、ある朝目が覚めるとツノと尻尾が生えていた。パニクる優子に母・清子が告げたのは衝撃の事実。「吉田家は古代より闇を糧とするもの……封印されし『闇の一族』の末裔なのです」一族の封印を解くべく、闇の力に目覚めた優子と一族の宿敵・魔法少女との戦いが今、幕をあける……?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/189-12_s1_p1/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270101234500 +0000" stop="20270102011000 +0000" catchup-id="9QBhw2ZTn4gRy9">
-  <title>【再】#4 富士スピードウェイ 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s40_p1/thumb001.png" />
-</programme>
 <programme channel="drama-2" start="20270101234600 +0000" stop="20270102010900 +0000" catchup-id="AFJf43BGc678AT">
   <title>日本統一66【無料1週間】</title>
   <desc>京都駅前の土地の再開発を巡って起こった事件は、氷室(本宮泰風)と田村(山口祥行)も現地に赴く事態に。そんな最中、渦中にある土地の自治会長であり、玲子(荒井玲良)の父である健次郎(佐戸井けん太)が撃たれて死亡してしまう。駆け付けた兵庫県警の手越(曽根悠多)に玲子は「侠和会に殺された!」と訴え、氷室と田村はそれぞれ手越と黒岩(寺島進)に事情聴取されることに。玲子とは実の姉妹のように育った美南(飛鳥凛)は、複雑な想いでいた。一方関東では丸神会岡田連合会長・岡田(松村雄基)が出所。血気盛んな岡田は氷室と田村が不在なこの機会に侠和会を潰そうと意気込み、丸神会に緊張が走る。ところが三田はそれを制止。その頃侠和会でも、川谷が丸神会とぶつかることは避けるよう指示していた。さまざまな想いが絡み合い、事態は深刻化していくことに。</desc>
@@ -42007,23 +41522,6 @@ First StageからThird Stageまでの17バトルをリメイク。
 容疑者を誘拐された島(青柳翔)と早見(藤原樹)は、侠和会八王子支部に踏み込もうとするが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/143-85_s1_p3/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270102011000 +0000" stop="20270102023000 +0000" catchup-id="9QBhGXTFWdKL8F">
-  <title>【再】#5 鈴鹿サーキット 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s50_p1/thumb001.png" />
-</programme>
 <programme channel="hiphop" start="20270102013000 +0000" stop="20270102020000 +0000" catchup-id="9rFfFURNw7vqom">
   <title>【見逃し】THIS IS LEX -Episode 1-</title>
   <desc>ニューアルバム『SPEEDSTAR』をリリースし、キャリア初のアリーナ公演「LEX LIVE AT TOYOTA ARENA」を行ったLEX。
@@ -42180,23 +41678,6 @@ https://www.winticket.jp/keirin/kishiwada/racecard/2026123156/races?index=3</des
 総獲得賞金13億円超えの8名による頂上決戦
 ABEMAオリジナル招待制トーナメントで優勝賞金1000万円を手にするのは誰だ？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2036_s2_p2/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20270102023000 +0000" stop="20270102035000 +0000" catchup-id="AkdcmgSHKmkYBh">
-  <title>【再】#6 スポーツランドSUGO 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s60_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20270102023000 +0000" stop="20270102040000 +0000" catchup-id="AFJf4Lm7ZviTPd">
   <title>日本統一44【無料1週間】</title>
@@ -42389,23 +41870,6 @@ ABEMAオリジナル招待制トーナメントで優勝賞金1000万円を手�
   <desc>悪い王女に命を狙われる白雪ひめ子。小人のしんのすけたちに助けられるが、王女は毒りんごを持って再びひめ子の前に現れ......。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-50_s1_p1212/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270102035000 +0000" stop="20270102051000 +0000" catchup-id="8g5WyKSBFHn3ks">
-  <title>【再】#7 オートポリス 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s70_p1/thumb001.png" />
-</programme>
 <programme channel="commercial" start="20270102040000 +0000" stop="20270102050000 +0000" catchup-id="DGzxnkkJoPwquh">
   <title>CM</title>
   <desc>ABEMAで掲載されているCMを放送します。</desc>
@@ -42593,23 +42057,6 @@ https://abema.tv/video/title/634-4
   <desc>ダイヤモンド鉱国のお姫様であるディアンシーと執事のメレシー達が鉱国の危機を救うため、伝説のポケモン・ゼルネアスを探す旅に出ていく。旅の先で彼らを待ち受けているものとは！？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/746-35_s1_p1/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270102051000 +0000" stop="20270102064000 +0000" catchup-id="AkdciLNeg4mqEX">
-  <title>【再】#8 モビリティリゾートもてぎ 笑って学べる!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s80_p1/thumb001.png" />
-</programme>
 <programme channel="pokemon-2" start="20270102051500 +0000" stop="20270102061500 +0000" catchup-id="9HhvF7AsAQGH6w">
   <title>ポケモンアニメ「薄明の翼」 #1〜8【無料ビデオ1週間】</title>
   <desc>ポケモンリーグの大ファンである少年ジョンとトミーの元に、リーグ委員長のローズが訪れる。</desc>
@@ -42730,22 +42177,6 @@ AGFCからは会長・井阪が参加。強いうねりと強風に耐えつつ�
   <title>コッソンビ熱愛史 第16〜最終話</title>
   <desc>ついに目を覚ましたイ・チャン。イ・ソルと手を組んでいた尚膳に対し、死にたくなければイ・ソルを裏切るように言い放つ。結局、尚膳はイ・ソルが二花院に隠れていることを話してしまう。それを聞いたイ・チャンはチャン判官に密旨を送り、イ・ソルを捕らえるように命じる。六人会と共に二花院へ向かったチャン判官だが、士人たちはおらず、結局ダノとホンジュが人質に取られてしまう。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-384_s1_p16/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20270102064000 +0000" stop="20270102090000 +0000" catchup-id="8g5Wx7w5jp1JVM">
-  <title>【再】スーパーフォーミュラ2026 Rd.3 オートポリス</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-
-「SUPER FORMULA」2026年シーズンの決勝を全戦アベマで無料生中継! 最高時速300Km! 全マシン同一車両で争われるワンメイクレース! ドライバーのテクニックやチーム戦略が勝敗のカギ!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/634-4_s30_p1/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20270102065000 +0000" stop="20270102111500 +0000" catchup-id="8xEPyeNYXhPa2s">
   <title>度華年 The Princess Royal 第16〜20話</title>
@@ -43083,22 +42514,6 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 ナナチを仲間に加え、ボンドルドの待つ深界五層へと三人は冒険を進める。
 そこで、プルシュカと名乗る女の子に出会い…</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-173_s0_p1/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20270102090000 +0000" stop="20270102114000 +0000" catchup-id="AkdckA69ideJo9">
-  <title>【再】スーパーフォーミュラ2026 Rd.4 鈴鹿サーキット</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-
-「SUPER FORMULA」2026年シーズンの決勝を全戦アベマで無料生中継! 最高時速300Km! 全マシン同一車両で争われるワンメイクレース! ドライバーのテクニックやチーム戦略が勝敗のカギ!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/634-4_s40_p1/thumb001.png" />
 </programme>
 <programme channel="isekai-anime-2" start="20270102090000 +0000" stop="20270102143000 +0000" catchup-id="8conN6K3nSGgXq">
   <title>この素晴らしい世界に祝福を！ #1〜11【無料ビデオ2週間】</title>
@@ -43508,23 +42923,6 @@ https://www.winticket.jp/keirin/kokura/odds/
 https://www.winticket.jp/keirin/kokura/racecard/2027010281/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-4_s1_p2833/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270102114000 +0000" stop="20270102130000 +0000" catchup-id="Akdcjr6vR4iABZ">
-  <title>【再】#1 笑って学べる!超GTぱーてぃ</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s10_p1/thumb001.png" />
-</programme>
 <programme channel="world-sports" start="20270102114000 +0000" stop="20270102163000 +0000" catchup-id="8coo3CNd6YcoC3">
   <title>【再】S.ONE26-27 ショートボード第二戦 DAY1_R1</title>
   <desc>S.LEAGUEのトップカテゴリ S.ONE 26-27シーズンの第二戦DAY1。
@@ -43741,23 +43139,6 @@ First StageからThird Stageまでの17バトルをリメイク。
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48039/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270102130000 +0000" stop="20270102142000 +0000" catchup-id="Akdcm4dFgErJhu">
-  <title>【再】#2 富士スピードウェイ 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s20_p1/thumb001.png" />
-</programme>
 <programme channel="drama-2" start="20270102130000 +0000" stop="20270102142700 +0000" catchup-id="AFJffWTY8KTQGF">
   <title>日本統一 関東編 ノーカット完全版 第3〜4話【無料1週間】</title>
   <desc>侠和会の面々は未解決殺人事件の容疑者の一人・露木朝雄(平埜生成)とコンタクトを取ることに成功したが、待ち合わせに現れたのは朝雄の母親・紅子(山下容莉枝)だった。そこに謎の集団が再び現れ、リーダーの洋子(秋山ゆずき)が紅子を連れて逃走してしまう。
@@ -43935,23 +43316,6 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <title>ファーストレディ 第5〜6話</title>
   <desc>ジョンヨンからの電話で、ミンチョルは、娘の暴力事件の映像流出はジョンヨンがたくらんだことで、さらに裏にはジョンヨンを長官の座に着けると勝手に約束したシン秘書がいたことを知る。特別法の成立に合意した平和自由党のペ候補は、党内に異論が出て、背後にスヨンがいることをミンチョルにほのめかす。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/789-6_s1_p5/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20270102142000 +0000" stop="20270102154500 +0000" catchup-id="8g5WxinsUqsswD">
-  <title>【再】#4 富士スピードウェイ 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s40_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20270102142700 +0000" stop="20270102154400 +0000" catchup-id="AFJf11MKrt6JRM">
   <title>日本統一44【無料1週間】</title>
@@ -44152,23 +43516,6 @@ Part.2進出か、脱落か。運命がかかったPart.1最後のバトルの�
 果たして山添は、モンスターの牙城を崩せるのか。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2077_s1_p1/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270102154500 +0000" stop="20270102170500 +0000" catchup-id="AkdcjFdZxTmLVV">
-  <title>【再】#5 鈴鹿サーキット 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s50_p1/thumb001.png" />
-</programme>
 <programme channel="asia-drama-4" start="20270102155000 +0000" stop="20270102175500 +0000" catchup-id="9B9iJZAGQh4YvB">
   <title>銭の戦争 第3〜4話</title>
   <desc>伝説のヤミ金融業者トクゴ・チョルのことを耳にし、トクゴの元を訪れたナラ。トクゴから与えられたテストに合格したナラは、トクゴ・チョルの家に居候をしながら金貸しのノウハウを学んでいく。ある日、トクゴ・チョルはナラに現金1億ウォンを渡し、銀行に預金をしてこいと言う。そこへ義弟から、妹が姿を消したと連絡が入る。</desc>
@@ -44315,23 +43662,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 一方、王者と新米レーサーの対戦レースの最中に起こったことは...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-19_s3_p1/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270102170500 +0000" stop="20270102182500 +0000" catchup-id="8g5WydyJV3aU1m">
-  <title>【再】#6 スポーツランドSUGO 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s60_p1/thumb001.png" />
-</programme>
 <programme channel="drama" start="20270102171000 +0000" stop="20270102194000 +0000" catchup-id="9HnMnbWGkS8h3d">
   <title>ユリゴコロ</title>
   <desc>カフェを営む亮介(松坂桃李)の日常はある日突然崩れ去った。男手ひとつで育ててくれた父親が余命わずかと診断され、結婚を控えていた千絵(清野菜名)はこつ然と姿を消してしまったのだ。新しい家族を作ろうとしていた矢先の出来事を受けとめきれない亮介は、実家の押し入れで一冊のノートと巡り会う。「ユリゴコロ」と書かれたそのノートに書かれていたのは、美紗子と名乗る女(吉高由里子)の手記。人を殺めることでしか自分の生きる世界と繋がることができない女性の衝撃的な告白だった。そんな美紗子もやがて洋介(松山ケンイチ)と運命的な出会いをし、「愛」というこれまで知る由もなかった感情に触れることとなる。しかしそれはさらなる悲劇の幕開けにすぎなかった。自らの失意の中、美紗子の人生の奥深くに触れていくにつれ、次第にその物語が創作だとは思えなくなる亮介。いったい誰が、何のためにこれを書いたのか。なぜ自分はこれほどまでにこの手記に惹かれるのか。そして機を待っていたかのように、千絵のかつての同僚だったという細谷(木村多江)が、千絵からの伝言を手に亮介の前に現れた...。</desc>
@@ -44420,23 +43750,6 @@ https://abema.tv/video/title/634-4
 BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティストが多数出演し、圧巻のパフォーマンスを披露!
 果たして栄光の「大賞」を受賞するのはどのアーティストか?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20020/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20270102182500 +0000" stop="20270102194500 +0000" catchup-id="AkdcieRPPq6Z7V">
-  <title>【再】#7 オートポリス 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s70_p1/thumb001.png" />
 </programme>
 <programme channel="onepiece" start="20270102183000 +0000" stop="20270102230000 +0000" catchup-id="AFJf1JkgVJ8Puy">
   <title>ワンピース ドレスローザ編 #629〜637</title>
@@ -44647,23 +43960,6 @@ https://abema.tv/video/title/634-4
 身重の妻・美知子とふたりの子どもがいながら恋の噂が絶えず、自殺未遂を繰り返す-。その破天荒な生き方で文壇から疎まれているが、ベストセラーを連発して時のスターとなっていた。太宰は、作家志望の静子の文才に惚れこんで激しく愛し合い、同時に未亡人の富栄にも救いを求めていく。ふたりの愛人に子どもがほしいと言われるイカれた日々の中で、それでも夫の才能を信じる美知子に叱咤され、遂に自分にしか書けない「人間に失格した男」の物語に取りかかるのだが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/319-25_s0_p1/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270102194500 +0000" stop="20270102211500 +0000" catchup-id="8g5WxjDmNSgp3h">
-  <title>【再】#8 モビリティリゾートもてぎ 笑って学べる!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s80_p1/thumb001.png" />
-</programme>
 <programme channel="poker" start="20270102194500 +0000" stop="20270103020000 +0000" catchup-id="A5XfpkWp4RCazT">
   <title>WSOP Mainトーナメント 6日目 後編</title>
   <desc>「$10,000 WSOP No-Limit Hold&#x27;em Main Event Day6」を配信!優勝賞金15億円をかけた戦いが始まる
@@ -44818,22 +44114,6 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <title>麻雀最強戦2022 ファイナル2nd Stage A卓</title>
   <desc>日本で一番麻雀が強い奴は、誰だ!?それを決めるのが麻雀最強戦です。プロ、著名人、アマチュア、それぞれの部門で大会を行いその優勝者が12月のファイナルで集合、真の麻雀日本一が決まります。今回はファイナルの二日目。一年間にわたって繰り広げた予選を勝ち上がった8名が集結し、今年の麻雀最強位が決まります。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/68-34_s1_p53/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20270102211500 +0000" stop="20270102234500 +0000" catchup-id="9HnMoCpwDxoSwZ">
-  <title>【再】スーパーフォーミュラ2026 Rd.5 鈴鹿サーキット</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-
-「SUPER FORMULA」2026年シーズンの決勝を全戦アベマで無料生中継! 最高時速300Km! 全マシン同一車両で争われるワンメイクレース! ドライバーのテクニックやチーム戦略が勝敗のカギ!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/634-4_s50_p1/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20270102212000 +0000" stop="20270102220000 +0000" catchup-id="9xmekfLvkK5zoq">
   <title>クレヨンしんちゃん #1232〜1235【無料ビデオ1週間】</title>
@@ -45184,22 +44464,6 @@ https://www.winticket.jp/keirin/matsuyama/racecard/2027010175/races?index=3</des
   <desc>岡田(松村雄基)と対決すべく東京へ戻った氷室(本宮泰風)と田村(山口祥行)。そんな二人を待ち受けていたのは、侠和会が傘下に収めたはずの八誠会からの代替わり通告だった。岡田連合会の息のかかった人間が八誠会の跡目と知った氷室は即刻絶縁処分を下し、いよいよ侠和会と丸神会の直接対決の時が目前に迫る。一方、源治(黒石高大)と共に姿をくらましていた玲子(荒井玲良)は、源治たちへ不信感を抱きながらも、侠和会への復讐のため身を潜める生活を続けていた。美南(飛鳥凛)のために玲子の誤解を解こうとする氷室たちだが聞き耳を持たない玲子。玲子は侠和会との戦争のためなら何でも利用しようと考える岡田連合会に次第に巻き込まれていく。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p67/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270102234500 +0000" stop="20270103021500 +0000" catchup-id="9xmemGXWSKcEWb">
-  <title>【再】スーパーフォーミュラ2026 Rd.6 富士スピードウェイ</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-
-「SUPER FORMULA」2026年シーズンの決勝を全戦アベマで無料生中継! 最高時速300Km! 全マシン同一車両で争われるワンメイクレース! ドライバーのテクニックやチーム戦略が勝敗のカギ!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/634-4_s60_p1/thumb001.png" />
-</programme>
 <programme channel="commercial" start="20270103000000 +0000" stop="20270103010000 +0000" catchup-id="DGzvorbMvm5CqM">
   <title>CM</title>
   <desc>ABEMAで掲載されているCMを放送します。</desc>
@@ -45486,22 +44750,6 @@ https://www.winticket.jp/keirin/kumamoto/racecard/2027010387/races?index=1</desc
   <title>【再】マインツvsレヴァークーゼン【ブンデスリーガ2026-2027】</title>
   <desc>ブンデスリーガ第5節: マインツvsレヴァークーゼン【ブンデスリーガ2026-2027】 日本代表・佐野海舟と川﨑颯太が所属するマインツは、 ホームでレヴァークーゼンと対戦! マインツは強豪相手に勝利できるか!? 注目の一戦!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/760-3_s70_p2/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20270103021500 +0000" stop="20270103072500 +0000" catchup-id="9QBhGq36UTvfMR">
-  <title>【再】スーパーフォーミュラ2026 Rd.3&amp;7 富士スピードウェイ</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-
-「SUPER FORMULA」2026年シーズンの決勝を全戦アベマで無料生中継! 最高時速300Km! 全マシン同一車両で争われるワンメイクレース! ドライバーのテクニックやチーム戦略が勝敗のカギ!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/634-4_s70_p1/thumb001.png" />
 </programme>
 <programme channel="pokemon-2" start="20270103022000 +0000" stop="20270103024000 +0000" catchup-id="8v6Lyxr7Ly2bS7">
   <title>ピカチュウとポケモンおんがくたい【無料ビデオ1週間】</title>
@@ -46104,23 +45352,6 @@ TOP8の席に座る参加者はいったい誰か?
   <desc>イリはチョンハに本に挟まっていた超音波写真を見せる。不安になったチョンハはムノクを呼び出す。そこで超音波写真の子供が自分の子供だという事実を知ったチョンハはショックを受ける。正月になり、イェリはスラの家に新年の挨拶に行く。イェリの家に新年の挨拶に来たスラの韓服を着た姿を見たイリは、密かに想いを寄せる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-171_s1_p44/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270103072500 +0000" stop="20270103084500 +0000" catchup-id="8g5Wvc1KTAzx5d">
-  <title>【再】#2 富士スピードウェイ 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s20_p1/thumb001.png" />
-</programme>
 <programme channel="conan" start="20270103073000 +0000" stop="20270103083000 +0000" catchup-id="8g5WugkVFrWW1M">
   <title>名探偵コナンseason2 #43〜44【無料ビデオ1週間】</title>
   <desc>毛利探偵事務所にコナンの母親だという女が現れた。蘭や小五郎の手前、ウソだとも言えず、コナンは女の車に乗り込んだが、コナンに母親などいるわけがない。案の定、女はコナンの正体が工藤新一だと知っていて誘拐したのだ。謎のベールに包まれていた世界的推理作家と元美人女優の新一の両親がついに登場する特別編。</desc>
@@ -46284,23 +45515,6 @@ https://www.winticket.jp/keirin/gifu/racecard/2027010343/races?index=1</desc>
   <title>ワカコ酒 S7 第11〜12話【無料1週間】</title>
   <desc>会社からの帰り道、取り壊しが決まっているビルの中にハマグリ専門店を見つけたワカコは早速入ってみる。ハマグリしゃぶしゃぶと日本酒を堪能したワカコは、鍋の中で口を開くハマグリを見て誰かと話したくなり...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s7_p11/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20270103084500 +0000" stop="20270103101000 +0000" catchup-id="9QBhHSCnQ99Kom">
-  <title>【再】#4 富士スピードウェイ 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s40_p1/thumb001.png" />
 </programme>
 <programme channel="pokemon-2" start="20270103085000 +0000" stop="20270103091000 +0000" catchup-id="9LvhW1QQrVZJXq">
   <title>ピカチュウとポケモンおんがくたい【無料ビデオ1週間】</title>
@@ -46599,23 +45813,6 @@ SAHO vs ソフィア・ツォラキドゥ
 その混乱の中、J・P・Tに全財産を貢いだ親のせいで一家離散した服部(足立理)は、密かに文岡会長の殺害を計画していたのだったー。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/143-85_s1_p5/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270103101000 +0000" stop="20270103113000 +0000" catchup-id="AkdckAEDFWQ26K">
-  <title>【再】#5 鈴鹿サーキット 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s50_p1/thumb001.png" />
-</programme>
 <programme channel="special-plus" start="20270103102000 +0000" stop="20270103120000 +0000" catchup-id="9xmekfiq7gSNLf">
   <title>チャンスの時間 #359【2026年厳選回】</title>
   <desc>世間に&quot;許されない男&quot;となった渡部建。
@@ -46814,23 +46011,6 @@ https://abema.tv/video/title/634-4
   <title>もう止まらない 第8話【今日のイチオシ！】</title>
   <desc>ヨンシはビョンジュから受け取ったお金を、借金を肩代わりしたボンジャに渡すことを決心する。一方、ヒョソンがある焼き肉屋で“奥様”を待ち続けていると知ったヨンシは彼女のもとへ向かう。 スリがヨンシの家で一緒に暮らしているという事実を知ったビョンジュは不安になり、 結局ヨンシに結婚をしようと言うが…·</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-220_s1_p8/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20270103113000 +0000" stop="20270103125000 +0000" catchup-id="Akdcmfkwr8hLmD">
-  <title>【再】#6 スポーツランドSUGO 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s60_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20270103113000 +0000" stop="20270103130000 +0000" catchup-id="AFJf43BmVGBch5">
   <title>日本統一67【無料1週間】</title>
@@ -47055,23 +46235,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>ズルッグとミミッキュのドタバタ・コメディー・カートゥーン。ズルッグがポケマメをひろっていった先にあらわれたのは、なんとミミッキュ！お友だちになりたいミミッキュと、ポケマメを食べたいズルッグの追いかけっこが始まるよ！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-43_s1_p1/thumb001.png" />
 </programme>
-<programme channel="motor-sport" start="20270103125000 +0000" stop="20270103141000 +0000" catchup-id="AkdcjYvZKbUKLK">
-  <title>【再】#7 オートポリス 笑って学べる!!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s70_p1/thumb001.png" />
-</programme>
 <programme channel="abema-special" start="20270103130000 +0000" stop="20270103140000 +0000" catchup-id="9B9iFECTKhAkNB">
   <title>HEADS-UP DUNGEON#2 芸能界の猛者たちがモンスターへ挑む！</title>
   <desc>賞金1000万円を目指してポーカーモンスターと1対1の真剣勝負！</desc>
@@ -47229,23 +46392,6 @@ https://abema.tv/video/title/634-4
 
 何者かになるための夢さえ、何者かに利用される街で。 仲間を、未来を、受け継いだ誇りを守るため、彼らは己の“ラップ＝言葉”で巨大な闇に挑む。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p1/thumb001.png" />
-</programme>
-<programme channel="motor-sport" start="20270103141000 +0000" stop="20270103154000 +0000" catchup-id="AkdckmVssp5R2P">
-  <title>【再】#8 モビリティリゾートもてぎ 笑って学べる!超GTぱーてぃー</title>
-  <desc>ABEMAでモータースポーツジャンル拡大中！生中継や見逃し配信、ハイライトや注目映像など楽しめるコンテンツが全て&quot;無料&quot;！
-
-▼WRC世界ラリー選手権2026 はこちら
-https://abema.tv/video/title/16-98
-
-▼NASCAR2026はこちら
-https://abema.tv/video/title/16-100
-
-▼スーパーフォーミュラ2026はこちら
-https://abema.tv/video/title/634-4
-ーーー
-
-初心者でも笑って学べる! SUPER GTの番組を無料放送!見逃し放送も注目映像も全て無料! MCにお笑いトリオ・ぱーてぃーちゃんを迎え、笑って学べる番組をお送り! 各大会の注目シーンをまとめたダイジェストを現役ドライバーを迎え一緒に振り返る。 番組ではレースダイジェストに加え、独自の選手取材や、サーキットでしかできない体験などのオリジナル企画を織り交ぜ、90分のバラエティに富んだ内容を放送していきます。 レースダイジェストでは、レーシング用語の解説や暫定順位を表示するオリジナルテロップを添えて、初心者にもわかりやすく「SUPER GT」の魅力をお届けいたします。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-101_s80_p1/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20270103141000 +0000" stop="20270103160000 +0000" catchup-id="8g5Wx7Zjd1K76w">
   <title>恋愛体質〜30歳になれば大丈夫 第1〜2話【美女チュセヨ】チョン・ウヒ出演作</title>
