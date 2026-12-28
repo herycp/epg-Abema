@@ -1,50 +1,50 @@
 {
-  "generated_at_utc": "2026-12-28T09:01:27.062553+00:00",
+  "generated_at_utc": "2026-12-28T09:37:57.743138+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
   "channels": 67,
   "catchup_slots": {
     "file": "catchup_slots.json",
     "updated": true,
-    "slots_count": 7562,
+    "slots_count": 7569,
     "channels_count": 65,
-    "slots_hash": "113733bdc94b9589b7c8bae9b2840bba08b6d288b372e9e29d55fa559ed2f252"
+    "slots_hash": "c0cd905dd8f4a8c240e7470909cb842670d7fdc075194b9183644adf642ffc92"
   },
   "languages": {
     "ja": {
       "file": "abema.xml",
-      "slots": 7562,
+      "slots": 7569,
       "mode": "full"
     },
     "en": {
       "file": "abema-en.xml",
-      "slots": 7562,
-      "raw_total": 15124,
-      "unique_after_dedup": 7565,
-      "dedup_removed": 7559,
-      "dedup_percent": 50.0,
-      "total_unique": 7565,
-      "cached_before": 7549,
-      "batch_budget": 16,
-      "translated_now": 15,
-      "remaining_after_run": 1,
+      "slots": 7569,
+      "raw_total": 7569,
+      "unique_after_dedup": 4036,
+      "dedup_removed": 3533,
+      "dedup_percent": 46.7,
+      "total_unique": 4036,
+      "cached_before": 4031,
+      "batch_budget": 5,
+      "translated_now": 5,
+      "remaining_after_run": 0,
       "coverage_pct": 100.0,
-      "elapsed_sec": 18.0
+      "elapsed_sec": 2.1
     },
     "id": {
       "file": "abema-id.xml",
-      "slots": 7562,
-      "raw_total": 15124,
-      "unique_after_dedup": 7565,
-      "dedup_removed": 7559,
-      "dedup_percent": 50.0,
-      "total_unique": 7565,
-      "cached_before": 7549,
-      "batch_budget": 16,
-      "translated_now": 16,
+      "slots": 7569,
+      "raw_total": 7569,
+      "unique_after_dedup": 4036,
+      "dedup_removed": 3533,
+      "dedup_percent": 46.7,
+      "total_unique": 4036,
+      "cached_before": 4032,
+      "batch_budget": 4,
+      "translated_now": 4,
       "remaining_after_run": 0,
       "coverage_pct": 100.0,
-      "elapsed_sec": 19.6
+      "elapsed_sec": 5.0
     }
   }
 }
