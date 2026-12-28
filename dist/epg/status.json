@@ -1,50 +1,50 @@
 {
-  "generated_at_utc": "2026-12-28T13:00:47.577575+00:00",
+  "generated_at_utc": "2026-12-28T15:04:05.151228+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
   "channels": 67,
   "catchup_slots": {
     "file": "catchup_slots.json",
-    "updated": false,
-    "slots_count": 7569,
+    "updated": true,
+    "slots_count": 7534,
     "channels_count": 65,
-    "slots_hash": "c0cd905dd8f4a8c240e7470909cb842670d7fdc075194b9183644adf642ffc92"
+    "slots_hash": "9a50d26aa93079e20d4bd6fef9e24d9244476fbf9938c96c19a5226ef303ba60"
   },
   "languages": {
     "ja": {
       "file": "abema.xml",
-      "slots": 7569,
+      "slots": 7534,
       "mode": "full"
     },
     "en": {
       "file": "abema-en.xml",
-      "slots": 7569,
-      "raw_total": 15138,
-      "unique_after_dedup": 7571,
-      "dedup_removed": 7567,
-      "dedup_percent": 50.0,
-      "total_unique": 7571,
-      "cached_before": 7571,
-      "batch_budget": 0,
-      "translated_now": 0,
-      "remaining_after_run": 0,
-      "coverage_pct": 100.0,
-      "elapsed_sec": 0.1
+      "slots": 7534,
+      "raw_total": 15068,
+      "unique_after_dedup": 7556,
+      "dedup_removed": 7512,
+      "dedup_percent": 49.9,
+      "total_unique": 7556,
+      "cached_before": 7140,
+      "batch_budget": 120,
+      "translated_now": 120,
+      "remaining_after_run": 296,
+      "coverage_pct": 96.1,
+      "elapsed_sec": 68.7
     },
     "id": {
       "file": "abema-id.xml",
-      "slots": 7569,
-      "raw_total": 15138,
-      "unique_after_dedup": 7571,
-      "dedup_removed": 7567,
-      "dedup_percent": 50.0,
-      "total_unique": 7571,
-      "cached_before": 7571,
-      "batch_budget": 0,
-      "translated_now": 0,
-      "remaining_after_run": 0,
-      "coverage_pct": 100.0,
-      "elapsed_sec": 0.1
+      "slots": 7534,
+      "raw_total": 15068,
+      "unique_after_dedup": 7556,
+      "dedup_removed": 7512,
+      "dedup_percent": 49.9,
+      "total_unique": 7556,
+      "cached_before": 7140,
+      "batch_budget": 120,
+      "translated_now": 120,
+      "remaining_after_run": 296,
+      "coverage_pct": 96.1,
+      "elapsed_sec": 126.0
     }
   }
 }
