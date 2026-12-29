@@ -39618,20 +39618,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 ――人類の存亡を賭けて今、戦争（デート）は再開する!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-344_s1_p1/thumb001.png" />
 </programme>
-<programme channel="k-world" start="20270102110000 +0000" stop="20270102115700 +0000" catchup-id="AkdcjraCyjAmoV">
-  <title>【独占配信】知っTELL？aespa</title>
-  <desc>【ここでしか見られないaespaが盛りだくさん！】
-デビュー後数々の授賞式で多くの賞を受賞してきたaespaが日本ファーストミニアルバム『KISS N TELL』発売を記念して、
-MCに小籔千豊を迎えABEMAのバラエティ番組に初登場！
-
-日本のバラエティに初挑戦というaespaにドッキリ企画を敢行！
-普通ではありえない状況に直面したメンバーは上手くリアクションができるのか...
-そして一番高い商品を当てる「バイヤーズ・ハイ」では様々な商品を五感を使って目利きに挑戦する。
-「麻辣湯ドラフト会議」ではメンバーの好みの麻辣湯を知れるかも...!?
-
-ここでしか見られないaespaの素顔が盛りだくさんのaespa初日本冠バラエティ！</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/327-125_s1_p10/thumb001.png" />
-</programme>
 <programme channel="abema-news" start="20270102110000 +0000" stop="20270102120000 +0000" catchup-id="9LvhWcZc1LN4s9">
   <title>NO MAKE傑作選⑤ 内藤大助のジム経営・角田信朗の今</title>
   <desc>2026年に放送したNO MAKEから厳選して放送！元WBC世界フライ級王者・内藤大助さん。現役時代は「いじめられっ子」から世界王者へ上り詰めた苦労人として知られ、現在は亀戸でフィットネスジムを経営。地域の人々の健康を支える日々に密着しました。元K-1選手の角田信朗さん。23歳年下の妻との私生活や、K-1レフェリーへの復帰など、還暦を過ぎても挑戦を続ける姿を描きます。格闘技界を彩った2人の、知られざる現在に迫ります。</desc>
@@ -39652,6 +39638,20 @@ MCに小籔千豊を迎えABEMAのバラエティ番組に初登場！
   <desc>今回のターゲットは宮崎県日向灘の怪魚オオニベ。20～30cmのベイトフィッシュを丸呑みする大口を持つ巨大魚。アングラーは、このオオニベの日本記録を持つ高橋慶朗。
 オオニベは掛かった直後一気に100m近く走り、大きさは最大20kgを優に超える。宮崎の冬の風物詩となるオオニベゲーム。果たして自己記録、日本記録更新となるのか？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/fv_11170_s1_p10180/thumb001.png" />
+</programme>
+<programme channel="k-world" start="20270102110000 +0000" stop="20270102120000 +0000" catchup-id="AkdcjraCyjAmoV">
+  <title>【独占配信】知っTELL？aespa</title>
+  <desc>【ここでしか見られないaespaが盛りだくさん！】
+デビュー後数々の授賞式で多くの賞を受賞してきたaespaが日本ファーストミニアルバム『KISS N TELL』発売を記念して、
+MCに小籔千豊を迎えABEMAのバラエティ番組に初登場！
+
+日本のバラエティに初挑戦というaespaにドッキリ企画を敢行！
+普通ではありえない状況に直面したメンバーは上手くリアクションができるのか...
+そして一番高い商品を当てる「バイヤーズ・ハイ」では様々な商品を五感を使って目利きに挑戦する。
+「麻辣湯ドラフト会議」ではメンバーの好みの麻辣湯を知れるかも...!?
+
+ここでしか見られないaespaの素顔が盛りだくさんのaespa初日本冠バラエティ！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/327-125_s1_p10/thumb001.png" />
 </programme>
 <programme channel="news-plus" start="20270102110000 +0000" stop="20270102120000 +0000" catchup-id="ABqrD1bvQiStWj">
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
