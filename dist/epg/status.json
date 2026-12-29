@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T07:01:00.202660+00:00",
+  "generated_at_utc": "2026-12-29T09:00:50.349199+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
   "channels": 66,
@@ -24,9 +24,9 @@
       "dedup_removed": 7401,
       "dedup_percent": 49.7,
       "total_unique": 7493,
-      "cached_before": 7492,
-      "batch_budget": 1,
-      "translated_now": 1,
+      "cached_before": 7493,
+      "batch_budget": 0,
+      "translated_now": 0,
       "remaining_after_run": 0,
       "coverage_pct": 100.0,
       "elapsed_sec": 0.1
