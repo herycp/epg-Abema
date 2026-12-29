@@ -4,12 +4,12 @@ Epg for abema multi language
 <!-- ABEMA_EPG_REPORT:START -->
 ## Laporan Progress Translate EPG
 
-Bagian ini di-generate otomatis oleh `scripts/generate_abema_epg.py` setelah satu siklus jalan (cron `*/30 * * * *`, `keep_days=0`, update terakhir UTC: `2026-12-29T13:00:49.423093+00:00`). EPG Jepang (`abema.xml`) dibuat penuh tanpa batas hari, sedangkan bahasa terjemahan dicicil per run dengan deduplikasi dan cache persisten.
+Bagian ini di-generate otomatis oleh `scripts/generate_abema_epg.py` setelah satu siklus jalan (cron `*/30 * * * *`, `keep_days=0`, update terakhir UTC: `2026-12-29T15:04:38.797179+00:00`). EPG Jepang (`abema.xml`) dibuat penuh tanpa batas hari, sedangkan bahasa terjemahan dicicil per run dengan deduplikasi dan cache persisten.
 
 ### Cara Pasang & Alamat Raw
 
 - **Status JSON**: `https://raw.githubusercontent.com/herycp/epg-Abema/main/dist/epg/status.json`
-- **Catchup Slots JSON**: `https://raw.githubusercontent.com/herycp/epg-Abema/main/dist/epg/catchup_slots.json` (`7453` slot, updated=False)
+- **Catchup Slots JSON**: `https://raw.githubusercontent.com/herycp/epg-Abema/main/dist/epg/catchup_slots.json` (`7399` slot, updated=True)
 - **EPG Jepang (Full)**: `https://raw.githubusercontent.com/herycp/epg-Abema/main/dist/epg/abema.xml`
 - **EPG Inggris (Cicilan)**: `https://raw.githubusercontent.com/herycp/epg-Abema/main/dist/epg/abema-en.xml`
 - **EPG Indonesia (Cicilan)**: `https://raw.githubusercontent.com/herycp/epg-Abema/main/dist/epg/abema-id.xml`
@@ -22,7 +22,7 @@ curl -s "https://raw.githubusercontent.com/herycp/epg-Abema/main/dist/epg/status
 
 | Bahasa | Mode / Status | Raw Total | Unique After Dedup | Dedup Removed | Dedup (%) | Total Queue | Cached | Batch / Queued | Done Now | Remaining | Coverage |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `ja` | `full` | 7453 | 7453 | 0 | 0.0% | 7453 | - | 0 | 0 | 0 | 100.0% |
-| `en` | `done` | 14906 | 7499 | 7407 | 49.7% | 7499 | 7499 | 0 | 0 | 0 | 100.0% |
-| `id` | `done` | 14906 | 7499 | 7407 | 49.7% | 7499 | 7499 | 0 | 0 | 0 | 100.0% |
+| `ja` | `full` | 7399 | 7399 | 0 | 0.0% | 7399 | - | 0 | 0 | 0 | 100.0% |
+| `en` | `running` | 14798 | 7415 | 7383 | 49.9% | 7415 | 7053 | 120 | 120 | 242 | 96.7% |
+| `id` | `running` | 14798 | 7415 | 7383 | 49.9% | 7415 | 7053 | 120 | 120 | 242 | 96.7% |
 <!-- ABEMA_EPG_REPORT:END -->
