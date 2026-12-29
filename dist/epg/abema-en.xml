@@ -196,10 +196,6 @@
   <display-name>麻雀チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong/logo.png" />
 </channel>
-<channel id="mahjong-2">
-  <display-name>麻雀チャンネル2</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong-2/logo.png" />
-</channel>
 <channel id="monogatari">
   <display-name>物語シリーズチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/monogatari/logo.png" />
@@ -301,14 +297,6 @@ The National League is open to only a handful of top professionals out of the va
 Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
 In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p615/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261222100000 +0000" stop="20261222170000 +0000" catchup-id="9Rg58jd3drHXAo">
-  <title>Daiwa Securities M League Mahjong Fighting Club x ABEMAS x BEAST x Pirates</title>
-  <desc>&quot;Take this enthusiasm outside&quot;
-The National League is open to only a handful of top professionals out of the vast number of mahjong players.
-Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
-In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p616/thumb001.png" />
 </programme>
 <programme channel="special-plus-7" start="20261222100000 +0000" stop="20261222220000 +0000" catchup-id="9HhvF6aTLCpweX">
   <title>Tokyo Ghoul:re #1~24 [1 week of free video]</title>
@@ -1972,11 +1960,6 @@ The deformed corpse of a young man was found in the desert, several days after h
   <title>Atashinchi #365-416 [Free video for 1 week]</title>
   <desc>Mizushima-san and her mother go shopping together. I noticed an over-the-counter shop near the entrance of the supermarket and rushed past it. “Once you see it, you want it,” my mother said. ``People just buy it because they think it&#x27;s convenient,&#x27;&#x27; Mizushima replied, and the two of them said, ``In the end, it&#x27;s a waste, isn&#x27;t it?&#x27;&#x27; Next, the two of them come to the vegetable section, look at the cabbage, and talk about how buying one cabbage would be too much. And then my mother asked Mizushima-san if she could give him half and half of the vegetables. When I suggested that, Mr. Mizushima replied that it would be more economical. The two of them start shopping while saying, &quot;Half of it.&quot;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-34_s1_p365/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261223030000 +0000" stop="20261223145000 +0000" catchup-id="B9BpYgrYMmn3d9">
-  <title>51st highest ranking match Round 4 [ABEMA Select]</title>
-  <desc>A battle to determine the highest ranking of the highest ranking professional organization in the mahjong world, the Japan Professional Mahjong Association.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/630-11_s10004_p4/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261223032000 +0000" stop="20261223044000 +0000" catchup-id="8xENhNZfJVD63R">
   <title>Three Meals of Meal Yamamura Edition #8</title>
@@ -6051,14 +6034,6 @@ Players will compete for the prize of 70 million yen and the prestige of their t
 In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p617/thumb001.png" />
 </programme>
-<programme channel="mahjong-2" start="20261224100000 +0000" stop="20261224170000 +0000" catchup-id="B2fq6DCxdRrJjq">
-  <title>Daiwa Securities M League JETS x Mahjong Fighting Club x BEAST x Pirates</title>
-  <desc>&quot;Take this enthusiasm outside&quot;
-The National League is open to only a handful of top professionals out of the vast number of mahjong players.
-Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
-In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p618/thumb001.png" />
-</programme>
 <programme channel="asia-drama-2" start="20261224101500 +0000" stop="20261224110500 +0000" catchup-id="9HhvCg1ADpRKzX">
   <title>Oh Ja Ryung Goes Episode 27</title>
   <desc>Mari suddenly bursts into Yeon-seok&#x27;s house. Ma-ri meets Gi-ja and Ki-young and confronts Yeon-seok about how long he&#x27;s been lying to her. Gi-ja is surprised to hear what the two are talking about, but quickly recovers and says that she doesn&#x27;t know if the baby in her stomach is Yeon-seok&#x27;s. Mari gets furious when she hears those words. Yeon-seok, who was watching the exchange between the two, couldn&#x27;t help but drag Mari out. Ma-ri says that she will never let him abandon her and her child to marry a rich girl, but Yeon-seok leaves, saying that even if they can&#x27;t get married, he won&#x27;t get back together with Ma-ri and that he will pay child support for the rest of his life. Inspired by Jae-ryeong&#x27;s late-night snack, Jae-ryeong starts selling tteokbokki at the park, but the sales don&#x27;t go as well as he had hoped and he gets a headache. Jae-ryeong happens to see Ja-ryeong and learns that he has been fired from the store.</desc>
@@ -9061,14 +9036,6 @@ The National League is open to only a handful of top professionals out of the va
 Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
 In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p619/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261225100000 +0000" stop="20261225170000 +0000" catchup-id="B2fq4hXjZnKqEo">
-  <title>Daiwa Securities M League JETS×ABEMAS×Phoenix×Raiden</title>
-  <desc>&quot;Take this enthusiasm outside&quot;
-The National League is open to only a handful of top professionals out of the vast number of mahjong players.
-Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
-In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p620/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261225100500 +0000" stop="20261225113500 +0000" catchup-id="9HhvCgK66cjs99">
   <title>Nobody Knows Episodes 1-2</title>
@@ -22723,14 +22690,6 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=3</desc>
   <title>Crayon Shin-chan #1216-1219 [Free video for 1 week]</title>
   <desc>Hiroshi decides to have a remote meeting (entertainment) with an important customer of his business partner from his home. Shinnosuke is told to be quiet, but he annoys Hiroshi by walking behind the screen and sticking his butt out.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-50_s1_p1216/thumb001.png" />
-</programme>
-<programme channel="mahjong-2" start="20261229115000 +0000" stop="20261229140000 +0000" catchup-id="9HhvEBvMLvwAMM">
-  <title>25th Sparrow King Tournament Day 4 [Extension]</title>
-  <desc>The highest title of the Japan Professional Mahjong Association.
-The pinnacle of this is the battle to decide the Sparrow King.
-
-After a long battle, four players who have obtained the right to challenge the current Sparrow King will compete for the title of &quot;Sparrow King.&quot;</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/69-75_s10001_p33/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261229115000 +0000" stop="20261229143000 +0000" catchup-id="8coojDPZHzx4eB">
   <title>[Re]SLS PARIS R2</title>
@@ -46237,7 +46196,7 @@ Using the experience gained in the natural field, such as streamers using sinkin
 </programme>
 <programme channel="asia-love-comedy" start="20270105150000 +0000" stop="20270105161000 +0000" catchup-id="9rFfEZqmVZEoEF">
   <title>The Prime Minister and I Episode 10</title>
-  <desc>ダジョンの帰りが遅いことを心配したユルはマンセと外で待っていたところ、カン課長と一緒だったことを知り複雑な気持ちになる。そんな中、カン課長に好きだと告白されるダジョン。ダジョンとカン課長の親密な光景を目の当たりにした高麗日報のピョン記者はユルとダジョンは契約結婚なのではないかと怪しむ。</desc>
+  <desc>Worried about Da-jung&#x27;s late return, Yul waits outside with Man-se, but she has mixed feelings when she learns that she was with Manager Kang. Meanwhile, Manager Kang confesses that he loves her. After witnessing the intimate scene between Da-jung and Chief Kang, Goryeo Ilbo reporter Byun suspects that Yul and Da-jung are in a contract marriage.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/91-38_s1_p10/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20270105150000 +0000" stop="20270105170000 +0000" catchup-id="9LvhW1coWRntrK">
@@ -46254,20 +46213,20 @@ In fact, Taizo&#x27;s store is scheduled to close its curtains at the end of the
 </programme>
 <programme channel="special-plus" start="20270105150000 +0000" stop="20270105170000 +0000" catchup-id="9xmekfVGJLMboV">
   <title>Time of chance #379~380</title>
-  <desc>【第11回　愛王決定戦】
-３年半ぶりに、愛の深い奴らが帰ってきた！！
-愛が枯渇した現代社会で生きる人々の悩みを、「愛のチカラ」で解消していく人気企画が待望の復活！
+  <desc>[11th Aiou deciding match]
+After three and a half years, our dear friends are back! !
+The long-awaited return of the popular project that uses the &quot;power of love&quot; to solve the problems of people living in a modern society where love has dried up!
  
-今回、立ち上がったのはチャンスの時間が誇る愛の伝道師・大悟。そして、愛の帝王・スピードワゴン小沢が帰還！
-愛の哲学者・アルコ&amp;ピース平子に加え、レインボーが参戦。
+This time, the person who stands up is Daigo, the evangelist of love who is proud of the chance time. And the king of love, Speedwagon Ozawa, returns!
+In addition to Philosophers of Love Arco and Peace Hirako, Rainbow is participating.
  
-1年告白し続けても振り向いてもらえない…結婚前にワンナイトは経験しておいた方がいい？など、
-切実な悩みに愛王たちが切り刻んで救いの手を差し伸べる。
-果たして、真の「愛王」の座を手にするのは誰なのか？
+Even if you keep confessing to him for a year, he still won&#x27;t turn you around... Should you have a one-night stand before getting married? etc.,
+The Aiou and his friends cut things up and offer a helping hand to people who are in dire trouble.
+Who will be the true king of love?
  
-千鳥MC「チャンスの時間」！ 身近にある、言われてみれば気になるクセ強めの疑問を取り上げたり、気になる若手芸人が対決したり、今後活躍するであろうニュースターを発掘していく番組！千鳥もこの番組に出る人も、またこの番組を観る人もチャンスをつかむための時間！
+Chidori MC “Time of Chance”! This is a program that takes up the quirky questions that are familiar to people around us, where young comedians we are interested in face off against each other, and where we discover new stars who will be active in the future! It&#x27;s time for Chidori, the people who appear on this program, and the people who watch this program to seize their opportunities!
 
-千鳥MC「チャンスの時間」！ 身近にある、言われてみれば気になるクセ強めの疑問を取り上げたり、気になる若手芸人が対決したり、今後活躍するであろうニュースターを発掘していく番組！千鳥もこの番組に出る人も、またこの番組を観る人もチャンスをつかむための時間！</desc>
+Chidori MC “Time of Chance”! This is a program that takes up the quirky questions that are familiar to people around us, where young comedians we are interested in face off against each other, and where we discover new stars who will be active in the future! It&#x27;s time for Chidori, the people who appear on this program, and the people who watch this program to seize their opportunities!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-979_s1_p379/thumb001.png" />
 </programme>
 <programme channel="drama-5" start="20270105150000 +0000" stop="20270105190000 +0000" catchup-id="8g5WvuLEPh6ywV">
@@ -46311,12 +46270,12 @@ You can watch by team, so you can enjoy watching in between or watching all at o
 </programme>
 <programme channel="asia-drama-2" start="20270105150500 +0000" stop="20270105163000 +0000" catchup-id="9rFfDMXWQFuvDu">
   <title>Sea God Episode 23</title>
-  <desc>チャン・ボゴが率いる武寧軍に敗れたヨンムンは李師道により投獄される。イ頭領はヨンムンを救うため、チャミ夫人に新羅への援軍要請を頼む。援軍要請の見返りで李師道から約束された塩田と渤海との交易権を手に入れたいチャミ夫人は提案を受け入れ、ヨンムンは釈放される。一方、戦に勝利したチャン・ボゴ、チョンニョン、ムチャンは軍中少将に任命され......。</desc>
+  <desc>Yongmun is defeated by the Muryeong army led by Jang Bogo and is imprisoned by Yi Shido. In order to save Young-moon, Chief Lee asks Mrs. Cha-mi to request reinforcements from Silla. Mrs. Cha-mi, who wants to obtain the trade rights to the salt fields and Balhae promised by Yi Si-do in return for the request for reinforcements, accepts the proposal, and Young-moon is released. Meanwhile, Jang Bo-go, Jeong-nyeong, and Moo-chan, who won the battle, are appointed as major generals.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-141_s1_p23/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20270105151000 +0000" stop="20270105163000 +0000" catchup-id="9FgXy14k92aP7M">
   <title>Star Lover Episode 3</title>
-  <desc>テソクの承諾を得て、長期休暇を取ったマリ。日本にしばらく滞在することになったマリと、マリの立場で本を書きたいチョルスは、一緒に街を歩き回り、マリの発した言葉をメモする。そんな中、テレビでマリとの熱愛報道を認めたハヨンが、マリの屋敷にやってくる。ハヨンからの質問に、マリは困惑する。チョルスが本の原稿をマリに見せる。マリからの指摘に、チョルスが反論し、二人は言い合いになる。</desc>
+  <desc>Mari takes a long vacation with Tae-seok&#x27;s consent. Mari, who will be staying in Japan for a while, and Cheol-soo, who wants to write a book in Mari&#x27;s shoes, walk around the city together and take notes on the words Mari says. Meanwhile, Ha-young, who confirmed the news about her love affair with Ma-ri on TV, comes to Ma-ri&#x27;s mansion. Mari is confused by Ha-young&#x27;s question. Cheol-soo shows the manuscript of the book to Ma-ri. Cheol-soo refutes Mari&#x27;s point, and the two get into an argument.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-47_s1_p3/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20270105152000 +0000" stop="20270105160000 +0000" catchup-id="9xmeiFVUz9GfeF">
@@ -46326,7 +46285,7 @@ You can watch by team, so you can enjoy watching in between or watching all at o
 </programme>
 <programme channel="asia-loveromance" start="20270105152000 +0000" stop="20270105162500 +0000" catchup-id="9rFfsFrn28nBMy">
   <title>Spring Waltz Episode 6</title>
-  <desc>ジェハはウニョンが、自分が探していたソ・ウニョンではないと知り愕然とする。ウニョンの死を確認したジェハはオーストリアに戻ろうとするが、イナの説得によってアルバムリリースとそれに伴う活動が終わるまでは韓国に残ることになる。決心をしたジェハの前に度々現れるウニョン。ジェハにはそんなウニョンがうとましくてしかたがない。一方でウニョンは、自分を探してコンクールを主催した事務局にまで訪ねてきたというジェハに会いに行く。</desc>
+  <desc>Jae-ha is shocked to learn that Eun-young is not the Seo Eun-young he was looking for. After confirming Eun-young&#x27;s death, Jae-ha tries to return to Austria, but with In-ha&#x27;s persuasion, he decides to stay in Korea until the album release and associated activities are finished. Eun-young often appears in front of Jae-ha, who has made up his mind. Jae-ha can&#x27;t help but admire Eun-young. Meanwhile, Eun-young goes to meet Jae-ha, who even visited the office that hosted the competition looking for her.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-198_s1_p6/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20270105153000 +0000" stop="20270105160000 +0000" catchup-id="9xmekfQNJLZAd5">
@@ -46341,8 +46300,8 @@ You can watch by team, so you can enjoy watching in between or watching all at o
 </programme>
 <programme channel="mahjong" start="20270105153200 +0000" stop="20270105170300 +0000" catchup-id="AkdcnHC1W4K3qy">
   <title>Mondo Mahjong Pro League 13/14 8th Meijin Match #6</title>
-  <desc>モンドTV麻雀プロリーグの3大タイトル戦のひとつ「名人戦」。選抜された百戦錬磨のベテランプロ(over50age)8名による、円熟の技と巧みな心理戦。それぞれの個性にあふれた戦術が、競技の枠を超えたドラマを生み出す。予選14戦(各自7戦)の、合計獲得ポイント上位4名が決勝進出!決勝はスコアー持越しなしの2戦勝負で争われ、『第8回名人戦』の覇者を決める!!優勝者には、麻雀プロリーグの最高タイトル戦、『王座決定戦』の出場権が与えられます。
-「予選第6戦」対局者:荒正義×小島武夫×新津潔×前原雄大 解説:森山茂和</desc>
+  <desc>&quot;Meijin-sen&quot; is one of the three major title matches of Mondo TV Mahjong Pro League. Mature techniques and skillful psychological warfare performed by 8 selected veteran professionals (over 50 years old). Each player&#x27;s unique tactics create a drama that goes beyond the boundaries of competition. The top 4 players with total points from 14 qualifying rounds (7 rounds each) will advance to the finals!The final will be a two-game match with no carryover of scores to determine the winner of the 8th Meijin Tournament!!The winner will be given the right to participate in the Mahjong Pro League&#x27;s highest title match, the Championship Tournament.
+&quot;Preliminary Round 6&quot; Players: Masayoshi Ara x Takeo Kojima x Kiyoshi Niitsu x Yudai Maehara Commentary: Shigekazu Moriyama</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/726-2_s8_p6/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20270105153500 +0000" stop="20270105180500 +0000" catchup-id="9xmek4KXYtUGoq">
@@ -46354,12 +46313,12 @@ In mid-term evaluations, some units received harsh criticism from producers, say
 </programme>
 <programme channel="chinese-drama" start="20270105154500 +0000" stop="20270105164000 +0000" catchup-id="9rFfu4m61nhk3q">
   <title>Save Your Heart~Don&#x27;t let go of my hand~ Episode 30</title>
-  <desc>南初は初主演の映画で一躍、人気女優に駆け上がる。マネージャーの光宗は南初に「今が大事な時期だ」と言い、恋愛より仕事を優先するよう説得する。そんな時、あるパーティー会場に「烈火の青春」のキャストが顔をそろえる。</desc>
+  <desc>Minami Hajime suddenly became a popular actress in her first leading role in a movie. Mitsumune, the manager, tells Minami Jatsu that ``Now is an important time,&#x27;&#x27; and persuades him to prioritize work over love. At that time, the cast of ``Recca no Seishun&#x27;&#x27; gathers at a party venue.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-234_s1_p30/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20270105155000 +0000" stop="20270105190000 +0000" catchup-id="9rFfCkZFFDK3Dq">
   <title>Red-light district swordsman episodes 6-8</title>
-  <desc>ジャチュルを殺した罪に問われたチョンソルは牢獄に入れられてしまう。そしてチョンソルを救いたいイェランは己の信念を捨て、偽りの報告をするのだった。そんな中ミョファは、接近していたキム内官に遊女であった過去を知られてしまう。また、謎に包まれていたミンの過去も徐々に明らかになっていき...。</desc>
+  <desc>Cheon Seol is accused of killing Jachul and ends up in prison. Ye Ran, who wants to save Jeong Seol, abandons his beliefs and makes a false report. Meanwhile, Myo-hwa&#x27;s past as a prostitute is revealed to Kim, who was close to her. Also, Min&#x27;s past, which had been shrouded in mystery, gradually becomes clear...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/743-22_s1_p6/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20270105160000 +0000" stop="20270105163000 +0000" catchup-id="9xmeiYpLjYnNes">
@@ -46445,7 +46404,7 @@ However, Hinomaru ends up coming to Odachi High School by mistake. There, he ask
 </programme>
 <programme channel="asia-loveromance" start="20270105162500 +0000" stop="20270105175000 +0000" catchup-id="9rFgY4YqFQkcS3">
   <title>I&#x27;m in the middle of saying goodbye Episode 9</title>
-  <desc>ジェグクの母親に会ったヨンウン。ジェグクとつきあうのであれば自分を説得するようにと言われ悩んでしまう。努力の末にジェグクの実家へ招待されるが、歓迎の意味で呼ばれたわけではないと気付きショックを受ける。またヨンウンの両親にもジェグクを紹介するが、スワンの弟だということで猛反対される。一方スホはミスクの看病のために退職願を出す。驚いたミンギョンがスホの家に行くが、2人でいる姿をミスクに見られ...</desc>
+  <desc>Young-eun meets Jae-guk&#x27;s mother. If she wants to go out with Jae-guk, she is told that she has to convince him, which makes her worry. After much effort, she is invited to Jae-guk&#x27;s parents&#x27; house, but is shocked to realize that she was not invited to welcome him. He also introduces Jae-guk to Young-eun&#x27;s parents, but they strongly object because he is Soo-wan&#x27;s younger brother. Meanwhile, Su-ho submits his resignation to take care of Mi-sook. Surprised, Min-kyung goes to Su-ho&#x27;s house, but Mi-sook sees them together...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-344_s1_p9/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20270105163000 +0000" stop="20270105170000 +0000" catchup-id="9xmekfHtwd5buH">
@@ -46463,17 +46422,17 @@ Which artist will win the prestigious Grand Prize?</desc>
 </programme>
 <programme channel="asia-drama-2" start="20270105163000 +0000" stop="20270105175000 +0000" catchup-id="9rFfFUcR98BEp7">
   <title>Green Spring in the Distance Final Episode</title>
-  <desc>課題のコンセプトは明るくて情熱的な青春にするべきだと主張するジュンと、現実的な青春を表現したほうがいいと言うスヒョン。2人の意見は対立するが結局、両方のコンセプトを混ぜることにする。けんかをしながらも、ジュンとスヒョンは2人で台本を作成する。そしてヘユンに協力してもらい、撮影する。ジュンたちの班は無事に課題の発表を終えるが、ソビンがもう1つ見てもらいたいものがあると言い、ある映像を流す。</desc>
+  <desc>Jun insists that the concept of the assignment should be a bright and passionate youth, and Soo-hyun says it would be better to express a realistic youth. The two have conflicting opinions, but in the end they decide to mix both concepts together. Even though they fight, Jun and Soo-hyun create a script together. Then, with Hae-yoon&#x27;s help, they take a picture. Jun and his team successfully finish presenting their assignments, but So-bin says there is one more thing he wants them to see and plays a video.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-151_s1_p12/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20270105163000 +0000" stop="20270105183000 +0000" catchup-id="9FgYdokoNJYpBR">
   <title>paradise</title>
-  <desc>刑務所から出所したばかりの女の人が汽車で偶然にチラシを見つける。そのチラシに乗っている「楽園」と言う島を探しに見通しもつけずに船に乗る。船で出会った男の人(学校の先生)の助力で島の学校給食所で就職し、そこの仲間との間に感情のもつれが生じるけど、昔自分が刑務所に入った同じ事故を起こす少女を現場から救い出して自分は火の中に包まれることになる。彼らの事由は何だろう。また彼らにとって楽園は果たして何だろう。</desc>
+  <desc>A woman who has just been released from prison happens to find a flyer on the train. Without a clear view, he boards a boat in search of the island called &quot;Paradise&quot; mentioned on the flyer. With the help of a man (a school teacher) he met on the ship, he gets a job at a school cafeteria on the island, and there is a tangle of emotions between him and his friends there, but when he saves a girl from the scene of the same accident that landed him in prison, he ends up engulfed in flames. What are their reasons? And what exactly is paradise for them?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-243_s0_p4/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20270105164000 +0000" stop="20270105183000 +0000" catchup-id="9rFgZsT9F4gB7u">
   <title>Legend of Shooting Heroes Episodes 26-27</title>
-  <desc>「伯父上、船です！」――筏の上の欧陽鋒（おうよう・ほう）と海中の郭靖（かく・せい）が死闘を繰り広げていたその時、欧陽克（おうよう・こく）が叫んだ。助かったと安堵したのも束の間、船の主は完顔洪烈（わんやん・こうれつ）ではないか。側に控えていた梁子翁（りょう・しおう）が、早速、郭靖に挑みかかり…。</desc>
+  <desc>``Uncle, it&#x27;s a boat!&#x27;&#x27; Ouyang Feng on the raft and Guo Jing in the sea were fighting to the death, when Ouyang Ke shouted. I was relieved that I had survived, but for a moment I realized that the owner of the ship was Wanyan Koretsu. Liang Zhiou, who was standing by his side, immediately challenges Guo Jing...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/216-54_s1_p26/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20270105165100 +0000" stop="20270105190000 +0000" catchup-id="Akdcm4zcTTpE8X">
@@ -46530,8 +46489,8 @@ This type of fishing allows you to enjoy detailed tactics with squid using simpl
 </programme>
 <programme channel="mahjong" start="20270105170300 +0000" stop="20270105200300 +0000" catchup-id="AkdcnamrTtvP59">
   <title>Mondo Mahjong Pro League 13/14 8th Meijin Match #7,8</title>
-  <desc>モンドTV麻雀プロリーグの3大タイトル戦のひとつ「名人戦」。選抜された百戦錬磨のベテランプロ(over50age)8名による、円熟の技と巧みな心理戦。それぞれの個性にあふれた戦術が、競技の枠を超えたドラマを生み出す。予選14戦(各自7戦)の、合計獲得ポイント上位4名が決勝進出!決勝はスコアー持越しなしの2戦勝負で争われ、『第8回名人戦』の覇者を決める!!優勝者には、麻雀プロリーグの最高タイトル戦、『王座決定戦』の出場権が与えられます。
-「予選第7戦」対局者:金子正輝×近藤誠一×新津潔×前原雄大 解説:土田浩翔</desc>
+  <desc>&quot;Meijin-sen&quot; is one of the three major title matches of Mondo TV Mahjong Pro League. Mature techniques and skillful psychological warfare performed by 8 selected veteran professionals (over 50 years old). Each player&#x27;s unique tactics create a drama that goes beyond the boundaries of competition. The top 4 players with total points from 14 qualifying rounds (7 rounds each) will advance to the finals!The final will be a two-game match with no carryover of scores to determine the winner of the 8th Meijin Tournament!!The winner will be given the right to participate in the Mahjong Pro League&#x27;s highest title match, the Championship Tournament.
+&quot;Preliminary Round 7&quot; Players: Masaki Kaneko x Seiichi Kondo x Kiyoshi Niitsu x Yudai Maehara Commentary: Hiroto Tsuchida</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/726-2_s8_p7/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20270105170500 +0000" stop="20270105173500 +0000" catchup-id="ArtqsEyFecYrGF">
@@ -46579,12 +46538,12 @@ In this episode, BES talks about the lyrics of &quot;The Process&quot; (LYRIC).<
 </programme>
 <programme channel="asia-loveromance" start="20270105175000 +0000" stop="20270105193500 +0000" catchup-id="9rFhCsEtUgj3W7">
   <title>The World of Couples Episodes 12-13</title>
-  <desc>ソヌ(キム・ヒエ)の異常な行動に怖くなったジュニョンは、父親に電話をする。ソヌはジュニョンに父親の浮気相手に子供ができたことを話し、二人で暮らそうと言うが、ジュニョンからは衝撃的な返事が返ってくる。一方、ソヌに暴力を振るったテオ(パク・ヘジュン)は、示談にするために離婚届にサインをしダギョンと一緒に街を出る。そして、息子とカフェにいたソヌは、お腹の大きいダギョンを車で迎えに来たテオを見かける。</desc>
+  <desc>Joon-young is frightened by Sun-woo&#x27;s (Kim Hee-ae) strange behavior and calls his father. Sun-woo tells Joon-young that she had a child with the person her father had an affair with, and suggests that they live together, but Joon-young gives a shocking reply. Meanwhile, Tae-oh (Park Hae-joon), who was violent towards Sun-woo, signs divorce papers and leaves town with Da-kyung to settle the matter. Sun-woo, who was at a cafe with his son, sees Tae-oh, who has come to pick up Da-kyung, who has a big belly, in his car.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-1_s1_p12/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20270105175000 +0000" stop="20270105203500 +0000" catchup-id="9rFfDf7rFGbjyh">
   <title>My heart is a rain of flowers Episodes 86-89</title>
-  <desc>コンニムの肩にやけどの跡があるのを見て、イルランはコンニムこそがヨニの実の娘なのではないかと疑い始める。ヨニはソナが死の間際に言った、ゲオクの財布の写真のことを警察に訴え、警察も財布を捜し始める。しかしイルランは財布の中のスンジェの写真を、別人のものに取り替えてしまう。そんな中、イルランはギスンからコンニムの赤ちゃん時代の肌着の刺繍のことを聞き、気になってならなくなり...。</desc>
+  <desc>Seeing the burn marks on Gong-nim&#x27;s shoulder, Il-ran begins to suspect that Gong-nim is Yeon-ni&#x27;s biological daughter. Yeon-hee complains to the police about the photo of Ge-ok&#x27;s wallet that Sun-ah told her about before she died, and the police also begin searching for the wallet. However, Il-ran replaces Seung-jae&#x27;s photo in her wallet with another person&#x27;s photo. Meanwhile, Il-ran hears from Gi-sung about the embroidery on Gong-nim&#x27;s underwear when she was a baby, and she can&#x27;t help but wonder about it...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-51_s1_p86/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20270105180000 +0000" stop="20270105183000 +0000" catchup-id="9xmehdqvBBRiFq">
@@ -46641,7 +46600,7 @@ In this town where a mysterious sphere called &quot;Glass Sun&quot; floats in th
 </programme>
 <programme channel="chinese-drama" start="20270105183000 +0000" stop="20270105201500 +0000" catchup-id="9rFfEZeskMLeCw">
   <title>As Empress Liu commands Episodes 29-30</title>
-  <desc>西玥（せいげつ）国の国主・黎遠（れい･えん）が送り込んだ間者は誰なのかと尋問され、捕らわれた兵は自ら命を絶った。手がかりは失われてしまったが、魚長崖（ぎょ・ちょうがい）には確信が。彼は“あの女”に直接問い質す決心を固めるのだった。一方、段雲嶂（だん・うんしょう）は、劉金鳳（りゅう・きんぽう）に促され、西玥の使者が起こした騒動について、民に謝罪することに。陛下直々の謝罪に対し、民の反応は…。</desc>
+  <desc>The captured soldier took his own life after being interrogated as to who the interloper sent by Rei-en, the ruler of Seigetsu Province, was. The clues have been lost, but Gyo Chogai is certain. He decides to question &quot;that woman&quot; directly. Meanwhile, Duan Yunsho, urged by Liu Jinfeng, decides to apologize to the people for the commotion caused by the emissary from Xihui. How did the people react to His Majesty&#x27;s personal apology?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/216-52_s1_p29/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20270105183000 +0000" stop="20270105222000 +0000" catchup-id="9FgXyJeb6sBiLX">
@@ -46683,12 +46642,12 @@ Visiting fishing ponds on the outskirts of the capital, Bangkok, can be enjoyed 
 </programme>
 <programme channel="drama" start="20270105190000 +0000" stop="20270105210500 +0000" catchup-id="8g5Xc19JSGyv9m">
   <title>Judah [R15+]</title>
-  <desc>ある「裏切り」から自身の弱さを嫌悪した女子高生の絵里香。彼女は、欲望渦巻くキャバクラの世界に飛び込み、胡桃という名でのし上がっていく。No.1キャバクラ嬢として君臨してもなお、男達を操り、大金を稼ぎ続ける絵里香の心に潜む、誰にも見せられぬ怖れと孤独。ゴールの見えぬ野望に向かって走り続ける彼女が、たどり着いたところとは?</desc>
+  <desc>Erika is a high school girl who hates her own weakness due to a certain &quot;betrayal.&quot; She plunges into the world of cabaret clubs, where desires swirl, and rises through the ranks under the name Kurumi. Even though she reigns as the No. 1 hostess at a cabaret club, Erika continues to manipulate men and earn a lot of money.The fear and loneliness that she cannot show to anyone is hidden in her heart. As she continues to run toward her unseen goal, where did she end up?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/122-42_s0_p1/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20270105190000 +0000" stop="20270105213500 +0000" catchup-id="9rFfsZFJUVHUHu">
   <title>Shinyi - Shinyi - Episodes 8-9 [Starring Lee Min-ho]</title>
-  <desc>キ・チョルにより謀反の濡れ衣を着せられ、捕らえられるヨン。牢獄に入れられたヨンは、毒で苦しむ慶昌君を楽にさせようと刺したこと、それをウンスに責められたことを思い出し、苦しむ。一方、ウンスはヨンを助けるため、キ・チョルと取引をすることに。そんなウンスにキ・チョルは、心をくれるならヨンを助けると話す。</desc>
+  <desc>Yeon is falsely accused of treason and captured by Ki Chul. Yeon, who is in prison, is distressed as she remembers that she stabbed Kyeong-chang to relieve his suffering from the poison, and that Eun-soo blamed him for it. Meanwhile, Eun Soo decides to make a deal with Ki Chul to help Yeon. Ki Chul tells Eun Soo that he will help Yeon if she gives him her heart.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-16_s0_p8/thumb001.png" />
 </programme>
 <programme channel="00s-anime-1" start="20270105190000 +0000" stop="20270105220000 +0000" catchup-id="9QBhFJrJR4cYQ7">
@@ -46708,7 +46667,7 @@ Visiting fishing ponds on the outskirts of the capital, Bangkok, can be enjoyed 
 </programme>
 <programme channel="abema-anime" start="20270105190000 +0000" stop="20270105230000 +0000" catchup-id="9HnM92AwHhqoVq">
   <title>Mushoku Tensei ~If you go to another world, you&#x27;ll get serious~ #13~20 [1 week of free videos]</title>
-  <desc>行方知れずのルーデウスたちを探していたロキシー。彼の父・パウロの知り合いであるエリナリーゼ、タルハンドと共にウェンポートにやってきたロキシーは、手がかりを探す中で、悪名高いデッドエンドの噂を耳にする。一方、ルーデウスたちは密輸組織のガルスと取引し、アジトにいる奴隷を解放することを条件に念願のミリス大陸へ渡るのだが……。</desc>
+  <desc>Roxy was searching for Rudeus and his friends who were missing. Roxy comes to Wenport with Elinalise and Talhand, acquaintances of Paul&#x27;s father, and while searching for clues, she hears rumors about the infamous Dead End. Meanwhile, Rudeus and his friends make a deal with Gallus, a smuggling organization, and travel to the continent of Milis on the condition that they free the slaves in their hideout, but...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/149-11_s1_p13/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20270105190000 +0000" stop="20270105230000 +0000" catchup-id="AkddRsgfgjnfCb">
@@ -46725,8 +46684,8 @@ A young woman cuts her wrist in her apartment room.</desc>
 </programme>
 <programme channel="family-anime-1" start="20270105190000 +0000" stop="20270105230000 +0000" catchup-id="9xmekfzm1JXmRZ">
   <title>Sergeant Keroro 6th season #300-307 [1 week of free video]</title>
-  <desc>「オノノ 幻のケロン兵 であります」
-日向家に泥棒が入った?! ケロロたちは犯人がケロン人らしいと突き止めるのだが…。日向家に侵入したのは何者なのか？</desc>
+  <desc>&quot;Onono, I&#x27;m the phantom Keron soldier.&quot;
+A thief broke into the Hyuga house?! Keroro and his friends find out that the culprit seems to be a Keronian, but... Who was it that broke into the Hinata family?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-49_s6_p44/thumb001.png" />
 </programme>
 <programme channel="sponge-bob" start="20270105190000 +0000" stop="20270105230000 +0000" catchup-id="9xmejTyeeVypC7">
@@ -46753,7 +46712,7 @@ Born as a cute little girl, Nefertima (nicknamed Nema), she seemed to be loved b
 </programme>
 <programme channel="asia-drama" start="20270105190500 +0000" stop="20270105222500 +0000" catchup-id="9xmeh3KUCqpfpB">
   <title>My Healing Love ~For me who will shine tomorrow~ Episodes 1-4 [Daily changes]</title>
-  <desc>チウはバイトを掛け持ちし、夫ワンスンの家族との別居にこぎつける。ぐうたらな夫に代わり、忙しく働いてきたチウだったが、家の契約の日、ワンスンが交通事故を起こしてしまう。高額な弁償を要求する車の持ち主との仲裁に入ったのは、掘削機の試験会場で出会ったジンユだった。</desc>
+  <desc>Chiu works part-time and ends up living separately from her husband Wan-seung&#x27;s family. Chi-woo has been busy working in place of her lazy husband, but on the day the house contract is signed, Wan-seung gets into a traffic accident. It was Jin-yu, whom he met at an excavator test site, who intervened with the car owner who demanded a large amount of compensation.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-71_s1_p1/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20270105191000 +0000" stop="20270105202500 +0000" catchup-id="9xmekfGwEK8xDu">
@@ -46763,7 +46722,7 @@ Born as a cute little girl, Nefertima (nicknamed Nema), she seemed to be loved b
 </programme>
 <programme channel="njpw" start="20270105191500 +0000" stop="20270105202000 +0000" catchup-id="9xmek4e6C6e8wH">
   <title>Wolf Aron / Volchin Oleg [Notable Player]</title>
-  <desc>第7試合 スペシャルシングルマッチ ウルフアロン vs ドン・ファレ | 2026/5/3 レスリングどんたく 2026 福岡・福岡国際センター</desc>
+  <desc>Match 7 Special Singles Match Wolf Aron vs. Don Fare | 2026/5/3 Wrestling Dontaku 2026 Fukuoka/Fukuoka International Center</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1864166006871747652/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20270105192000 +0000" stop="20270105202000 +0000" catchup-id="AkdcjFkXwhppkF">
@@ -46773,7 +46732,7 @@ Born as a cute little girl, Nefertima (nicknamed Nema), she seemed to be loved b
 </programme>
 <programme channel="asia-loveromance" start="20270105193500 +0000" stop="20270105214000 +0000" catchup-id="9rFfCkkZkhR5X5">
   <title>The Trap of Youth Episodes 1-2 [Daily changes]</title>
-  <desc>ユニは会長秘書として働く平凡なOL。ある日、会長室を訪れた会長の姪ヨンジュは、社員のドンウと結婚させてほしいと会長に頼み込む。しかし、財産目当ての結婚を疑うノ会長とヨンジュの母は、結婚に反対していた。一方、ヨンジュに関係を終わりにしたいと告げるドンウ。しかし、ヨンジュは絶対に認めようとしない。そんな時、ユニは娘のヘリムとドンウの実家に行くため、ドンウと会う。</desc>
+  <desc>Uni is an ordinary office lady who works as the chairman&#x27;s secretary. One day, the chairman&#x27;s niece Young-joo visits the chairman&#x27;s office and begs the chairman to let her marry Dong-woo, an employee. However, Chairman Noh and Young-joo&#x27;s mother, who are suspicious of the marriage for wealth, are against the marriage. Meanwhile, Dong-woo tells Young-joo that he wants to end their relationship. However, Young-joo will never admit it. At that time, Yoon-hee meets Dong-woo to go to his daughter Hye-rim and Dong-woo&#x27;s parents&#x27; house.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-185_s1_p1/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20270105200000 +0000" stop="20270105210000 +0000" catchup-id="DGzwUMi55NWoCs">
@@ -46810,13 +46769,13 @@ Visit Thailand&#x27;s most famous fishing pond, a huge pond surrounded by bungal
 </programme>
 <programme channel="mahjong" start="20270105200300 +0000" stop="20270105214500 +0000" catchup-id="AkddTPTuhAtp9D">
   <title>Mondo Mahjong Pro League 13/14 8th Meijin Match #9</title>
-  <desc>モンドTV麻雀プロリーグの3大タイトル戦のひとつ「名人戦」。選抜された百戦錬磨のベテランプロ(over50age)8名による、円熟の技と巧みな心理戦。それぞれの個性にあふれた戦術が、競技の枠を超えたドラマを生み出す。予選14戦(各自7戦)の、合計獲得ポイント上位4名が決勝進出!決勝はスコアー持越しなしの2戦勝負で争われ、『第8回名人戦』の覇者を決める!!優勝者には、麻雀プロリーグの最高タイトル戦、『王座決定戦』の出場権が与えられます。
-「予選第9戦」対局者:荒正義×金子正輝×小島武夫×近藤誠一</desc>
+  <desc>&quot;Meijin-sen&quot; is one of the three major title matches of Mondo TV Mahjong Pro League. Mature techniques and skillful psychological warfare performed by 8 selected veteran professionals (over 50 years old). Each player&#x27;s unique tactics create a drama that goes beyond the boundaries of competition. The top 4 players with total points from 14 qualifying rounds (7 rounds each) will advance to the finals!The final will be a two-game match with no carryover of scores to determine the winner of the 8th Meijin Tournament!!The winner will be given the right to participate in the Mahjong Pro League&#x27;s highest title match, the Championship Tournament.
+“Qualifying Round 9” Players: Masayoshi Ara x Masaki Kaneko x Takeo Kojima x Seiichi Kondo</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/726-2_s8_p9/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20270105201500 +0000" stop="20270105230000 +0000" catchup-id="9rFfFArtioJrjq">
   <title>Great Qin Empire Episodes 25-27</title>
-  <desc>太子・駟の暴行に激怒し朝廷に押し掛けた農民らに、衛鞅は新法に従うことを発表する。太子は成人前だったため、新法の規定に従い体刑は免除されるが処分すること、勤勉な農民への恩賞、そして後見役・嬴虔を鼻そぎの刑に処するなど、騒ぎに関わった者全てを公平に処罰することが伝えられる。衛鞅への信頼が強くなった農民らは村へと戻っていった。一方、神農山を訪れた渠梁は、墨家の第二代総師・禽滑厘と対面し、改革への和解が成立した。</desc>
+  <desc>In response to the farmers who were enraged by the violence of the crown prince, Tsang, and stormed the imperial court, Wei-kun announced that he would comply with the new law. Because the prince was not yet an adult, he was exempted from corporal punishment in accordance with the new law, but was told that all those involved in the commotion would be punished fairly, including giving rewards to hard-working farmers, and having his guardian, Yinggen, punished by having his nose cut. The farmers returned to their villages as their trust in Emo became stronger. Meanwhile, Yuliang, who visited Shennong Mountain, met with the second master of the Mo family, Toliang, and an agreement was reached for reform.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/91-68_s1_p25/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20270105201500 +0000" stop="20270105234500 +0000" catchup-id="8conLs9MdYJBGT">
@@ -46840,7 +46799,7 @@ Top student swimmers gather!!</desc>
 </programme>
 <programme channel="k-world" start="20270105202500 +0000" stop="20270105223500 +0000" catchup-id="9xmekfXDEAgego">
   <title>[Exclusive Distribution] Love War #5</title>
-  <desc>条件ばかりを気にする弁護士の彼氏の態度に出演陣が怒りを爆発させ、愛よりも経済的基準を優先する恋人の正直な姿と、それに伴い巻き起こる葛藤を検証する。</desc>
+  <desc>The cast explodes with anger at the attitude of a lawyer boyfriend who is only concerned about the conditions, and examines the honest side of a lover who prioritizes economic standards over love, and the conflicts that arise as a result.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/367-15_s1_p5/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20270105203000 +0000" stop="20270105220000 +0000" catchup-id="AkddPkC1r5uogs">
@@ -46850,7 +46809,7 @@ Top student swimmers gather!!</desc>
 </programme>
 <programme channel="asia-drama-2" start="20270105203500 +0000" stop="20270105211000 +0000" catchup-id="8g5Wvu9PYNZqJw">
   <title>Jay the Witch Next Door Episodes 1-2 [Today&#x27;s Recommendations! ]</title>
-  <desc>最強のメイク技術を持つビューティークリエーター、ソ・ジェイ(パク・ジヨン)。通称「隣の魔女ジェイ」と呼ばれ、若者の間で人気を博している。そんなジェイはいつものようにライバル、オ・オヨン(コ・ソンミン)のコスメを批判すると同時に、無名に等しい企業ユアトーンのグリッターを紹介。一方、ユアトーン代表のイ・ウビン(イ・テソン)は一向に売れない自身の商品に頭を悩ませていた。そんな中、母親のクレジットカードで買い取ることを決意したウビンの目の前に多くの女性が殺到。ウビンはジェイの配信のおかげで完売したことを知り、直接感謝の気持ちを伝えに行く。しかしジェイからストーカー扱いをされてしまい...。</desc>
+  <desc>Seo Jae (Park Ji Young) is a beauty creator with the best makeup skills. He is popularly known as ``Jay the Witch Next Door&#x27;&#x27; and is popular among young people. As usual, Jay criticizes the cosmetics of his rival, Oh Oh Young (Ko Sung Min), and at the same time introduces glitter from a virtually unknown company, Your Tone. Meanwhile, Yourtone CEO Lee Woo Bin (Lee Tae Sung) is worried about his products that are not selling at all. Meanwhile, many women rush in front of Woo Bin, who decides to buy it with his mother&#x27;s credit card. Woo Bin learns that it was sold out thanks to Jay&#x27;s stream, and goes to express his gratitude in person. However, Jay treats her like a stalker...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-57_s1_p1/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20270105204000 +0000" stop="20270105222500 +0000" catchup-id="9xmekxvGMaL7Qj">
@@ -46903,27 +46862,27 @@ Before Kobayashi-san&#x27;s eyes, the dragon transformed into a beautiful girl w
 </programme>
 <programme channel="drama" start="20270105210500 +0000" stop="20270105220000 +0000" catchup-id="8g5YGoqMfYxMDq">
   <title>Hitoshi Tadano (2007) Episode 8 [Free 2 days]</title>
-  <desc>肌が美しくなると女性の間で評判の“サクラローション”で有名なエステサロン「サクラ」。だが、「サクラ」にはここ数日、店舗拡張のためのプロモーションイベントの中止を要求する脅迫が相次いでいた。このままイベントが中止にでもなれば、広告宣伝を請け負う電王堂にも大きなダメージになりかねない。一連の行為が「サクラ」内部の者によるものと見た黒川会長(梅宮辰夫)は、イベントを無事成功させるため、只野(高橋克典)に潜入調査を命じるが...。</desc>
+  <desc>Sakura is a beauty salon that is famous for its Sakura Lotion, which is popular among women for making their skin beautiful. However, over the past few days, Sakura has received a series of threats demanding the cancellation of promotional events for store expansion. If the event continues to be canceled, it could cause great damage to Den-O-do, which is responsible for advertising. Chairman Kurokawa (Tatsuo Umemiya), who believes that the series of acts was committed by someone inside Sakura, orders Tadano (Katsunori Takahashi) to conduct an undercover investigation in order to ensure the event is a success.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-17rmrd-czaku_s0_p8/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20270105211000 +0000" stop="20270105220000 +0000" catchup-id="9rFfDxY6SEUnKq">
   <title>Rich Man&#x27;s Son Episode 1 [Today&#x27;s Top Picks! ]</title>
-  <desc>ヨンハのアルバイト先に、2年前に喧嘩別れした元彼のグァンジェが彼女を連れて現れる。ヨンハは、冷静に接客しようとするが、動揺を隠せずミスをしてしまい、ブランドバッグを自腹で弁償するはめになる。その上、アルバイトもクビになってしまい...。一方、姉のギョンハはヨンとのデート中に母親からの電話が何度も鳴り、仕事中だと嘘をつく。</desc>
+  <desc>At Yong-ha&#x27;s part-time job, Gwang-jae, her ex-boyfriend with whom she broke up two years ago, shows up with her.ヨンハは、冷静に接客しようとするが、動揺を隠せずミスをしてしまい、ブランドバッグを自腹で弁償するはめになる。 On top of that, I got fired from my part-time job... Meanwhile, while Kyung Ha is on a date with Yeon, her mother&#x27;s phone rings many times and she lies that she is at work.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-34_s1_p1/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20270105213500 +0000" stop="20270105230000 +0000" catchup-id="9rFgYMwMhmFuMy">
   <title>A tree with deep roots - King Sejong&#x27;s oath - Episode 21</title>
-  <desc>チョン・ギジュンは、解例印刷の密命を受けたのが女官たちだと気付く。一方、密本(ミルボン)内部でもイ・シンジョクを中心に、広平大君(クァンピョンデグン)の殺害に動揺を見せ始め、イ・ドもその密本の内部分裂に感づく。イ・ドは、重臣らを集めて文字の頒布とともに、密本を公認する代わりに密本であることを名乗り出るよう申し渡す。そんな中、ソイたちは新しい文字を民間に浸透させてゆくが、密本の手に落ちてしまう。</desc>
+  <desc>Jeong Ki-joon realizes that the ladies were the ones who received the secret order to print the explanations. Meanwhile, within Milbon, people around Lee Shin-jok begin to show agitation over the murder of Gwangpyeong Dae-geun, and Lee Do also notices the internal divisions within Milbon. Lee Do gathers his senior ministers, distributes letters, and asks them to identify themselves as secret copies in exchange for official recognition of the secret copies. Meanwhile, Soi and his friends try to infiltrate the new writing into the civilian world, but it falls into the hands of a secret book.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-92_s1_p21/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20270105214000 +0000" stop="20270105230000 +0000" catchup-id="9rFfsZScyyPWb9">
   <title>When a man loves episode 7</title>
-  <desc>そっと指輪を見せるミドの姿にテサンは安堵と喜びを隠せない。2人は他の社員には内緒で社内恋愛をしながら愛を育むことになる。またジェヒは兄チャンヒが殺人犯だと知りショックを受ける。一方、テサンの叔父ペチュに母親を捜す資金を要求されたものの、テサンは冷たくあしらう。ミドは気分を害したテサンをデートに誘って気晴らしをさせることに。デートのあと書店でロマンティックなムードに浸る2人の元に、ピンクの靴を渡しにジェヒが訪れるが...</desc>
+  <desc>Tae-san can&#x27;t hide his relief and joy when he sees Mi-do gently showing him the ring. The two develop a love affair while having an office romance secretly from other employees. Jae-hee is also shocked to learn that her brother Chan-hee is a murderer. Meanwhile, Tae-san&#x27;s uncle Bae-chu asks for funds to search for his mother, but Tae-san treats him coldly. Mi-do takes the upset Tae-san out on a date to distract him. After their date, the two are in a romantic mood at a bookstore, when Jae-hee comes to give them pink shoes...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-302_s1_p7/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20270105214000 +0000" stop="20270105232500 +0000" catchup-id="9rFfEsS7LZvcz3">
   <title>National Representative Wife ~The Brilliant Story of Gangnam Struggles~ Episodes 118-120</title>
-  <desc>チョヒとナムグは新居を探しに不動産店に行くが今の予算では厳しいと告げられる。ジェミンの母親にボリが呼び出されたと知ったベスは、ナムグと共に話し合いの場へ行くことに。その光景を見たソックは怪しんで尾行する。</desc>
+  <desc>Cho-hee and Nam-gu go to a real estate store to look for a new home, but are told that their current budget is tight. When Beth learns that Bo-ri has been summoned by Jae-min&#x27;s mother, she and Nam-gu go to the meeting. Seeing this scene, Sock becomes suspicious and follows him.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-76_s1_p118/thumb001.png" />
 </programme>
 <programme channel="mahjong" start="20270105214500 +0000" stop="20270105225000 +0000" catchup-id="Akdci32guVruCB">
@@ -46940,7 +46899,7 @@ Masatoshi Sarukawa, Takaharu Tai, Susumu Fujita, Sho Shiratori</desc>
 </programme>
 <programme channel="asia-drama-2" start="20270105220000 +0000" stop="20270105225000 +0000" catchup-id="9rFfFnCkz8s4Zu">
   <title>The flowers of love have bloomed ~The two are on patrol~ Episode 5 [Broadcast every weekday morning at 7am]</title>
-  <desc>スヒョクがスタジオで撮影をしているところにクライアントが現れ文句を言い出す。一方的に料金を支払わないと言われ途方に暮れるスヒョクだったが、ボラがこっそりドヒョンに連絡すると...。一方、ギョンアのスマホを盗もうとしたヒョンスを追いかけるグンファとテジン。テジンはあろうことかヒョンスをかばおうとする甥のヘチャンまで一緒に逮捕してしまい姉ヒジンの激怒を招くことに。</desc>
+  <desc>While Soo-hyuk is filming at the studio, a client shows up and starts complaining. Soo-hyuk is at a loss when he is told that he will not pay the fee, but when Bora secretly contacts Do-hyun... Meanwhile, Gunhwa and Taejin chase Hyunsu who tried to steal Kyungah&#x27;s smartphone. As expected, Tae-jin even arrests his nephew Hae-chan, who is trying to protect Hyun-soo, which infuriates his older sister Hee-jin.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-45_s1_p5/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20270105220000 +0000" stop="20270105230000 +0000" catchup-id="91MzFABmey8Tou">
@@ -46996,7 +46955,7 @@ The trees are flooded and covered. Even if you can hit the lure, the line will g
 </programme>
 <programme channel="asia-drama-4" start="20270105222000 +0000" stop="20270105230000 +0000" catchup-id="9FgYe7LeL9A9Qb">
   <title>The Man Is Hateful Episode 9 [Today&#x27;s Top Picks! ]</title>
-  <desc>ヨンミは、ファン専務が姑・ユン女史の看病のために、家の出入りし続けることを気に食わなく思っていた。さらに、ユン女史がファン専務を家に呼ぶためにわざと仮病を使っているのでは…？と推測し…。</desc>
+  <desc>Young-mi doesn&#x27;t like that Managing Director Hwang keeps coming in and out of the house to take care of her mother-in-law, Ms. Yoon. Furthermore, I wonder if Ms. Yoon is intentionally pretending to be sick in order to invite Managing Director Hwang home...? I guess...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/482-219_s1_p9/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20270105222500 +0000" stop="20270105230000 +0000" catchup-id="8g5WydER7UnKiw">
@@ -47017,18 +46976,18 @@ Tsuyoshi Akimoto meets Buchigire Ujihara and Sakamoto for the first time! The me
 </programme>
 <programme channel="k-world" start="20270105223500 +0000" stop="20270106002500 +0000" catchup-id="9xmekg86o2cMvf">
   <title>Three meals a day fishing village edition 3 #11</title>
-  <desc>最後の晩餐に鯛を釣りたいエリックだったが、鯛は釣れずにイイダコばかり。イイダコは酢みそで!エリックは他の2人の手も借りて、酢豚と麻婆豆腐、ムール貝のスープを完成。その夜はソジニーの願いをかなえるべく、翌朝の豚クッパのためにスープの仕込みも。翌日は収穫した大根と白菜を、今までのお礼に島の人々へ渡す。最後に担々麺とミルフィーユ鍋を味わった3人は記念写真を撮り、ソジンが操縦する船で島を離れる。</desc>
+  <desc>Eric wanted to fish for sea bream for his last supper, but he couldn&#x27;t catch any sea bream and instead caught only octopus. Great octopus with vinegar miso! With the help of two others, Eric completed soup with sweet and sour pork, mapo tofu, and mussels. That night, in order to make Sojiny&#x27;s wish come true, he also prepares soup for pork soup the next morning. The next day, they give the harvested radish and Chinese cabbage to the islanders as a token of gratitude. Finally, the three of them taste dandan noodles and mille-feuille hotpot, take a commemorative photo, and leave the island on a boat piloted by Sojin.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-11_s3_p11/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20270105225000 +0000" stop="20270105230500 +0000" catchup-id="9rFfDxiC6HHZjV">
   <title>I Met You Again Episode 1 [Today&#x27;s Top Picks!] ]</title>
-  <desc>平凡に見える女子高生のウ・ジスには秘密がある。その秘密とは、親友であるハ・ダソムの彼氏を好きなこと。ダソムとダソムの彼氏のチョ・アソンがケンカするたびに2人の仲直りを助け、想いを隠し続けるジス。ところがジスの秘密を知る唯一の人物が同じクラスに転校してくる。</desc>
+  <desc>Woo Ji-soo, a seemingly ordinary high school girl, has a secret. The secret is that she likes her best friend Ha Da Som&#x27;s boyfriend. Whenever Dasom and Dasom&#x27;s boyfriend Jo Ah-sung fight, Jisoo helps them reconcile and keeps her feelings hidden. However, the only person who knows Jisoo&#x27;s secret transfers to the same class.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-7_s1_p1/thumb001.png" />
 </programme>
 <programme channel="mahjong" start="20270105225000 +0000" stop="20270106030000 +0000" catchup-id="9QBhGpk5rSspXR">
   <title>Mahjong All Star BS10 Championship 2026 Semi-final 2nd round</title>
-  <desc>賞金総額1000万円超を懸けたタイトルホルダーたちの頂上決戦、「麻雀オールスター BS10チャンピオンシップ2026」。
-ついに注目の「準決勝」！</desc>
+  <desc>“Mahjong All Star BS10 Championship 2026” is a decisive battle between title holders with a total prize money of over 10 million yen at stake.
+Finally, the &quot;semi-finals&quot; that are attracting attention!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/640-4_s7_p2/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20270105230000 +0000" stop="20270106000000 +0000" catchup-id="9LvhYkNmDL4Rm1">
@@ -47038,7 +46997,7 @@ Tsuyoshi Akimoto meets Buchigire Ujihara and Sakamoto for the first time! The me
 </programme>
 <programme channel="asia-drama" start="20270105230000 +0000" stop="20270106000000 +0000" catchup-id="9xmfRV1EWBGyN7">
   <title>The real person (Chincha) has appeared! ~I never expected to get married~ Episode 39 [Broadcast every weekday morning at 8:00 am]</title>
-  <desc>オールドスクールでは生徒会長選挙の開票が行われ、ボンニムが当選する。そんな中、チャンシクに連れられジュナとセジンが会長宅にやって来るが、テギョンはジュナから何らか意図を感じる。一方、美術館を訪れたテギョンとヨンドゥは、ジュナとセジンに遭遇し、2人がつきあい始めたと聞かされる。</desc>
+  <desc>At Old School, votes are counted for the student council president election, and Bong-nim is elected. Meanwhile, Jun-ha and Se-jin come to the chairman&#x27;s house with Chan-sik, but Tae-kyung feels that Jun-ha has some kind of intention. Meanwhile, Taecyeon and Youngdu visit an art museum and run into Juna and Sejin, and are told that the two have started dating.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-48_s1_p39/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20270105230000 +0000" stop="20270106000000 +0000" catchup-id="9xmeiYdktH7kBZ">
@@ -47070,12 +47029,12 @@ Goro quickly leaves Takahara and heads to the dining room. Goro searches for a r
 </programme>
 <programme channel="chinese-drama" start="20270105230000 +0000" stop="20270106015000 +0000" catchup-id="9rFfuNLvydK5H1">
   <title>She is an invincible translator Episodes 28-30</title>
-  <desc>翻訳部3課の働きが社内で認められ、リン・シーの評価も戻り始める。プライベートでは、祝宴で初めて彼女の存在を知ったシアオの両親と、リン・シーの両親が顔合わせを果たし、8年越しに2人の将来が前進。一方のシャーシャーは、ウェイ・ティエンがシャーシャーを大切にしていないと憤るガオ・リンと冷戦が続いていた。</desc>
+  <desc>The work of Section 3 of the Translation Department is recognized within the company, and Lin Xi&#x27;s reputation begins to return. In private, Xiao&#x27;s parents, who learned of her existence for the first time at the banquet, and Lin Xi&#x27;s parents meet, and their future moves forward after eight years. Meanwhile, Shersha is in a cold war with Gao Ling, who is angry that Wei Tian does not respect Shersha.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-77_s1_p28/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20270105230000 +0000" stop="20270106022500 +0000" catchup-id="9rFfD496D3vNT1">
   <title>Court Lady Jang-geum&#x27;s Vow Episodes 33-35</title>
-  <desc>医女試験に無事合格したチャングムだったが、早々にシン教授から不通(プルトン)1つを受けてしまう。授業では修練生の中でも秀でた知識を見せるにもかかわらず、シン教授はチャングムには医員としての基本的品性がないと厳しい評価を下す。一方、イ教授は実習が始まる日に修練生全員で宴会に出席するよう言い渡し...。</desc>
+  <desc>Although Jang-geum successfully passed the medical exam, she quickly received a rejection from Professor Shin. Although Jang-geum shows outstanding knowledge among the trainees in class, Professor Shin gives a harsh assessment that Jang-geum lacks the basic character as a medical doctor. Meanwhile, Professor Lee tells all the trainees to attend a banquet on the day their training begins.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-17_s1_p33/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20270105230000 +0000" stop="20270106030000 +0000" catchup-id="9xmehwvZu6qaoZ">
@@ -47117,7 +47076,7 @@ A young woman cuts her wrist in her apartment room.</desc>
 </programme>
 <programme channel="asia-drama-2" start="20270105230500 +0000" stop="20270106010500 +0000" catchup-id="9rFfGgxnkpmYn3">
   <title>Ruby Ring Episodes 4-6</title>
-  <desc>インスとの結婚を望まないルナは、中絶手術を受けようと産婦人科を訪ね、インスと口論になる。一方で祖母と両親から見合いを勧められ、ルビーとの関係を打ち明けるギョンミン。ルビーを見ようと密かに春川支社に出向いたペ会長は会社の前で事故に遭い、たまたま通りかかったルビーが彼を病院に連れて行く。会長がギョンミンの父だと知ったルビーは驚くが...</desc>
+  <desc>Luna, who does not want to marry In-soo, visits an obstetrician and gynecologist to get an abortion, and gets into an argument with In-soo. Meanwhile, Kyung-min is encouraged by his grandmother and parents to go on an arranged date, and he reveals his relationship with Ruby. Chairman Bae secretly goes to the Chuncheon branch to see Ruby, but he gets into an accident in front of the company, and Ruby happens to be passing by and takes him to the hospital. Ruby is surprised to learn that the chairman is Kyung-min&#x27;s father...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-126_s1_p4/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20270105231500 +0000" stop="20270106010500 +0000" catchup-id="9xmekyKamCRRwu">
@@ -47129,29 +47088,29 @@ A young woman cuts her wrist in her apartment room.</desc>
 </programme>
 <programme channel="keirin-auto" start="20270105232000 +0000" stop="20270106013000 +0000" catchup-id="9xmek4bSk3hGns">
   <title>Odawara F2 Final day (Morning) Kamishizumi Minposha Cup/CTC Cup</title>
-  <desc>全レース「WINTICKET」で投票可能!
-全競輪場のレースやオートレースのライブ映像をどの端末からでも無料で楽しめます。
-さらに、ミッドナイト時間帯にはオリジナル番組「WINTICKETミッドナイト競輪」を放送!
+  <desc>You can vote on all races “WINTICKET”!
+You can enjoy live footage of all velodrome races and auto races for free from any device.
+Furthermore, the original program &quot;WINTICKET Midnight Keirin&quot; will be broadcast during the midnight time slot!
 
-WINTICKETとは競輪・オートレースのネット投票・ライブ映像の視聴・精算が可能なインターネット投票サービスです。
+WINTICKET is an internet voting service that allows you to vote online for bicycle races and auto races, watch live videos, and make payments.
 
-▼ウィンチケット競輪
+▼Win Ticket Keirin
 https://www.winticket.jp/keirin/
-▼小田原競輪
+▼Odawara Keirin
 https://www.winticket.jp/keirin/odawara/
-▼小田原出走表
+▼Odawara race list
 https://www.winticket.jp/keirin/odawara/racecard/
-▼小田原オッズ
+▼Odawara odds
 https://www.winticket.jp/keirin/odawara/odds/
-▼小田原予想
+▼Odawara forecast
 https://www.winticket.jp/keirin/odawara/predictions/
-▼小田原 F2 最終日(モーニング)神静民報社杯・CTC杯
+▼Odawara F2 Final day (Morning) Kamisei Minposha Cup/CTC Cup
 https://www.winticket.jp/keirin/odawara/racecard/2027010436/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-1_s1_p2820/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20270105232500 +0000" stop="20270106000000 +0000" catchup-id="9xmeiFcHiufhqq">
   <title>Cupid’s Cat Episode 1 [Today’s Recommendation!] ]</title>
-  <desc>コンビニで働くミリム(ソン・ジウン)は常連客の購入品からその人の趣味や生活スタイルを想像することを密かな楽しみにしている。そしてミリムは客のテファ(チェ・テジュン)に片想いをしている。ある日、パイロットであるテファの飼い猫ナツメを預ける予定だったペットホテルが休業していまい、ミリムが預かることになる。その夜、突然家を出てしまったナツメを捜しに行ったミリムは帰り道で雷に当たり...</desc>
+  <desc>Milim (Song Ji-eun), who works at a convenience store, secretly enjoys imagining the hobbies and lifestyles of her regular customers based on their purchases. And Milim has a crush on a customer, Tae Hwa (Choi Tae Joon). One day, the pet hotel where pilot Tefa&#x27;s pet cat Natsume was to be left is closed, so Milim ends up taking care of her. That night, Milim went to look for Natsume, who suddenly left home, and was hit by lightning on the way home...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-50_s1_p1/thumb001.png" />
 </programme>
 <programme channel="late-night-anime" start="20270105233000 +0000" stop="20270106113000 +0000" catchup-id="9QBhwwUwrsvwdy">
@@ -47197,7 +47156,7 @@ Kamchatka roots spread off the coast of Cape Kamui. Aim for cod from the sea at 
 </programme>
 <programme channel="asia-drama" start="20270106000000 +0000" stop="20270106012000 +0000" catchup-id="9xmg6HhHjTFQSB">
   <title>Oknyeo Fateful Woman Episode 43</title>
-  <desc>オクニョは、文定大妃(ムンジョンテビ)に呼び出され、1人で大妃のもとへ向かう。その知らせを聞いたカン・ソノは、万が一に備えて配下の者を集めるように指示。そこにやってきたソン・ジホンが、カン・ソノがオクニョのことを「王女様」と呼んでいるのを耳にする。オクニョが王女とは知らない明宗(ミョンジョン)は、彼女を守るためにもやはり側室として迎えたいと考える。返事を求められたオクニョは・・・。</desc>
+  <desc>Ok-nyeo is called by Queen Moon-jeong-tae-bi and goes to her alone. Kang Seon-ho hears the news and tells him to gather his subordinates just in case. Song Ji-hong arrives and hears Kang Seon-ho calling Ok-nyeo &quot;princess.&quot; Myeong-jong, who does not know that Ok-nyeo is a princess, still wants to take her as a concubine in order to protect her. Oknyeo is asked for an answer...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-397_s1_p43/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20270106000000 +0000" stop="20270106020000 +0000" catchup-id="9LvhVi5vwHPsef">
@@ -47227,7 +47186,7 @@ Kamchatka roots spread off the coast of Cape Kamui. Aim for cod from the sea at 
 </programme>
 <programme channel="asia-love-comedy" start="20270106000000 +0000" stop="20270106091500 +0000" catchup-id="9rFfCSmrX38ThH">
   <title>Beautiful Man Episodes 1-8 [Starring Jang Keun Suk] [Part 1]</title>
-  <desc>トッコ・マテは絶世の美男。これまで多くの女性を虜にしてきた。リッチな不動産王のジェッキも、そして平凡な女の子ボトンも、出会って以来マテしか目に入らない。しかし彼には出生の秘密があった。顔も知らない父はどこか別の場所で暮らしているらしく、会うには合言葉が必要なのだが、マテの母はなかなか合言葉を教えようとしない。そんなある日、マテは謎めいた女、ユラに出会うが...。</desc>
+  <desc>Tokko Mate is an extremely beautiful man. He has captivated many women till now. Since they met, Jekki, a rich real estate mogul, and Boton, an ordinary girl, have only had eyes for Mate. But he had a secret about his birth. Mate&#x27;s father, who she doesn&#x27;t even know, seems to be living somewhere else, and they need a password to meet him, but Mate&#x27;s mother is reluctant to tell him the password. One day, Mate meets a mysterious woman, Yura...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-15_s0_p1/thumb001.png" />
 </programme>
 <programme channel="njpw" start="20270106000500 +0000" stop="20270106050000 +0000" catchup-id="9xmej9rtyBGXVy">
@@ -47246,22 +47205,22 @@ UNTI and the Hinageshi Opera Company are approaching over the bomb! ! Will Shinn
 </programme>
 <programme channel="k-world" start="20270106002500 +0000" stop="20270106013500 +0000" catchup-id="9xmeh2Z8pChCe3">
   <title>[WORLD SCOUT#10] Showcasing a polished performance! To the selection of fate</title>
-  <desc>アメリカ・ロサンゼルスでの1ヶ月に及ぶトレーニングを経て、
-ついに中間審査本番を迎える候補生たち。
+  <desc>After a month of training in Los Angeles, USA,
+Candidates finally reach the midterm examination.
 
-これまで積み上げてきた力を発揮し、
-4人は初めて課題曲のパフォーマンスを披露！
+Demonstrate the power you have accumulated so far,
+The four of them performed their assigned songs for the first time!
 
-それぞれがパフォーマンスの印象を左右する重要なパートを任され、
-高難度の振付にも挑戦。
-グループとしての完成度が問われる中、
-背負う想いと覚悟がぶつかり合う――。
+Each person was entrusted with an important part that influenced the impression of the performance,
+They also take on the challenge of highly difficult choreography.
+While their completeness as a group is being questioned,
+The feelings he carries and his determination collide.
 
-そして中間審査の結果、
-最終審査に進めるのはわずか2人。
+And as a result of the interim examination,
+Only two people will advance to the final judging.
 
-集大成のステージの先に待つ、残酷な選択。
-最終審査に進む“2人”は一体誰なのか――。</desc>
+A cruel choice awaits beyond the culmination stage.
+Who are the “two” who will advance to the final screening?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2039_s1_p200/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20270106005000 +0000" stop="20270106140000 +0000" catchup-id="9FgXwVyHSYsbHy">
@@ -47322,7 +47281,7 @@ It turned out that the murder weapon was a string used for neck straps. Chihiro 
 </programme>
 <programme channel="asia-drama-2" start="20270106010500 +0000" stop="20270106020000 +0000" catchup-id="9rFfEGJXwHyPVH">
   <title>Mysterious Girlfriend Episode 10 [Cast by Joo Won]</title>
-  <desc>チョン・ギジュンはヘミョンの婿選びに動き出そうとした王様を制し、遠方清の国との縁談を勧める。ヘミョンとキョン・ウは、ミン・ユファンと共に消えた男の似顔絵を作成し、チュンプンの機転で監禁場所まで辿り着く。しかしそこで見たものは変わり果てたミン・ユファンの姿だった。絶望したへミョンは、かつて約束を交わした場所で、指輪にまつわる逸話をキョン・ウに打ち明ける。</desc>
+  <desc>Jeon Ki-joon stops the king from trying to find a husband for Hae-myeong and suggests marriage to a distant Qing country. Hye-myeong and Kyung-woo create a portrait of the missing man with Min Yu-hwan, and with Chun-poong&#x27;s quick thinking, they reach the place of confinement. However, what he saw there was a completely changed Min Yoo-hwan. In despair, Hae-myung confides in Kyung-woo an anecdote about the ring at the place where they once made a promise.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-8_s1_p10/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20270106010500 +0000" stop="20270106034500 +0000" catchup-id="9xmekyPZpb3NAs">
@@ -47342,29 +47301,29 @@ It turned out that the murder weapon was a string used for neck straps. Chihiro 
 </programme>
 <programme channel="keirin-auto" start="20270106013000 +0000" stop="20270106074000 +0000" catchup-id="9xmekfm8fiuwFD">
   <title>Tachikawa G3 Day 3 Phoenix Award Race</title>
-  <desc>全レース「WINTICKET」で投票可能!
-全競輪場のレースやオートレースのライブ映像をどの端末からでも無料で楽しめます。
-さらに、ミッドナイト時間帯にはオリジナル番組「WINTICKETミッドナイト競輪」を放送!
+  <desc>You can vote on all races “WINTICKET”!
+You can enjoy live footage of all velodrome races and auto races for free from any device.
+Furthermore, the original program &quot;WINTICKET Midnight Keirin&quot; will be broadcast during the midnight time slot!
 
-WINTICKETとは競輪・オートレースのネット投票・ライブ映像の視聴・精算が可能なインターネット投票サービスです。
+WINTICKET is an internet voting service that allows you to vote online for bicycle races and auto races, watch live videos, and make payments.
 
-▼ウィンチケット競輪
+▼Win Ticket Keirin
 https://www.winticket.jp/keirin/
-▼立川競輪
+▼Tachikawa Keirin
 https://www.winticket.jp/keirin/tachikawa/
-▼立川出走表
+▼Tachikawa race list
 https://www.winticket.jp/keirin/tachikawa/racecard/
-▼立川オッズ
+▼Tachikawa Odds
 https://www.winticket.jp/keirin/tachikawa/odds/
-▼立川予想
+▼Tachikawa Forecast
 https://www.winticket.jp/keirin/tachikawa/predictions/
-▼立川 G3 第3日(デイ)鳳凰賞典レース
+▼Tachikawa G3 Day 3 Phoenix Award Race
 https://www.winticket.jp/keirin/tachikawa/racecard/2027010428/races?index=3</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-2_s1_p2845/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20270106013500 +0000" stop="20270106022000 +0000" catchup-id="8g5WyKXgS7Tqif">
   <title>Salon Drip [TWS Shinyu &amp; Dohun] Appearance episode</title>
-  <desc>セブチの弟分TWSから、SHINYU、DOHOONが登場!バラエティー不慣れな2人が芸人チャン・ドヨンの洗礼を受け、まさに「初めての出会いは計画通りにいかない」!たじたじな2人の姿に、母性本能をくすぐられるかも。</desc>
+  <desc>SHINYU and DOHOON from TWS, Sebuchi&#x27;s younger brother, appear! The two, who are new to variety shows, are baptized by comedian Jang Do-young, and it&#x27;s just like ``the first meeting doesn&#x27;t go as planned!&#x27;&#x27; Seeing the two hesitant faces may tickle your maternal instincts.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-51_s1_p20/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20270106014000 +0000" stop="20270106053000 +0000" catchup-id="8coogUXU66F3Qb">
@@ -47377,7 +47336,7 @@ Young ace Ayumu Iwasa and Tomoki Nojiri and other Japan&#x27;s best fighters col
 </programme>
 <programme channel="chinese-drama" start="20270106015000 +0000" stop="20270106043500 +0000" catchup-id="9rFgaB2zCuHWM5">
   <title>Dokkokara ~The Empress&#x27;s Wish~ Episodes 23-25</title>
-  <desc>般若(はんじゃく)は生まれた娘が宇文護(うぶんご)と同じ青い目だったことがわかると取り乱す。伽羅(から)が子供の養育を申し出て麗華(れいか)と名付けて可愛がる。宇文邕(うぶんよう)はいつか必ず彼女と一緒になることを誓うのだった。済慈院にいる伽羅を訪ねて郡主に封じた宇文毓(うぶんいく)は...。</desc>
+  <desc>Hanjaku is distraught when he discovers that his newborn daughter has the same blue eyes as Ubungo. Kara offers to raise her child and takes care of her, naming her Reika. Ubunyo vowed that he would definitely be with her someday. Ubun Iku visits Kara at Saijiin and seals her off as the head of the district...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-75_s1_p23/thumb001.png" />
 </programme>
 <programme channel="drama" start="20270106020000 +0000" stop="20270106025500 +0000" catchup-id="8g5Wwocw8gE9Y3">
@@ -47442,7 +47401,7 @@ And will they be able to return to their original family form? ?</desc>
 </programme>
 <programme channel="asia-historical" start="20270106022500 +0000" stop="20270106035000 +0000" catchup-id="9rFfDMiwAtXhgB">
   <title>Taiou Shishinki Episode 15</title>
-  <desc>タムドクは、スジニを助けるため1人で関彌城主に会いに行く。そしてタムドクより先に関彌城前に着いていたヒョンゴとチュムチも関彌城の中に入り込むが、関彌城の部将カグンに見つかってしまう。そんな2人にカグンもチュシン王を待ち望んでいたと言う。関彌城主の正体とは...。</desc>
+  <desc>Tamdeok goes alone to meet the lord of Sekimiya Castle to help Sujini. Hyung-go and Chum-chi, who had arrived in front of Sekimashiro before Tamdeok, also enter Sekimakisetsu, but are found by Kagun, the general of Sekimisetsu. Kagun also tells the two of them that he has been waiting for King Chushin. What is the true identity of the lord of Sekiyama Castle?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-394_s1_p15/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20270106023000 +0000" stop="20270106040000 +0000" catchup-id="8g5Wxj1Ln7hL95">
@@ -47452,7 +47411,7 @@ And will they be able to return to their original family form? ?</desc>
 </programme>
 <programme channel="asia-drama" start="20270106024500 +0000" stop="20270106040000 +0000" catchup-id="8g5WydNWZeY81V">
   <title>Incarnation of Money Episode 1 [Today&#x27;s Recommendation! ]</title>
-  <desc>ある日、山崩れの現場から多額の埋蔵金が発見される。事件の担当検事イ・チャドンは、お金の持ち主であるイ・ガンソクという人物と母親が15年前に消息不明になっていたことを知る。15年前―。出張先から帰国した不動産財閥のイ会長は、愛人のウン・ビリョンと世話を焼いてきたチ・セグァンが隠れて付き合っていることを知り、憤慨する。自宅で誕生パーティーを開いた会長は、2人を制裁しようと部屋に呼び出す。</desc>
+  <desc>One day, a large amount of buried treasure is discovered at the site of a landslide. Lee Cha-don, the prosecutor in charge of the case, learns that the owner of the money, Lee Gang-seok, and his mother disappeared 15 years ago. 15 years ago. When Lee, the chairman of a real estate conglomerate, returns from a business trip, he learns that his lover Eun Bi-ryong and Ji Se-kwang, who he has been taking care of, are secretly dating, and he is furious. The chairman, who held a birthday party at his home, calls the two into his room to punish them.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-193_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama" start="20270106025500 +0000" stop="20270106050500 +0000" catchup-id="8g5XccJzMxCac7">
@@ -47504,7 +47463,7 @@ Live broadcast every weekday from 12:00 noon at Shibuya UDAGAWA BASE studio! !</
 </programme>
 <programme channel="asia-drama-4" start="20270106030000 +0000" stop="20270106052500 +0000" catchup-id="9xmg3ZJgMenSwh">
   <title>Events in Bali Episodes 14-15</title>
-  <desc>ジェミンの用意したマンションでスジョンは新しい生活を始める。洋服、靴、バッグ...約束どおりジェミンは結婚以外のすべてをスジョンに与えようとする。一方ヨンジュはスジョンとのことでジェミンに憤り、ジェミン一家のパーティで酔って醜態をさらす。イヌクもまた出ていったスジョンを想って酒を浴びるように飲む。スジョンはそんなイヌクと顔が合わせられない。そして親友ミヒをよんで高級レストランに赴くが、店にいたヨンジュの母親がスジョンとミヒの会話からジェミンとの関係を知ってしまう。</desc>
+  <desc>Soo-jung starts a new life in the apartment prepared by Jae-min. Clothes, shoes, bags...As promised, Jae-min tries to give Soo-jung everything except marriage. Meanwhile, Young-joo is angry with Jae-min about Soo-jung, and gets drunk at Jae-min&#x27;s family&#x27;s party and shows off her obscene behavior. In-wook also thinks about Soo-jung who left and drinks alcohol. Soo-jung can&#x27;t face In-wook like that. She invites her best friend Mi-hee to go to a high-end restaurant, but Young-joo&#x27;s mother, who was there, finds out about her relationship with Jae-min from the conversation between Soo-jung and Mi-hee.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-160_s1_p14/thumb001.png" />
 </programme>
 <programme channel="sponge-bob" start="20270106030000 +0000" stop="20270106053000 +0000" catchup-id="9xmejmZVcLb9RH">
@@ -47566,7 +47525,7 @@ What will be the outcome of this unpredictable love triangle?</desc>
 </programme>
 <programme channel="asia-historical" start="20270106035000 +0000" stop="20270106062000 +0000" catchup-id="9rFftAQzQAW8kF">
   <title>Kosseongbi Love History Episodes 2-3</title>
-  <desc>反逆者を捜して二花院にやって来た漢城府の役人たち。二花院で過ごす3人の士人に号牌を見せるように伝える。一方、父親の借金返済を催促に来た男たちが富営閣から来たと聞いたダノ。ファリョンへ会いに行くが、実際には富営閣ではなくチャン判官から借りたお金だと聞かされる。大金を返せないのならそれ以上に価値あるものを渡すしかないと言われたダノは、チャン判官の家へ出向き、自分がイ・ソルを見つけてみせると宣言する。</desc>
+  <desc>Officials from Hanseongfu come to Erhwawon in search of rebels. He tells the three samurai who spend time at Nika-in to show them their name tiles. Meanwhile, Dano hears that the men came from Buyeonggak to remind him to repay his father&#x27;s debt. He goes to see Hwaryeong, but is told that the money was actually borrowed from Judge Jang, not Buyeonggak. Dan-oh is told that if he can&#x27;t return the large amount of money, he has no choice but to give him something even more valuable, so he goes to Judge Jang&#x27;s house and declares that he will find Lee-sol.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-384_s1_p2/thumb001.png" />
 </programme>
 <programme channel="mahjong" start="20270106035100 +0000" stop="20270106050000 +0000" catchup-id="AkdciLcXsLUERM">
@@ -47599,8 +47558,8 @@ In addition, unique interviews that explore the charms and true faces of popular
 </programme>
 <programme channel="fishing" start="20270106040000 +0000" stop="20270106050000 +0000" catchup-id="9QBhEzoA8DKk8o">
   <title>Bus Gallery Winter Kuwano River Ken Akamatsu&#x27;s website strategy</title>
-  <desc>毎回異なるアングラーが登場し、自身のフィッシングスタイルやスーパーテクニックを紹介する『バスギャラリー』。今回は各メディアで大活躍する・赤松健が登場。
-真冬の徳島県桑野川でサイトフィッシングに挑む。見えバス相手にタックル一本と赤松流の巧みなルアーローテーションで、魚が反応するその一瞬を見定め答えを導き出す。</desc>
+  <desc>``Bass Gallery&#x27;&#x27; features a different angler each time, introducing his fishing style and super techniques. This time Ken Akamatsu, who is very active in various media, appears.
+Try sight fishing in the Kuwano River in Tokushima Prefecture in the middle of winter. With a single tackle on a visible bass and Akamatsu&#x27;s skillful lure rotation, he identifies the moment when the fish reacts and derives the answer.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/fv_3300_s1_p11610/thumb001.png" />
 </programme>
 <programme channel="news-plus" start="20270106040000 +0000" stop="20270106050000 +0000" catchup-id="8fwPuFwGRpjNkF">
@@ -47610,7 +47569,7 @@ In addition, unique interviews that explore the charms and true faces of popular
 </programme>
 <programme channel="asia-drama" start="20270106040000 +0000" stop="20270106051000 +0000" catchup-id="9xmfRnb5U1tJbH">
   <title>Secret House ~Labyrinth of Love and Revenge~ Episode 51 [Broadcast every weekday at 13:00]</title>
-  <desc>スクジンは病院を訪れフンシクの病状の悪化を確認し、フンシクの株を横取りしようと企む。一方、目を覚ましたフンシクは、スクジンの悪行をジファンに聞かせながら、このままでは済まさないと怒りに震える。</desc>
+  <desc>Suk-jin visits the hospital and confirms that Heung-shik&#x27;s condition has worsened, and plots to steal Heung-shik&#x27;s stock. Meanwhile, Heung-sik wakes up and hears Ji-hwan about Suk-jin&#x27;s misdeeds, and trembles with anger, saying he can&#x27;t let things go like this.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-66_s1_p51/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20270106040000 +0000" stop="20270106053000 +0000" catchup-id="8g5Xf3Y2gAkKJw">
@@ -47620,18 +47579,18 @@ In addition, unique interviews that explore the charms and true faces of popular
 </programme>
 <programme channel="00s-anime-1" start="20270106040000 +0000" stop="20270106070000 +0000" catchup-id="9QBhFcS9NuDsdH">
   <title>Katekyo Hitman REBORN! #61-66 [Free video for 1 week]</title>
-  <desc>成功したかに見えたツナの『死ぬ気の零地点突破』は、XANXUSに一蹴されてしまった。「零地点突破はそんな技ではない！」まるで見たことがあるかのように断言するXANXUSの言葉に衝撃を受ける一同。だが、リボーンは冷静に技の分析をし、『零地点突破』とは技ではなく所謂1つの境地であることを導き出す。今のツナは境地に達しただけであり、初代が編み出した技とは違う『ツナの技』を獲得したのだろう、と。今の、相手の力を吸収するための技だけではXANXUSに勝つのは難しいと判断したツナは、超直感によって見つけ出した『零地点突破・改』を実行しようとするが……。</desc>
+  <desc>Tsuna&#x27;s attempt to &quot;break through the zero point of dying spirit&quot;, which seemed to be a success, was dismissed by Xanxus. &quot;Zero Point Breakthrough is not that kind of technique!&quot; Everyone is shocked by Xanxus&#x27;s words, as if he has seen them before. However, Reborn calmly analyzes the technique and comes to the conclusion that ``Breakthrough the Zero Point&#x27;&#x27; is not a technique, but a so-called state. The current Tsuna has simply reached a new level, and has probably acquired a ``Tsuna technique&#x27;&#x27; that is different from the technique devised by the first generation. Tsuna decides that it will be difficult to defeat XANXUS using only his current techniques for absorbing the opponent&#x27;s power, so he attempts to execute the ``Zero Point Breakthrough/Reform&#x27;&#x27; that he discovered through his super intuition, but...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/171-8_s2_p61/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20270106040000 +0000" stop="20270106070000 +0000" catchup-id="AkdcmgAJP92tas">
   <title>Lie to Me Lie no Moment Season 2 Episodes 3-5</title>
-  <desc>メキシコで休暇中、ライトマンとエミリーは行方不明のアメリカ人女性の事件に関わる。一方ワシントンでは、フォスターとライトマンのライバル、ジャック・レーダー(マーク・ブルーカス)が地域の病院で汚染血液の調査を行っている。</desc>
+  <desc>While vacationing in Mexico, Reitman and Emily become involved in the case of a missing American woman. Meanwhile, in Washington, Foster and Reitman&#x27;s rival Jack Rader (Mark Blucas) investigates contaminated blood at a local hospital.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1487_s2_p3/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20270106040000 +0000" stop="20270106080000 +0000" catchup-id="9xmeh37cEUNfSf">
   <title>[Rebroadcast] Freestyle Teacher: #1~#9</title>
-  <desc>新番組フリースタイルティーチャーが始動!HIP HOPの新たな可能性を探るべく、凄腕ラッパーたちが先生として、芸人をラッパーに育成する番組!
-初回は自己紹介ラップ&amp;ペアのマッチングを実施!さらに、Kダブシャインが ヒップホップの歴史を熱く解説。</desc>
+  <desc>A new program, Freestyle Teacher, has started! A program in which talented rappers serve as teachers to train comedians to become rappers in order to explore new possibilities in HIP HOP!
+For the first time, there will be a self-introduction rap and pair matching! Furthermore, K-Dubshine will passionately explain the history of hip-hop.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/88-96_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime-2" start="20270106040000 +0000" stop="20270106100000 +0000" catchup-id="9rFfss3QDJg6T1">
@@ -47660,12 +47619,12 @@ Before Kobayashi-san&#x27;s eyes, the dragon transformed into a beautiful girl w
 </programme>
 <programme channel="abema-anime" start="20270106043000 +0000" stop="20270106100000 +0000" catchup-id="8j5kJPpr7wvb1H">
   <title>Ordinary evil woman #1~11</title>
-  <desc>詠国（えいこく）後宮内の『雛宮（すうぐう）』で暮らす名家の一つ、黄家（こうけ）の雛女(ひめ)・玲琳(れいりん)は美しく聡明で、皇太子・尭明（ぎょうめい）からの寵愛を受けていた。しかし乞巧節（きっこうせつ）の夜、悪女と呼ばれ皆から嫌われていた朱家（しゅけ）の雛女・慧月（けいげつ）により、身体を入れ替えられてしまう。目覚めた時には処刑が決まっており窮地に陥るが、病弱な玲琳は健康な身体を手に入れたことをむしろ喜んでいて…！？</desc>
+  <desc>Reirin, the young lady of the Kouke family, one of the famous families who lived in the Suuguu in the inner palace of Eikoku, was beautiful and intelligent, and was loved by the crown prince, Gyoumei. However, on the night of Kikkosetsu, his body was swapped with Keigetsu, a young girl from the Shuke family who was called an evil woman and hated by everyone. When she wakes up, her execution has been decided and she is in a predicament, but the sickly Reirin is actually happy that she has a healthy body...! ?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-294_s1_p1/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20270106043500 +0000" stop="20270106062500 +0000" catchup-id="9rFfEsEiiBwyS7">
   <title>Nagafuto ~A fateful connection with you~ Episodes 37-38</title>
-  <desc>范軒はいまわの際で范玉に、帝位を譲らないことを告げてこと切れる。范玉は取り乱すが、そこへ洛子商が現れ、范玉に譲位する旨を記した偽りの遺詔を手渡す。更にその遺詔により、周高朗は再び兵を率いて南肇征伐に向かうことに。都に向かう途中でその知らせを受けた顧九思は洛子商の陰謀だと見破るが、告発するにも証拠がない。</desc>
+  <desc>At this time, Fan Xuan announced to Fan Yu that he would not abdicate the throne. Fan Yu is distraught, but Luo Zishang appears and hands Fan Yu a false edict stating that he will abdicate the throne. Furthermore, based on this edict, Zhou Gao Lang once again led his troops to conquer Nanzhao. Gu Jiushi, who received the news on his way to the capital, figured out that it was a conspiracy by the Luozi merchants, but there was no evidence to accuse him.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-237_s1_p37/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20270106044000 +0000" stop="20270106052000 +0000" catchup-id="9xmemHExh8qhmy">
@@ -47676,7 +47635,7 @@ However, Yoshinaga-sensei is worried because her husband and wife are fighting..
 </programme>
 <programme channel="asia-drama-2" start="20270106044500 +0000" stop="20270106060000 +0000" catchup-id="9rFfG5LE67cxxP">
   <title>Dangerous Girlfriend Episodes 25-26</title>
-  <desc>ユラの潔白が証明されたことで、ソラは不安でたまらない。カン会長はキム本部長に真犯人を捜し出せと指示する。ヨンスクはカン会長とドヒが会っていたことを知る。そして偶然ドンミンの机でドヒの美容院の名刺を見つけ、美容院の前で待ち伏せをする。一方、ドヒはカン会長から会いたいとの連絡を受けて約束の場所に行くが、カン会長の口から出た言葉は...。</desc>
+  <desc>Now that Yura&#x27;s innocence has been proven, Sora is uneasy. Chairman Kang instructs Director Kim to find the real culprit. Young-sook learns that Chairman Kang and Do-hee met. Then, they accidentally find Do-hee&#x27;s business card for Do-hee&#x27;s beauty salon on Dong-min&#x27;s desk, and they ambush him in front of the salon. Meanwhile, Do-hee receives a message from Chairman Kang that he wants to meet her, so she goes to the appointed place, but the words that come out of Chairman Kang&#x27;s mouth are...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-80_s1_p25/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20270106050000 +0000" stop="20270106060000 +0000" catchup-id="DGzx9mZpEKhtjH">
@@ -47686,8 +47645,8 @@ However, Yoshinaga-sensei is worried because her husband and wife are fighting..
 </programme>
 <programme channel="fishing" start="20270106050000 +0000" stop="20270106060000 +0000" catchup-id="9QBhGWetsjMnib">
   <title>Our Bass Fishing R 64 “I’ll teach you how to conquer Reservoir R in the middle of winter!”</title>
-  <desc>ダウザー俺達。と水野浩聡が、友情をテーマにおもしろかっこよく“R”＝ビッグバスを狙うバスフィッシングエンターテインメント。今回の舞台は山口県丸山ダム。
-真冬にRを釣るには一体どうすればいいのか？ダウザー流＆水野流の攻略法を紹介。そして遂にRコンプリートのご褒美、有馬温泉を満喫したダウザー。その模様も公開！</desc>
+  <desc>We are dowsers. and Hirosato Mizuno aim for &quot;R&quot; = big bass in a fun and cool bass fishing entertainment based on the theme of friendship. The stage this time is Maruyama Dam, Yamaguchi Prefecture.
+What should I do to catch R in the middle of winter? Introducing dowser style &amp; Mizuno style strategies. And finally, the dowser enjoyed Arima Onsen, the reward for completing R. The pattern is also released!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/fv_4150_s1_p10640/thumb001.png" />
 </programme>
 <programme channel="news-plus" start="20270106050000 +0000" stop="20270106060000 +0000" catchup-id="8fwPuFxm5LxrL7">
@@ -47718,12 +47677,12 @@ It turned out that the murder weapon was a string used for neck straps. Chihiro 
 </programme>
 <programme channel="anime-live2" start="20270106050000 +0000" stop="20270106113000 +0000" catchup-id="AkdcmNswUVuahD">
   <title>Tenho no Sakuna Hime #1-13 [1 week of free videos]</title>
-  <desc>武神タケリビと豊穣神トヨハナを両親に持つサクナヒメは、その恵まれた境遇に甘えてぐうたらな生活を送っていた。ところがある日、神々の住む頂の世に迷い込んだ人間たちを都に侵入させてしまった上に騒動の末、主神カムヒツキへの献上物を全て台無しにしてしまった！その代償としてカムヒツキがサクナヒメに言い渡したのは…</desc>
+  <desc>Sakunahime, whose parents are Takeribi, the god of war, and Toyohana, the god of fertility, lives a lazy life, spoiled by her privileged circumstances. However, one day, the humans who wandered into the world of the top where the gods live invaded the capital, and after a commotion, they ruined all the offerings to Kamuhitsuki, the main god! In return, Kamuhitsuki told Sakunahime...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-200_s1_p1/thumb001.png" />
 </programme>
 <programme channel="mahjong" start="20270106050000 +0000" stop="20270106140000 +0000" catchup-id="9HnMBS4F3dLmZR">
   <title>First day of the 43rd Houou Ranking Match [ABEMA Select]</title>
-  <desc>プロ連盟の頂点を決めるタイトル戦。A1リーグ上位３名が現鳳凰位・白鳥翔に挑む。</desc>
+  <desc>A title match to determine the top of the professional federation. The top three players in the A1 league will challenge the current Houou-ranked player, Sho Shiratori.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/179-84_s10004_p1/thumb001.png" />
 </programme>
 <programme channel="drama" start="20270106050500 +0000" stop="20270106060000 +0000" catchup-id="8g5YHR13bEB1gB">
@@ -47738,17 +47697,17 @@ It turned out that the murder weapon was a string used for neck straps. Chihiro 
 </programme>
 <programme channel="shinchan" start="20270106052000 +0000" stop="20270106070500 +0000" catchup-id="9xmehLrRCYXQWs">
   <title>Crayon Shin-chan Movie: The Hero of the Golden Spear Calling the Storm [1 week of free video]</title>
-  <desc>しんのすけがうっかり開けてしまった不思議な扉。
-それは、地球と暗黒の世界“ドン・クラーイ”を繋ぐ“闇の扉”――地球を闇で支配しようとする侵略者たちの陰謀だった！
-しかし、そのことに気づいているのはしんのすけだた１人…
-ひょんなことから“選ばれし勇者”となったしんのすけに次々と迫る闇の魔の手。
-しんのすけを守るために現れた謎の少年マタとともに伝説の金矛を手に、いま勇者しんのすけが立ち上がる！
-果たして、しんのすけは無事に地球をお守りすることができるのか！？</desc>
+  <desc>A mysterious door that Shinnosuke accidentally opened.
+It was a &quot;dark door&quot; that connected Earth and the dark world of &quot;Don Kraai&quot; - a plot by invaders who wanted to rule Earth in darkness!
+However, the only person who notices this is Shinnosuke...
+Shinnosuke, who became the &quot;Chosen Hero&quot; by an unexpected turn of events, is approached by the hands of the dark devil one after another.
+The hero Shinnosuke now stands up with the legendary golden spear in hand along with Mata, a mysterious boy who appeared to protect Shinnosuke!
+Will Shinnosuke be able to protect the Earth safely? ?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-55_s0_p16/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20270106052500 +0000" stop="20270106064000 +0000" catchup-id="9xmeiFWQrwSv2j">
   <title>Snow Queen Episode 12</title>
-  <desc>テウンは全てを知っているゴヌに、ボラには事実を話さないで欲しいと頼む。テウンはジヘに会いに病院へ向かうが、ボラもテウンと会わせて欲しいと頼むためにジヘのところへ向かっていた。チュンシクは偶然テウンの母親からテウンが科学高校に通っていたということを聞き、テウンになぜ高校を辞めたのか聞いた。ボラはジョンギュが通っていた科学高校にテウンを呼び出し...</desc>
+  <desc>Tae-woon asks Gun-woo, who knows everything, not to tell Bo-ra the truth. Tae-woon heads to the hospital to meet Ji-hye, but Bora also goes to Ji-hye to ask to be allowed to meet Tae-woon. Choong-sik happens to hear from Tae-woon&#x27;s mother that Tae-woon attended a science high school, and asks Tae-woon why he dropped out of high school. Bora calls Tae-woon to the science high school that Jung-gyu attended...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-223_s1_p12/thumb001.png" />
 </programme>
 <programme channel="sponge-bob" start="20270106053000 +0000" stop="20270106070000 +0000" catchup-id="9xmfQaFYqcZaVM">
@@ -47763,16 +47722,16 @@ It turned out that the murder weapon was a string used for neck straps. Chihiro 
 </programme>
 <programme channel="world-sports" start="20270106053000 +0000" stop="20270106075500 +0000" catchup-id="8conMAjCbNuWVd">
   <title>Paderborn vs Freiburg [Bundesliga 2026-2027]</title>
-  <desc>ブンデスリーガ第2節:フライブルクvsブレーメン【ブンデスリーガ2026-2027】 日本代表・鈴木唯人と今季からブンデス初挑戦となる後藤啓介、山本理人が所属するフライブルクは、 アウェイで昇格組のパーダーボルンと対戦! チームの中心メンバーとなった鈴木はチームを勝利に導けるか!? 注目の一戦!</desc>
+  <desc>Bundesliga Round 2: Freiburg vs. Bremen [Bundesliga 2026-2027] Freiburg, which includes Japan representative Yuito Suzuki and Keisuke Goto and Rito Yamamoto, who will be playing in the Bundesliga for the first time this season, will play away against promoted group Paderborn! Will Suzuki, who has become a core member of the team, be able to lead the team to victory? A match to watch!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/760-3_s40_p41/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20270106053500 +0000" stop="20270106090500 +0000" catchup-id="Akdci31qk5WDjd">
   <title>[Domestic exclusive distribution] BOYS ll PLANET #8</title>
-  <desc>第2次生存者発表式の幕開け。
-今回で48人から24人へ。
-前回の順位で24位以内にいなかった参加者は不安な気持ちの中、結果発表の時を待つ。
-そんな中、前回よりもランキングが大幅に上がった参加者もあらわれ、全く予想がつかない展開に!
-果たして24人の参加者としての残ったのはどの参加者か?</desc>
+  <desc>The second survivor announcement ceremony begins.
+This time, the number has increased from 48 to 24.
+Participants who were not in the top 24 in the previous ranking wait anxiously for the results to be announced.
+Meanwhile, some participants appear whose rankings have significantly improved compared to last time, making for an entirely unexpected turn of events!
+Which of the 24 participants will remain?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-70_s1_p10/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20270106060000 +0000" stop="20270106070000 +0000" catchup-id="DGzv9f5VWLPvkF">
@@ -47800,37 +47759,37 @@ However, as a result of pre-surgical testing, it is discovered that metastatic c
 </programme>
 <programme channel="asia-drama-2" start="20270106060000 +0000" stop="20270106072500 +0000" catchup-id="9rFfDefyGapofd">
   <title>Kantech ~Fateful Love~ Episodes 1-2</title>
-  <desc>親迎の行列が行われている最中、何者かによって王イ・ギョンと王妃ウンギが銃で撃たれる。そんな中、情報を商売にしている芙蓉客主の主人ワルは、このことを耳にし仲間でもある巫女のウンボを呼び出す。そこでウンボは、この事件に自分が売った情報が関係していることに気付き...。</desc>
+  <desc>During the procession to welcome their parents, someone shoots King Lee Kyung and Queen Eun Gi. Meanwhile, Waru, the owner of Furong Kakushu, who sells information, hears about this and calls his friend Umbo, a shrine maiden. There, Eunbo realizes that the information he sold is related to this case...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-40_s1_p1/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20270106062000 +0000" stop="20270106073500 +0000" catchup-id="9xmgmPyBvZqAjR">
   <title>I&#x27;m Jang Bo Ri! Episode 51</title>
-  <desc>競技会でそれぞれの龍補を披露したボリとミンジョン。オクスは自らが刺しゅうした龍補を盗まれたと訴えるが、ミンジョンは尊敬する伯母であるオクスの作品が最もふさわしいためあえて手に入れたと主張する。そんな中、ビダンはボリの作品にジュースをこぼしてしまう。また、刑事が待機していると知ったミンジョンは競技会が終わると同時に逃走し最後にジェヒに会いに行くのであった。</desc>
+  <desc>Bo-ri and Min-jung showed off their respective dragons at the competition. Ok-soo complains that the dragon embroidery he had embroidered has been stolen, but Min-jung insists that he took it because his aunt&#x27;s work, which he respects, is the most suitable. Meanwhile, Bidhan spills juice on Bori&#x27;s work. Also, when Min-jung learns that the detective is waiting, she runs away as soon as the competition ends and goes to see Jae-hee.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-55_s1_p51/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20270106062000 +0000" stop="20270106085000 +0000" catchup-id="9rFgYy73dSUZpK">
   <title>The King&#x27;s Face Episodes 2-3 [Starring Seo In-guk]</title>
-  <desc>チョン・ヨリプを頭領とした大同契(テドンゲ)は平等な世の中を夢見ながら海から攻めてきた倭寇を倒し、民を救っていた。しかし、王宮の書庫に忍び込み、「龍顔秘書(ヨンアンビソ)」を盗もうと画策したキム・ドチのせいで大同契は逆賊にされてしまう。一方、光海君(クァンヘグン)は幼い頃に自分が渡した“星”を目にして、書店で出会った青年の正体がカヒだということに気づく。</desc>
+  <desc>The Taedong-gae, led by Jeong Yeorip, dreamed of a world of equality, defeated the Wakou who attacked from the sea, and saved the people. However, Daedonggi is turned into a traitor by Kim Dochi, who plans to sneak into the royal palace archives and steal the ``Yongang Biseo&#x27;&#x27; (Yongan Biseo). On the other hand, Gwanghae-kun (Kwang Hae-geun) sees the ``star&#x27;&#x27; that he gave him when he was young and realizes that the young man he met at the bookstore is actually Gahee.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-33_s1_p2/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20270106062500 +0000" stop="20270106091000 +0000" catchup-id="9rFfufvmwTvQWB">
   <title>Princess Mio -BIOU- Episodes 43-45</title>
-  <desc>李未央(りびおう)を目の敵にする安楽(あんらく)王女が、李未央に嫌がらせをする。その後、安楽王女が宮中で行方不明になり、やがて彼女の遺体が見つかると、李未央に殺人の嫌疑がかかる。しかも、李未央の潔白を証言できるはずの李常茹(りじょうじょ)が、李長楽(りちょうらく)と一緒だったと言い出して...。</desc>
+  <desc>Princess Anraku, who sees Li Mi-o as her enemy, harasses Li Mi-o. Later, Princess Anle goes missing in the palace, and when her body is eventually found, Li Miao is suspected of her murder. Moreover, Li Changfu, who was supposed to be able to testify to Li Weiong&#x27;s innocence, says that he was with Li Changle...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-58_s1_p43/thumb001.png" />
 </programme>
 <programme channel="special-plus-7" start="20270106063000 +0000" stop="20270106190000 +0000" catchup-id="9xmeiFHs67sCMV">
   <title>World Trigger #1-25 [1 week of free video]</title>
-  <desc>ある日、三門市で異世界への“門（ゲート）”が開いた。その“門”から、後にネイバーと呼ばれる侵略者が現れ街を蹂躙、人々は恐怖に包まれた。しかし突如現れた謎の一団が侵略者を撃退し、こう言った「こいつらのことは任せてほしい。我々はこの日のためにずっと備えてきた」と。</desc>
+  <desc>One day, a &quot;gate&quot; to another world opens in Sanmon City. From that &quot;gate&quot;, invaders later known as Neighbors appeared and overran the city, leaving the people in fear. However, a mysterious group suddenly appears and repulses the invaders, saying, ``Leave them alone. We have been preparing for this day.&#x27;&#x27;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-24_s1_p1/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20270106064000 +0000" stop="20270106090000 +0000" catchup-id="9xmfP4CU6DRM6o">
   <title>Empress Myeongseong Episodes 29-30</title>
-  <desc>「お腹の子がお義父様を恨んで泣いている。自分の目が黒いうちは大殿に入れない」と話す明成皇后。これにより大院君は、高宗の考えなのかと呟き続ける。一方、崔益鉉の上訴が、真実を述べただけで罪ではないという意見と、親子の仲の不和を狙った反逆罪だという意見に分かれ、反逆だと考える臣下たちは、大殿で席藁待罪を行う。大王大妃は高宗に、崔益鉉を島流しにし、親政を行うと宣言するよう話す。大院君は高宗に会いに向かうが、専用の門に目の前で釘を打たれてしまい...。</desc>
+  <desc>Empress Myeongseong says, ``My unborn child is crying because she hates her father-in-law. I can&#x27;t enter the Grand Hall while my eyes are black.&#x27;&#x27; Due to this, Daewon-kun continues to mutter, wondering if it was Gojong&#x27;s idea. On the other hand, Choi Ik-hyun&#x27;s appeal is divided between those who believe that he is simply telling the truth and not a crime, and those who believe that it is a crime of treason aimed at discord between father and son. The King and Queen tell Gojong to banish Choi Ik-hyun to the island and declare that he will rule directly. Daewon-kun goes to meet Takajong, but a special gate is nailed in front of him...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-268_s1_p29/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20270106065000 +0000" stop="20270106110000 +0000" catchup-id="EoYHMBjeHGk34b">
   <title>Love is Poro Poro Episodes 1 to 6 [Today&#x27;s top picks! ]</title>
-  <desc>パンウルは調理師になることを夢みながら、港町の食堂で働く22歳の女性。父親のジャンホは水産会社に勤務し、パンウルが幼い頃から1人で彼女を育ててきた。ジャンホは娘の将来を心配し、彼女が大学に進学することを希望するが、父親の心配をよそにパンウルは料理に夢中。そんな彼女には、判事を目指すソウル出身のドンジュンという恋人がいるが、彼女は恋人の存在を父親に明かせずにいた。</desc>
+  <desc>Pan-eul is a 22-year-old woman who dreams of becoming a chef and works at a restaurant in a port town. Her father, Jang-ho, works at a seafood company and has raised Pan-eul by himself since she was a child. Jang-ho is worried about his daughter&#x27;s future and wants her to go to university, but Bang-eul is obsessed with cooking despite her father&#x27;s worries. She has a lover named Dong-joon from Seoul, who aspires to become a judge, but she is unable to reveal the existence of her lover to her father.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-101_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20270106070000 +0000" stop="20270106080000 +0000" catchup-id="9LvhWK1gVj3FkT">
@@ -47896,8 +47855,8 @@ Born as a cute little girl, Nefertima (nicknamed Nema), she seemed to be loved b
 </programme>
 <programme channel="anime-live3" start="20270106070000 +0000" stop="20270106133000 +0000" catchup-id="9rFftmghHKL9FV">
   <title>“Osomatsu-san” Season 4 #1-13 [1 week of free videos]</title>
-  <desc>あの“おそ松さん”がまたまたお茶の間に戻って来る。　第一期放送から１０年。今のご時世を鑑みたとき、“おそ松さん”は果たしてよい子のアニメにふさわしいのか？
-徹底検証――　密着！ニートな６つ子２４時！？</desc>
+  <desc>That “Osomatsu-san” is back in the tea room once again. 10 years have passed since the first season aired. Considering the current times, is “Osomatsu-san” really suitable as a good children’s anime?
+Thorough verification--Close! NEET sextuplets 24 hours! ?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/15-33_s1_p1/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20270106070000 +0000" stop="20270106150000 +0000" catchup-id="9xmeiEucdoXAT9">
@@ -47912,16 +47871,16 @@ Born as a cute little girl, Nefertima (nicknamed Nema), she seemed to be loved b
 </programme>
 <programme channel="shinchan" start="20270106070500 +0000" stop="20270106090000 +0000" catchup-id="9xmejTWvpSXTNw">
   <title>Crayon Shin-chan Movie: Ola&#x27;s Moving Story Cactus Attack [1 week of free video]</title>
-  <desc>父・ひろしは、メキシコの町に生息するサボテンの実を集めるため、転勤を命じられる。
-一家そろっての引越しを決意したみさえやしんのすけたち。
-春日部のみんなと涙なみだのお別れ。
+  <desc>Her father, Hiroshi, is ordered to be transferred to collect cactus fruits that grow in a Mexican town.
+Misaeya Shinnosuke and his friends decide to move together as a family.
+A tearful farewell to everyone in Kasukabe.
 
-そして辿り着いた町の名前は「マダクエルヨバカ」
-個性いっぱいのお隣さんたちに囲まれて、楽しい毎日がスタートするはずが…
-待ち受けていたのは人喰いキラーサボテンだった～！
+The name of the town they arrived at was &quot;Madaquelle Yovaca&quot;
+Surrounded by neighbors full of unique personalities, each day should start to be fun...
+What was waiting for me was a man-eating killer cactus!
 
-しんのすけとメキシコのご近所さんたちは、この絶体絶命の大ピンチを乗り越えられるのか？！
-町の平和は、しんのすけに託される！</desc>
+Will Shinnosuke and his Mexican neighbors be able to overcome this desperate situation? !
+The peace of the town is entrusted to Shinnosuke!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-55_s0_p23/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20270106070900 +0000" stop="20270106083000 +0000" catchup-id="8g5Wy2bBjxJfNF">
@@ -47936,33 +47895,33 @@ Born as a cute little girl, Nefertima (nicknamed Nema), she seemed to be loved b
 </programme>
 <programme channel="asia-drama-2" start="20270106072500 +0000" stop="20270106084000 +0000" catchup-id="9rFfCSM6JQTyHZ">
   <title>Tony Episode 52</title>
-  <desc>宮殿に戻った世子(セジャ)を迎えたチャン禧嬪(ヒビン)は騒ぎをクムのせいだと言い張り、世子(セジャ)は倒れてしまう。それに怒ったチャン禧嬪(ヒビン)はクムを捕らえさせ、イム・サンヒョンたちは粛宗(スクチョン)にクムが世子(セジャ)に危害を加えたといってクムの処罰を求める。チャン禧嬪(ヒビン)はクムが世子(セジャ)の座を狙っていると世子(セジャ)に言い聞かせようとするが...</desc>
+  <desc>Jang Hee-bin, who greets Se-ja when he returns to the palace, blames Geum for the commotion, and Se-ja collapses. Angered by this, Jang Hee-bin has Geum captured, and Lim Sang-hyun and his friends ask Sukjong to punish Geum, saying that Geum has harmed the crown prince. Jang Hee-bin tries to tell the crown prince that Geum is aiming for the crown prince&#x27;s position, but...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-18_s0_p52/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20270106073500 +0000" stop="20270106100500 +0000" catchup-id="9xmemHUsCaXCkP">
   <title>Master&#x27;s Sun Episode 16 ~ Final Episode</title>
-  <desc>ジュンウォンはゴンシルを追うためにLA行きのチケットを手配。また、イリョンもゴンシルが乗った飛行機に搭乗していた。離陸直前にジュンウォンから電話を受けたイリョンは、彼に協力するためにある芝居を打つ。</desc>
+  <desc>Joong-won arranges a ticket to LA to follow Gong-sil. I-ryeong was also on the plane that Gong-sil was on. Immediately before takeoff, Il-ryung receives a call from Joong-won and decides to help him with a certain play.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-163_s1_p16/thumb001.png" />
 </programme>
 <programme channel="keirin-auto" start="20270106074000 +0000" stop="20270106113000 +0000" catchup-id="9xmfS5cspg72md">
   <title>Takeo F1 First Day (Night Game) Japan Meirinkai C 29th Inoue Shigenori Cup</title>
-  <desc>全レース「WINTICKET」で投票可能!
-全競輪場のレースやオートレースのライブ映像をどの端末からでも無料で楽しめます。
-さらに、ミッドナイト時間帯にはオリジナル番組「WINTICKETミッドナイト競輪」を放送!
+  <desc>You can vote on all races “WINTICKET”!
+You can enjoy live footage of all velodrome races and auto races for free from any device.
+Furthermore, the original program &quot;WINTICKET Midnight Keirin&quot; will be broadcast during the midnight time slot!
 
-WINTICKETとは競輪・オートレースのネット投票・ライブ映像の視聴・精算が可能なインターネット投票サービスです。
+WINTICKET is an internet voting service that allows you to vote online for bicycle races and auto races, watch live videos, and make payments.
 
-▼ウィンチケット競輪
+▼Win Ticket Keirin
 https://www.winticket.jp/keirin/
-▼武雄競輪
+▼Takeo Keirin
 https://www.winticket.jp/keirin/takeo/
-▼武雄出走表
+▼Takeo race list
 https://www.winticket.jp/keirin/takeo/racecard/
-▼武雄オッズ
+▼Takeo odds
 https://www.winticket.jp/keirin/takeo/odds/
-▼武雄予想
+▼Takeo prediction
 https://www.winticket.jp/keirin/takeo/predictions/
-▼武雄 F1 初日(ナイター)日本名輪会C第29回井上茂徳杯
+▼Takeo F1 First Day (Night Game) Japan Meirinkai C 29th Inoue Shigenori Cup
 https://www.winticket.jp/keirin/takeo/racecard/2027010684/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-3_s1_p2840/thumb001.png" />
 </programme>
@@ -48050,7 +48009,7 @@ Shinpeita</desc>
 </programme>
 <programme channel="asia-drama-2" start="20270106084000 +0000" stop="20270106100000 +0000" catchup-id="9rFfGz6kjybwh9">
   <title>Doctor Prisoner Episodes 12-13</title>
-  <desc>ソグのショック症状を思い返していたソグムは、全てがイジェの計画だったと気づく。自分を利用し、犯罪者を自由にする手助けをしたと抗議するソグムに対し、イジェは復讐のためなら自分の手も汚すと言い放つ。しかしミンシクの差し金によりソグムがソグの再検査を願い出たことで、イジェの計画は頓挫。</desc>
+  <desc>While thinking about Seo-gu&#x27;s shock symptoms, Seo-geum realizes that it was all I-jae&#x27;s plan. Seo-geum protests that he used her to help free a criminal, but Yi-jae declares that he will get his hands dirty for revenge. However, when Seo-geum requests Seo-gu to be re-examined at Min-sik&#x27;s expense, I-jae&#x27;s plan is thwarted.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-49_s1_p12/thumb001.png" />
 </programme>
 <programme channel="drama" start="20270106084000 +0000" stop="20270106100000 +0000" catchup-id="9xmfPx8hrwatYf">
@@ -48060,7 +48019,7 @@ Shinpeita</desc>
 </programme>
 <programme channel="asia-historical" start="20270106085000 +0000" stop="20270106112500 +0000" catchup-id="9rFfDfJn8j92uM">
   <title>Jeon Woochi ~ A Taoist with a unique talent who perseveres in love and justice ~ Episodes 7-8</title>
-  <desc>月が雲に隠れて道術が使えず、ガンニムはやむなく部下たちに命じ、ウチとヘリョンをす巻きにして川に投げ込む。やがて雲間に月が顔を出し、ウチは縄を振り切りヘリョンの命を救う。イ・チの足の傷を治療しようとしたヘリョンは、幼いころ、火鉢をひっくり返して負わせた兄のやけどの痕がイ・チのふくらはぎにないことに気付き、本当の兄か疑問を抱く。</desc>
+  <desc>With the moon hidden in the clouds and unable to use his dojutsu, Gang-nim has no choice but to order his subordinates to wrap Hae-ryeong and Hae-rye into a suit and throw them into the river. Eventually, the moon appears between the clouds, and I break free of the rope and save Hae-ryung&#x27;s life. When Hae-ryung tries to treat the wound on Lee Chi&#x27;s leg, she notices that there are no scars on Lee Chi&#x27;s calf from the burn her brother caused by knocking over a brazier when they were young, and begins to question whether he is really her brother.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/734-7_s1_p7/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20270106090000 +0000" stop="20270106100000 +0000" catchup-id="9LvhYRt9Hnu7HR">
@@ -48086,9 +48045,9 @@ Tatsuhi is famous for its bluefin tuna fishing, but sea bass fishing is also pop
 </programme>
 <programme channel="shinchan" start="20270106090000 +0000" stop="20270106105000 +0000" catchup-id="9xmehdUVa1XJu5">
   <title>Crayon Shin-chan movie Otakebe! Kasukabe Wild Kingdom [Free video 1 week]</title>
-  <desc>しんのすけの住む街・カスカベでは、地球に優しいエコロジー活動がさかんになっていた。地域のゴミ拾いでしんのすけが拾った謎のドリンクを勝手に飲んだひろしとみさえ。すると２人は突然動物の姿に変わってしまった！
-　そう、それは過激エコ組織“スケッベ”が秘密裏に進める“人類動物化計画”だったのだ…！
-　一度動物化すると人間であった記憶は失ってしまうという。果たして、しんのすけはひろしとみさえを元の姿に戻すことができるのか？ そして、スケッベの野望を打ち砕くことができるのか！？ しんのすけの雄叫びが、いま、世界中に響き渡る！！</desc>
+  <desc>In Kasukabe, the town where Shinnosuke lives, eco-friendly activities that are kind to the earth are active. Hiroshi Tomisae drinks a mysterious drink that Shinnosuke found while picking up trash in the area. Then, the two suddenly changed into animals!
+That&#x27;s right, it was a &quot;plan to transform humans into animals&quot; secretly carried out by the radical eco-organization &quot;Skubbe&quot;...!
+It is said that once a person turns into an animal, they lose their memories of being human. Will Shinnosuke be able to return Hiroshi and Misae to their original forms? And will she be able to crush the lewd ambitions? ? Shinnosuke&#x27;s roar is now reverberating around the world! !</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-55_s0_p17/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20270106090000 +0000" stop="20270106110000 +0000" catchup-id="9xmfNjsCrx7uc3">
@@ -48099,7 +48058,7 @@ It turned out that the murder weapon was a string used for neck straps. Chihiro 
 </programme>
 <programme channel="asia-drama-4" start="20270106090000 +0000" stop="20270106112500 +0000" catchup-id="9xmg3rtXKVPnAs">
   <title>Shooting the Stars Episodes 2-3</title>
-  <desc>字が読めないソンテを、パダは面倒を見ることにする。ソラはソンテが引っ越してきたことが気に食わない。一方、釜山での事件のこともありイェリンは、なかなか役が決まらない。オーディション会場でパワー社が倒産の危機という噂をドフンは聞きつける。ドフンはなんとか資金を工面してパワー社を乗っ取ろうと企む。資金集めに苦労するドフンは、パダが貯めていたソラの結婚資金を利用しようと、ソラに結婚を申し込むのだった。</desc>
+  <desc>Bada decides to take care of Sung Tae, who can&#x27;t read. So-ra doesn&#x27;t like that Song-tae moved in. On the other hand, due to the incident in Busan, Ye Rin is having a hard time finding a role. At the audition venue, Do-hoon hears rumors that Power Inc. is on the verge of bankruptcy. Do-hoon plans to somehow raise the funds and take over Power Company. Do-hoon, who is having a hard time raising money, asks So-ra to marry him in order to use the money that Bada had saved for So-ra&#x27;s wedding.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-56_s1_p2/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20270106090500 +0000" stop="20270106095500 +0000" catchup-id="9xmeiFauyASZj5">
@@ -48114,7 +48073,7 @@ It turned out that the murder weapon was a string used for neck straps. Chihiro 
 </programme>
 <programme channel="chinese-drama" start="20270106091000 +0000" stop="20270106105000 +0000" catchup-id="9rFgaUcqAjtqaF">
   <title>Zero marriage ~Love comes after the proposal~ Episodes 2-3</title>
-  <desc>念願の家を手に入れて喜ぶユン・シューだったが、なんと新居にはジャン・スーニエンの姿が。スーニエンの話を聞いて、シューは従兄のフオ・チーに騙されたことを知る。家を追い出され、寮にもいられなくなったシューは、親友であるガオ・ジーイーの部屋に泊まることに。一方、スーニエンは病院から電話を受け、急いで祖父のもとに向かう。</desc>
+  <desc>Yun Shu is happy to have gotten his dream house, but Jiang Su Nian is there. After hearing Su Nian&#x27;s story, Xu learns that he was deceived by his cousin Huo Qi. Having been kicked out of his house and unable to stay in the dormitory, Xu decides to stay in the room of his best friend Gao Ziyi. Meanwhile, Su Nien receives a call from the hospital and rushes to his grandfather.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-38_s1_p2/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20270106091500 +0000" stop="20270106110000 +0000" catchup-id="9xmemGiuTnKN3y">
@@ -48124,7 +48083,7 @@ It turned out that the murder weapon was a string used for neck straps. Chihiro 
 </programme>
 <programme channel="njpw" start="20270106092000 +0000" stop="20270106140000 +0000" catchup-id="9xmfQG8oAHrHoD">
   <title>THE NEW BEGINNING 2023 2.11</title>
-  <desc>第1試合 矢野通＆オスカー・ロイベ vs グレート-O-カーン＆アーロン・ヘナーレ | 2023/2/11 THE NEW BEGINNING in OSAKA 大阪・大阪府立体育会館（エディオンアリーナ大阪）</desc>
+  <desc>Match 1 Toru Yano &amp; Oscar Reube vs. Great O-Khan &amp; Aaron Henare | 2023/2/11 THE NEW BEGINNING in OSAKA Osaka/Osaka Prefectural Gymnasium (Edion Arena Osaka)</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1815532094704528351/thumb001.png" />
 </programme>
 <programme channel="sponge-bob" start="20270106093000 +0000" stop="20270106110000 +0000" catchup-id="9xmfQsqPoTAuiX">
@@ -48134,7 +48093,7 @@ It turned out that the murder weapon was a string used for neck straps. Chihiro 
 </programme>
 <programme channel="anime-live" start="20270106093000 +0000" stop="20270106130000 +0000" catchup-id="9FgXzX4UFJhRi7">
   <title>Fruits Basket The Final #7-13 [1 week of free videos]</title>
-  <desc>蓋をしていた記憶に苛まれる夾。一方、紫呉は楝の話し相手になっていた。慊人の父親である晶と楝は出会うべくして出会ったという。だが、楝は生まれたばかりの慊人に嫉妬し、晶が亡くなってからこれまで彼の亡霊に取り憑かれている有様。紫呉との会話で取り乱した楝は、挙句の果てに刃物を手にして慊人と対峙する。</desc>
+  <desc>Kyo is tormented by the memory of keeping the lid on. On the other hand, Shigure was the one to talk to. It is said that Akira, Akito&#x27;s father, and Kyo met because they were meant to meet. However, Cho is jealous of the newborn Akito, and ever since Akira died, he has been haunted by his ghost. Distraught by his conversation with Shigo, Kyo ends up confronting Akito with a knife in his hand.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-28_s3_p7/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20270106095000 +0000" stop="20270106131000 +0000" catchup-id="9xmeiZ1FEciwmy">
@@ -48163,7 +48122,7 @@ Tenshin Nasukawa vs Suakim PK Saenchai Muay Thai Gym</desc>
 </programme>
 <programme channel="asia-drama-2" start="20270106100000 +0000" stop="20270106105000 +0000" catchup-id="9rFfG5MijdrSYF">
   <title>Oh Ja Ryung Goes Episode 36</title>
-  <desc>子どもが入院している病院に行きマリと話した直後に、ヨンソクは病院にやってきたベンノと偶然鉢合わせる。突然のことでうろたえたもののヨンソクは友人の見舞いに来たと言い繕いその場を逃れる。ジャリョンの屋台でバイトするゴンジュは、数時間でもジャリョンといられることに幸せを感じる。ところが一緒に屋台を営むジェリョンが、ゴンジュのジャリョンに送るただならぬ視線にいち早く気がつく。ジェリョンにからかわれたジャリョンは、ゴンジュを恋愛の対象というよりも妹のように思っていると伝える。ゴンジュはジェリョンの様子に気がつくものの、何としてもジャリョンを振り向かせてやると意気込む。マリの存在がバレるのを恐れたギジャは、ジンジュを呼び出し、早く妊娠するようにと漢方薬の病院に連れて行く。そんなギジャの行動にジンジュとベンノは戸惑う。</desc>
+  <desc>Immediately after going to the hospital where the child is hospitalized and talking to Mari, Yeon-seok happens to run into Ben-no, who has come to the hospital. Although he is flustered by the sudden incident, Yeon-seok escapes by pretending that he came to visit a friend. Gun-joo, who works part-time at Ja-ryong&#x27;s food stall, feels happy to be able to spend even a few hours with him. However, Jae-ryeong, who runs a food stall with her, quickly notices the unusual look Gong-joo sends her. After being teased by Jae-ryeong, Jae-ryeong tells her that she thinks of Geon-ju more like a sister than a love interest. Geon-joo notices Jae-ryeong&#x27;s condition, but is determined to make Jae-ryeong look back no matter what. Fearing that Ma-ri&#x27;s existence will be revealed, Gi-ja calls Jin-joo and takes her to a Chinese medicine clinic to help her get pregnant quickly. Jinju and Benno are confused by Gija&#x27;s actions.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-82_s1_p36/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20270106100000 +0000" stop="20270106110000 +0000" catchup-id="DGzv9xfLUB1FyR">
@@ -48203,7 +48162,7 @@ Meanwhile, Shigeru Fujita (Ryo Yokoyama), a member of the group who attacked Tor
 </programme>
 <programme channel="drama" start="20270106100000 +0000" stop="20270106122100 +0000" catchup-id="9xmfN9PMBfv3NF">
   <title>your eyes are asking</title>
-  <desc>目は不自由だか明るく愛くるしい明香里と、罪を犯しキックボクサーとしての未来を絶たれた塁。小さな勘違いから出会った二人は惹かれあい、ささやかながらも掛け替えのない幸せを手にした―かに見えた。ある日、明香里は、誰にも言わずにいた秘密を塁に明かす。彼女は自らが運転していた車の事故で両親を亡くし、自身も視力を失っていたのだ。以来、ずっと自分を責めてきたという明香里。だが、彼女の告白を聞いた塁は、彼だけが知るあまりに残酷な運命の因果に気付いてしまっていた―。</desc>
+  <desc>Akari, who is bright and adorable even though she is blind, and Rui, who commits a crime and ends up having no future as a kickboxer. The two met through a small misunderstanding, fell in love with each other, and found a small but irreplaceable happiness. One day, Akari reveals to Rui a secret that she had not told anyone. She lost her parents in a car accident that she was driving, and she also lost her eyesight. Akari says she has been blaming herself ever since. However, when Rui hears her confession, he realizes the cruel fate that only he knows.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/161-53_s1_p1/thumb001.png" />
 </programme>
 <programme channel="00s-anime-1" start="20270106100000 +0000" stop="20270106130000 +0000" catchup-id="8g5WvuXhLfxEL7">
@@ -48218,17 +48177,17 @@ Meanwhile, Shigeru Fujita (Ryo Yokoyama), a member of the group who attacked Tor
 </programme>
 <programme channel="pokemon-1" start="20270106100000 +0000" stop="20270106160000 +0000" catchup-id="9rFfvtcb3BY5ju">
   <title>Pokemon Diamond and Pearl #66-77 [Free video for 1 week]</title>
-  <desc>ついにトバリシティにたどり着いたサトシたちは、街外れの森の中で、格闘家風の女の子と“はどうポケモン”のルカリオが激しいバトルをしているのを見つけ見学していた。すると木の陰からエレブーがあらわれ、ピカチュウにちょっかいを出してきて大喧嘩に！そこへエレブーに声をかけるそだてやの青年の姿が。なんと、シンジの兄・レイジだったのだ。そして、レイジから格闘家風の女の子がトバリジム・ジムリーダーのスモモだと紹介され、サトシは早速ジム戦を申し込むのだが、断られてしまう。どうやら、シンジが原因で、スモモはジムリーダとしてやっていく自信をなくしてしまったらしい。</desc>
+  <desc>Satoshi and his friends finally arrive at Tobari City, and in the forest on the outskirts of the city, they find a fierce battle between a girl who looks like a fighter and Lucario, a ``Pokemon&#x27;&#x27;. Then, Eleboo appears from behind a tree and picks on Pikachu, leading to a big fight! There, a young man from a school is seen calling out to Eleboo. It turned out to be Reiji, Shinji&#x27;s older brother. Then, Reiji introduces a girl who looks like a fighter to Tobari Gym&#x27;s gym leader, Sumomo, and Satoshi immediately requests a gym battle, but is turned down. Apparently, because of Shinji, Sumomo has lost confidence in being a gym leader.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-27_s1_p66/thumb001.png" />
 </programme>
 <programme channel="pokemon-2" start="20270106100000 +0000" stop="20270106160000 +0000" catchup-id="9rFfEGZkRnDyS7">
   <title>Pokemon Sun &amp; Moon #27-38 [1 week of free videos]</title>
-  <desc>サトシはポケモンスクールの休み時間中に、最近巷で噂になっている超強いなぞのルガルガン使いの話を耳にする。ぜひそのトレーナーとバトルしたいと思うサトシが街にでると、そこに噂のルガルガン使いが現れた！早速バトルをしようと話しかけるサトシだったが、そこへ突然リーリエがやってきて・・・？</desc>
+  <desc>During recess at Pokémon school, Satoshi hears about a super strong and mysterious Lugargan user that has been going around lately. Satoshi, who really wants to battle that trainer, goes into town, and the rumored Lugargan user appears there! Satoshi tries to talk to him about starting a battle right away, but Lillie suddenly shows up...?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-28_s1_p27/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20270106100500 +0000" stop="20270106120000 +0000" catchup-id="9xmfS6AvRrVdpT">
   <title>Nobody Knows Episodes 23-25</title>
-  <desc>何を預かったのか思い出したいウノは、ドンミョンに自分が何か話していないか尋ねる。ドンミョンは知らなかったが、代わりにドンミョンの弟から“ふくいん”という名の本だという情報を得る。それを聞いたヨンジンは...。</desc>
+  <desc>Wanting to remember what he was entrusted with, Eun-ho asks Dong-myung if he said anything. Dong-myeong didn&#x27;t know about it, but Dong-myeong&#x27;s younger brother told him that the book was called &quot;Fukuin.&quot; Youngjin hears this...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-203_s1_p23/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20270106101500 +0000" stop="20270106110500 +0000" catchup-id="8cooiuCDno7hDy">
@@ -48251,27 +48210,27 @@ SEVENTEEN、Stray Kids、NewJeans、ENHYPEN、LE SSERAFIMなど豪華アーテ�
 </programme>
 <programme channel="asia-drama-2" start="20270106105000 +0000" stop="20270106120500 +0000" catchup-id="9rFfDxHJswfcUf">
   <title>Vortex of Fate Episodes 112-113</title>
-  <desc>ヒョンガンの社屋のロビーで罵倒し合うジナの母親とチョルサン。ジナの母親はチョルサンがスヒの指示でナムジンを誘拐したと大きな声で罵ったため、事件は社員の知るところとなってしまう。一方、ナムジンはマンソク夫妻に挨拶しに行く。そこでヒョンガンを退職することを打ち明け、世話になったことを感謝し、スンジュの幸せを祈っていると伝える。スンジュには「全てを忘れ、笑顔になってほしい」と言う。</desc>
+  <desc>Jin-ah&#x27;s mother and Cheol-san insult each other in the lobby of Hyung-kang&#x27;s office building. Jin-ah&#x27;s mother loudly curses Chul-san for kidnapping Nam-jin on Soo-hee&#x27;s orders, and the incident becomes known to the employees. Meanwhile, Namjin goes to greet Manseok and his wife. There, he confesses that he is retiring from Hyung-kang, thanks Seung-joo for taking care of him, and tells Seung-joo that he wishes him happiness. He says to Seung-joo, ``I want you to forget everything and smile.&#x27;&#x27;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-46_s1_p112/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20270106105000 +0000" stop="20270106124000 +0000" catchup-id="9rFfFApZg2ZJfH">
   <title>Splendid Contract Marriage Episodes 33-34</title>
-  <desc>芸術パークでの開店を目前に控えたホワイトクイーンだったが、ファンニンは芸術パークの運営者から契約の撤回を申し入れられる。不審に思ったファンニンが理由を聞くと、鹿鳴が背後にいることに気づく。一方、何も知らないシェン・ジュオは店で商品の陳列をしていたが、押し入ってきた男たちに店を荒らされてケガを負ってしまう。</desc>
+  <desc>White Queen is about to open at the art park, but Fang Ning is approached by the art park&#x27;s operator to cancel the contract. Fang Ning becomes suspicious and asks why, and realizes that Rokumei is behind him. Meanwhile, Shen Zhuo, who knows nothing about anything, is displaying products at a store, but the store is ransacked by men who break into the store and gets injured.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-77_s1_p33/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20270106105000 +0000" stop="20270106124000 +0000" catchup-id="9xmejmNi8P9MeF">
   <title>Crayon Shin-chan movie: Baka delicious! B-class gourmet survival! ! [Free video for 1 week]</title>
-  <desc>これは、ある春の日、春日部で起こった奇跡と友情と空腹の物語である。
+  <desc>This is a story of miracles, friendship, and hunger that happened one spring day in Kasukabe.
 
-グルメの祭典“B級グルメカーニバル”へ向かう、しんのすけたちカスカベ防衛隊。
- 途中、謎の女性・紅子に出会い、「このソースを会場に届けてほしい」と壺を託される。
-そのソースは“B級グルメ”を滅ぼそうとする秘密結社“A級グルメ機構”の企みを阻止することができる“伝説のソース”だった！
-そんな大事なソースとは露知らず、のんきにソースを運ぶカスカベ防衛隊。
-しかし、そこへ、ソースを奪おうとするA級グルメ機構の刺客たちが次々と襲い掛かる。
- 不安と恐怖と空腹で、しんのすけたちカスカベ防衛隊は、ついに仲間割れをしてしまう…！
+Shinnosuke and the Kasukabe Defense Force head to the gourmet festival &quot;B-Class Gourmet Carnival.&quot;
+ On the way, he meets a mysterious woman, Beniko, who entrusts him with a jar, saying, ``I want you to deliver this sauce to the venue.&#x27;&#x27;
+The sauce is a &quot;legendary sauce&quot; that can thwart the plans of the secret society &quot;A-class Gourmet Organization&quot; to destroy &quot;B-class gourmets&quot;!
+The Kasukabe Defense Force carefreely carries the sauce without knowing that it is such an important sauce.
+However, thugs from the Class A Gourmet Organization attack one after another, trying to steal the sauce.
+ With anxiety, fear, and hunger, Shinnosuke and the rest of the Kasukabe Defense Force are finally separated...!
 
-はたして、カスカベ防衛隊の友情の行方は！？
-そして、無事にソースを届け、B級グルメを守ることができるのか！？</desc>
+What will happen to the friendship of the Kasukabe Defense Force? ?
+And will they be able to safely deliver the sauce and protect the B-class gourmet? ?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-55_s0_p21/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20270106110000 +0000" stop="20270106120000 +0000" catchup-id="DGzvpmMPhSyh3V">
@@ -48302,12 +48261,12 @@ Visit Thailand&#x27;s most famous fishing pond, a huge pond surrounded by bungal
 </programme>
 <programme channel="asia-loveromance" start="20270106110000 +0000" stop="20270106133500 +0000" catchup-id="9rFfss2TwozqpK">
   <title>I Hear Your Voice Episodes 7-8 [Starring Lee Jong Suk]</title>
-  <desc>ヘソンが溺死する夢を見たチュンシム。チュンシムから不吉な夢を見たとの連絡が入り、気がかりなヘソンはそのことをスハに話す。一方、ある案件によってギスギスしていたヘソンとグァヌだったが、無罪を勝ち取った後に急接近を見せる。そんな中、チュンシムからヘソンに電話がかかってくる。たわいない話ではあるものの、どこか違和感を抱くヘソン。その瞬間、ジュングクは思わぬ行動に出ていた。</desc>
+  <desc>Chung-shim had a dream that Hae-sung drowned. Choong-shim informs her that she had an ominous dream, and Hae-sung is concerned and tells Soo-ha about it. Meanwhile, Hye-sung and Gwan-woo are tense due to a certain case, but after they are acquitted, they suddenly become closer. Meanwhile, Hye-sung receives a call from Chun-shim. Although it&#x27;s a silly story, Hae-sung feels that something is wrong. At that moment, Jungkook did something unexpected.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-173_s1_p7/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20270106110000 +0000" stop="20270106143000 +0000" catchup-id="9rFfGPNKv78GB9">
   <title>I hate you! Juliet Episode 4-Final [Starring Lee Hong-ki]</title>
-  <desc>ジュンモはユルを呼び出し、好意がないならナラに近付くなとくぎを刺す。脚本家のカン・スヒョンの特別講義を受けることにしたナラだが、母で女優のドゥシムに猛反対され驚く。一方ユルは、ナラの心の声が聞こえるタイミングが、水・静電気・雷に関係するのではないかと思い付き、さまざまな実験を開始。</desc>
+  <desc>Joon-mo calls Yul and tells her not to get close to Na-ra if she doesn&#x27;t like him. Na-ra decides to take a special lecture from screenwriter Kang Soo-hyun, but is surprised when her mother, actress Doo-shim, strongly opposes it. Meanwhile, Yul comes up with the idea that the timing at which Nala&#x27;s inner voice is heard may be related to water, static electricity, and lightning, and begins various experiments.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-37_s1_p4/thumb001.png" />
 </programme>
 <programme channel="drama-5" start="20270106110000 +0000" stop="20270106150000 +0000" catchup-id="8g5WwWVvKNKePq">
@@ -48324,8 +48283,8 @@ Meanwhile, a phone call asking for help...</desc>
 </programme>
 <programme channel="dailylife-anime" start="20270106110000 +0000" stop="20270106170000 +0000" catchup-id="9rFfGNuqQFMpmD">
   <title>Miss Kobayashi&#x27;s Dragon Maid S #1-12 [1 week of free videos]</title>
-  <desc>自称究極のメイドであるトールは、今度オープンする新しいメイド喫茶にライバル心を燃やし殴り込みに行く。しかし戻ってきたトールは「なんか働くことになりました」と言い出した。
-そんな変わらない毎日を送っていたある日、ニュースで小林さんと出逢った山が何者かに破壊されていることを知る。</desc>
+  <desc>Toru, who calls herself the ultimate maid, is filled with rivalry and goes to attack a new maid cafe that is about to open. However, when Thor returned, he said, ``I have to work for something.&#x27;&#x27;
+One day, as he was living his unchanging daily life, he learned on the news that the mountain where he and Kobayashi met had been destroyed by someone.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/248-8_s2_p1/thumb001.png" />
 </programme>
 <programme channel="atashinchi" start="20270106110000 +0000" stop="20270106190000 +0000" catchup-id="8g5WzF97VVJUbR">
@@ -48370,45 +48329,45 @@ A program that makes sports even more fun!</desc>
 </programme>
 <programme channel="keirin-auto" start="20270106113000 +0000" stop="20270106144500 +0000" catchup-id="9xmfMqTZE7et7q">
   <title>WINTICKET Midnight Keirin Kurume F2 Day 2</title>
-  <desc>いつでもどこでも楽しめる夜のエンターテイメント
-「ミッドナイト競輪」
+  <desc>Evening entertainment that you can enjoy anytime, anywhere
+&quot;Midnight Keirin&quot;
 
-競輪・オートレースチャンネルでは豪華ゲストと共にほぼ毎日オリジナル番組を放送!
-
-
-元競輪選手の解説者による「展開予想解説」だけでなく、
-
-・テッパンレース
-・高配当チャンス
-・今日の推しメン!
-・ピックアップデータ
-・今日の夢車券
-
-など、レースの特性に応じて買うべき車券とそのロジックを紹介する様々なコーナーも実施!
+The Keirin/Auto Racing Channel broadcasts original programs almost every day with gorgeous guests!
 
 
-予想あり!笑いあり!
-初心者から上級者まで競輪を楽しめる!それが「WINTICKETミッドナイト競輪」
+In addition to the ``prediction commentary&#x27;&#x27; by a former bicycle racer commentator,
 
-番組視聴は、お酒と共に!ご友人と共に!
-そして投票サービス「WINTICKET」と共にお楽しみください!
-まだご登録されていない方はWINTICKETをご登録の上ご視聴ください!
+・Teppan lace
+・High dividend opportunity
+・Today&#x27;s favorite!
+・Pickup data
+・Today&#x27;s dream ticket
 
-▼ウィンチケット競輪
+There will also be various corners introducing tickets that should be purchased depending on the characteristics of the race and their logic!
+
+
+Predictions! Laughter!
+Everyone from beginners to experts can enjoy keirin! That&#x27;s &quot;WINTICKET Midnight Keirin&quot;
+
+Watch the program with alcohol and friends!
+And enjoy it with the voting service “WINTICKET”!
+If you haven&#x27;t registered yet, please register and watch WINTICKET!
+
+▼Win Ticket Keirin
 https://www.winticket.jp/keirin/
-▼久留米競輪
+▼Kurume Keirin
 https://www.winticket.jp/keirin/kurume/
-▼久留米出走表
+▼Kurume race list
 https://www.winticket.jp/keirin/kurume/racecard/
-▼久留米オッズ
+▼Kurume odds
 https://www.winticket.jp/keirin/kurume/odds/
-▼久留米 F2 第2日 前検日コメならウィンチケット杯
+▼Kurume F2 Day 2 Pre-inspection Win Ticket Cup
 https://www.winticket.jp/keirin/kurume/racecard/2027010583/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-4_s1_p2837/thumb001.png" />
 </programme>
 <programme channel="anime-live2" start="20270106113000 +0000" stop="20270106173000 +0000" catchup-id="9rFfGPiNFyyWAb">
   <title>Magic Maker ~How to make magic in another world~ #1~12 [2 weeks of free videos]</title>
-  <desc>片田舎の貴族の下に生まれたマリーとその弟のシオン。マリーはシオンを溺愛し、ひとりごっこ遊びに興じる姿やふいに見せる大人びた表情といった、マリーしか知らないシオンの姿もたくさんあるほどいつもシオンのことを気にかけていた。そんなシオンは3歳のある夜、家族との会話の中で大きな失望感を味わってしまう。その日を最後に彼の口から「まほう」という単語が出ることはなく、3年の月日が経過していた。ある日、とある現象を目にしたマリーに手を引かれ、シオンは森を抜けた先にある湖に向かうのだった。</desc>
+  <desc>Marie and her younger brother Shion were born into an aristocratic family in the countryside. Marie dotes on Shion and has always cared about Shion, so much so that there are many aspects of Shion that only Marie knows, such as the way she plays alone and the mature expressions she suddenly shows. One night when Shion was three years old, she felt a great sense of disappointment during a conversation with her family. Three years had passed since that day, and the word &quot;magic&quot; never came out of his mouth. One day, Marie, who witnessed a certain phenomenon, led Shion by the hand and headed for a lake beyond the forest.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-277_s1_p1/thumb001.png" />
 </programme>
 <programme channel="late-night-anime" start="20270106113000 +0000" stop="20270106233000 +0000" catchup-id="9QBhHSNjbSZqo5">
@@ -48454,25 +48413,25 @@ Don&#x27;t miss out on this unique moment, &quot;Super Nobishiro Time&quot;!</de
 </programme>
 <programme channel="asia-drama-4" start="20270106120000 +0000" stop="20270106132000 +0000" catchup-id="9xmeiZ6Fpn4FFu">
   <title>My name is Kim Sam Sam final episode</title>
-  <desc>アメリカへ行ったジノンは、2ヶ月経っても戻って来なかった。その間、サムスンに連絡は一切なし。
-そんなサムスンは以前お見合いした男性と再会してデートに行くことになるが、そこへジノンが突然現れ、サムスンを連れ去ってしまう。ジノンが語る空白の2ヶ月とは?ジノンとヒジンはそのあとどうなったのか?果たしてサムスンはジノンを許すのだろうか?サムスンとジノン、ふたりの恋のゆくえはいかに......?</desc>
+  <desc>Jinon went to America and did not return even after two months. During this time, there was no contact from Samsung.
+Sam-sun reunites with the man she had arranged before and goes on a date, but then Jin-non suddenly appears and takes Sam-soo away. What are the two blank months that Jinon talks about? What happened to Jinon and Heejin after that? Will Samsun forgive Jinon? How will Samsun and Jinon&#x27;s love turn out...?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/743-33_s1_p16/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20270106120000 +0000" stop="20270106143000 +0000" catchup-id="9xmg6tryf8U4tX">
   <title>Lie of Lies Episodes 2-3</title>
-  <desc>何としても娘に会いたいウンスは、やっとのことでキム会長の元秘書ユン・サンギュの居場所を突き止め娘について問い詰めるが、サンギュは知らないの一点張り。その頃、ジミンは相変わらずAチャンネルで働いていたが、妻ウン・セミと離婚し、娘ウジュを育てるため社会部から文化部に異動。ウジュを迎えに学校へ行った際、ウンスと出会うが、それがあの手紙の主とは気づかない。そんな中、ジミンの妹ジギョンの元にセミから電話が来る。</desc>
+  <desc>Desperate to see her daughter no matter what, Eun-soo finally locates Chairman Kim&#x27;s former secretary Yoon Sang-gyu and asks him about her daughter, but Sang-gyu is adamant that he doesn&#x27;t know about her. At that time, Jimin was still working at Channel A, but after divorcing his wife Eun Se-mi, he was transferred from the social affairs department to the culture department to raise their daughter Woo-joo. When he goes to school to pick up Woo-joo, he meets Eun-soo, but he doesn&#x27;t realize that she is the person who wrote the letter. Meanwhile, Jimin&#x27;s younger sister Ji-kyung receives a call from Semi.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/353-9_s1_p2/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20270106120000 +0000" stop="20270106160000 +0000" catchup-id="9xmehwu9n7pvfR">
   <title>[Rebroadcast] Freestyle Japan Unification: #57~#64</title>
-  <desc>ラップバトル番組史上初!地元を背負ったラッパーたちが天下統一を目指す新番組『フリースタイル日本統一』
+  <desc>The first ever rap battle program! A new program “Freestyle Japan Unification” in which rappers who carry their hometowns on their backs aim to unify the country
 
-日本を西と東で二つに分け、まずは“東日本最強”を決め、続いて“西日本最強”を決定。 そして、東日本最強と西日本最強による最終決戦を行い、“日本最強MC”を決定する『47都道府県対抗最強MC決定戦』開幕!!</desc>
+Japan was divided into West and East, and first the &quot;strongest in East Japan&quot; was decided, followed by the &quot;strongest in West Japan&quot;. Then, the final battle between the strongest East Japan and the strongest West Japan will be held to determine the &quot;Japan&#x27;s Strongest MC&quot;.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/88-114_s4_p10/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20270106120500 +0000" stop="20270106125500 +0000" catchup-id="9xmehws11fNVsM">
   <title>I went there once Episode 1 [Today&#x27;s top picks!] ]</title>
-  <desc>夫とチキン店を営むチャン・オクプンには4人の子供がいる。長男はスタントマン、長女はパイロットと結婚したが、2人とも離婚して実家に出戻り状態。次女のソン・ナヒは医師になり、末娘のソン・ダヒは結婚を控え、子育ては半分失敗、半分成功だと思っていたが...。</desc>
+  <desc>Jang Ok-poon, who runs a chicken shop with her husband, has four children. The eldest son married a stuntman and the eldest daughter married a pilot, but both divorced and moved back to their parents&#x27; home. The second daughter, Song Na-hee, became a doctor, and the youngest daughter, Song Da-hee, was about to get married, so she thought raising her children was half a failure and half a success.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-101_s1_p1/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20270106120500 +0000" stop="20270106160500 +0000" catchup-id="8conMUK3ZDWqio">
@@ -48510,12 +48469,12 @@ A record of the magnificent battle of the strongest young lady.</desc>
 </programme>
 <programme channel="chinese-drama" start="20270106124000 +0000" stop="20270106153000 +0000" catchup-id="9rFfuyWcuJXjjM">
   <title>Agarwood Dream: Part 1 ~When the lotus blooms~ Episodes 7-9</title>
-  <desc>妖界、冥界を味方につけた魔界が仙界に宣戦布告し、応淵(おうえん)は統帥として上仙たちを率いて出征。一方、顔淡(がんたん)は余墨(よぼく)と神廟に忍び込み願掛けをするが、柱が揺れ出す異変が起こる。その頃、戦場では応淵が邪神・玄襄(げんじょう)の九尾蛇と対戦。辛くも勝利するが毒に当たり倒れてしまう。</desc>
+  <desc>The demon world, which has the demon world and the underworld on its side, declares war on the immortal world, and Oen, as commander, heads out to war with the superior immortals. Meanwhile, Gan Tan sneaks into the shrine with Yoboku to make a wish, but something strange happens, and the pillars begin to shake. Meanwhile, on the battlefield, Obuchi faces off against the nine-tailed snake of the evil god Genjo. Although he narrowly wins, he is hit by poison and collapses.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-62_s1_p7/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20270106125500 +0000" stop="20270106141500 +0000" catchup-id="9rFfFUCXh8iGcX">
   <title>Those who read the hearts of evil Episodes 11-12</title>
-  <desc>ハヨンが連日現場に通っていることで、不満の声が上がっていた。そんな中、4件目の殺人事件が発生する。ハヨンは、事件と事件の空白期間が1か月に延びていたことに着目し、犯行の周期が乱れていることに気づく。</desc>
+  <desc>There were voices of dissatisfaction with Hayoung&#x27;s attendance at the scene every day. Meanwhile, a fourth murder occurs. Ha-young notices that the gap between incidents has been extended to one month, and realizes that the cycle of crimes is irregular.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-135_s1_p11/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20270106130000 +0000" stop="20270106132000 +0000" catchup-id="9FgXwVErZzzsMy">
@@ -48568,10 +48527,10 @@ It turned out that the murder weapon was a string used for neck straps. Chihiro 
 </programme>
 <programme channel="k-world" start="20270106130000 +0000" stop="20270106155000 +0000" catchup-id="9xmejkefWTwQjH">
   <title>39th Golden Disc Award Part 1</title>
-  <desc>公正性と客観性が認められ、「アーティストが最も受賞したい賞」として位置付けられている最大級のK-POPアワード。
-SEVENTEEN、TOMORROW X TOGETHER、ENHYPEN、aespa、NewJeansなど20組以上の豪華アーティストが日本に大集結。
-さらにMCにはチャ・ウヌ、ムン・ガヨン、ソン・シギョンが就任!
-2025年の幕開けに相応しい一夜限りのスペシャルステージから、感動の受賞スピーチまで見どころ満載のK-POPアワードをお見逃しなく!</desc>
+  <desc>The largest K-POP award is recognized for its fairness and objectivity and is positioned as the ``award that artists most want to receive.&#x27;&#x27;
+More than 20 gorgeous artists such as SEVENTEEN, TOMORROW X TOGETHER, ENHYPEN, aespa, and NewJeans gathered in Japan.
+In addition, Cha Eun Woo, Moon Ga Young, and Sung Si Kyung will be appointed as MCs!
+Don&#x27;t miss the K-POP Awards, which are full of highlights, from a one-night-only special stage perfect for the start of 2025 to a moving acceptance speech!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-1_s1_p1/thumb001.png" />
 </programme>
 <programme channel="00s-anime-1" start="20270106130000 +0000" stop="20270106160000 +0000" catchup-id="Akdcmyg7wtC2UP">
@@ -48586,7 +48545,7 @@ SEVENTEEN、TOMORROW X TOGETHER、ENHYPEN、aespa、NewJeansなど20組以上の
 </programme>
 <programme channel="family-anime-3" start="20270106130000 +0000" stop="20270106190000 +0000" catchup-id="EoYHJAT7C6bh2f">
   <title>Time Bokan #1~12 [Free video for 1 week]</title>
-  <desc>タイムマシン「タイムボカン」を発明した木江田博士は、その実験運転で行方不明となってしまった。助手の丹平と博士の孫娘の淳子は、入れ替わりに現れたオウムのペラ助の言葉を頼りに、博士を捜索するべくタイムスリップする。しかし、ペラ助のいた時代に、宇宙最高の宝石ダイナモンドがあることをかぎつけたマージョ一味が、彼らの後を追いかけてきた！</desc>
+  <desc>Dr. Kieda, who invented the time machine ``Time Bokan&#x27;&#x27;, went missing during an experimental operation. Tanpei, his assistant, and Junko, the doctor&#x27;s granddaughter, travel back in time to search for the doctor, relying on the words of Perasuke, a parrot who appears in their place. However, during Perasuke&#x27;s time, Marjo&#x27;s gang smelled the existence of the universe&#x27;s greatest jewel, diamond, and came after them!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-211_s1_p1/thumb001.png" />
 </programme>
 <programme channel="isekai-anime" start="20270106130000 +0000" stop="20270106190000 +0000" catchup-id="9QBieFErc1kLTR">
@@ -48643,7 +48602,7 @@ Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s 
 </programme>
 <programme channel="asia-drama-4" start="20270106132000 +0000" stop="20270106144000 +0000" catchup-id="9xmfPMnK442gKy">
   <title>My Girlfriend is a Nine-Tailed Fox Episode 1</title>
-  <desc>アクション俳優を目指すチャ・テウン(イ・スンギ)は幼い頃に両親を亡くし、祖父と叔母の3人で暮らしていた。ある日、大学の授業料を使い込んだテウンは、祖父にスパルタ式予備校に送り込まれそうになり逃げ出してしまう。人里離れた場所に着いたテウンは、寺の住職に助けられる。携帯電話を借りて叔母に連絡を取ろうとするが、電波を探し彷徨っている内に三神閣へ足を踏み入れてしまう。すると、電池の切れた携帯から女の声が聞こえ・・・。</desc>
+  <desc>Cha Tae-woon (Lee Seung-gi), who aspires to become an action actor, loses his parents when he was young and lives with his grandfather and aunt. One day, Tae-woong, who has spent his university tuition fees, runs away from his grandfather who is about to send him to a Spartan-style prep school. Tae-woon arrives at a secluded place and is rescued by the temple&#x27;s chief priest. He borrows a cell phone and tries to contact his aunt, but while wandering around looking for radio waves, he ends up stepping into Sanjinkaku. Then, a woman&#x27;s voice is heard from the cell phone whose battery is dead.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-52_s1_p1/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20270106132300 +0000" stop="20270106193000 +0000" catchup-id="9xmekNXNM7bagP">
@@ -48653,7 +48612,7 @@ Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s 
 </programme>
 <programme channel="asia-historical" start="20270106132500 +0000" stop="20270106145000 +0000" catchup-id="9rFftTzqN17TyR">
   <title>Kikyuu Episodes 9-10</title>
-  <desc>ヨンイン大君が死に、王はヨリの言葉を思い出す。同じ頃、悪鬼を祓う方法を知ったカンチョリは、悩みつつも主神になる決意をする。一方、怒りに震える大妃に詰め寄られたプンサンは、ヨンイン大君の死が術士のせいだと伝える。</desc>
+  <desc>King Yongin dies and the king remembers Yori&#x27;s words. Around the same time, Kancholi learns how to exorcise evil spirits and decides to become the main god, despite being troubled. Meanwhile, Poong-sang is confronted by the angry queen and tells her that the magician was responsible for the death of the prince Yong-in.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-246_s1_p9/thumb001.png" />
 </programme>
 <programme channel="abema-anime-3" start="20270106132800 +0000" stop="20270106133000 +0000" catchup-id="9xmejm34qFUDZy">
@@ -48668,7 +48627,7 @@ Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s 
 </programme>
 <programme channel="anime-live3" start="20270106133000 +0000" stop="20270106150000 +0000" catchup-id="9rFfEGaV1sy3Qb">
   <title>Going out baby shark #1~6 [Free video 2 weeks]</title>
-  <desc>第1話「映画」／第2話「橋ってすごい」／第3話「冷やしパイン」／第4話「チューチューアイス」／第5話「ラジオで体操」／第6話「かき氷」／第7話「海みたいなところ」／第8話「雨やどり」／第9話「ハイキング」／第10話「かじゅえん」</desc>
+  <desc>Episode 1 &quot;Movies&quot; / Episode 2 &quot;Bridges are amazing&quot; / Episode 3 &quot;Chilled Pineapple&quot; / Episode 4 &quot;Choo Choo Ice&quot; / Episode 5 &quot;Exercise on the Radio&quot; / Episode 6 &quot;Shaved Ice&quot; / Episode 7 &quot;A Place Like the Sea&quot; / Episode 8 &quot;Rain&quot; / Episode 9 &quot;Hiking&quot; / Episode 10 &quot;Kajuen&quot;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-312_s1_p1/thumb001.png" />
 </programme>
 <programme channel="sponge-bob" start="20270106133000 +0000" stop="20270106150000 +0000" catchup-id="9xmekNjBY1oosd">
@@ -48683,7 +48642,7 @@ Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s 
 </programme>
 <programme channel="asia-loveromance" start="20270106133500 +0000" stop="20270106145500 +0000" catchup-id="9rFfFnPgNCUvtw">
   <title>Spring Waltz Episode 7</title>
-  <desc>ジェハの突飛な行動にフィリップ、ウニョン、イナの3人は戸惑うばかりだった。フィリップはジェハに、自分が好きなウニョンに対しての態度を改めるよう警告する。ジェハも自分の行動に疑問を持ちはじめ、フィリップに電話をし謝る。ウニョンはジェハの行動によって心は複雑に。そしてウニョンが故郷に行ったことを知ったフィリップは、青山島に向かう。</desc>
+  <desc>Philip, Eun-young, and In-ha are confused by Jae-ha&#x27;s unexpected behavior. Philip warns Jae-ha to change his attitude towards Eun-young, whom he likes. Jae-ha also begins to question his actions and calls Phillip to apologize. Eun-young&#x27;s feelings become complicated due to Jae-ha&#x27;s actions. When Phillip learns that Eun-young has gone to his hometown, he heads to Cheongsan-do.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-198_s1_p7/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20270106140000 +0000" stop="20270106143000 +0000" catchup-id="F2LEjfNeT98wX5">
@@ -48738,7 +48697,7 @@ Mid-January, just before the cold weather. Temperatures were below freezing, the
 </programme>
 <programme channel="asia-drama-2" start="20270106141500 +0000" stop="20270106154000 +0000" catchup-id="9rFfD3YGsbv7Km">
   <title>Those who read the hearts of evil Episodes 13-14</title>
-  <desc>警察は富裕層殺人事件の犯人どころか凶器さえ特定できずにいた。そんなある日、ヨンスがシヌン4洞で起きた暴力事件の事件日報を読み上げる。それを聞いていたハヨンは暴力事件の凶器がレジャーナイフだと知ると...。</desc>
+  <desc>The police were unable to identify the culprit or even the weapon responsible for the wealthy murder case. One day, Young-soo reads out the daily incident report of a violent incident that occurred in Shin-neung 4-dong. Ha-young hears this and learns that the murder weapon in the violent incident was a leisure knife.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-135_s1_p13/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20270106142000 +0000" stop="20270106144000 +0000" catchup-id="8g5Wwp1yXvHCq5">
@@ -48755,12 +48714,12 @@ However, as a result of pre-surgical testing, it is discovered that metastatic c
 </programme>
 <programme channel="abema-anime" start="20270106143000 +0000" stop="20270106150000 +0000" catchup-id="9xmehwSj6mchPD">
   <title>SEKIRO: NO DEFEAT #1 [Latest episode]</title>
-  <desc>時は戦国。雪深い峠を越えた先に、「葦名」という国がある。 狼は、葦名の戦場で拾われ、忍の技を仕込まれた熟達の忍びである。狼が仕える少年・九郎は、「竜胤（りゅういん）」と呼ばれる特別な血を引く一族の末裔。二人は寄る辺なき孤独な主従であった。 九郎の竜胤の血は、人を不死に変える力を持つ。それを狙う葦名の侍から逃れる狼と九郎だったが、そのさなか竜胤が不死の見返りに人々に「竜咳（りゅうがい）」という致死の病をもたらしていることを知る。 竜咳を治める方法を探す九郎は、自らの命を代償にそれがなせることを知り、苦悩の末に竜胤断ちを決意する。一方、九郎が隠していた覚悟を知った狼は、独り九郎の運命を変えるべく苦難に満ちた戦いへ――</desc>
+  <desc>The time is Sengoku. Beyond the snowy mountain pass is a country called Ashina. Wolf is an accomplished ninja who was picked up on the battlefield of Ashina and trained in ninja skills. Kuro, the boy served by the wolf, is a descendant of a special bloodline family called the &quot;Ryuin&quot;. The two were lonely masters and servants with nowhere to go. Kuro&#x27;s dragon seed blood has the power to make people immortal. Wolf and Kuro escape from Ashina&#x27;s samurai who are targeting them, but in the midst of their efforts, they learn that Ryutane has brought a deadly disease called ``Ryugai&#x27;&#x27; to people in return for immortality. Kuro, who is searching for a way to cure Ryukou, learns that he can do so at the cost of his own life, and after much suffering, he decides to cut off Ryutane. Meanwhile, the wolf learns of Kuro&#x27;s hidden resolve and goes into a battle full of hardships in order to change Kuro&#x27;s fate...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p3/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20270106143000 +0000" stop="20270106155000 +0000" catchup-id="9rFfFUdHumNm2F">
   <title>Manager Kim and Director Seo ~Bravo! Your life~ Episode 1</title>
-  <desc>群山(グンサン)のナイトクラブを営む暴力団の面倒を見ながらその資金を横領していた経理課長のソンニョン。ある日、ソンニョンは仕えていた暴力団から誤解されてしまい横領が出来なくなってしまう。もっと大きな案件を探し始めたソンニョンは大企業TQグループの経理課長採用広告を見つけて、恥ずかしい経歴とスペックで埋め尽くされた履歴書を提出するが...。</desc>
+  <desc>Sung-young, the accounting manager, was embezzling funds while taking care of a gang that ran a nightclub in Gunsan. One day, Sung-young is misunderstood by the gang he works for and is unable to embezzle. Sung-young begins looking for a bigger job and finds an advertisement for the position of accounting manager at the large company TQ Group, and submits her resume filled with embarrassing background and specifications.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-143_s1_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20270106143000 +0000" stop="20270106160000 +0000" catchup-id="8g5XaVns7mgqRy">
@@ -48770,7 +48729,7 @@ However, as a result of pre-surgical testing, it is discovered that metastatic c
 </programme>
 <programme channel="asia-drama" start="20270106143000 +0000" stop="20270106164500 +0000" catchup-id="9xmemb4iAR8XyZ">
   <title>Secret Door Episodes 11-12</title>
-  <desc>亡きフンボクの汚名が晴れ、遺族も自由の身となる。英祖は、事件解決に尽力したジダムを側室に迎えてはどうかとソンに提案するが、ソンは自らの未熟さを理由にこれを丁重に断る。そんな中、ソンは竹波の正体を確かめるためにキム・テクへの攻撃を開始する。シン・チウンら少論派はソンを後押しすることを決め、世子侍講院にキム・テクの弾劾案を発議するよう指示する。</desc>
+  <desc>The late Heung Bok&#x27;s name is cleared and his family becomes free. Yeongjo proposes to Song that Ji-dam, who worked hard to solve the case, be his concubine, but Song politely declines the idea, citing his own immaturity. Meanwhile, Son begins an attack on Kim Taek to find out Takenami&#x27;s true identity. Minorists such as Shin Chi-eun decide to support Song and instruct the Seishi-Samurai Institute to introduce an impeachment bill against Kim Taek.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-134_s1_p11/thumb001.png" />
 </programme>
 <programme channel="isekai-anime-2" start="20270106143000 +0000" stop="20270106203000 +0000" catchup-id="9xmekMk252Gfgj">
@@ -48791,17 +48750,17 @@ I&#x27;m attracted to you. One day, Komura desperately tries to follow Mr. Mie w
 </programme>
 <programme channel="asia-drama-4" start="20270106144000 +0000" stop="20270106160500 +0000" catchup-id="9xmg4AUNHL17Q3">
   <title>Star Lover Episode 4</title>
-  <desc>マリは、次回作の映画の舞台となる遊園地にチョルスを誘う。観覧車の中で、マリは思いを告白しようとするが、逆にチョルスに好きな人がいると言われてしまう。一方、ハヨンはチャーターしたクルーザーでマリにプロポーズする。マリはプロポーズを断るかのように突然川に飛び込む。偶然、乗り合わせていたチョルスは、直ぐさまマリを助けに行く。マリは周囲から代筆を見透かされているのではないかと不安を感じている。</desc>
+  <desc>Mari invites Cheol-soo to an amusement park that will be the setting for the next movie. On the Ferris wheel, Mari tries to confess her feelings, but Cheol-soo tells her that he has someone he likes. Meanwhile, Ha-young proposes to Ma-ri in a chartered cruiser. Mari suddenly jumps into the river as if to refuse his marriage proposal. Cheol-soo, who happened to be in the car, immediately goes to help Ma-ri. Mari is worried that people around her may be able to see through her ghostwriting.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-47_s1_p4/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20270106145000 +0000" stop="20270106161000 +0000" catchup-id="9rFgZGgtbH5u3V">
   <title>Immortal Lover Episode 14 [Starring Yoon Shi Yoon]</title>
-  <desc>ついに幼い甥(おい)から王座を奪ったカン。カンを訪ねたチャヒョンは彼を殺そうとするが、失敗し幽閉される。チャヒョンに嫉妬するナギョムは、夫カンの許可なしにチャヒョンを拷問にかける。流刑地の島に残っていたルシゲは、生きていたフィと再会。フィたちが秘密裏に都に戻ると、チャヒョンがカンの側室になったという噂が耳に入る。</desc>
+  <desc>Kang has finally taken the throne from his young nephew. Cha-hyun visits Kang and attempts to kill him, but fails and is imprisoned. Na-Kyum, who is jealous of Cha-hyun, tortures Cha-hyun without her husband Kang&#x27;s permission. Rushige, who remained on the penal colony island, was reunited with Fi, who was still alive. When Hwi and the others secretly return to the capital, they hear rumors that Cha-hyun has become Kang&#x27;s concubine.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-104_s1_p14/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20270106145500 +0000" stop="20270106161500 +0000" catchup-id="9rFfDMvFgNdjyR">
   <title>We are now parting ways Episode 10</title>
-  <desc>抗がん剤治療を受けることにしたミスクから、治療前に写真を撮っておきたいという話を聞かされたヨンウン。チスクの人脈を使ってきれいに着飾ったミスクは、ジェグクがオープンした写真館で撮影することになる。一方ジョンジャは、スワンが亡くなっていたことやジェグクが婚外子であることを遅れて知る。娘のためにも交際を認めるべきではないと考えたジョンジャは、ジェグクに娘と別れるよう伝える。</desc>
+  <desc>Young-eun hears from Mi-sook, who is about to undergo anti-cancer treatment, that she wants to take a photo before the treatment. Using Ji-sook&#x27;s connections, Mi-sook dresses up nicely and ends up having her photo taken at a photo studio opened by Jae-gook. Meanwhile, Jeong-ja learns late that Soo-wan has passed away and that Jae-guk was born out of wedlock. Jeong-ja thinks that they shouldn&#x27;t allow their relationship for the sake of her daughter, so she tells Jae-guk to break up with her daughter.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-344_s1_p10/thumb001.png" />
 </programme>
 </tv>
