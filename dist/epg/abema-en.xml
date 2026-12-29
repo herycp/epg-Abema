@@ -196,6 +196,10 @@
   <display-name>麻雀チャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong/logo.png" />
 </channel>
+<channel id="mahjong-2">
+  <display-name>麻雀チャンネル2</display-name>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong-2/logo.png" />
+</channel>
 <channel id="monogatari">
   <display-name>物語シリーズチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/monogatari/logo.png" />
@@ -307,6 +311,14 @@ The National League is open to only a handful of top professionals out of the va
 Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
 In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p613/thumb001.png" />
+</programme>
+<programme channel="mahjong-2" start="20261221100000 +0000" stop="20261221170000 +0000" catchup-id="B2fq7S7eSB7Mk3">
+  <title>Daiwa Securities M League JETS x Furin Kazan x Mahjong Fighting Club x BEAST</title>
+  <desc>&quot;Take this enthusiasm outside&quot;
+The National League is open to only a handful of top professionals out of the vast number of mahjong players.
+Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
+In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p614/thumb001.png" />
 </programme>
 <programme channel="dailylife-anime" start="20261221103000 +0000" stop="20261221163000 +0000" catchup-id="8cZkrEXFQ4ZjzX">
   <title>Gabriel Dropout #1-12 [2 weeks of free videos]</title>
@@ -2664,6 +2676,14 @@ Players will compete for the prize of 70 million yen and the prestige of their t
 In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p615/thumb001.png" />
 </programme>
+<programme channel="mahjong-2" start="20261222100000 +0000" stop="20261222170000 +0000" catchup-id="9Rg58jd3drHXAo">
+  <title>Daiwa Securities M League Mahjong Fighting Club x ABEMAS x BEAST x Pirates</title>
+  <desc>&quot;Take this enthusiasm outside&quot;
+The National League is open to only a handful of top professionals out of the vast number of mahjong players.
+Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
+In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p616/thumb001.png" />
+</programme>
 <programme channel="special-plus-7" start="20261222100000 +0000" stop="20261222220000 +0000" catchup-id="9HhvF6aTLCpweX">
   <title>Tokyo Ghoul:re #1~24 [1 week of free video]</title>
   <desc>A ghoul is a being that looks just like a human but can only survive by eating human flesh. In the CCG (Ghoul Countermeasures Bureau), which was established to protect people from these threats, a team called the Quinx was formed. They are made up of humans who have acquired ghoul abilities through a special treatment, and Haise Sasaki, who leads the team as a mentor, has no memory of what happened two years ago. He also has a secret that is well known within the CCG.
@@ -4819,6 +4839,11 @@ The deformed corpse of a young man was found in the desert, several days after h
   <title>Atashinchi #365-416 [Free video for 1 week]</title>
   <desc>Mizushima-san and her mother go shopping together. I noticed an over-the-counter shop near the entrance of the supermarket and rushed past it. “Once you see it, you want it,” my mother said. ``People just buy it because they think it&#x27;s convenient,&#x27;&#x27; Mizushima replied, and the two of them said, ``In the end, it&#x27;s a waste, isn&#x27;t it?&#x27;&#x27; Next, the two of them come to the vegetable section, look at the cabbage, and talk about how buying one cabbage would be too much. And then my mother asked Mizushima-san if she could give him half and half of the vegetables. When I suggested that, Mr. Mizushima replied that it would be more economical. The two of them start shopping while saying, &quot;Half of it.&quot;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-34_s1_p365/thumb001.png" />
+</programme>
+<programme channel="mahjong-2" start="20261223030000 +0000" stop="20261223145000 +0000" catchup-id="B9BpYgrYMmn3d9">
+  <title>51st highest ranking match Round 4 [ABEMA Select]</title>
+  <desc>A battle to determine the highest ranking of the highest ranking professional organization in the mahjong world, the Japan Professional Mahjong Association.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/630-11_s10004_p4/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261223032000 +0000" stop="20261223044000 +0000" catchup-id="8xENhNZfJVD63R">
   <title>Three Meals of Meal Yamamura Edition #8</title>
@@ -8916,6 +8941,14 @@ Players will compete for the prize of 70 million yen and the prestige of their t
 In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p617/thumb001.png" />
 </programme>
+<programme channel="mahjong-2" start="20261224100000 +0000" stop="20261224170000 +0000" catchup-id="B2fq6DCxdRrJjq">
+  <title>Daiwa Securities M League JETS x Mahjong Fighting Club x BEAST x Pirates</title>
+  <desc>&quot;Take this enthusiasm outside&quot;
+The National League is open to only a handful of top professionals out of the vast number of mahjong players.
+Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
+In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p618/thumb001.png" />
+</programme>
 <programme channel="asia-drama-2" start="20261224101500 +0000" stop="20261224110500 +0000" catchup-id="9HhvCg1ADpRKzX">
   <title>Oh Ja Ryung Goes Episode 27</title>
   <desc>Mari suddenly bursts into Yeon-seok&#x27;s house. Ma-ri meets Gi-ja and Ki-young and confronts Yeon-seok about how long he&#x27;s been lying to her. Gi-ja is surprised to hear what the two are talking about, but quickly recovers and says that she doesn&#x27;t know if the baby in her stomach is Yeon-seok&#x27;s. Mari gets furious when she hears those words. Yeon-seok, who was watching the exchange between the two, couldn&#x27;t help but drag Mari out. Ma-ri says that she will never let him abandon her and her child to marry a rich girl, but Yeon-seok leaves, saying that even if they can&#x27;t get married, he won&#x27;t get back together with Ma-ri and that he will pay child support for the rest of his life. Inspired by Jae-ryeong&#x27;s late-night snack, Jae-ryeong starts selling tteokbokki at the park, but the sales don&#x27;t go as well as he had hoped and he gets a headache. Jae-ryeong happens to see Ja-ryeong and learns that he has been fired from the store.</desc>
@@ -11933,6 +11966,14 @@ The National League is open to only a handful of top professionals out of the va
 Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
 In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p619/thumb001.png" />
+</programme>
+<programme channel="mahjong-2" start="20261225100000 +0000" stop="20261225170000 +0000" catchup-id="B2fq4hXjZnKqEo">
+  <title>Daiwa Securities M League JETS×ABEMAS×Phoenix×Raiden</title>
+  <desc>&quot;Take this enthusiasm outside&quot;
+The National League is open to only a handful of top professionals out of the vast number of mahjong players.
+Players will compete for the prize of 70 million yen and the prestige of their team, competing for the glory of the winning petri dish.
+In M League 2026-27, two simultaneous games will be held every day during the regular season (until December 25th), and three new M League players will be added, making the season with 10 teams with a total of 40 players.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s10000_p620/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261225100500 +0000" stop="20261225113500 +0000" catchup-id="9HhvCgK66cjs99">
   <title>Nobody Knows Episodes 1-2</title>
@@ -25699,6 +25740,14 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=3</desc>
   <title>Crayon Shin-chan #1216-1219 [Free video for 1 week]</title>
   <desc>Hiroshi decides to have a remote meeting (entertainment) with an important customer of his business partner from his home. Shinnosuke is told to be quiet, but he annoys Hiroshi by walking behind the screen and sticking his butt out.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-50_s1_p1216/thumb001.png" />
+</programme>
+<programme channel="mahjong-2" start="20261229115000 +0000" stop="20261229140000 +0000" catchup-id="9HhvEBvMLvwAMM">
+  <title>25th Sparrow King Tournament Day 4 [Extension]</title>
+  <desc>The highest title of the Japan Professional Mahjong Association.
+The pinnacle of this is the battle to decide the Sparrow King.
+
+After a long battle, four players who have obtained the right to challenge the current Sparrow King will compete for the title of &quot;Sparrow King.&quot;</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/69-75_s10001_p33/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261229115000 +0000" stop="20261229143000 +0000" catchup-id="8coojDPZHzx4eB">
   <title>[Re]SLS PARIS R2</title>
