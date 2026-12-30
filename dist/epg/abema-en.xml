@@ -34047,7 +34047,7 @@ While talking about various questions and exciting things,
 Mr. Saito will also answer questions about himself that you may be curious about.
 On weekend nights, share things you are curious about,
 Would you like to have a little magical time?</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p70/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/390-7_s1_p314/thumb001.png" />
 </programme>
 <programme channel="special-plus-7" start="20270101153000 +0000" stop="20270102030000 +0000" catchup-id="8j5kM7ZZXFcAxo">
   <title>Mushoku Tensei ~If you go to another world, you&#x27;ll get serious~ #1~23 [1 week of free videos]</title>
@@ -34098,8 +34098,14 @@ However, with Ariyoshi&#x27;s instructions, the &quot;hell&quot; training begins
 </programme>
 <programme channel="anime-live" start="20270101160000 +0000" stop="20270101163000 +0000" catchup-id="8fwQZmPjPk6uXm">
   <title>Kenichi Suzumura&#x27;s Raji Bass #249</title>
-  <desc>Kenichi Suzumura&#x27;s solo live broadcast program &quot;Kenichi Suzumura&#x27;s Radio Base&quot;! As the name suggests, Kenichi Suzumura returns to the basics of radio and brings you this radio. In other words, a 1-hour live broadcast aiming for RADIO of RADIO! Both the joke corner and the serious corner are all serious! You are tired of superficial talk and mere contrarian talk! Would you like to experience the radio directly in front of you for the first time in a while? I&#x27;m really looking forward to your messages and tweets!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p5/thumb001.png" />
+  <desc>Kenichi Suzumura&#x27;s one-person talking show &quot;Kenichi Suzumura&#x27;s Radio Base&quot;!
+As the name suggests, Kenichi Suzumura returns to the basics of radio and brings you this radio.
+In other words, 30 minutes aiming for RADIO of RADIO!
+Both the joke corner and the serious corner are all serious!
+You are tired of superficial talk and mere contrarian talk!　
+Would you like to experience the radio directly in front of you for the first time in a while?
+I&#x27;m really looking forward to your messages and tweets!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-533_s1_p1249/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20270101160000 +0000" stop="20270101170000 +0000" catchup-id="91MzCjDC5DxoqH">
   <title>ABEMA Documentary: Creating a city from scratch</title>
@@ -47077,6 +47083,11 @@ A young woman cuts her wrist in her apartment room.</desc>
   <title>How to Get Away with Murder Season 3 Episodes 1-6</title>
   <desc>Frank introduces law student Wes to his biological father, Wallace, and then disappears. Who shot and killed Wallace in front of Wes?Meanwhile, fliers are posted on campus slandering Annalize. To make matters worse, the grades of the five trainees are not good, and her reputation as a professor is tarnished. Annalize is in a difficult situation and makes a proposal to the school president. Two months later, a body is removed from the burning Keating Law Office, and Annalize cries when she sees his face.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1166_s3_p1/thumb001.png" />
+</programme>
+<programme channel="abema-anime" start="20270105230000 +0000" stop="20270106043000 +0000" catchup-id="9HnMAEGtnS6e1M">
+  <title>SAKAMOTO DAYS #12〜22</title>
+  <desc>Sakamoto and his friends hear from Wu-Tang that ✕ (Slar) has broken out the worst death row inmates and is carrying out a new assassination spree. In preparation for a direct confrontation with the death row inmate, he first set out to gather information on the enemy. Meanwhile, orders have been given to ORDER to eliminate all death row inmates, and the main members have begun their mission. Meanwhile, the evil hands of the death row inmates who are competing with each other to kill killers are closing in on Shin and Lu, who are shopping!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/172-61_s1_p12/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20270105230000 +0000" stop="20270106070000 +0000" catchup-id="9xmeh2vecwfWm5">
   <title>Inuyasha #129-144 [1 week of free videos]</title>

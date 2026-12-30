@@ -34047,7 +34047,7 @@ CSIのメンバー全員で現場に向かう。ハイウエイをくまなく�
 皆さんが“気になる”であろう、斉藤さん自身についての質問にもお答えしていきます。
 週末の夜、気になる事をどんどん共有して、
 ちょっとだけ不思議な時間を過ごしませんか?</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p70/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/390-7_s1_p314/thumb001.png" />
 </programme>
 <programme channel="special-plus-7" start="20270101153000 +0000" stop="20270102030000 +0000" catchup-id="8j5kM7ZZXFcAxo">
   <title>無職転生～異世界行ったら本気だす～ #1〜23【無料ビデオ1週間】</title>
@@ -34098,8 +34098,14 @@ CSIのメンバー全員で現場に向かう。ハイウエイをくまなく�
 </programme>
 <programme channel="anime-live" start="20270101160000 +0000" stop="20270101163000 +0000" catchup-id="8fwQZmPjPk6uXm">
   <title>鈴村健一のラジベース #249</title>
-  <desc>鈴村健一さんの1人しゃべり生放送番組「鈴村健一のラジベース」！その名の通り、鈴村健一がラジオの基本（ベース）に立ち返ってお送りするラジオラジオしたラジオ。つまりRADIO of RADIOを目指す1時間の生放送！ネタコーナーも、真面目コーナーも全部が本気！形だけの着飾りトークや、単なる逆張りトークに疲れたあなた！久々に真っ正面のラジオを体験しませんか？メッセージもつぶやきも、めちゃめちゃ待ってます！</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p5/thumb001.png" />
+  <desc>鈴村健一さんの1人しゃべり番組「鈴村健一のラジベース」！
+その名の通り、鈴村健一がラジオの基本（ベース）に立ち返ってお送りするラジオラジオしたラジオ。
+つまりRADIO of RADIOを目指す30分！
+ネタコーナーも、真面目コーナーも全部が本気！
+形だけの着飾りトークや、単なる逆張りトークに疲れたあなた！　
+久々に真っ正面のラジオを体験しませんか？
+メッセージもつぶやきも、めちゃめちゃ待ってます！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-533_s1_p1249/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20270101160000 +0000" stop="20270101170000 +0000" catchup-id="91MzCjDC5DxoqH">
   <title>ABEMAドキュメンタリー　ゼロから街をつくる、ということ</title>
@@ -47077,6 +47083,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>殺人を無罪にする方法 Season 3 第1〜6話</title>
   <desc>法学生ウェスを実の父親ウォレスに引き合わせ、姿を消したフランク。ウェスの前でウォレスを射殺したのは誰なのか?一方、学内にはアナリーズを中傷するビラが貼られる。おまけに5名の実習生の成績は芳しくなく、彼女の教授としての評判は地に落ちてしまう。窮地のアナリーズは学長にある提案をする。その2か月後、炎上するキーティング法律事務所から遺体が運び出され、アナリーズはその顔を見て号泣する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1166_s3_p1/thumb001.png" />
+</programme>
+<programme channel="abema-anime" start="20270105230000 +0000" stop="20270106043000 +0000" catchup-id="9HnMAEGtnS6e1M">
+  <title>SAKAMOTO DAYS #12〜22</title>
+  <desc>ウータンから、✕（スラー）が最凶死刑囚たちを脱獄させ、新たな殺し屋殺しを遂行していると聞いた坂本たち。死刑囚との直接対決に備え、まずは敵の情報収集へと乗り出した。一方、ORDERにも、死刑囚たち全員の抹殺命令が下っており、主力メンバーが任務へと動き出していた。そんな中、競うように殺し屋殺しを行う死刑囚たちの魔の手は、買い出し中のシンとルーにも迫っていた！</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/172-61_s1_p12/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20270105230000 +0000" stop="20270106070000 +0000" catchup-id="9xmeh2vecwfWm5">
   <title>犬夜叉 #129〜144【無料ビデオ1週間】</title>
