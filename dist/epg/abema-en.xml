@@ -26245,6 +26245,22 @@ Japan&#x27;s top professional surfers gather in Ibaraki, including 36 men&#x27;s
   <desc>Nobita meets Ichi, a puppy, and creates a country of dogs and cats in the world 300 million years ago. However, 1000 years later, the country was in danger of extinction. And what is the secret of Hachi, a boy who looks like Ichi...? ?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-46_s0_p25/thumb001.png" />
 </programme>
+<programme channel="abema-special" start="20261230115700 +0000" stop="20261230120000 +0000" catchup-id="9xmehdemUtdwFD">
+  <title>Daikin Air Forecast 12/30</title>
+  <desc>We want to deliver an atmosphere that makes people&#x27;s lives better.
+Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s weather and air information every day. We provide useful &quot;air&quot; forecasts not only about the weather, but also about temperature and humidity balance, beauty, concentration level, and more!
+
+[Provided by] Daikin Industries</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p274/thumb001.png" />
+</programme>
+<programme channel="k-world" start="20261230115700 +0000" stop="20261230120000 +0000" catchup-id="9xmej9m6duApJb">
+  <title>Daikin Air Forecast 12/30</title>
+  <desc>We want to deliver an atmosphere that makes people&#x27;s lives better.
+Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s weather and air information every day. We provide useful &quot;air&quot; forecasts not only about the weather, but also about temperature and humidity balance, beauty, concentration level, and more!
+
+[Provided by] Daikin Industries</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p274/thumb001.png" />
+</programme>
 <programme channel="abema-special" start="20261230120000 +0000" stop="20261230130000 +0000" catchup-id="9QBhEhrkav68A3">
   <title>Super Nobishiro Time by Today, I fell in love with it.</title>
   <desc>After school has arrived! Let&#x27;s go!
@@ -26310,7 +26326,7 @@ This time, we will focus on the big dorado lurking in the main stream and use a 
 Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s weather and air information every day. We provide useful &quot;air&quot; forecasts not only about the weather, but also about temperature and humidity balance, beauty, concentration level, and more!
 
 [Provided by] Daikin Industries</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p239/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p274/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261230123000 +0000" stop="20261230130000 +0000" catchup-id="AkdcnHGxkD8LQf">
   <title>SAKAMOTO DAYS [Trial #1 Continue to ABEMA video]</title>
@@ -26768,7 +26784,7 @@ All episodes of the drama are currently being distributed.</desc>
 Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s weather and air information every day. We provide useful &quot;air&quot; forecasts not only about the weather, but also about temperature and humidity balance, beauty, concentration level, and more!
 
 [Provided by] Daikin Industries</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p239/thumb001.png" />
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p274/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261230150000 +0000" stop="20261230153000 +0000" catchup-id="AUHgiPQjn96rb1">
   <title>Reincarnated Elf #1 [1 week advance and unlimited viewing exclusive distribution on terrestrial TV]</title>
@@ -26861,6 +26877,14 @@ Inspector Brass&#x27;s long-estranged daughter is suspected of killing a man...<
   <title>The Melancholy of Haruhi Suzumiya #1-28 [2 weeks of free videos]</title>
   <desc>Kyon tries to live a quiet and ordinary high school life. Haruhi is a gloomy and moody radio girl. Eventually, the two of them suddenly met, and like a gale, they formed what became the SOS Brigade. Hmm! I wonder what will happen with this!? There is no doubt that it will turn out to be a very strange development!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-20xetywbrdye_s0_p1/thumb001.png" />
+</programme>
+<programme channel="mahjong" start="20261230150300 +0000" stop="20261230150600 +0000" catchup-id="AFJf3R3qfPtn3Z">
+  <title>Daikin Air Forecast 12/30</title>
+  <desc>We want to deliver an atmosphere that makes people&#x27;s lives better.
+Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s weather and air information every day. We provide useful &quot;air&quot; forecasts not only about the weather, but also about temperature and humidity balance, beauty, concentration level, and more!
+
+[Provided by] Daikin Industries</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p274/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261230150500 +0000" stop="20261230180500 +0000" catchup-id="9xmekyoQStHdgB">
   <title>Pokemon Advanced Generation #180-185 [1 week free]</title>
@@ -29882,7 +29906,7 @@ Empathetic medium who looks at past lives and assesses the fate of this life</de
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2070_s1_p5/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261231120000 +0000" stop="20261231130000 +0000" catchup-id="91MzFT4vyHixK9">
-  <title>#Abepura SP “Loneliness and isolation”</title>
+  <title>Abepura Special Edition Men&#x27;s Loneliness - Alone in December</title>
   <desc>The catchphrase is ``News is more interesting when everyone talks about it.&#x27;&#x27; As conventional common sense and values ​​change dramatically, we will take on the challenge of creating new online discourse that is appropriate for the current era. There are 70 regular members. We will deliver a variety of new discussions with debaters from various backgrounds. The theme song is &quot;Expert&quot; by KREVA. (MC) EXIT, Ranmaru Kishitani, Midnight Princess, Taiyu Shoinji, Jun Tamura, Hiroyuki, Tsubasa Masuwaka (Commentators) Aochanpe, Mr. Allen, Toshiki Abe, Miki Ando, Ayaka Ikezawa, Naomi Iwasawa, Atsushi Iwata, Minori Usami Ya, Sako Usubi, Nana Otsuki, Kensuke Ozawa, Brass Ohara, Taku Kamataku, Tamaki Kawasaki, Hasen Kuniyama, Hirokatsu Goto, Toshihisa Sasaki, Aya Shibata, Ryomi Suzuki, Tatsuhiro Mago, Nana Takamatsu, Heizo Takenaka, Aki Takei, Shintaro Tabata, Nobuhiro Tsuji, Thiesaki Raw, Toma Rose, Tehu, Junichiro Nakagawa, Mira Hasegawa, Go Natsuno, Shuzo Narita, Issei Nishioka, Nelson Babinkoi, Hamashaka, Pakkun, Kenro Hayami, Jun Hori, Kiyoshi Matsuo, Kazuyuki Minami, Yuzuki Muroi, Kenichiro Mogi, Tousei Moriwaki, Yama Topanx, Kuniko Yamada, Toshihiro Yamada, Mao Yamada, Moe Yamauchi, Masako Yamamoto, Koji Yamamoto, Yuna, Yoppi, Ryofu Karma, Yuzumi Wakashin (proceeding) Naoyuki Hiraishi, Yasushi Komatsu (narrator) Satomi Arai, Atsuko Enomoto, Minami Shinoda, Azusa Tadokoro</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-6umtaxzfzfx_s0_p7290/thumb001.png" />
 </programme>
@@ -33534,7 +33558,7 @@ Which artist will win the prestigious Grand Prize?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-47_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20270101120000 +0000" stop="20270101130000 +0000" catchup-id="9HhvEVdsqZCPCs">
-  <title>#Abepura SP “What is he doing now?”</title>
+  <title>Abepura Special Edition That person is now a Buckler, a Hoss fanatic, and has had multiple plastic surgery.</title>
   <desc>The catchphrase is ``News is more interesting when everyone talks about it.&#x27;&#x27; As conventional common sense and values ​​change dramatically, we will take on the challenge of creating new online discourse that is appropriate for the current era. There are 70 regular members. We will deliver a variety of new discussions with debaters from various backgrounds. The theme song is &quot;Expert&quot; by KREVA. (MC) EXIT, Ranmaru Kishitani, Midnight Princess, Taiyu Shoinji, Jun Tamura, Hiroyuki, Tsubasa Masuwaka (Commentators) Aochanpe, Mr. Allen, Toshiki Abe, Miki Ando, Ayaka Ikezawa, Naomi Iwasawa, Atsushi Iwata, Minori Usami Ya, Sako Usubi, Nana Otsuki, Kensuke Ozawa, Brass Ohara, Taku Kamataku, Tamaki Kawasaki, Hasen Kuniyama, Hirokatsu Goto, Toshihisa Sasaki, Aya Shibata, Ryomi Suzuki, Tatsuhiro Mago, Nana Takamatsu, Heizo Takenaka, Aki Takei, Shintaro Tabata, Nobuhiro Tsuji, Thiesaki Raw, Toma Rose, Tehu, Junichiro Nakagawa, Mira Hasegawa, Go Natsuno, Shuzo Narita, Issei Nishioka, Nelson Babinkoi, Hamashaka, Pakkun, Kenro Hayami, Jun Hori, Kiyoshi Matsuo, Kazuyuki Minami, Yuzuki Muroi, Kenichiro Mogi, Tousei Moriwaki, Yama Topanx, Kuniko Yamada, Toshihiro Yamada, Mao Yamada, Moe Yamauchi, Masako Yamamoto, Koji Yamamoto, Yuna, Yoppi, Ryofu Karma, Yuzumi Wakashin (proceeding) Naoyuki Hiraishi, Yasushi Komatsu (narrator) Satomi Arai, Atsuko Enomoto, Minami Shinoda, Azusa Tadokoro</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-6umtaxzfzfx_s0_p7291/thumb001.png" />
 </programme>
@@ -43159,6 +43183,14 @@ Japan&#x27;s top professional surfers gather in Ibaraki, including 36 men&#x27;s
   <title>Vortex of Fate Episodes 108-109</title>
   <desc>Jin-ah comes to visit Seung-ju, who is holed up in her room alone. Meanwhile, Nam-jin, who can&#x27;t give up on Seung-ju, visits Man-seok and his wife, but he hears from Yeong-sil that Seung-ju is determined. Meanwhile, Jin-ah&#x27;s mother tells Soo-hee to give the back room of the Ahn house to Si-woo and the others, but Soo-hee becomes furious. In order to calm Soo Hee, who is excited and violent, Namjin calls her &quot;mom&quot;.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-46_s1_p108/thumb001.png" />
+</programme>
+<programme channel="abema-special" start="20270104115700 +0000" stop="20270104120000 +0000" catchup-id="9xmekNPo8oCqHh">
+  <title>Daikin Air Forecast 1/4</title>
+  <desc>We want to deliver an atmosphere that makes people&#x27;s lives better. 
+Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s weather and air information every day. We provide useful &quot;air&quot; forecasts not only about the weather, but also about temperature and humidity balance, beauty, concentration level, and more!
+
+[Provided by] Daikin Industries</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p82/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20270104120000 +0000" stop="20270104130000 +0000" catchup-id="Akdcm4bnhyhiQ7">
   <title>Karma Monogatari Karen Ogre missed broadcast</title>

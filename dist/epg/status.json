@@ -1,50 +1,50 @@
 {
-  "generated_at_utc": "2026-12-30T09:00:49.105912+00:00",
+  "generated_at_utc": "2026-12-30T11:01:16.380852+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
   "channels": 65,
   "catchup_slots": {
     "file": "catchup_slots.json",
-    "updated": false,
-    "slots_count": 7397,
+    "updated": true,
+    "slots_count": 7401,
     "channels_count": 63,
-    "slots_hash": "730a41e2a812db9a0c6b71aad6adf187351d8a282ca023ce78453e038958d8a1"
+    "slots_hash": "3e95b34930fd903d4657c8f81dcfaf8826a1f5b8cf868fcec625fa127e4f16df"
   },
   "languages": {
     "ja": {
       "file": "abema.xml",
-      "slots": 7397,
+      "slots": 7401,
       "mode": "full"
     },
     "en": {
       "file": "abema-en.xml",
-      "slots": 7397,
-      "raw_total": 14794,
-      "unique_after_dedup": 7409,
-      "dedup_removed": 7385,
+      "slots": 7401,
+      "raw_total": 14802,
+      "unique_after_dedup": 7410,
+      "dedup_removed": 7392,
       "dedup_percent": 49.9,
-      "total_unique": 7409,
-      "cached_before": 7409,
-      "batch_budget": 0,
-      "translated_now": 0,
+      "total_unique": 7410,
+      "cached_before": 7407,
+      "batch_budget": 3,
+      "translated_now": 3,
       "remaining_after_run": 0,
       "coverage_pct": 100.0,
-      "elapsed_sec": 0.1
+      "elapsed_sec": 3.5
     },
     "id": {
       "file": "abema-id.xml",
-      "slots": 7397,
-      "raw_total": 14794,
-      "unique_after_dedup": 7409,
-      "dedup_removed": 7385,
+      "slots": 7401,
+      "raw_total": 14802,
+      "unique_after_dedup": 7410,
+      "dedup_removed": 7392,
       "dedup_percent": 49.9,
-      "total_unique": 7409,
-      "cached_before": 7409,
-      "batch_budget": 0,
-      "translated_now": 0,
+      "total_unique": 7410,
+      "cached_before": 7407,
+      "batch_budget": 3,
+      "translated_now": 3,
       "remaining_after_run": 0,
       "coverage_pct": 100.0,
-      "elapsed_sec": 0.1
+      "elapsed_sec": 3.5
     }
   }
 }
