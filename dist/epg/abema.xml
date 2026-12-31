@@ -208,10 +208,6 @@
   <display-name>新日本プロレスチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/njpw/logo.png" />
 </channel>
-<channel id="noah">
-  <display-name>NOAHチャンネル</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/noah/logo.png" />
-</channel>
 <channel id="onepiece">
   <display-name>ONE PIECEチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/onepiece/logo.png" />
@@ -422,12 +418,6 @@
 
 ーこの&quot;&quot;最低&quot;&quot;な夫婦たちは、幸せになれるのかー</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2068_s1_p80/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261223140000 +0000" stop="20261223172500 +0000" catchup-id="9QBhEQPJPdCxi3">
-  <title>プロレスリング・ノア 横浜武道館大会 2026.3.8</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年3月8日に開催される「プロレスリング・ノア 横浜武道館大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p1770020832/thumb001.png" />
 </programme>
 <programme channel="80s-anime-1" start="20261223140000 +0000" stop="20261223190000 +0000" catchup-id="9HhvEVKR5cVCVD">
   <title>プロゴルファー猿 #63〜82【無料ビデオ1週間】</title>
@@ -842,12 +832,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>ユミの誕生日を初めて2人で祝うことになったウンは、喜びとは裏腹におなかを壊してしまい部屋に上がってすぐトイレにこもりきりに。散々なパーティーになったものの、ユミの介抱で2人の距離は縮まり2泊3日の旅行へ出かけることに。すぐに満室になってしまう大人気ホテルの予約を頼まれたユミは、ウンを喜ばせようとやっとの思いでオーシャンビューのダブルルームを予約したが、その部屋には重大な秘密が隠されていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-345_s1_p6/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261223172500 +0000" stop="20261223204100 +0000" catchup-id="9HnM7CLNcmJebH">
-  <title>プロレスリング・ノア 名古屋金城ふ頭アリーナ大会 2026.4.12</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年4月12日に開催される「プロレスリング・ノア 名古屋金城ふ頭アリーナ大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202604_p1772526908/thumb001.png" />
-</programme>
 <programme channel="asia-loveromance" start="20261223172500 +0000" stop="20261223222500 +0000" catchup-id="9LviBjeE4Hq4Zu">
   <title>真実 第1〜5話【日替わり一挙】</title>
   <desc>シニとジャヨンは、高校の同級生。勉強がまったくできない劣等生のシニと、成績トップで皆の信頼も厚い優等生のジャヨン。しかしひと度学校を出れば、豪華な家に暮らす国会議員のわがまま娘と、その雇われ運転手というように、ふたりの立場は逆転するのだった。「家名に恥じぬ名門大学進学」というプレッシャーが重くのしかかるシニは、ジャヨンに勉強を教えてもらうが、成績はいっこうに上がらない。ある日、シニの母は、驚くべき提案をもちかける。</desc>
@@ -1168,12 +1152,6 @@ MC 永野&amp;井桁弘恵
   <desc>天才ピアニストの高校生、奏史。一人だけのピアノ同好会に突然ピアノを弾きたいと入部してきた転校生の昴に付き合わされ、連弾の面倒を見ることに。似た者同士の二人はすぐに打ち解ける。帰り道、奏史は一ヶ月後のリサイタルに世間から横領の嫌疑をかけられた父が見にくることを昴に打ち明ける。だが昴は気にも留めず、逆に奏史を励ますのだった。一人街を後にする昴は、殺し屋専用のホテル、「ホテル・イン・ヒューマンズ」の中へと姿を消す。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/194-78_s2_p14/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261223204100 +0000" stop="20261223220000 +0000" catchup-id="9QBhFJY3hM7T1h">
-  <title>“THE NEW YEAR” EVE出場選手</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年1月1日に開催される「NOAH日本武道館」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p100/thumb001.png" />
-</programme>
 <programme channel="abema-special" start="20261223205800 +0000" stop="20261223220300 +0000" catchup-id="9QBhJ2jCtcsxf9">
   <title>裏垢ウララカ#4：リュウジが大炎上の真相激白&amp;アンミカ衝撃の気絶エピソード</title>
   <desc>麒麟川島MC！&quot;&quot;SNS&quot;&quot;トークバラエティ
@@ -1342,12 +1320,6 @@ ABEMAパチンコNEWS
   <title>X-ファイル Season 3 第21〜24話</title>
   <desc>ある女性と関係を持ったスキナーが目を覚ますと、彼女は殺されており、何が起こったのか分からない。モルダーとスカリーは、老婆の夢を繰り返し見るという睡眠障害との関連を疑う。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s3_p121/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261223220000 +0000" stop="20261224012500 +0000" catchup-id="9QBhE6SSqsnHbd">
-  <title>プロレスリング・ノア 横浜武道館大会 2026.3.8</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年3月8日に開催される「プロレスリング・ノア 横浜武道館大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p1770020832/thumb001.png" />
 </programme>
 <programme channel="late-night-anime" start="20261223220000 +0000" stop="20261224035000 +0000" catchup-id="8fry1y7GZ2viPh">
   <title>ネガポジアングラー #1〜12【無料ビデオ12/31まで】</title>
@@ -1778,12 +1750,6 @@ https://www.winticket.jp/keirin/matsuyama/racecard/2026122375/races?index=2</des
   <desc>モルダーは、母の命を救うためにジェレマイア・スミスを彼女のベッドに連れて行こうとするが、追いかけるバウンティ・ハンターは簡単にはあきらめない。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s4_p101/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261224012500 +0000" stop="20261224025400 +0000" catchup-id="9QBhGpc41j6ZNP">
-  <title>“THE NEW YEAR” EVE出場選手</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年3月8日に開催される「プロレスリング・ノア 横浜武道館大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p103/thumb001.png" />
-</programme>
 <programme channel="abema-anime-2" start="20261224013000 +0000" stop="20261224033000 +0000" catchup-id="9LvhUoFWkshXwD">
   <title>劇場版 呪術廻戦 0【無料ビデオ1週間】</title>
   <desc>幼少のころ、幼なじみの祈本里香を交通事故により目の前で失った乙骨憂太。
@@ -1957,12 +1923,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>2026年10月3日に長崎スタジアムシティ HAPPINESS ARENAにて開催される
 「RIZIN LANDMARK 16」に向けたABEMAオリジナル番組</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-180_s1_p12/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261224025400 +0000" stop="20261224061000 +0000" catchup-id="9HnM8iFzStGd7m">
-  <title>プロレスリング・ノア 名古屋金城ふ頭アリーナ大会 2026.4.12</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年4月12日に開催される「プロレスリング・ノア 名古屋金城ふ頭アリーナ大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202604_p1772526908/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261224025500 +0000" stop="20261224044500 +0000" catchup-id="9LvhWJteYmMirb">
   <title>長風渡 ~あなたと綴る、運命の縁~ 第19〜20話</title>
@@ -2388,12 +2348,6 @@ MC 永野&amp;井桁弘恵
   <title>釣りバカ日誌17 あとは能登なれハマとなれ!</title>
   <desc>鈴木建設の万年ヒラ社員、ハマちゃんこと浜崎伝助(西田敏行)の在籍する営業三課に、沢田弓子(石田ゆり子)が配属になった。かつて勤めていた時には社長秘書も務め、才色兼備で社内でもマドンナ的存在だった弓子の、契約社員としての職場復帰に、社長の一之助(三國連太郎)や営業三課の面々も大喜び。7年前に外資系のエリート証券マンと結婚退職し、幸せに暮らしていると思われていた弓子だったが、実は人には言えぬ事情を抱えていた。ある日の昼休み、独り淋しげに公園のベンチに座る弓子の姿を見かけた一之助は、心配になり、同じ職場の伝助に彼女の様子をさぐるように頼む。声をかけた伝助に、弓子は「今度の休日に一緒に釣りに連れて行ってくれないか」と言うのだった。雲ひとつない東京湾。八郎(中本賢)の操縦する太田丸での楽しいアジ釣りの後、浜崎家に立ち寄った弓子は伝助とみち子(浅田美代子)に、思いがけない告白をする。「実は2年前に夫の暴力が原因で離婚した」と言うのだ。一緒に話を聞いていた八郎はそんな弓子をマンションまで送って行くが、隣室には、弓子に何かと声をかける、一見風変わりな高校の美術講師・村井徹(大泉洋)が住んでいた。数日後、石川県での老人向けケアセンター建設のため、出張で輪島を訪れていた伝助は、先日の離婚話が気になり、法事で輪島の実家に帰省していた弓子を訪ねてみることにした。輪島塗の塗師屋である兄の聖一(片岡鶴太郎)から再婚話を持ちかけられたものの、離婚の痛手で心の整理がつかない弓子は、妹の将来を心配する聖一の親身な言葉にも素直になれず、兄弟の仲はどこか険悪な雰囲気になっていた。伝助は、さっそく持ち前の明るさで皆の雰囲気を和ませ、聖一の妻・加代子(宮崎美子)や妹の千秋(海老瀬はな)ともすぐに打ち解ける。しかし、聖一は親しげな2人を見て、弓子が縁談を断るのは、伝助と何か関係があるのではと疑ってしまい...!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/319-62_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261224061000 +0000" stop="20261224120000 +0000" catchup-id="9QBhGWtmPayHMh">
-  <title>KEIJI MUTO GRAND FINAL 2023.2.21</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2023年2月21日に開催された「KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~」の模様をお届け!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261224061500 +0000" stop="20261224073000 +0000" catchup-id="9HhwaidNhuhzKh">
   <title>私はチャン・ボリ！ 第42話</title>
@@ -3321,11 +3275,6 @@ https://www.winticket.jp/autorace/sanyo/racecard/2026122406/1/1</desc>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47822/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261224120000 +0000" stop="20261224133000 +0000" catchup-id="8j5kKu88kAbBom">
-  <title>15分拡大！内藤！清宮！情熱！大晦日は誰を推す？注目レスラー続々登場SP</title>
-  <desc>これを見ればプロレスリング・ノアが分かる!NOAH TIMEが生放送になってスケールアップ!プロレスリング・ノアの旬な選手もゲスト出演!密着ドキュメント、ビギナー向けNOAH紹介コンテンツも激アツ!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-19_s10000_p5/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261224120000 +0000" stop="20261224142500 +0000" catchup-id="9QBhHjwc9FYFRZ">
   <title>2023 LE SSERAFIM TOUR &#x27;FLAME RISES&#x27;</title>
   <desc>世界中のFEARNOTを熱狂させたLE SSERAFIMのデビュー後初の単独ツアー『2023 LE SSERAFIM TOUR ‘FLAME RISES’』。
@@ -3471,12 +3420,6 @@ https://www.winticket.jp/autorace/sanyo/racecard/2026122406/1/1</desc>
   <desc>今回は声優の小西克幸を迎え、アニメの武勇伝を思う存分語ってもらう！興味深いお話に大将鳥山さんも大興奮！！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2075_s1_p4/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261224133000 +0000" stop="20261224135900 +0000" catchup-id="9QBhFvDSy1Sqzo">
-  <title>“THE NEW YEAR” EVE出場選手</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年9月12日に後楽園ホールで開催される「LINEヤフー presents N-1 VICTORY 2026」をABEMAで生中継!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p112/thumb001.png" />
-</programme>
 <programme channel="abema-anime" start="20261224133000 +0000" stop="20261224140000 +0000" catchup-id="9LvhVQ5ojtmnDd">
   <title>ブラッククローバー 2nd Season #12【最新話】</title>
   <desc>ネロ＆ゾラの合体魔法で一瞬の隙が生まれ、ヤミは闇魔法『餓鬼の遊戯場』を展開する。そして、ヤミの一撃がルチフェロに届いたことでルチフェロに火をつけ、アスタ・ユノ・ヤミ・ナハトvsルチフェロの最終決戦が始まる！戦いの最中、”悪魔同化（ユナイト）”を通してリーベの記憶の中を見たアスタ。リーベは自分のせいでリチタを失ったことにずっと苦しんでいたのだ……。お互いを知り、さらに強い絆を得たリーベとアスタは共闘を誓い、ついに真の”悪魔同化（ユナイト）”へ！</desc>
@@ -3491,12 +3434,6 @@ https://www.winticket.jp/autorace/sanyo/racecard/2026122406/1/1</desc>
   <title>愛は誰にも止められない 第1話【今日のイチオシ！】</title>
   <desc>高校生のソ・ウンミンは姉の使いで図書館に行き、目当ての本を譲ってくれた大学生キム・テギョンと食事をすることに。シナリオライターの姉ウンジュは自分のシナリオに映画会社が共同作家ファン・ヨンミンを立てると聞き怒る。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-120_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261224135900 +0000" stop="20261224175400 +0000" catchup-id="9QBhE5u8C4it3h">
-  <title>プロレスリング・ノア インテックス大阪大会 2026.7.18</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年7月18日に開催される「プロレスリング・ノア on ABEMA インテックス大阪大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p1780135272/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261224140000 +0000" stop="20261224150000 +0000" catchup-id="Ah7rd4cSFntmoV">
   <title>【ABEMAエンタメ】 最新の芸能・エンタメニュースを厳選！</title>
@@ -4017,12 +3954,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>ある日、浮気相手のダギョンがソヌ(キム・ヒエ)の病院を訪れる。体の不調を訴えるダギョンを診察したソヌは衝撃の事実を知ることになる。そしてソヌは、ジュニョンと野球合宿から帰ってきたテオ(パク・ヘジュン)に女の存在を問いただすが、テオは自分を信じないソヌに怒り浮気を否定するのだった。一方、ヒモの彼氏パク・インギュに常習的にDVを受けているヒョンソは、ソヌによって救い出されるが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-1_s1_p4/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261224175400 +0000" stop="20261224215400 +0000" catchup-id="9QBhH7xXD8xJcf">
-  <title>“THE NEW YEAR” EVE 2026出場選手</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年3月8日に開催される「プロレスリング・ノア 横浜武道館大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p110/thumb001.png" />
-</programme>
 <programme channel="abema-anime" start="20261224180000 +0000" stop="20261224183000 +0000" catchup-id="9LviAowYtqxsk3">
   <title>ガールズ＆パンツァー もっとらぶらぶ作戦です！ #12【最新話】</title>
   <desc>聖グロリアーナのダージリンたちは、変装して大洗女子に潜入。普段の自分とは違う地味な存在になれたのを喜ぶダージリンだが……。（EPISODE_01 じみじみ作戦です！）／千代からしほにチャイナ服を送ったことを知らせるメールが。千代の挑発にのせられたしほがそれを着用すると、新たな衣装が次々に届いて仮装写真の応酬へと発展！（EPISODE_02 家元大戦です！）ほか</desc>
@@ -4415,12 +4346,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>只野仁（2005年） 第8話【無料2日間】</title>
   <desc>ある日、佐川の同期の取締役・浅間が突然行方不明になってしまう。現在進行中の大事なプロジェクトの責任者である彼がいないと、このままでは非常にマズい。ひょっとして何かの事件に巻き込まれたのだろうか? 黒川会長の特命を受けた只野は、手始めに浅間の行きつけだったクラブ「カリネ」のママ・咲子に接近する。彼女は失踪する前の浅間とかなり親密だったらしい。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-1292t9-kg3za_s0_p8/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261224215400 +0000" stop="20261225014900 +0000" catchup-id="9HnM8Qvg31J5Uj">
-  <title>プロレスリング・ノア インテックス大阪大会 2026.7.18</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年7月18日に開催される「プロレスリング・ノア on ABEMA インテックス大阪大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p1780135272/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261224220000 +0000" stop="20261224230000 +0000" catchup-id="9HhvtPZsrtcKjm">
   <title>こちら葛飾区亀有公園前派出所 TVSP #25【無料ビデオ1週間】</title>
@@ -4923,12 +4848,6 @@ https://www.winticket.jp/keirin/toride/racecard/2026122523/races?index=1</desc>
   <desc>昼休み。オカダ主任が鉄板焼きの匂いをさせて帰ってきた。取引先ともんじゃ焼きを食べてきたらしい。ワカコはもんじゃ焼きを食べたことがなく、浅草のお店に1人で向かう。うまく作れるか心配だったが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s6_p5/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261225014900 +0000" stop="20261225025400 +0000" catchup-id="AFJf42UaifbMcs">
-  <title>“THE NEW YEAR” EVE出場選手</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年6月16日に開催される「プロレスリング・ノア 後楽園ホール大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202606_p102/thumb001.png" />
-</programme>
 <programme channel="chinese-drama" start="20261225015500 +0000" stop="20261225025500 +0000" catchup-id="9LvhV7P6Bu5RdR">
   <title>独孤伽羅~皇后の願い~ 第1話</title>
   <desc>南北朝時代、「独孤を得たものが天下を得る」というお告げを受けた北魏の孝武(こうぶ)帝は、将軍・独孤信(どっこしん)の支持の下、長安に都を構えるが、重臣の宇文泰(うぶんたい)に実権を奪われた。それから時が流れ、北周を建国した宇文覚(うぶんかく)が独孤家の狩場を訪れると彼は...。</desc>
@@ -5057,42 +4976,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>私の30歳 第1〜最終話</title>
   <desc>20代最後の日を迎えたスタイリストのソウンは、思いがけない休日、恋人ガンシクの昇進など小さな幸運に恵まれるが、その後、ガンシクから別れのメッセージが届き、さらに唯一の顧客だった歌手ジョンユからも...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/743-36_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261225025400 +0000" stop="20261225075900 +0000" catchup-id="9HnM7W7EiPeBRZ">
-  <title>プロレスリング・ノア 両国国技館大会 2026.10.25</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年10月25日に両国国技館で開催される「Getworks Presents WRESTLE ODYSSEY II」を公開!
-
-メインイベント GHCヘビー級選手権試合
-(王者)内藤哲也 vs OZAWA
-
-セミファイナル GHCジュニアヘビー級選手権試合
-(王者)カイ・フジムラ vs ドラゴン・ベイン
-
-第7試合 GHCタッグ選手権試合 
-(王者組)征矢 学 飯野雄貴 vs シェイン・ヘイスト マイキー・ニコルス vs カール・アンダーソン ドク・ギャローズ
-
-第6試合 GHCナショナル選手権試合 
-(王者)丸藤正道 vs ルイス・マンテ
-
-第5試合 スペシャルタッグマッチ 〜反逆ノ牙〜
-清宮海斗 Yoshiki Inamura vs 拳王 煌牙
-
-第4試合 GHC200選手権試合
-(王者)HAYATA vs 近藤修司
-
-第3試合 THE FINAL MAYBACH
-KENTA マイバッハ谷口 vs マサ北宮 杉浦 貴
-
-第2試合 4WAYタッグマッチ
-遠藤哲哉 小柳勇斗 vs BUSHI RYUSEI vs アルファ・ウルフ タダスケ vs 藤田和之 ブラックめんそーれ
-
-第1試合 GHCジュニアヘビー級タッグ選手権試合
-(王者組)YO-HEY 政岡 純 vs アレハンドロ 小田嶋大樹
-
-ダークマッチ
-小峠篤司 Hi69 vs 鶴屋浩斗 並木宏也</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261225025500 +0000" stop="20261225044500 +0000" catchup-id="9Lvi9v59RB3rhV">
   <title>長風渡 ~あなたと綴る、運命の縁~ 第21〜22話</title>
@@ -5635,12 +5518,6 @@ https://www.winticket.jp/keirin/tamano/racecard/2026122361/races?index=3</desc>
   <desc>紙越空魚は、実話怪談として語られる怪異が徘徊する〈裏世界〉の存在を知り、たびたび探検していた。ある日、怪異に遭遇し、身動きが取れなくなってしまった空魚の前に、一人の美少女が現れる。彼女は仁科鳥子。ある目的があって、この〈裏世界〉を探索していた。怪異「くねくね」から逃れるために、二人は行動をともにする。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/149-10_s1_p1/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261225075900 +0000" stop="20261225085500 +0000" catchup-id="EoYHLt6XFqnYym">
-  <title>“THE NEW YEAR” EVE出場選手</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年1月11日に開催される「プロレスリング・ノア 後楽園ホール大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p131/thumb001.png" />
-</programme>
 <programme channel="commercial" start="20261225080000 +0000" stop="20261225090000 +0000" catchup-id="DGzwUfFvWWpAKZ">
   <title>CM</title>
   <desc>ABEMAで掲載されているCMを放送します。</desc>
@@ -5769,42 +5646,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>ワカコ酒 S6 第5〜6話【無料1週間】</title>
   <desc>昼休み。オカダ主任が鉄板焼きの匂いをさせて帰ってきた。取引先ともんじゃ焼きを食べてきたらしい。ワカコはもんじゃ焼きを食べたことがなく、浅草のお店に1人で向かう。うまく作れるか心配だったが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s6_p5/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261225085500 +0000" stop="20261225140000 +0000" catchup-id="9QBhH8aKoYC8CX">
-  <title>プロレスリング・ノア 両国国技館大会 2026.10.25</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年10月25日に両国国技館で開催される「Getworks Presents WRESTLE ODYSSEY II」を公開!
-
-メインイベント GHCヘビー級選手権試合
-(王者)内藤哲也 vs OZAWA
-
-セミファイナル GHCジュニアヘビー級選手権試合
-(王者)カイ・フジムラ vs ドラゴン・ベイン
-
-第7試合 GHCタッグ選手権試合 
-(王者組)征矢 学 飯野雄貴 vs シェイン・ヘイスト マイキー・ニコルス vs カール・アンダーソン ドク・ギャローズ
-
-第6試合 GHCナショナル選手権試合 
-(王者)丸藤正道 vs ルイス・マンテ
-
-第5試合 スペシャルタッグマッチ 〜反逆ノ牙〜
-清宮海斗 Yoshiki Inamura vs 拳王 煌牙
-
-第4試合 GHC200選手権試合
-(王者)HAYATA vs 近藤修司
-
-第3試合 THE FINAL MAYBACH
-KENTA マイバッハ谷口 vs マサ北宮 杉浦 貴
-
-第2試合 4WAYタッグマッチ
-遠藤哲哉 小柳勇斗 vs BUSHI RYUSEI vs アルファ・ウルフ タダスケ vs 藤田和之 ブラックめんそーれ
-
-第1試合 GHCジュニアヘビー級タッグ選手権試合
-(王者組)YO-HEY 政岡 純 vs アレハンドロ 小田嶋大樹
-
-ダークマッチ
-小峠篤司 Hi69 vs 鶴屋浩斗 並木宏也</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261225090000 +0000" stop="20261225100000 +0000" catchup-id="DGzv9MTf1oUdQb">
   <title>CM</title>
@@ -6601,42 +6442,6 @@ Delgermuru拳信王 vs 相内 誠</desc>
   <desc>第0試合 村島克哉 vs 永井大貴 | 2025/5/3 レスリングどんたく 2025 福岡・福岡国際センター</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1831088291488580994/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261225140000 +0000" stop="20261225190500 +0000" catchup-id="EoYHJmE5pJJfA7">
-  <title>プロレスリング・ノア 両国国技館大会 2026.10.25</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年10月25日に両国国技館で開催される「Getworks Presents WRESTLE ODYSSEY II」を公開!
-
-メインイベント GHCヘビー級選手権試合
-(王者)内藤哲也 vs OZAWA
-
-セミファイナル GHCジュニアヘビー級選手権試合
-(王者)カイ・フジムラ vs ドラゴン・ベイン
-
-第7試合 GHCタッグ選手権試合 
-(王者組)征矢 学 飯野雄貴 vs シェイン・ヘイスト マイキー・ニコルス vs カール・アンダーソン ドク・ギャローズ
-
-第6試合 GHCナショナル選手権試合 
-(王者)丸藤正道 vs ルイス・マンテ
-
-第5試合 スペシャルタッグマッチ 〜反逆ノ牙〜
-清宮海斗 Yoshiki Inamura vs 拳王 煌牙
-
-第4試合 GHC200選手権試合
-(王者)HAYATA vs 近藤修司
-
-第3試合 THE FINAL MAYBACH
-KENTA マイバッハ谷口 vs マサ北宮 杉浦 貴
-
-第2試合 4WAYタッグマッチ
-遠藤哲哉 小柳勇斗 vs BUSHI RYUSEI vs アルファ・ウルフ タダスケ vs 藤田和之 ブラックめんそーれ
-
-第1試合 GHCジュニアヘビー級タッグ選手権試合
-(王者組)YO-HEY 政岡 純 vs アレハンドロ 小田嶋大樹
-
-ダークマッチ
-小峠篤司 Hi69 vs 鶴屋浩斗 並木宏也</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
-</programme>
 <programme channel="isekai-anime-3" start="20261225140000 +0000" stop="20261225200000 +0000" catchup-id="8cZ2dsKuQ6vqKu">
   <title>裏世界ピクニック #1〜12【無料ビデオ1週間】</title>
   <desc>紙越空魚は、実話怪談として語られる怪異が徘徊する〈裏世界〉の存在を知り、たびたび探検していた。ある日、怪異に遭遇し、身動きが取れなくなってしまった空魚の前に、一人の美少女が現れる。彼女は仁科鳥子。ある目的があって、この〈裏世界〉を探索していた。怪異「くねくね」から逃れるために、二人は行動をともにする。</desc>
@@ -7339,11 +7144,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>刀獣を追っていた灰猫は、瀕死の刀獣・鳴之助と出会う。顕著な容姿をした鳴之助に灰猫はまさかの一目ぼれ。それからというもの、灰猫は鳴之助の元へ通うようになる。乱菊に「刀獣は倒さなくてはならない」と言い聞かされたにも関わらず、献身的に怪我の手当てをしたり、食べ物を調達したり。鳴之助も悪くは思っていないようだった。ふたりは次第に距離を縮めていく。だが、鳴之助にも、他の刀獣と同じように次第に暴走する兆候が現れはじめ…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/15-22_s1_p262/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261225190500 +0000" stop="20261225205300 +0000" catchup-id="AFJf2pKhYHt8WT">
-  <title>“THE NEW YEAR” EVE出場選手</title>
-  <desc>-</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202611_p104/thumb001.png" />
-</programme>
 <programme channel="asia-drama-4" start="20261225190500 +0000" stop="20261225222000 +0000" catchup-id="9LvisjsKH4XoAX">
   <title>恋にめばえて 第1〜3話【日替わり一挙】</title>
   <desc>31歳の独身女性ジスク。兄ジフンが経営する小さな出版社バウィ出版で働いている彼女は、兄夫婦宅に居候の身でもあった。ある日ジスクは、お見合い相手として義姉が勤める学校の先生チュンボンを紹介され渋々合う。しかし、彼は約束の時間にかなり遅れてきたうえに、お見合いすることにした理由を聞き、ジスクはあきれてしまう。</desc>
@@ -7487,12 +7287,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>家門の栄光 第1話【今日のイチオシ！】</title>
   <desc>父親の状態が危ないと連絡を受けたマンギ。子や孫に連絡を取ろうと試みるが誰もつかまらない。実は彼らはそれぞれの込み入った事情で電話に出られないでいた。そんな中、ダナは恩師のノ教授に付きまとうガンソクを見かけて...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-138_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261225205300 +0000" stop="20261226024400 +0000" catchup-id="AFJf4dgcFqDis9">
-  <title>KEIJI MUTO GRAND FINAL 2023.2.21</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2023年2月21日に開催された「KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~」の模様をお届け!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261225210000 +0000" stop="20261225220000 +0000" catchup-id="DGzwVa1TQ2eA15">
   <title>CM</title>
@@ -8086,12 +7880,6 @@ https://www.winticket.jp/keirin/toride/racecard/2026122523/races?index=2</desc>
 ハイライトは全試合無料生配信!バスケットボールの未来を背負う若き才能の活躍を見逃すな!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-95_s2_p1/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261226024400 +0000" stop="20261226030700 +0000" catchup-id="AFJf1uYzAotHVq">
-  <title>“THE NEW YEAR” EVE出場選手</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年1月1日に開催される「NOAH日本武道館」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p105/thumb001.png" />
-</programme>
 <programme channel="chinese-drama" start="20261226025000 +0000" stop="20261226072000 +0000" catchup-id="9HhvwRW8nxo2bh">
   <title>この結婚は社内秘で 第16〜20話</title>
   <desc>饒静(ラオ・ジン)と趙方剛(ジャオ・ファンガン)にホテルで見つかった昱恒(ユーホン)は、出張のついでに来たとごまかし、その場を乗り切る。凌惟依(リン・ウェイイー)は斉郁(チー・ユー)を父親に紹介するが、2人の関係は棚上げになってしまう。春節を迎え、趙方剛は正月用品を抱え一人暮らしの饒静を訪ねる。</desc>
@@ -8197,12 +7985,6 @@ https://www.winticket.jp/keirin/toride/racecard/2026122523/races?index=2</desc>
   <title>しくじり先生 岸谷蘭丸！AIしくじり授業 #332~333</title>
   <desc>過去に大きな失敗を体験した“しくじり先生”が生徒たちにしくじった経験を教える反面教師バラエティ番組「しくじり先生」！今回も“しくじり先生”による熱血授業を開講します！次々飛び出す驚愕エピソードに教室が震撼！そして授業の最後には先生による熱いメッセージで教室は感動の嵐に！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/88-77_s1_p370/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261226030700 +0000" stop="20261226085800 +0000" catchup-id="AFJf3Rv6kVRgwh">
-  <title>KEIJI MUTO GRAND FINAL 2023.2.21</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2023年2月21日に開催された「KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~」の模様をお届け!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261226031500 +0000" stop="20261226052000 +0000" catchup-id="8fwQdiBdHLidQb">
   <title>孤独のグルメS6 第5〜8話【無料1週間】</title>
@@ -8748,32 +8530,6 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
 今年の歌合戦をもっと楽しむために、大反響を呼んだ昨年のアイドルメドレーの模様を振り返ろう！
 全アーティストのパフォーマンスは、ABEMAにて無料見逃し配信中！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/351-9_s200_p1001/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261226085800 +0000" stop="20261226143000 +0000" catchup-id="9QBhGXc7sKXQtf">
-  <title>DESTINATION 2022.7.16</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2022年6月8日に放送された「STAR NAVIGATION 2022」の模様を公開!
-
-第10試合 GHCヘビー級選手権 &lt;王者&gt;小島 聡 VS 拳王&lt;挑戦者&gt;
-
-第9試合 GHC Jr.ヘビー級選手権 &lt;王者&gt;HAYATA VS 吉岡世起&lt;挑戦者&gt;
-
-第8試合 GHCタッグ王座決定戦 マサ北宮&amp;稲村愛輝 VS 鈴木秀樹&amp;ティモシー・サッチャー
-
-第7試合 武藤敬司 VS 清宮海斗
-
-第6試合 潮崎 豪&amp;杉浦 貴&amp;藤田和之 VS 船木誠勝&amp;中嶋勝彦&amp;征矢 学
-
-第5試合 ロブ・ヴァン・ダム&amp;田中将斗 VS NOSAWA論外&amp;スペル・クレイジー
-
-第4試合 ニンジャ・マック VS ダンテ・レオン
-
-第3試合 小川良成&amp;進 祐哉 VS Eita&amp;鈴木鼓太郎
-
-第2試合 桜庭&amp;望月&amp;谷口&amp;稲葉&amp;岡田 VS イホ・デ・ドクトルワグナーJr.&amp;レネ・デュプリ&amp;サイモン・ゴッチ&amp;スタリオン・ロジャース&amp;アンソニー・グリーン
-
-第1試合 原田大輔&amp;小峠篤司&amp;YO-HEY&amp;エクストリーム・タイガー VS 近藤修司&amp;タダスケ&amp;大原はじめ&amp;Hi69</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s130_p5/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261226090000 +0000" stop="20261226094000 +0000" catchup-id="9QBhH7xcp55ES3">
   <title>バラさんぽ #8 神龍誠編</title>
@@ -9565,12 +9321,6 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <desc>神聖な仏前の明かりを息で吹き消したことで罰を受けた一休さんが、トンチで和尚さまを逆にやりこめるお話。また、一休さんが大雪の中、母上さまのもとにあかぎれの薬を届けようとするお話。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p8/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261226143000 +0000" stop="20261226202000 +0000" catchup-id="9QBhJe5BRJoou1">
-  <title>KEIJI MUTO GRAND FINAL 2023.2.21</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2023年2月21日に開催された「KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~」の模様をお届け!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
-</programme>
 <programme channel="late-night-anime" start="20261226143000 +0000" stop="20261227023000 +0000" catchup-id="8frzNVEuu6haDM">
   <title>東島丹三郎は仮面ライダーになりたい #1〜24【無料ビデオ1週間】</title>
   <desc>仮面ライダーに憧れる東島丹三郎は、仮面ライダーになるためバイトをしては山に籠り体を鍛えるという生活を送っていた。
@@ -10214,12 +9964,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 チーム別で視聴可能となっており、隙間視聴でもイッキ見でもお楽しみいただけます。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s5_p100000/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261226202000 +0000" stop="20261226234500 +0000" catchup-id="9QBhGpECaR7ohh">
-  <title>プロレスリング・ノア 横浜武道館大会 2026.3.8</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年3月8日に開催される「プロレスリング・ノア 横浜武道館大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p1770020832/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261226203000 +0000" stop="20261226205500 +0000" catchup-id="AkdcixCBfiMWGP">
   <title>祝！日本デビュー Hearts2Hearts のお笑い道場 #1 【イチオシ】</title>
   <desc>SM Entertainment所属の8人組ガールズグループ「Hearts2Hearts」が、日本デビューを記念して日本のバラエティ企画に全力挑戦！
@@ -10695,12 +10439,6 @@ MASAKING vs 田丸辰
   <desc>カフェインコからお店の宣伝を手伝って欲しいってお願いされたんだもも！たけしとゆるげんも一緒に考えたんだけど、みんな自由すぎてまとまらないだもも〜</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-683_s1_p1/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261226234500 +0000" stop="20261227000800 +0000" catchup-id="9QBhEhJkiPrfHZ">
-  <title>“THE NEW YEAR” EVE出場選手</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年1月11日に開催される「プロレスリング・ノア 後楽園ホール大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p134/thumb001.png" />
-</programme>
 <programme channel="njpw" start="20261226234500 +0000" stop="20261227034500 +0000" catchup-id="AFJf42ux2J7h5R">
   <title>G1 CLIMAX 36 2026.8.16</title>
   <desc>第1試合 YOSHI-HASHI＆エル・デスペラード＆田口隆祐＆安田優虎 vs 高橋裕二郎＆DOUKI＆SHO＆金丸義信 | 2026/8/16 G1 CLIMAX 36 東京・両国国技館</desc>
@@ -10748,42 +10486,6 @@ MASAKING vs 田丸辰
   <title>転生したらスライムだった件 #1〜25【無料ビデオ3日間】</title>
   <desc>サラリーマン、三上悟は通り魔に刺されて死んだ。ところが意識が戻ると三上はなんとスライムへと転生していた！　しかも300年前に封じられた暴風竜ヴェルドラが話しかけてくる。スライム三上の運命は……！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/420-11_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261227000800 +0000" stop="20261227060500 +0000" catchup-id="9QBhE6fTjkgJTq">
-  <title>NOAH “THE NEW YEAR” 2022.1.1</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2022年1月1日に放送された「ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2022」をABEMAで公開
-
-メインイベント GHCヘビー級選手権
-中嶋勝彦 vs 潮崎豪
-
-第九試合 GHCナショナル選手権
-拳王 vs 清宮海斗
-
-第八試合 6人タッグマッチ
-KENTA&amp;桜庭和志&amp;杉浦貴 vs 稲村愛輝&amp;稲葉大樹&amp;マサ北宮
-
-第七試合 GHCタッグ選手権
-丸藤正道&amp;武藤敬司 vs 望月成晃&amp;田中将斗
-
-第六試合 GHCジュニア・ヘビー級選手権
-HAYATA vs 小川良成
-
-第五試合 タッグマッチ
-ケンドー・カシン&amp;藤田和之 vs 日高郁人&amp;船木誠勝
-
-第四試合 8人タッグマッチ
-大原はじめ&amp;小峠篤司&amp;原田大輔&amp;ウルティモ・ドラゴン vs 鈴木鼓太郎&amp;YO-HEY&amp;Eita&amp;NOSAWA論外
-
-第三試合 タッグマッチ
-進祐哉&amp;吉岡世起 vs 亜烈破&amp;覇王
-
-第二試合 6人タッグマッチ
-齋藤彰俊&amp;モハメド ヨネ&amp;キング・タニー vs 仁王&amp;タダスケ&amp;征矢学
-
-第一試合 タッグマッチ
-岡田欣也&amp;宮脇純太 vs 矢野安崇&amp;藤村加偉</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s10_p5/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261227001000 +0000" stop="20261227020500 +0000" catchup-id="9B9iFE41gGEM6w">
   <title>見習い社長の営業日誌 #5</title>
@@ -11511,27 +11213,6 @@ Delgermuru拳信王 vs 相内 誠</desc>
   <desc>夏休みになんの予定もない５年１組の生徒たちは、カレンの強引な誘いもあり、尾上家の別荘へと赴く。しかし設備がそろい過ぎてキャンプの醍醐味に欠けると感じたころんたちは近くのキャンプ場へ。そこへ運悪く台風がやってくる。別荘に一人残ったカレンが心配になりキャンプ場の様子をのぞきに行ったところ、危うく遭難しそうになる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-221_s1_p20/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261227060500 +0000" stop="20261227090000 +0000" catchup-id="9QBhJeMAp6Annb">
-  <title>DESTINATION 日本武道館大会第二部 2021.2.12</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2021年2月12日に行われた、約11年振りに戻ってきた”聖地”日本武道館での「ABEMA presents DESTINATION 2021 ~BACK TO BUDOKAN~第二部」の模様をABEMAで公開!
-
-メインイベント GHCヘビー級選手権試合
-潮崎 豪 vs 武藤敬司
-
-セミファイナル GHCナショナル選手権試合
-拳王 vs 船木誠勝
-
-第7試合 NOAH GENERATION
-丸藤正道&amp;秋山 準 vs 清宮海斗&amp;稲村愛輝
-
-第6試合 GHCジュニアヘビー級選手権試合
-原田大輔 vs 吉岡世起
-
-第5試合 GHCジュニアヘビー級タッグ選手権試合
-小川良成&amp;HAYATA vs 鈴木鼓太郎&amp;日高郁人</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-6_s30_p5/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261227061500 +0000" stop="20261227075500 +0000" catchup-id="8xENhg6eXwJyCT">
   <title>三食ごはん 旌善編(チョンソン) #5</title>
   <desc>チソンと送る2日目では、掃いて磨いて縁台まで拭く完璧な彼に、試練が訪れる。テギョンのような弟が欲しいチソンは、シネに奪われたテギョンの心をつかめるのか?また、今回は動物たちに新しい仲間が増える。ミンキー、ジャクソン一家、鶏グループに続く新しい仲間とは?例年になく早く始まった旌善(チョンソン)の夏、4人は渓谷に行くが谷あいの水でも暑さをしのぐことはできない。冷蔵庫の氷でかき氷を作り、“製パン王ソジニー”は2回目のパン作りに挑戦する。</desc>
@@ -11880,42 +11561,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 捨てられた過去、叶わなかった日常、募る憎しみ――。
 抑えきれない感情が限界を迎えたとき、飛鳥は衝撃の行動に出る――。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2038_s1_p11/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261227090000 +0000" stop="20261227145500 +0000" catchup-id="9QBhEhUG5CZ6bh">
-  <title>NOAH “THE NEW YEAR” 2022.1.1</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2022年1月1日に放送された「ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2022」をABEMAで公開
-
-メインイベント GHCヘビー級選手権
-中嶋勝彦 vs 潮崎豪
-
-第九試合 GHCナショナル選手権
-拳王 vs 清宮海斗
-
-第八試合 6人タッグマッチ
-KENTA&amp;桜庭和志&amp;杉浦貴 vs 稲村愛輝&amp;稲葉大樹&amp;マサ北宮
-
-第七試合 GHCタッグ選手権
-丸藤正道&amp;武藤敬司 vs 望月成晃&amp;田中将斗
-
-第六試合 GHCジュニア・ヘビー級選手権
-HAYATA vs 小川良成
-
-第五試合 タッグマッチ
-ケンドー・カシン&amp;藤田和之 vs 日高郁人&amp;船木誠勝
-
-第四試合 8人タッグマッチ
-大原はじめ&amp;小峠篤司&amp;原田大輔&amp;ウルティモ・ドラゴン vs 鈴木鼓太郎&amp;YO-HEY&amp;Eita&amp;NOSAWA論外
-
-第三試合 タッグマッチ
-進祐哉&amp;吉岡世起 vs 亜烈破&amp;覇王
-
-第二試合 6人タッグマッチ
-齋藤彰俊&amp;モハメド ヨネ&amp;キング・タニー vs 仁王&amp;タダスケ&amp;征矢学
-
-第一試合 タッグマッチ
-岡田欣也&amp;宮脇純太 vs 矢野安崇&amp;藤村加偉</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s10_p5/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261227090500 +0000" stop="20261227095500 +0000" catchup-id="8conLsinU6YY4o">
   <title>#1：勝者のメンタリティ</title>
@@ -12818,42 +12463,6 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
   <desc>忍とのタイムスリップから帰ってきた暦。北白蛇神社から八九寺真宵とともに家に帰り彼女にリュックサックを返す。しかし、その直後に二人は正体不明の『くらやみ』に襲われる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p17/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261227145500 +0000" stop="20261227205000 +0000" catchup-id="9QBhGpJjLa6z2B">
-  <title>NOAH “THE NEW YEAR” 2022.1.1</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2022年1月1日に放送された「ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2022」をABEMAで公開
-
-メインイベント GHCヘビー級選手権
-中嶋勝彦 vs 潮崎豪
-
-第九試合 GHCナショナル選手権
-拳王 vs 清宮海斗
-
-第八試合 6人タッグマッチ
-KENTA&amp;桜庭和志&amp;杉浦貴 vs 稲村愛輝&amp;稲葉大樹&amp;マサ北宮
-
-第七試合 GHCタッグ選手権
-丸藤正道&amp;武藤敬司 vs 望月成晃&amp;田中将斗
-
-第六試合 GHCジュニア・ヘビー級選手権
-HAYATA vs 小川良成
-
-第五試合 タッグマッチ
-ケンドー・カシン&amp;藤田和之 vs 日高郁人&amp;船木誠勝
-
-第四試合 8人タッグマッチ
-大原はじめ&amp;小峠篤司&amp;原田大輔&amp;ウルティモ・ドラゴン vs 鈴木鼓太郎&amp;YO-HEY&amp;Eita&amp;NOSAWA論外
-
-第三試合 タッグマッチ
-進祐哉&amp;吉岡世起 vs 亜烈破&amp;覇王
-
-第二試合 6人タッグマッチ
-齋藤彰俊&amp;モハメド ヨネ&amp;キング・タニー vs 仁王&amp;タダスケ&amp;征矢学
-
-第一試合 タッグマッチ
-岡田欣也&amp;宮脇純太 vs 矢野安崇&amp;藤村加偉</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s10_p5/thumb001.png" />
-</programme>
 <programme channel="abema-anime" start="20261227150000 +0000" stop="20261227153000 +0000" catchup-id="9Lvi9bcfvfc3My">
   <title>塩対応の佐藤さんが俺にだけ甘い #12【最新話】</title>
   <desc>こはるの最後のバイト先は、なんと颯太の働く「cafe tutuji」だった。意外にもしっかりと働くこはるだが、お化け屋敷での一件から颯太にだけは塩対応。そんなこはるの真意とは？　すれ違う想いを抱えたままの二人に、夏祭りデートの日が迫る。</desc>
@@ -13685,12 +13294,6 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <desc>成人したウォンヒが最初に挑戦するバケットリストは“外飲み”。初ゲストとして登場したタレントのイ・ウンジとともに、1次会から2次会までお酒を楽しみながら、初めての飲み会を満喫する!自分の飲酒量を知ることから、お酒の飲み方や目上の人へのマナーまで学んでいくウォンヒ。さらに、バラエティーの先輩でもあるウンジから番組で活躍する秘訣を教わり、2人の息の合ったトークはいつしか初恋の話へと発展していく!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-82_s1_p1/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261227205000 +0000" stop="20261227215700 +0000" catchup-id="9QBhGDzrKXpVDZ">
-  <title>“THE NEW YEAR” EVE出場選手</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年1月1日に開催される「NOAH日本武道館」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p106/thumb001.png" />
-</programme>
 <programme channel="asia-historical" start="20261227205500 +0000" stop="20261227213500 +0000" catchup-id="A5XgVZPz71saj9">
   <title>緑豆の花 第1話【今日のイチオシ！】</title>
   <desc>ペク・マンドゥクは郡守(クンス)と組んで民を搾取する悪徳役人。使用人に産ませた息子イガンは税の取り立てを手伝い、正妻の息子イヒョンは科挙受験を準備中。そこへ東学教徒チョン・ボンジュンが腐敗を一掃するため決起を企てる。</desc>
@@ -13827,12 +13430,6 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <title>秘密の女たち 第1話【今日のイチオシ！】</title>
   <desc>ある夜、子供の受験に熱心な母親たちがパーティーで盛り上がる中、一人の女性がプールに転落する。血で染まった水面に浮かぶのはミンジュンの入試保母だった。ミンジュンの母ユンジンを含めた母親たちの事情聴取が行われる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-48_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261227215700 +0000" stop="20261228011500 +0000" catchup-id="9QBhEh7P3gsNzb">
-  <title>プロレスリング・ノア 名古屋金城ふ頭アリーナ大会 2026.4.12</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年4月12日に開催される「プロレスリング・ノア 名古屋金城ふ頭アリーナ大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202604_p1772526908/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20261227220000 +0000" stop="20261227224000 +0000" catchup-id="9xmek4X84yxTtK">
   <title>クレヨンしんちゃん #1196〜1199【無料ビデオ1週間】</title>
@@ -14377,12 +13974,6 @@ NBAへの切符を再び掴みことはできるのか——</desc>
 診療所開業の手伝いでブータンに行っていた相良浩介(沢村一樹)が帰国すると、堂上総合病院は森山“新”院長と、彼が連れてきたうさん臭い経営コンサルタント・猿渡圭介(手塚とおる)の手により、大混乱に陥っていた。関東病院長会の会合で伴財日出彦(石橋蓮司)ら他病院の院長からバカにされ、なんとか見返してやろうと躍起になる森山は、スタッフたちの声にも耳を貸さず、おかしな方向へと暴走しようとしていた...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-116_s1_p30/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261228011500 +0000" stop="20261228023700 +0000" catchup-id="9QBhFJdVG2o3Ef">
-  <title>“THE NEW YEAR” EVE出場選手</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年3月8日に開催される「プロレスリング・ノア 横浜武道館大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p106/thumb001.png" />
-</programme>
 <programme channel="asia-drama-2" start="20261228012000 +0000" stop="20261228021000 +0000" catchup-id="9B9iKTYXbPt12o">
   <title>猟奇的な彼女 第3話【チュウォン出演】</title>
   <desc>元子の師匠に就任したキョン・ウは、元子の姉であり王女であるヘミョンと再会し、驚きを隠せない。一方王様は娘であるヘミョンの悪い噂に頭を悩ませていた矢先、王宮の塀を乗り越える現場を目撃。ヘミョンは罰を与えられる。しかし指輪を諦めきれないヘミョンは懲りずに王宮を抜け出し、キョン・ウと共に悪徳高利貸しの営む質屋に潜入。正義感の強いヘミョンは、そこでひと騒動起こしてしまう。</desc>
@@ -14573,45 +14164,6 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=1</de
   <title>ワカコ酒 S6 第11〜12話【無料1週間】</title>
   <desc>休日にワカコやってきたのはCOEDOビール工場。先生の説明を聞きながら工場見学をした後は、待ちに待った試飲。しかし、その前に小テストがあり、無事満点でクリアしたワカコは、出来立てのビールを満喫する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s6_p11/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261228023700 +0000" stop="20261228075700 +0000" catchup-id="9QBhGDpScUUuhR">
-  <title>NOAH “THE NEW YEAR” 2023.1.1</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2023年1月1日に放送された「ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2023」の模様を公開!
-
-第11試合 スペシャル シングルマッチ
-グレート・ムタ vs SHINSUKE NAKAMURA
-
-第10試合 GHCヘビー級選手権試合
-清宮海斗 vs 拳王
-
-第9試合 GHCジュニアヘビー級タッグ選手権
-YO-HEY&amp;Kzy vs 小川良成&amp;Eita
-
-第8試合 GHCタッグ選手権試合
-杉浦貴&amp;小島聡 vs 丸藤正道&amp;KENTA
-
-第7試合 GHCジュニアヘビー級選手権
-AMAKUSA vs 宮脇純太
-
-第6試合 シングルマッチ
-ティモシー・サッチャー vs ジャック・モリス
-
-第5試合 8人タッグマッチ
-船木誠勝&amp;中嶋勝彦&amp;征矢学&amp;大原はじめ vs 馳 浩&amp;藤田和之&amp;ケンドー・カシン&amp;NOSAWA論外
-
-第4試合 6人タッグマッチ
-イホ・デ・ドクトル・ワグナーJr.&amp;小峠篤司&amp;吉岡世起 vs 望月マサアキ&amp;望月ススム&amp;望月ジュニア
-
-第3試合 6人タッグマッチ
-ニンジャ・マック&amp;ダンテ・レオン&amp;アレハンドロ vs 近藤修司&amp;タダスケ&amp;Hi69
-
-第2試合 6人タッグマッチ
-マサ北宮&amp;稲葉大樹&amp;稲村愛輝 vs モハメド ヨネ&amp;齋藤彰俊&amp;谷口周平
-
-第1試合  シングルマッチ
-矢野安崇 vs 小澤大嗣</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20261228025000 +0000" stop="20261228060500 +0000" catchup-id="9B9jf4ve3wpsAw">
   <title>ナンバーズ －ビルの森の監視者たち－ 第3〜7話</title>
@@ -15314,36 +14866,6 @@ K-1 WORLD MAX 2026 -70kg世界最強決定トーナメント・開幕戦
   <title>劇場版ポケットモンスター ミュウツーの逆襲【無料ビデオ1週間】</title>
   <desc>旅を続けるサトシたちのもとに、一通の招待状が届いた。しかしそれは、ミュウツーの罠だった。そうとも知らず、サトシたちは大荒れの海を渡り、ある島を目指す。そこで待ち受けていたのは、オリジナルからさらに強いポケモンをつくり、人間たちへの逆襲を計画する最強のポケモン&quot;ミュウツー&quot;だった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-8_s2_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261228075700 +0000" stop="20261228144000 +0000" catchup-id="9QBhE5vEjN3qou">
-  <title>NOAH “THE NEW YEAR” 2024.1.2</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2024年1月2日に開催される「ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2024」の模様をABEMAで公開!
-
-第6試合 佐々木憂流迦プロレスデビュー戦
-杉浦貴 vs 佐々木憂流迦
-
-第5試合 愚零闘咲夜降臨
-愚零闘咲夜&amp;野崎渚 vs 梅咲遥&amp;高瀬みゆき
-
-第4試合 NOAH vs NJPW
-潮崎豪 vs 小島聡
-
-第3試合 NOAH vs NJPW
-マサ北宮 vs 石井智宏
-
-第2試合 International Sensation
-ジェイク・リー&amp;ジャック・モリス&amp;アンソニー・グリーン vs イホ・デ・ドクトル・ワグナーJr.&amp;ヴィニー・マッサーロ&amp;タイタス・アレクサンダー
-
-第1試合 GHCジュニアヘビー級タッグ選手権 3WAYマッチ
-ドラゴン・べイン&amp;アルファ・ウルフ vs YO-HEY&amp;タダスケ vs ニンジャ・マック&amp;アレハンドロ
-
-ダークマッチ 第2試合
-モハメド ヨネ&amp;小峠篤司&amp;スペル・クレイジー&amp;TERRY YAKI vs 齋藤彰俊&amp;大原はじめ&amp;Hi69&amp;藤村加偉
-
-ダークマッチ 第1試合
-小澤大嗣 vs 大和田 侑</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s10_p5/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228080000 +0000" stop="20261228090000 +0000" catchup-id="A24rwvRG9NNc4F">
   <title>ABEMA NEWS　最新ニュース＆エンタメ情報</title>
@@ -16391,45 +15913,6 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <desc>原因不明の殺人事件が相次ぎ、世間を騒がせていたが、それらはスンドンのサイトにアクセスした者たちの仕業であった。そしてチョン班長もまた、スンドンに操られデヒョブを殺そうとするが誤ってチェ課長を殺してしまう。また、デヒョブに受け入れてもらえない悲しみにつけこまれ、ジェヨンはスンドンに心を支配されてしまい、デヒョブを陥れようとする。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-154_s1_p13/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261228144000 +0000" stop="20261228200000 +0000" catchup-id="9QBhFKDswieFwu">
-  <title>NOAH “THE NEW YEAR” 2023.1.1</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2023年1月1日に放送された「ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2023」の模様を公開!
-
-第11試合 スペシャル シングルマッチ
-グレート・ムタ vs SHINSUKE NAKAMURA
-
-第10試合 GHCヘビー級選手権試合
-清宮海斗 vs 拳王
-
-第9試合 GHCジュニアヘビー級タッグ選手権
-YO-HEY&amp;Kzy vs 小川良成&amp;Eita
-
-第8試合 GHCタッグ選手権試合
-杉浦貴&amp;小島聡 vs 丸藤正道&amp;KENTA
-
-第7試合 GHCジュニアヘビー級選手権
-AMAKUSA vs 宮脇純太
-
-第6試合 シングルマッチ
-ティモシー・サッチャー vs ジャック・モリス
-
-第5試合 8人タッグマッチ
-船木誠勝&amp;中嶋勝彦&amp;征矢学&amp;大原はじめ vs 馳 浩&amp;藤田和之&amp;ケンドー・カシン&amp;NOSAWA論外
-
-第4試合 6人タッグマッチ
-イホ・デ・ドクトル・ワグナーJr.&amp;小峠篤司&amp;吉岡世起 vs 望月マサアキ&amp;望月ススム&amp;望月ジュニア
-
-第3試合 6人タッグマッチ
-ニンジャ・マック&amp;ダンテ・レオン&amp;アレハンドロ vs 近藤修司&amp;タダスケ&amp;Hi69
-
-第2試合 6人タッグマッチ
-マサ北宮&amp;稲葉大樹&amp;稲村愛輝 vs モハメド ヨネ&amp;齋藤彰俊&amp;谷口周平
-
-第1試合  シングルマッチ
-矢野安崇 vs 小澤大嗣</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
-</programme>
 <programme channel="special-plus-2" start="20261228144500 +0000" stop="20261228174000 +0000" catchup-id="9xmejknE9Kh3CT">
   <title>RAPSTAR 2026 #9~11</title>
   <desc>次世代ラッパーを発掘するオーディションプロジェクト「RAPSTAR 2026」。 
@@ -17078,12 +16561,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47926/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261228200000 +0000" stop="20261228215000 +0000" catchup-id="9QBhFuiEqvw3Ys">
-  <title>“THE NEW YEAR” EVE出場選手</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年5月5日に開催される「プロレスリング・ノア 後楽園ホール大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202605_p108/thumb001.png" />
-</programme>
 <programme channel="dailylife-anime" start="20261228200000 +0000" stop="20261229020000 +0000" catchup-id="9xmemHMohhEtyV">
   <title>NEW GAME! #1〜12【無料ビデオ2週間】</title>
   <desc>高校を卒業後、幼い頃に夢中になって遊んでいたゲーム《フェアリーズストーリー》を制作したゲーム会社《イーグルジャンプ》に就職した涼風青葉。新入社員として社会人一日目を迎えた青葉は、朝の満員電車に揺られながら、《イーグルジャンプ》へと出社してくる。会社の前まで来たもののこのまま中に入ってしまっていいのだろうかと躊躇してしまい中々一歩が踏み出せない青葉。そのとき出社してきた先輩社員の一人である遠山りんに声をかけられ、青葉は無事に《イーグルジャンプ》の中へと案内されるのだが……。</desc>
@@ -17274,12 +16751,6 @@ ABEMAパチンコNEWSでは
   <title>男が愛する時 第1話</title>
   <desc>ミドの父、ギョンウクの経営する書店へ借金の取り立てに来たテサン。娘の帰りを気にし、数日後に返済すると言うギョンウクに強く念を押す。そんなときミドは米の配給を受けるため並んでいたのだが、偶然会ったジェヒに米を運んでもらうことになる。そして返済の日、自殺未遂をしたギョンウクの元を訪れたテサンは、抵抗するミドに自らの過去を重ねてしまう。返済の代わりに自分の身を買うよう提案するミドだったが、テサンの配慮で新たな希望を抱くことになる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-302_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261228215000 +0000" stop="20261229014500 +0000" catchup-id="9QBhE6FgcCypFh">
-  <title>プロレスリング・ノア インテックス大阪大会 2026.7.18</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年7月18日に開催される「プロレスリング・ノア on ABEMA インテックス大阪大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p1780135272/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261228215000 +0000" stop="20261229040000 +0000" catchup-id="9xmemGvKWa1kfh">
   <title>K-1 WORLD MAX 2026 第2部 9.12</title>
@@ -17904,12 +17375,6 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=2</de
   <desc>さわやかなデニムスタイルでジョンハン・ジョシュアが出演!仲が良いからこそ積もり積もった話があるんです。ぶつかる彼らの主張に混乱するMCドヨン!セブチの裏エピソードも盛りだくさんです!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-51_s1_p6/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261229014500 +0000" stop="20261229021700 +0000" catchup-id="9QBhGWc2ECeRFV">
-  <title>“THE NEW YEAR” EVE出場選手</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年9月12日に後楽園ホールで開催される「LINEヤフー presents N-1 VICTORY 2026」をABEMAで生中継!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202609_p106/thumb001.png" />
-</programme>
 <programme channel="abema-news" start="20261229020000 +0000" stop="20261229023000 +0000" catchup-id="9LvhWvwEg3DtF9">
   <title>テレメンタリー　回天JK 私が伝える</title>
   <desc>太平洋戦争末期、人間魚雷「回天」の訓練基地が置かれていた山口県周南市大津島では、毎年11月に戦没者の追悼式が行われます。
@@ -17976,36 +17441,6 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=2</de
   <title>骸骨騎士様、只今異世界へお出掛け中Ⅱ #1〜12【無料ビデオ1週間】</title>
   <desc>アークは『呪いを解く泉』があるという『風龍山脈』を目指し、エルフの戦士・アリアン、獣人族の忍者・チヨメ、精霊獣のポンタと共に旅を続けていた。困っている者を放っておけないと人助けを重ねるうちに目的地の風龍山脈からは遠く離れたとある村を来訪。すると、その村の住人たちは皆一様にアークたちを見ると怯え逃げ出していき――。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-69_s2_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261229021700 +0000" stop="20261229090100 +0000" catchup-id="9QBhGWj1FtvHVq">
-  <title>NOAH “THE NEW YEAR” 2024.1.2</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2024年1月2日に開催される「ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2024」の模様をABEMAで公開!
-
-第6試合 佐々木憂流迦プロレスデビュー戦
-杉浦貴 vs 佐々木憂流迦
-
-第5試合 愚零闘咲夜降臨
-愚零闘咲夜&amp;野崎渚 vs 梅咲遥&amp;高瀬みゆき
-
-第4試合 NOAH vs NJPW
-潮崎豪 vs 小島聡
-
-第3試合 NOAH vs NJPW
-マサ北宮 vs 石井智宏
-
-第2試合 International Sensation
-ジェイク・リー&amp;ジャック・モリス&amp;アンソニー・グリーン vs イホ・デ・ドクトル・ワグナーJr.&amp;ヴィニー・マッサーロ&amp;タイタス・アレクサンダー
-
-第1試合 GHCジュニアヘビー級タッグ選手権 3WAYマッチ
-ドラゴン・べイン&amp;アルファ・ウルフ vs YO-HEY&amp;タダスケ vs ニンジャ・マック&amp;アレハンドロ
-
-ダークマッチ 第2試合
-モハメド ヨネ&amp;小峠篤司&amp;スペル・クレイジー&amp;TERRY YAKI vs 齋藤彰俊&amp;大原はじめ&amp;Hi69&amp;藤村加偉
-
-ダークマッチ 第1試合
-小澤大嗣 vs 大和田 侑</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s10_p5/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261229022000 +0000" stop="20261229025000 +0000" catchup-id="9HhvGJzmYQck1m">
   <title>ピカピカ星空キャンプ【無料ビデオ1週間】</title>
@@ -19045,45 +18480,6 @@ https://www.winticket.jp/keirin/takeo/racecard/2026122884/races?index=2</desc>
   <desc>コビトカバのカブに狙われている嘘つきカメレオン、ベロはたいへんな嘘つきでみんなを怒らせていた。そんな嘘つき病を治してやろうとするレオだったが、やっぱりベロの嘘にだまされて怒ってしまう。ベロをジャングルから追放したレオは、ベロが絶望して自ら命を絶とうとしているのを知り、慌ててベロを追いかける。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/815-6_s1_p27/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261229090100 +0000" stop="20261229142100 +0000" catchup-id="9QBhEhYp5LPQVD">
-  <title>NOAH “THE NEW YEAR” 2023.1.1</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2023年1月1日に放送された「ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2023」の模様を公開!
-
-第11試合 スペシャル シングルマッチ
-グレート・ムタ vs SHINSUKE NAKAMURA
-
-第10試合 GHCヘビー級選手権試合
-清宮海斗 vs 拳王
-
-第9試合 GHCジュニアヘビー級タッグ選手権
-YO-HEY&amp;Kzy vs 小川良成&amp;Eita
-
-第8試合 GHCタッグ選手権試合
-杉浦貴&amp;小島聡 vs 丸藤正道&amp;KENTA
-
-第7試合 GHCジュニアヘビー級選手権
-AMAKUSA vs 宮脇純太
-
-第6試合 シングルマッチ
-ティモシー・サッチャー vs ジャック・モリス
-
-第5試合 8人タッグマッチ
-船木誠勝&amp;中嶋勝彦&amp;征矢学&amp;大原はじめ vs 馳 浩&amp;藤田和之&amp;ケンドー・カシン&amp;NOSAWA論外
-
-第4試合 6人タッグマッチ
-イホ・デ・ドクトル・ワグナーJr.&amp;小峠篤司&amp;吉岡世起 vs 望月マサアキ&amp;望月ススム&amp;望月ジュニア
-
-第3試合 6人タッグマッチ
-ニンジャ・マック&amp;ダンテ・レオン&amp;アレハンドロ vs 近藤修司&amp;タダスケ&amp;Hi69
-
-第2試合 6人タッグマッチ
-マサ北宮&amp;稲葉大樹&amp;稲村愛輝 vs モハメド ヨネ&amp;齋藤彰俊&amp;谷口周平
-
-第1試合  シングルマッチ
-矢野安崇 vs 小澤大嗣</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261229090500 +0000" stop="20261229093500 +0000" catchup-id="9xmeiEkfzjRQN3">
   <title>アイドルたちの売店歌謡 #6</title>
   <desc>デビューしたての5人組、AND2BLEが登場。リーダーのハオ、リッキー、ギュビン、ユジンはZEROBASEONEの一員として、スンオンはEVNNEで、それぞれ約3年間活動し経験を積んできたため、新人らしからぬオーラと安定感を見せる。また、末っ子ユジンは久々に「売店歌謡」の店長として、落ち着いた進行を担当。トークとクイズを通し、彼らのことを深く知り、生歌まで聴け、ますます彼らに夢中になりそう!</desc>
@@ -19884,36 +19280,6 @@ SEVENTEEN、Stray Kids、NewJeans、ENHYPEN、LE SSERAFIMなど豪華アーテ�
 　しかし、しんのすけはアクション仮面の活躍を思い出し、風間くん、ネネちゃん、マサオくん、ボーちゃんの“カスカベ防衛隊”で勇気をふりしぼって大人達を探しに行く。島に上陸するが、進んでも進んでも大人たちは見つからない。とそこへ、アフロヘアーのファンキーな王様率いるサル軍団が再び現れ、今度はみんながさらわれてしまう。ついに残ったのはしんのすけとひまわりだけ・・・。
 さぁ困った、一体どうする？しんのすけはひまわりを抱えてみんなをお助けに行く決心をする。さ～て、しんのすけ、ひまわりの大冒険はどうなる？そしてアクション仮面は！？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-55_s0_p8/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261229142100 +0000" stop="20261229210200 +0000" catchup-id="9QBhEPyX9tjonP">
-  <title>NOAH “THE NEW YEAR” 2024.1.2</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2024年1月2日に開催される「ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2024」の模様をABEMAで公開!
-
-第6試合 佐々木憂流迦プロレスデビュー戦
-杉浦貴 vs 佐々木憂流迦
-
-第5試合 愚零闘咲夜降臨
-愚零闘咲夜&amp;野崎渚 vs 梅咲遥&amp;高瀬みゆき
-
-第4試合 NOAH vs NJPW
-潮崎豪 vs 小島聡
-
-第3試合 NOAH vs NJPW
-マサ北宮 vs 石井智宏
-
-第2試合 International Sensation
-ジェイク・リー&amp;ジャック・モリス&amp;アンソニー・グリーン vs イホ・デ・ドクトル・ワグナーJr.&amp;ヴィニー・マッサーロ&amp;タイタス・アレクサンダー
-
-第1試合 GHCジュニアヘビー級タッグ選手権 3WAYマッチ
-ドラゴン・べイン&amp;アルファ・ウルフ vs YO-HEY&amp;タダスケ vs ニンジャ・マック&amp;アレハンドロ
-
-ダークマッチ 第2試合
-モハメド ヨネ&amp;小峠篤司&amp;スペル・クレイジー&amp;TERRY YAKI vs 齋藤彰俊&amp;大原はじめ&amp;Hi69&amp;藤村加偉
-
-ダークマッチ 第1試合
-小澤大嗣 vs 大和田 侑</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s10_p5/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261229143000 +0000" stop="20261229150000 +0000" catchup-id="8conMB7k5gavpF">
   <title>Battle Spirits [Re] 絶界の空 #12【最新話】</title>
@@ -20780,42 +20146,6 @@ YAYAウィラサクレックvsKOKOZ</desc>
   <desc>コビトカバのカブに狙われている嘘つきカメレオン、ベロはたいへんな嘘つきでみんなを怒らせていた。そんな嘘つき病を治してやろうとするレオだったが、やっぱりベロの嘘にだまされて怒ってしまう。ベロをジャングルから追放したレオは、ベロが絶望して自ら命を絶とうとしているのを知り、慌ててベロを追いかける。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/815-6_s1_p27/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261229210200 +0000" stop="20261230020700 +0000" catchup-id="9QBhFcLeKTzW79">
-  <title>プロレスリング・ノア 両国国技館大会 2026.10.25</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年10月25日に両国国技館で開催される「Getworks Presents WRESTLE ODYSSEY II」を公開!
-
-メインイベント GHCヘビー級選手権試合
-(王者)内藤哲也 vs OZAWA
-
-セミファイナル GHCジュニアヘビー級選手権試合
-(王者)カイ・フジムラ vs ドラゴン・ベイン
-
-第7試合 GHCタッグ選手権試合 
-(王者組)征矢 学 飯野雄貴 vs シェイン・ヘイスト マイキー・ニコルス vs カール・アンダーソン ドク・ギャローズ
-
-第6試合 GHCナショナル選手権試合 
-(王者)丸藤正道 vs ルイス・マンテ
-
-第5試合 スペシャルタッグマッチ 〜反逆ノ牙〜
-清宮海斗 Yoshiki Inamura vs 拳王 煌牙
-
-第4試合 GHC200選手権試合
-(王者)HAYATA vs 近藤修司
-
-第3試合 THE FINAL MAYBACH
-KENTA マイバッハ谷口 vs マサ北宮 杉浦 貴
-
-第2試合 4WAYタッグマッチ
-遠藤哲哉 小柳勇斗 vs BUSHI RYUSEI vs アルファ・ウルフ タダスケ vs 藤田和之 ブラックめんそーれ
-
-第1試合 GHCジュニアヘビー級タッグ選手権試合
-(王者組)YO-HEY 政岡 純 vs アレハンドロ 小田嶋大樹
-
-ダークマッチ
-小峠篤司 Hi69 vs 鶴屋浩斗 並木宏也</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
-</programme>
 <programme channel="drama" start="20261229211500 +0000" stop="20261229220500 +0000" catchup-id="9QBhvRCCgsKBEP">
   <title>只野仁（2007年） 第1話【無料2日間】</title>
   <desc>ある日、電王堂のコンピューターシステムが何者かにハッキングされ、プロジェクトの極秘ファイルが盗まれるという事件が発生する。セキュリティシステムの責任者は矢崎(つぶやきシロー)という社員だが、彼はここ最近、さなえ(長澤つぐみ)という女に入れ込んでおり、多額の借金まで背負っているという。只野(高橋克典)は黒川会長(梅宮辰夫)の命令を受け、さなえの正体を探るべく、森脇(永井大)と共に調査を開始するが...。</desc>
@@ -21559,45 +20889,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>★「ドクターX」最新シリーズ大ヒット記念!シリーズ第1作をAbemaTVで一挙放送!★テレビ出演や、レシピのブログが話題の人気料理研究家・花山三恵(平岩紙)が食道がんで入院してくる。立ち入り禁止の医局にまで入ってきて、医師らに自慢の手料理を振る舞い始める三恵。森本(田中圭)らは戸惑いつつも三恵の差し入れを口にするが、なぜか味は微妙...。加地(勝村政信)や原(鈴木浩介)は、三恵に気を遣ってお世辞を言うが、一口食べた未知子(米倉涼子)は「まずい」と一刀両断してしまう。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-2_s0_p3/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261230020700 +0000" stop="20261230070700 +0000" catchup-id="9QBhFukXkNapvB">
-  <title>NOAH “THE NEW YEAR” 2025.1.1</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2025年1月1日に開催された「ABEMA presents NOAH “THE NEW YEAR” 2025」の模様をお届け!
-
-ダブルメインイベント2 選手権試合
-清宮海斗 vs OZAWA
-
-ダブルメインイベント1 スペシャルシングルマッチ
-中邑真輔 vs 佐々木憂流迦
-
-GHCタッグ選手権試合
-丸藤正道&amp;杉浦貴 vs ジャック・モリス&amp;オモス
-
-GHCナショナル選手権試合
-征矢学 vs マサ北宮
-
-GHCジュニア選手権試合
-ダガ vs Eita
-
-シングルマッチ
-拳王 vs KENTA
-
-シングルマッチ
-イホ・デ・ドクトル・ワグナーJr. vs ガレノ
-
-シングルマッチ
-藤田和之 vs 小田嶋大樹
-
-8人タッグマッチ
-潮崎豪&amp;モハメド ヨネ&amp;小峠篤司&amp;大原はじめ vs 藤田和之&amp;石川修司&amp;遠藤哲哉&amp;ブラックめんそーれ
-
-GHCジュニアタッグ選手権試合 3WAYマッチ
-HAYATA&amp;YO-HEY vs AMAKUSA&amp;宮脇純太 vs アレハンドロ&amp;カイ・フジムラ
-
-ダークマッチ NOAH THE RUMBLE
-大和田侑 vs 晴斗希 vs 谷口周平 vs タダスケ vs 菊池悠斗 vs LJ・クリアリー vs サクソン・ハックスリー vs ゾザヤ vs 望月成晃 vs タイタス・アレクサンダー vs 井上雅央 vs ダンプ松本</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p5/thumb001.png" />
-</programme>
 <programme channel="asia-drama-2" start="20261230022500 +0000" stop="20261230025500 +0000" catchup-id="9B9iFqPTjnQGb9">
   <title>理事長は不良高校生!? 第1話【今日のイチオシ！】</title>
   <desc>腕っぷしに自信があるナ・イスは、消費者金融業者ピ・ドクチンの息子とケンカになり、ドクチン一家とカラオケでひと悶着を起こす。その夜、父親の側近であるファン弁護士から連絡を受けて、翌日会社に向かったイスは、父の死とパレ高校の理事長就任という父の遺言を聞かされる。</desc>
@@ -22283,25 +21574,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>2人の全王たちは大会までやることもなく退屈してきていた。今すぐに大会を始めてしまおうと言う全王に対し、約束は守ろうと大神官はさとす。そのかわりに、大神官は、各宇宙の状況を全王たちに解説するのだった。悟空たち第7宇宙はメンバーがそろった。全覧試合で闘った第9宇宙は依然としてバジル、ラベンダ、ベルガモ以外は揃っておらず焦りをみせていた。第6宇宙では、ヒットがフロストを探し当て勧誘しようとしていた。フロストはヒットが自分を暗殺しにきたのだと思い、卑怯な手を使いヒットを倒そうと試みるが…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p91/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261230070700 +0000" stop="20261230090800 +0000" catchup-id="9QBhJLphFsh5yZ">
-  <title>DESTINATION 第9~11試合 2024.7.13</title>
-  <desc>プロレスリング・ノア真夏のビッグマッチ、日本武道館で行われる『DESTINATION 2024』。
-清宮海斗、拳王、ジェイク・リー、杉浦貴など日本のプロレス界をリードする選手が集結!
-そしてなんとWWE現役スーパースター、AJスタイルズの出場が決定!
-丸藤正道vsAJスタイルズという世界大注目の夢のカードを見逃すな!
-
-ダブルメインイベント2
-GHCヘビー級選手権試合
-清宮海斗 vs YOICHI
-
-ダブルメインイベント1
-スペシャルシングルマッチ
-丸藤正道 vs AJスタイルズ
-
-LUCHA LIBREスペシャルタッグマッチ
-イホ・デ・ドクトル・ワグナーJr.&amp;ガレノ・デル・マル vs ドラゴン・ベイン&amp;アルファ・ウルフ</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s95_p6/thumb001.png" />
-</programme>
 <programme channel="fighting-sports" start="20261230071500 +0000" stop="20261230100000 +0000" catchup-id="9xmemHNDPc3L7y">
   <title>ReBOOT～K-1 ReBIRTH～ 2023.9.10 後半</title>
   <desc>2023年9月10日(日)に横浜アリーナで開催された「ReBOOT~K-1 ReBIRTH~」をABEMAにて配信!
@@ -22549,39 +21821,6 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <title>誰も知らない 第9〜11話</title>
   <desc>ウノのノートに描かれた天使の絵を見て、ソ・サンウォンの名を口にするソヌ。ヨンジンに、絵を見てサンウォンを思い出したわけを尋ねられ、ソヌは幼い頃のことを話す。そして、ウノの次にドンミョンのロッカーも調べると...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-203_s1_p9/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261230090800 +0000" stop="20261230141400 +0000" catchup-id="9QBhH8XpGZmYH5">
-  <title>プロレスリング・ノア 日本武道館大会 2026.1.1</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年1月1日に開催される「NOAH日本武道館」をABEMAで配信!
-
-メインイベント GHCヘビー級選手権試合
-(王者)Yoshiki Inamura vs OZAWA
-
-セミファイナル GHCジュニアヘビー級選手権試合
-(王者)高橋ヒロム vs AMAKUSA
-
-第7試合 GHCタッグ選手権試合
-(王者組)丸藤正道 拳王 vs 内藤哲也 BUSHI
-
-第6試合 スペシャルタッグマッチInvasion
-清宮海斗 ジャック・モリス vs カール・アンダーソン ドク・ギャローズ
-
-第5試合 GHCナショナル選手権試合
-(王者)ドラゴン・ベイン vs アルファ・ウルフ
-
-第4試合 Break the Silence 8人タッグマッチ
-KENTA 佐々木憂流迦 遠藤哲哉 HAYATA vs 小峠篤司 モハメド ヨネ 大原はじめ Hi69
-
-第3試合 プログレス アトラス選手権試合
-(王者)ウィル・クロス vs サクソン・ハックスリー
-
-第2試合 Black New Year8人タッグマッチ
-マサ北宮 杉浦 貴 タダスケ 政岡 純 vs 藤田和之 鈴木みのる 谷口周平 宮脇純太
-
-第1試合 GHCジュニアヘビー級タッグ選手権試合3WAYマッチ
-(王者組)ダガ 小田嶋大樹 vs アレハンドロ カイ・フジムラ vs Eita 近藤修司</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus-2" start="20261230091500 +0000" stop="20261230144500 +0000" catchup-id="9xmemb1gyh4iaB">
   <title>警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー 全話一挙</title>
@@ -23347,45 +22586,6 @@ SEVENTEEN、Stray Kids、NewJeans、ENHYPEN、LE SSERAFIMなど豪華アーテ�
 デジタル音源部門大賞はNewJeans、アルバム部門大賞はSEVENTEENが受賞した「第38回 ゴールデンディスクアワード(2024年)」を見逃すな!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-5_s1_p2/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261230141400 +0000" stop="20261230191000 +0000" catchup-id="9QBhJ3GLbvijuR">
-  <title>NOAH “THE NEW YEAR” 2025.1.1</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2025年1月1日に開催された「ABEMA presents NOAH “THE NEW YEAR” 2025」の模様をお届け!
-
-ダブルメインイベント2 選手権試合
-清宮海斗 vs OZAWA
-
-ダブルメインイベント1 スペシャルシングルマッチ
-中邑真輔 vs 佐々木憂流迦
-
-GHCタッグ選手権試合
-丸藤正道&amp;杉浦貴 vs ジャック・モリス&amp;オモス
-
-GHCナショナル選手権試合
-征矢学 vs マサ北宮
-
-GHCジュニア選手権試合
-ダガ vs Eita
-
-シングルマッチ
-拳王 vs KENTA
-
-シングルマッチ
-イホ・デ・ドクトル・ワグナーJr. vs ガレノ
-
-シングルマッチ
-藤田和之 vs 小田嶋大樹
-
-8人タッグマッチ
-潮崎豪&amp;モハメド ヨネ&amp;小峠篤司&amp;大原はじめ vs 藤田和之&amp;石川修司&amp;遠藤哲哉&amp;ブラックめんそーれ
-
-GHCジュニアタッグ選手権試合 3WAYマッチ
-HAYATA&amp;YO-HEY vs AMAKUSA&amp;宮脇純太 vs アレハンドロ&amp;カイ・フジムラ
-
-ダークマッチ NOAH THE RUMBLE
-大和田侑 vs 晴斗希 vs 谷口周平 vs タダスケ vs 菊池悠斗 vs LJ・クリアリー vs サクソン・ハックスリー vs ゾザヤ vs 望月成晃 vs タイタス・アレクサンダー vs 井上雅央 vs ダンプ松本</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p5/thumb001.png" />
-</programme>
 <programme channel="pokemon-1" start="20261230141500 +0000" stop="20261230144000 +0000" catchup-id="9HhvGJiQNuXTqh">
   <title>ピカチュウのおばけカーニバル【無料ビデオ1週間】</title>
   <desc>ウキウキ楽しいピクニック中、にわか雨にあったピカチュウたち。あわてて雨宿りに駆け込んだ古いお屋敷は、うす暗～くって、何か出てきそうな、ちょっと怖～いカンジ！ドッキドキなピカチュウたちの目の前に、闇の中から‥「で、でた～～っ！！」そこへニャースたちもやってきて、悪だくみをはじめたからも～大変！このてんやわんやの大騒ぎ！いったい、ど～なるの！？</desc>
@@ -24072,12 +23272,6 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <desc>苦戦の末、ようやくシドを倒した瞬を新たな危機が襲った。シドの影である神闘士・ゼータ星アルコルのバドだ。シャイナによってバドの放った不意の一撃から救われるが、シドとの死闘で受けたダメージは大きく、瞬は力尽きてしまう。その時、一輝がまたしても不死鳥のごとくよみがえり、駆けつけてきた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-10hjwcazjicg_s0_p93/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261230191000 +0000" stop="20261230202000 +0000" catchup-id="9QBhFKCjVY3MBm">
-  <title>“THE NEW YEAR” EVE出場選手</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年7月18日に開催される「NOAH大阪大会」をABEMAで配信!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p105/thumb001.png" />
-</programme>
 <programme channel="drama" start="20261230191000 +0000" stop="20261230205500 +0000" catchup-id="9HnMrEVuRKNBF5">
   <title>セフレの品格 慟哭</title>
   <desc>森村抄子(行平あい佳)は、通販会社社員として働きながら一人娘を育てるバツ2のシングルマザー。初恋の相手で、産婦人科医の北田一樹(青柳翔)とセフレの関係に戻り、濃厚な逢瀬を重ねていた。離島に滞在して診療の機会を得た一樹は、自分の足元を見つめる中で抄子との将来を思い描くようになっていた。一樹の想いに抄子は感激し、幸せに向けて大きな一歩を踏み出そうとした二人。そんな矢先、抄子の前にストーカーと化した元夫・浩(松本利夫)が現れ、一樹との仲を引き裂こうとする。</desc>
@@ -24188,39 +23382,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>大秦帝国 第13〜15話</title>
   <desc>渠梁と景監は五玄庄主人・五玄公の元を訪ねた。そこで、五玄公が秦国宰相・百里奚の子孫である百里遥だと告白。百里遥は秦国が強国になるために必要なことは、国内外問わずに卓越した人材を探すことだと提言する。秦国・朝堂に戻った渠梁は自ら求賢令を作成。一方、韓国の甲不害の元を訪れた衛鞅は百里遥と玄奇と会う。その食事中、衛鞅は偶然にも白雪を目撃する。白雪から渠梁が公布した求賢令を渡された衛鞅は、秦国へと旅立つ。別れのとき、衛鞅は白雪への愛を初めて語る。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/91-68_s1_p13/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261230202000 +0000" stop="20261231013000 +0000" catchup-id="9QBhEi1XuSojs5">
-  <title>プロレスリング・ノア 日本武道館大会 2026.1.1</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年1月1日に開催される「NOAH日本武道館」をABEMAで配信!
-
-メインイベント GHCヘビー級選手権試合
-(王者)Yoshiki Inamura vs OZAWA
-
-セミファイナル GHCジュニアヘビー級選手権試合
-(王者)高橋ヒロム vs AMAKUSA
-
-第7試合 GHCタッグ選手権試合
-(王者組)丸藤正道 拳王 vs 内藤哲也 BUSHI
-
-第6試合 スペシャルタッグマッチInvasion
-清宮海斗 ジャック・モリス vs カール・アンダーソン ドク・ギャローズ
-
-第5試合 GHCナショナル選手権試合
-(王者)ドラゴン・ベイン vs アルファ・ウルフ
-
-第4試合 Break the Silence 8人タッグマッチ
-KENTA 佐々木憂流迦 遠藤哲哉 HAYATA vs 小峠篤司 モハメド ヨネ 大原はじめ Hi69
-
-第3試合 プログレス アトラス選手権試合
-(王者)ウィル・クロス vs サクソン・ハックスリー
-
-第2試合 Black New Year8人タッグマッチ
-マサ北宮 杉浦 貴 タダスケ 政岡 純 vs 藤田和之 鈴木みのる 谷口周平 宮脇純太
-
-第1試合 GHCジュニアヘビー級タッグ選手権試合3WAYマッチ
-(王者組)ダガ 小田嶋大樹 vs アレハンドロ カイ・フジムラ vs Eita 近藤修司</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261230203000 +0000" stop="20261230220000 +0000" catchup-id="AFJf1v5rz3mK3d">
   <title>極道天下布武 第五幕【無料1週間】</title>
@@ -24928,33 +24089,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>星海坊主は旅立ち、神楽は江戸に残った。スナックお登勢でしんみりする仲間たちの姿を見て、イタズラ心をおこし、窓から様子を見守ろうとする神楽。しかし、神楽がいない寂しさはいつの間にか別の話題へと移ってしまう。銀時の股間、美人女医、女性陣のキャラ作り…。そして話はいつしか、万事屋の欠員を埋める新たなヒロイン選定へと移っていく。さっちゃん、お妙、そしてキャサリン。三人が壮絶な争いを繰り広げる中、万事屋男性陣が選んだ次なるヒロインとは…!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-20xc-mkyminy_s0_p43/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261231013000 +0000" stop="20261231050000 +0000" catchup-id="9QBhEzpZupa89V">
-  <title>LEGACY RISE 2026 2026.12.6</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年12月6日に後楽園ホールで開催される「プロレスリング・ノア 後楽園ホール大会」をABEMAで配信!
-
-メインイベント GHCヘビー級王座次期挑戦者決定戦/60分アイアンマンマッチ
-清宮海斗 vs Yoshiki Inamura,
-
-セミファイナル GHC200選手権試合
-(王者)近藤修司 vs 遠藤哲哉
-
-第5試合 タッグマッチ
-マサ北宮 カイ・フジムラ vs ドラゴン・ベイン アルファ・ウルフ
-
-第4試合 6人タッグマッチ
-内藤哲也 BUSHI RYUSEI vs 征矢 学 飯野雄貴 拳王
-
-第3試合 10人タッグマッチ
-OZAWA 杉浦 貴 YO-HEY 政岡 純 タダスケ vs 丸藤正道 アレハンドロ 小田嶋大樹 キッド・ライコス1号 キッド・ライコス2号
-
-第2試合 NEO GREEN BOYS LEAGUE
-小柳勇斗 vs 鶴屋浩斗
-
-第1試合 タッグマッチ
-KENTA スペル・クレイジー vs 小峠篤司 並木宏也</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202612_p1793631425/thumb001.png" />
-</programme>
 <programme channel="keirin-auto" start="20261231013000 +0000" stop="20261231074000 +0000" catchup-id="91MzFT3S66LSSj">
   <title>オートレース 川口 最終日（デイ）</title>
   <desc>全レース「WINTICKET」で投票可能!
@@ -25421,12 +24555,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>堂上総合病院の創立100周年を翌年に控え、院長の森山卓(高嶋政伸)は広告会社と記念式典についての協議を進めていた。国会議員に都知事、果ては人気芸人まで呼んで盛大に催そうとする森山に事務長の桃井正一(小野武彦)は渋い顔。案の定、東京よつば銀行の融資課課長・花村玲子(石田ひかり)からも、式典のための融資、総額1400万円は無下に断られてしまう。
 実は2年前、周囲の反対を押し切って温泉を掘ろうとした森山。結局温泉は出ず、多額の損失を出した結果、堂上総合病院は2期連続の赤字経営となっていたのだ。玲子から「根本的な“体質改善”が必要なのでは」と問われ、森山は“体質改善”=経営改革に取り組むことに。しかし、いつものことながら的外れな方向に進んでいく森山の“体質改善”に、相良浩介(沢村一樹)や皆川和枝(伊藤蘭)は面倒が起こりそうな予感を抱くのだった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-116_s1_p40/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261231050000 +0000" stop="20261231073000 +0000" catchup-id="9rFfGhEbNcQxiK">
-  <title>これを見なきゃ年を越せない！もうすぐ大晦日NOAH横浜大会！第2試合まで無料SP</title>
-  <desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
-2026年12月31日に横浜BUNTAIで開催される「LINEヤフー presents NOAH “THE NEW YEAR” EVE 2026」をABEMA de レッスルユニバースで生中継!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-20_s10000_p3/thumb001.png" />
 </programme>
 <programme channel="dailylife-anime" start="20261231050000 +0000" stop="20261231080000 +0000" catchup-id="8conP11aN6JDcB">
   <title>涼宮ハルヒの消失【無料ビデオ2週間】</title>

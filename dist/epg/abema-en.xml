@@ -208,10 +208,6 @@
   <display-name>新日本プロレスチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/njpw/logo.png" />
 </channel>
-<channel id="noah">
-  <display-name>NOAHチャンネル</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/noah/logo.png" />
-</channel>
 <channel id="onepiece">
   <display-name>ONE PIECEチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/onepiece/logo.png" />
@@ -422,12 +418,6 @@ Husband Kenta (26), a gym owner who has participated in Breaking Down, and wife 
 
 -Can these &quot;worst&quot; couples ever be happy?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2068_s1_p80/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261223140000 +0000" stop="20261223172500 +0000" catchup-id="9QBhEQPJPdCxi3">
-  <title>Pro Wrestling Noah Yokohama Budokan Tournament 2026.3.8</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah Yokohama Budokan Tournament” to be held on March 8, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p1770020832/thumb001.png" />
 </programme>
 <programme channel="80s-anime-1" start="20261223140000 +0000" stop="20261223190000 +0000" catchup-id="9HhvEVKR5cVCVD">
   <title>Professional golfer monkey #63-82 [1 week of free video]</title>
@@ -842,12 +832,6 @@ A prank show about reincarnation into another world where you can see the fate o
   <desc>Eun celebrates Yumi&#x27;s birthday together for the first time, but despite her joy, she ends up having an upset stomach and locks herself in the bathroom immediately after going up to her room. Although the party ends up being a disaster, with Yumi&#x27;s help, the two become closer and decide to go on a 2-night, 3-day trip. Yumi is asked to make a reservation at a very popular hotel that quickly fills up, and in order to please Eun, she finally makes a reservation for a double room with an ocean view, but the room hides a big secret.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-345_s1_p6/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261223172500 +0000" stop="20261223204100 +0000" catchup-id="9HnM7CLNcmJebH">
-  <title>Pro Wrestling Noah Nagoya Kinjo Pier Arena Tournament 2026.4.12</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah Nagoya Kinjofuto Arena Tournament” to be held on April 12, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202604_p1772526908/thumb001.png" />
-</programme>
 <programme channel="asia-loveromance" start="20261223172500 +0000" stop="20261223222500 +0000" catchup-id="9LviBjeE4Hq4Zu">
   <title>Truth Episodes 1 to 5 [Daily changes]</title>
   <desc>Shin-hee and Ja-young are high school classmates. Shin-hee is an inferior student who can&#x27;t study at all, and Ja-young is an honor student who is at the top of her class and is trusted by everyone. However, once she leaves school, their positions are reversed: she is the selfish daughter of a member of parliament living in a luxurious house, and she is his hired driver. Shin-hee is under a lot of pressure to go to a prestigious university that lives up to her family&#x27;s name, so she asks Ja-young to help her study, but her grades don&#x27;t improve at all. One day, Shin-hee&#x27;s mother makes a surprising proposal.</desc>
@@ -1168,12 +1152,6 @@ A ``knowing guy&#x27;&#x27; who brings out the true nature of guests with his ow
   <desc>Kanashi is a high school student who is a genius pianist. She is assigned to a transfer student, Subaru, who suddenly joins a one-man piano club wanting to play the piano, and ends up looking after the duet player. Two people who are similar to each other can quickly get along with each other. On the way home, Kanashi reveals to Subaru that his father, who has been accused of embezzlement by the public, will be attending his recital in a month. However, Subaru doesn&#x27;t care and instead encourages Kanashi. Subaru leaves the town alone and disappears into the Hotel in Humans, a hotel exclusively for assassins.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/194-78_s2_p14/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261223204100 +0000" stop="20261223220000 +0000" catchup-id="9QBhFJY3hM7T1h">
-  <title>“THE NEW YEAR” EVE participants</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“NOAH Nippon Budokan” to be held on January 1, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p100/thumb001.png" />
-</programme>
 <programme channel="abema-special" start="20261223205800 +0000" stop="20261223220300 +0000" catchup-id="9QBhJ2jCtcsxf9">
   <title>Uraraka Uraraka #4: The truth behind Ryuji&#x27;s big fire &amp; Ammika&#x27;s shocking fainting episode</title>
   <desc>Kirin Kawashima MC! &quot;SNS&quot; talk variety
@@ -1342,12 +1320,6 @@ The two, who met for the first time last season, will meet again. This deep stor
   <title>The X-Files Season 3 Episodes 21-24</title>
   <desc>When Skinner wakes up after having an affair with a woman, she is murdered and he has no idea what happened. Mulder and Scully suspect that his recurring dreams of an old woman are related to his sleep disorder.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s3_p121/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261223220000 +0000" stop="20261224012500 +0000" catchup-id="9QBhE6SSqsnHbd">
-  <title>Pro Wrestling Noah Yokohama Budokan Tournament 2026.3.8</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah Yokohama Budokan Tournament” to be held on March 8, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p1770020832/thumb001.png" />
 </programme>
 <programme channel="late-night-anime" start="20261223220000 +0000" stop="20261224035000 +0000" catchup-id="8fry1y7GZ2viPh">
   <title>Negative Positive Angler #1-12 [Free video until 12/31]</title>
@@ -1778,12 +1750,6 @@ Murakami, Kobayashi, Uchikawa, Taro</desc>
   <desc>Mulder attempts to take Jeremiah Smith to her bed to save his mother&#x27;s life, but the bounty hunter who pursues him does not give up easily.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s4_p101/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261224012500 +0000" stop="20261224025400 +0000" catchup-id="9QBhGpc41j6ZNP">
-  <title>“THE NEW YEAR” EVE participants</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah Yokohama Budokan Tournament” to be held on March 8, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p103/thumb001.png" />
-</programme>
 <programme channel="abema-anime-2" start="20261224013000 +0000" stop="20261224033000 +0000" catchup-id="9LvhUoFWkshXwD">
   <title>Jujutsu Kaisen the Movie 0 [1 week of free video]</title>
   <desc>When Yuta Otokotsu was a child, he lost his childhood friend Rika Inorimoto in a traffic accident right in front of his eyes.
@@ -1957,12 +1923,6 @@ Which artist will win the prestigious Grand Prize?</desc>
   <desc>Held on October 3, 2026 at Nagasaki Stadium City HAPPINESS ARENA
 ABEMA original program for “RIZIN LANDMARK 16”</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-180_s1_p12/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261224025400 +0000" stop="20261224061000 +0000" catchup-id="9HnM8iFzStGd7m">
-  <title>Pro Wrestling Noah Nagoya Kinjo Pier Arena Tournament 2026.4.12</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah Nagoya Kinjofuto Arena Tournament” to be held on April 12, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202604_p1772526908/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261224025500 +0000" stop="20261224044500 +0000" catchup-id="9LvhWJteYmMirb">
   <title>Nagafuto ~A fateful connection with you~ Episodes 19-20</title>
@@ -2388,12 +2348,6 @@ At this time of year, sea bass begin to descend to the sea to spawn. Aim at the 
   <title>Fishing Idiot Diary 17 After that, become addicted to Noto!</title>
   <desc>Yumiko Sawada (Yuriko Ishida) is assigned to the third sales section of Suzuki Construction&#x27;s permanent employee Densuke Hamasaki (Toshiyuki Nishida), also known as Hama-chan. The president, Ichinosuke (Rentaro Mikuni), and the members of the third sales division are overjoyed when Yumiko, who once worked as the president&#x27;s secretary and had a Madonna-like presence within the company due to her talent, returns to work as a contract employee. Seven years ago, Yumiko married an elite foreign securitiesman and retired, and was thought to be living happily ever after, but in reality, she had some problems that she couldn&#x27;t tell anyone about. One day during lunch break, Ichinosuke sees Yumiko sitting alone on a park bench and becomes worried, so he asks Densuke, who also works there, to check on her. When Densuke calls out to him, Yumiko says, ``Would you like to take me fishing with you on your next holiday?&#x27;&#x27; Tokyo Bay without a single cloud. After a fun horse mackerel fishing trip on the Ota Maru piloted by Hachiro (Ken Nakamoto), Yumiko stops by the Hamasaki family and makes an unexpected confession to Densuke and Michiko (Miyoko Asada). ``Actually, I got divorced two years ago because of my husband&#x27;s violence,&#x27;&#x27; she says. Hachiro, who was listening to the story with Yumiko, takes Yumiko to her apartment, but in the next room lives a seemingly eccentric high school art instructor, Toru Murai (Hiroshi Oizumi), who asks Yumiko something. A few days later, Densuke, who was visiting Wajima on a business trip to build a care center for the elderly in Ishikawa Prefecture, was curious about the recent divorce story and decided to visit Yumiko, who had returned to her parents&#x27; home in Wajima for a memorial service. Yumiko&#x27;s older brother Seiichi (Tsurutaro Kataoka), a Wajima lacquer artist, approaches her with the idea of ​​remarriage, but Yumiko, who is unable to sort her mind out due to the pain of her divorce, is unable to accept Seiichi&#x27;s kind words as he worries about her younger sister&#x27;s future, and the relationship between the brothers is somewhat tense. Densuke immediately warms up everyone&#x27;s mood with his cheerfulness, and quickly gets to know Seiichi&#x27;s wife Kayoko (Yoshiko Miyazaki) and younger sister Chiaki (Hana Ebise). However, Seiichi sees how friendly the two are and suspects that Yumiko&#x27;s refusal to marry him has something to do with Densuke...!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/319-62_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261224061000 +0000" stop="20261224120000 +0000" catchup-id="9QBhGWtmPayHMh">
-  <title>KEIJI MUTO GRAND FINAL 2023.2.21</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-Introducing the “KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~” held on February 21, 2023!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261224061500 +0000" stop="20261224073000 +0000" catchup-id="9HhwaidNhuhzKh">
   <title>I&#x27;m Jang Bo Ri! Episode 42</title>
@@ -3321,11 +3275,6 @@ The ria coastline of the Sanriku region is so close to the ocean and mountains t
   <desc>We will send you the video of the press conference as soon as it becomes available.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47822/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261224120000 +0000" stop="20261224133000 +0000" catchup-id="8j5kKu88kAbBom">
-  <title>Expanded by 15 minutes! Naito! Kiyomiya! passion! Who do you recommend on New Year&#x27;s Eve? Featured wrestlers appear one after another SP</title>
-  <desc>If you watch this, you can understand Pro Wrestling NOAH! NOAH TIME will be broadcast live and scaled up! Pro Wrestling NOAH&#x27;s hottest players will also appear as guests! Close-up documents and NOAH introduction content for beginners are also super hot!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-19_s10000_p5/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261224120000 +0000" stop="20261224142500 +0000" catchup-id="9QBhHjwc9FYFRZ">
   <title>2023 LE SSERAFIM TOUR &#x27;FLAME RISES&#x27;</title>
   <desc>“2023 LE SSERAFIM TOUR ‘FLAME RISES’” is the first solo tour after the debut of LE SSERAFIM, which excited FEARNOT around the world.
@@ -3471,12 +3420,6 @@ Kuroiwa (Kazuyoshi Ozawa) forms the Kanto Mutsumi Alliance, a federation of brot
   <desc>This time, we welcome voice actor Katsuyuki Konishi, who will tell us all about the anime&#x27;s heroic tales! General Toriyama was also very excited about the interesting story! !</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2075_s1_p4/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261224133000 +0000" stop="20261224135900 +0000" catchup-id="9QBhFvDSy1Sqzo">
-  <title>“THE NEW YEAR” EVE participants</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-&quot;LINE Yahoo presents N-1 VICTORY 2026&quot; to be held at Korakuen Hall on September 12, 2026 will be broadcast live on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p112/thumb001.png" />
-</programme>
 <programme channel="abema-anime" start="20261224133000 +0000" stop="20261224140000 +0000" catchup-id="9LvhVQ5ojtmnDd">
   <title>Black Clover 2nd Season #12 [Latest episode]</title>
   <desc>Nero and Zola&#x27;s combined magic creates a momentary gap, and Yami deploys his dark magic, ``Gaki&#x27;s Playground&#x27;&#x27;. Then, Yami&#x27;s blow reaches Lucifero, igniting him, and the final battle between Asta, Yuno, Yami, and Nacht vs. Lucifero begins! During the battle, Asta saw inside Liebe&#x27;s memories through &quot;Devil Assimilation (Unite)&quot;. Liebe has been suffering from the loss of Richita because of him... After getting to know each other and forming an even stronger bond, Liebe and Asta vow to fight together and finally become true &quot;Devil Assimilate (Unite)&quot;!</desc>
@@ -3491,12 +3434,6 @@ Kuroiwa (Kazuyoshi Ozawa) forms the Kanto Mutsumi Alliance, a federation of brot
   <title>No one can stop love Episode 1 [Today&#x27;s top pick! ]</title>
   <desc>Seo Eun-min, a high school student, goes to the library on an errand for her sister and ends up having dinner with Kim Tae-kyung, a college student who gave her the book she was looking for. Eun-joo, the older sister of a screenwriter, gets angry when she hears that the film company will hire co-writer Hwang Young-min for her scenario.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-120_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261224135900 +0000" stop="20261224175400 +0000" catchup-id="9QBhE5u8C4it3h">
-  <title>Pro Wrestling Noah Intex Osaka Tournament 2026.7.18</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah on ABEMA Intex Osaka Tournament” to be held on July 18, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p1780135272/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261224140000 +0000" stop="20261224150000 +0000" catchup-id="Ah7rd4cSFntmoV">
   <title>[ABEMA Entertainment] Carefully selected the latest entertainment and entertainment news!</title>
@@ -4017,12 +3954,6 @@ While waiting for Mai on the shore of Shichirigahama, an elementary school stude
   <desc>One day, Da-kyung, the person with whom he was having an affair, visits Sun-woo (Kim Hee-ae) at the hospital. When Sun-woo examines Da-kyung, who is complaining of not feeling well, she learns a shocking truth. Sun-woo then asks Tae-oh (Park Hae-joon), who has returned from baseball training camp with Joon-young, about the existence of a woman, but Tae-oh gets angry at Sun-woo, who doesn&#x27;t believe him, and denies cheating on him. Meanwhile, Hyun-seo, who is regularly receiving domestic violence from her pimp boyfriend Park In-gyu, is rescued by Sun-woo...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-1_s1_p4/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261224175400 +0000" stop="20261224215400 +0000" catchup-id="9QBhH7xXD8xJcf">
-  <title>“THE NEW YEAR” EVE 2026 participants</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah Yokohama Budokan Tournament” to be held on March 8, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p110/thumb001.png" />
-</programme>
 <programme channel="abema-anime" start="20261224180000 +0000" stop="20261224183000 +0000" catchup-id="9LviAowYtqxsk3">
   <title>Girls &amp; Panzer More Love Love Strategy! #12 [Latest episode]</title>
   <desc>St. Gloriana&#x27;s Darjeeling and her friends disguise themselves and infiltrate Oarai Joshi. Darjeeling is happy to be able to become a plain person different from her usual self, but... (EPISODE_01 It&#x27;s a thrilling strategy!) / Chiyo sends an email to Shiho informing her that she has sent Chinese clothes. At Chiyo&#x27;s provocation, Shiho wears it, and new costumes arrive one after another, leading to an exchange of costume photos! (EPISODE_02 Iemoto War!) and more</desc>
@@ -4415,12 +4346,6 @@ Takizawa, Hiraga, Tatsuya, Shiratori</desc>
   <title>Hitoshi Tadano (2005) Episode 8 [Free 2 days]</title>
   <desc>One day, Sagawa&#x27;s fellow director, Asama, suddenly goes missing. He is the person in charge of the important project that is currently underway, and without him, things will be very bad. Could it be that he was involved in some kind of incident? Tadano, who received a special mission from Chairman Kurokawa, first approached Sakiko, the mother of the club &quot;Karine&quot; that Asama frequented. It seems that she was quite close to Asama before she disappeared.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-1292t9-kg3za_s0_p8/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261224215400 +0000" stop="20261225014900 +0000" catchup-id="9HnM8Qvg31J5Uj">
-  <title>Pro Wrestling Noah Intex Osaka Tournament 2026.7.18</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah on ABEMA Intex Osaka Tournament” to be held on July 18, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p1780135272/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261224220000 +0000" stop="20261224230000 +0000" catchup-id="9HhvtPZsrtcKjm">
   <title>This is Katsushika Ward Kameari Koenmae Police Station TVSP #25 [Free video for 1 week]</title>
@@ -4923,12 +4848,6 @@ Mai tells him not to get involved with Kanawagi, but Sakuta becomes curious and 
   <desc>lunch break. Chief Okada came back with the smell of teppanyaki. Apparently he had eaten monjayaki with a business partner. Wakako has never eaten Monjayaki before, so she heads to a restaurant in Asakusa alone. I was worried whether I would be able to make it well...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s6_p5/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261225014900 +0000" stop="20261225025400 +0000" catchup-id="AFJf42UaifbMcs">
-  <title>“THE NEW YEAR” EVE participants</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah Korakuen Hall Tournament” to be held on June 16, 2026 will be streamed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202606_p102/thumb001.png" />
-</programme>
 <programme channel="chinese-drama" start="20261225015500 +0000" stop="20261225025500 +0000" catchup-id="9LvhV7P6Bu5RdR">
   <title>Dokukara ~Empress&#x27;s Wish~ Episode 1</title>
   <desc>During the period of the Northern and Southern Dynasties, Emperor Kobu of Northern Wei, who received the prophecy that ``those who gain solitude will rule the world,&#x27;&#x27; set up the capital in Chang&#x27;an with the support of the general Dokkoshin, but was usurped by his senior vassal Yuwen Tai. Time passes, and when Ubunkaku, the founder of Northern Zhou, visits the solitary hunting grounds...</desc>
@@ -5057,42 +4976,6 @@ Tai, Sasaki, Sarukawa, Fujita</desc>
   <title>My 30 Years Old Episode 1-Final</title>
   <desc>Stylist So-eun, who is in her last days in her 20s, is blessed with small fortunes such as an unexpected holiday and a promotion from her boyfriend Gang-sik, but then she receives a farewell message from Gang-sik, and also from her only client, singer Jung-yoo...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/743-36_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261225025400 +0000" stop="20261225075900 +0000" catchup-id="9HnM7W7EiPeBRZ">
-  <title>Pro Wrestling Noah Ryogoku Kokugikan Tournament 2026.10.25</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Getworks Presents WRESTLE ODYSSEY II” to be held at Ryogoku Kokugikan on October 25, 2026 has been released!
-
-Main Event GHC Heavyweight Championship Match
-(Champion) Tetsuya Naito vs OZAWA
-
-Semi-Final GHC Junior Heavyweight Championship Match
-(Champion) Kai Fujimura vs Dragon Bane
-
-Match 7 GHC Tag Championship Match
-(Champions) Manabu Seiya, Yuki Iino vs. Shane Heist, Mikey Nichols vs. Karl Anderson, Doc Gallows
-
-Game 6 GHC National Championship Game
-(Champion) Naomichi Marufuji vs Luis Mante
-
-Match 5 Special Tag Match ~Rebellion Fang~
-Kaito Kiyomiya Yoshiki Inamura vs Kenoh Kouga
-
-Game 4 GHC200 Championship game
-(Champion) HAYATA vs Shuji Kondo
-
-Match 3 THE FINAL MAYBACH
-KENTA Maybach Taniguchi vs Masa Kitamiya Takashi Sugiura
-
-2nd match 4WAY tag match
-Tetsuya Endo Hayato Koyanagi vs BUSHI RYUSEI vs Alpha Wolf Tadasuke vs Kazuyuki Fujita Black Mensore
-
-Match 1 GHC Junior Heavyweight Tag Team Championship Match
-(Champion group) YO-HEY Jun Masaoka vs. Alejandro Daiki Odashima
-
-dark match
-Atsushi Kotoge Hi69 vs Hiroto Tsuruya Hiroya Namiki</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261225025500 +0000" stop="20261225044500 +0000" catchup-id="9Lvi9v59RB3rhV">
   <title>Nagafuto ~A fateful connection with you~ Episodes 21-22</title>
@@ -5635,12 +5518,6 @@ https://www.winticket.jp/keirin/tamano/racecard/2026122361/races?index=3</desc>
   <desc>Kamikoshi Sourao learned of the existence of an ``underworld&#x27;&#x27; where ghosts told as true ghost stories roam, and he often explores it. One day, a beautiful girl appears before Sourao, who is unable to move due to a strange encounter. She is Toriko Nishina. I was exploring this ``underworld&#x27;&#x27; for a certain purpose. In order to escape from the mysterious &quot;Kunekune&quot;, the two work together.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/149-10_s1_p1/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261225075900 +0000" stop="20261225085500 +0000" catchup-id="EoYHLt6XFqnYym">
-  <title>“THE NEW YEAR” EVE participants</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah Korakuen Hall Tournament” to be held on January 11, 2026 will be streamed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p131/thumb001.png" />
-</programme>
 <programme channel="commercial" start="20261225080000 +0000" stop="20261225090000 +0000" catchup-id="DGzwUfFvWWpAKZ">
   <title>CM</title>
   <desc>We will broadcast commercials published on ABEMA.</desc>
@@ -5769,42 +5646,6 @@ The prince that Tony gave birth to is in critical condition...</desc>
   <title>Wakako Sake S6 Episodes 5-6 [1 week free]</title>
   <desc>lunch break. Chief Okada came back with the smell of teppanyaki. Apparently he had eaten monjayaki with a business partner. Wakako has never eaten Monjayaki before, so she heads to a restaurant in Asakusa alone. I was worried whether I would be able to make it well...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s6_p5/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261225085500 +0000" stop="20261225140000 +0000" catchup-id="9QBhH8aKoYC8CX">
-  <title>Pro Wrestling Noah Ryogoku Kokugikan Tournament 2026.10.25</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Getworks Presents WRESTLE ODYSSEY II” to be held at Ryogoku Kokugikan on October 25, 2026 has been released!
-
-Main Event GHC Heavyweight Championship Match
-(Champion) Tetsuya Naito vs OZAWA
-
-Semi-Final GHC Junior Heavyweight Championship Match
-(Champion) Kai Fujimura vs Dragon Bane
-
-Match 7 GHC Tag Championship Match
-(Champions) Manabu Seiya, Yuki Iino vs. Shane Heist, Mikey Nichols vs. Karl Anderson, Doc Gallows
-
-Game 6 GHC National Championship Game
-(Champion) Naomichi Marufuji vs Luis Mante
-
-Match 5 Special Tag Match ~Rebellion Fang~
-Kaito Kiyomiya Yoshiki Inamura vs Kenoh Kouga
-
-Game 4 GHC200 Championship game
-(Champion) HAYATA vs Shuji Kondo
-
-Match 3 THE FINAL MAYBACH
-KENTA Maybach Taniguchi vs Masa Kitamiya Takashi Sugiura
-
-2nd match 4WAY tag match
-Tetsuya Endo Hayato Koyanagi vs BUSHI RYUSEI vs Alpha Wolf Tadasuke vs Kazuyuki Fujita Black Mensore
-
-Match 1 GHC Junior Heavyweight Tag Team Championship Match
-(Champion group) YO-HEY Jun Masaoka vs. Alejandro Daiki Odashima
-
-dark match
-Atsushi Kotoge Hi69 vs Hiroto Tsuruya Hiroya Namiki</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261225090000 +0000" stop="20261225100000 +0000" catchup-id="DGzv9MTf1oUdQb">
   <title>CM</title>
@@ -6601,42 +6442,6 @@ We will bring you great comedy from New Year&#x27;s!</desc>
   <desc>Match 0 Katsuya Murashima vs Daiki Nagai | 2025/5/3 Wrestling Dontaku 2025 Fukuoka/Fukuoka International Center</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1831088291488580994/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261225140000 +0000" stop="20261225190500 +0000" catchup-id="EoYHJmE5pJJfA7">
-  <title>Pro Wrestling Noah Ryogoku Kokugikan Tournament 2026.10.25</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Getworks Presents WRESTLE ODYSSEY II” to be held at Ryogoku Kokugikan on October 25, 2026 has been released!
-
-Main Event GHC Heavyweight Championship Match
-(Champion) Tetsuya Naito vs OZAWA
-
-Semi-Final GHC Junior Heavyweight Championship Match
-(Champion) Kai Fujimura vs Dragon Bane
-
-Match 7 GHC Tag Championship Match
-(Champions) Manabu Seiya, Yuki Iino vs. Shane Heist, Mikey Nichols vs. Karl Anderson, Doc Gallows
-
-Game 6 GHC National Championship Game
-(Champion) Naomichi Marufuji vs Luis Mante
-
-Match 5 Special Tag Match ~Rebellion Fang~
-Kaito Kiyomiya Yoshiki Inamura vs Kenoh Kouga
-
-Game 4 GHC200 Championship game
-(Champion) HAYATA vs Shuji Kondo
-
-Match 3 THE FINAL MAYBACH
-KENTA Maybach Taniguchi vs Masa Kitamiya Takashi Sugiura
-
-2nd match 4WAY tag match
-Tetsuya Endo Hayato Koyanagi vs BUSHI RYUSEI vs Alpha Wolf Tadasuke vs Kazuyuki Fujita Black Mensore
-
-Match 1 GHC Junior Heavyweight Tag Team Championship Match
-(Champion group) YO-HEY Jun Masaoka vs. Alejandro Daiki Odashima
-
-dark match
-Atsushi Kotoge Hi69 vs Hiroto Tsuruya Hiroya Namiki</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
-</programme>
 <programme channel="isekai-anime-3" start="20261225140000 +0000" stop="20261225200000 +0000" catchup-id="8cZ2dsKuQ6vqKu">
   <title>Underworld Picnic #1-12 [1 week of free videos]</title>
   <desc>Kamikoshi Sourao learned of the existence of an ``underworld&#x27;&#x27; where ghosts told as true ghost stories roam, and he often explores it. One day, a beautiful girl appears before Sourao, who is unable to move due to a strange encounter. She is Toriko Nishina. I was exploring this ``underworld&#x27;&#x27; for a certain purpose. In order to escape from the mysterious &quot;Kunekune&quot;, the two work together.</desc>
@@ -7339,11 +7144,6 @@ Jennie is a tutor who teaches him water magic because he has a water crest. Kuno
   <desc>Haineko, who was chasing a sword beast, meets Narunosuke, a dying sword beast. Haineko falls in love at first sight with Narunosuke, who has a remarkable appearance. From then on, Haineko began to visit Narunosuke. Despite being told by Rangiku that ``the sword beast must be defeated,&#x27;&#x27; he devotedly treated the injured and procured food. Narunosuke didn&#x27;t seem to feel bad either. The two gradually become closer together. However, just like other sword beasts, Narunosuke gradually begins to show signs of becoming out of control...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/15-22_s1_p262/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261225190500 +0000" stop="20261225205300 +0000" catchup-id="AFJf2pKhYHt8WT">
-  <title>“THE NEW YEAR” EVE participants</title>
-  <desc>-</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202611_p104/thumb001.png" />
-</programme>
 <programme channel="asia-drama-4" start="20261225190500 +0000" stop="20261225222000 +0000" catchup-id="9LvisjsKH4XoAX">
   <title>Meet Me in Love Episodes 1-3 [Daily changes]</title>
   <desc>Jisook is a 31-year-old single woman. She works at Bawi Publishing, a small publishing company run by her brother Jihoon, and is also a freeloader at his brother and his wife&#x27;s house. One day, Ji-sook is introduced to Joon-bong, a teacher at the school where her sister-in-law works, as a matchmaker, and she reluctantly agrees. However, he is quite late for the appointed time, and Ji-sook is shocked when she hears why he decided to go on a blind date with her.</desc>
@@ -7487,12 +7287,6 @@ A ``knowing guy&#x27;&#x27; who brings out the true nature of guests with his ow
   <title>Glory of the Kamon Episode 1 [Today&#x27;s top pick! ]</title>
   <desc>Mangi receives a call that her father&#x27;s condition is critical. He tries to contact his children and grandchildren, but no one can reach him. In reality, they were unable to answer the phone due to their own complicated circumstances. Meanwhile, Dana sees Ganseok stalking her teacher, Professor No...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-138_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261225205300 +0000" stop="20261226024400 +0000" catchup-id="AFJf4dgcFqDis9">
-  <title>KEIJI MUTO GRAND FINAL 2023.2.21</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-Introducing the “KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~” held on February 21, 2023!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261225210000 +0000" stop="20261225220000 +0000" catchup-id="DGzwVa1TQ2eA15">
   <title>CM</title>
@@ -8086,12 +7880,6 @@ Meanwhile, the news that ``Shocker appears&#x27;&#x27; catches his eye...</desc>
 Highlights of all games will be streamed live for free! Don&#x27;t miss out on the activities of the young talents who carry the future of basketball on their shoulders!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-95_s2_p1/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261226024400 +0000" stop="20261226030700 +0000" catchup-id="AFJf1uYzAotHVq">
-  <title>“THE NEW YEAR” EVE participants</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“NOAH Nippon Budokan” to be held on January 1, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p105/thumb001.png" />
-</programme>
 <programme channel="chinese-drama" start="20261226025000 +0000" stop="20261226072000 +0000" catchup-id="9HhvwRW8nxo2bh">
   <title>This marriage is a company secret Episodes 16-20</title>
   <desc>Found by Rao Jing and Zhao Fanggang at a hotel, Yu Heng pretends that he came on a business trip and gets away with it. Ling Weiyi introduces Qi Yu to her father, but their relationship is put on hold. As the Spring Festival approaches, Zhao Fanggang visits Rao Jing, who lives alone, carrying New Year&#x27;s supplies.</desc>
@@ -8197,12 +7985,6 @@ A pottery shop&#x27;s safe is broken into and a man believed to be one of the cu
   <title>Failure teacher Ranmaru Kishitani! AI failure class #332~333</title>
   <desc>``Failure Sensei&#x27;&#x27; is a variety show where ``Failure Sensei&#x27;&#x27;, who has experienced a big failure in the past, teaches his students about his past failures! This time too, we will be holding a passionate class by “Mr. Fukujiri”! The classroom is shaken by the shocking episodes that pop out one after another! At the end of the lesson, the teacher gave a passionate message that filled the classroom with excitement!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/88-77_s1_p370/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261226030700 +0000" stop="20261226085800 +0000" catchup-id="AFJf3Rv6kVRgwh">
-  <title>KEIJI MUTO GRAND FINAL 2023.2.21</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-Introducing the “KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~” held on February 21, 2023!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261226031500 +0000" stop="20261226052000 +0000" catchup-id="8fwQdiBdHLidQb">
   <title>Solitary Gourmet S6 Episodes 5-8 [1 week free]</title>
@@ -8748,32 +8530,6 @@ Don&#x27;t miss out on this one-day-only gorgeous performance!
 To enjoy this year&#x27;s song contest even more, let&#x27;s take a look back at last year&#x27;s idol medley, which was a big hit!
 All artists&#x27; performances are available for free on ABEMA!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/351-9_s200_p1001/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261226085800 +0000" stop="20261226143000 +0000" catchup-id="9QBhGXc7sKXQtf">
-  <title>DESTINATION 2022.7.16</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-The footage of “STAR NAVIGATION 2022” broadcast on June 8, 2022 has been released!
-
-Match 10 GHC Heavyweight Championship &lt;Champion&gt; Satoshi Kojima VS Kenoh &lt;Challenger&gt;
-
-Match 9 GHC Jr. Heavyweight Championship &lt;Champion&gt; HAYATA VS Yoki Yoshioka &lt;Challenger&gt;
-
-Match 8 GHC Tag Team Championship Match Masa Kitamiya &amp; Aiki Inamura VS Hideki Suzuki &amp; Timothy Thatcher
-
-Match 7 Keiji Muto VS Kaito Kiyomiya
-
-Match 6 Go Shiozaki &amp; Takashi Sugiura &amp; Kazuyuki Fujita VS Masakatsu Funaki &amp; Katsuhiko Nakajima &amp; Manabu Seiya
-
-Match 5 Rob Van Dam &amp; Masato Tanaka VS NOSAWA Nongai &amp; Spell Crazy
-
-Match 4 Ninja Mac VS Dante Leon
-
-3rd match Yoshinari Ogawa &amp; Yuya Susumu VS Eita &amp; Kotaro Suzuki
-
-Match 2 Sakuraba &amp; Mochizuki &amp; Taniguchi &amp; Inaba &amp; Okada VS Hiho de Dr. Wagner Jr. &amp; Rene Dupri &amp; Simon Gotch &amp; Stallion Rogers &amp; Anthony Green
-
-1st match Daisuke Harada &amp; Atsushi Kotoge &amp; YO-HEY &amp; Extreme Tiger VS Shuji Kondo &amp; Tadasuke &amp; Hajime Ohara &amp; Hi69</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s130_p5/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261226090000 +0000" stop="20261226094000 +0000" catchup-id="9QBhH7xcp55ES3">
   <title>Rose Walk #8 Makoto Shinryu Edition</title>
@@ -9565,12 +9321,6 @@ Based on this concept, this weather forecast program broadcasts tomorrow&#x27;s 
   <desc>The story is about Ikkyu, who was punished for blowing out the lights in front of a sacred Buddha with his breath, and uses a punch to get the better of the priest. There is also a story about Mr. Ikkyu trying to deliver medicine to Mother Mother in the middle of a heavy snowfall.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p8/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261226143000 +0000" stop="20261226202000 +0000" catchup-id="9QBhJe5BRJoou1">
-  <title>KEIJI MUTO GRAND FINAL 2023.2.21</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-Introducing the “KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~” held on February 21, 2023!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
-</programme>
 <programme channel="late-night-anime" start="20261226143000 +0000" stop="20261227023000 +0000" catchup-id="8frzNVEuu6haDM">
   <title>Tanzaburo Higashijima Wants to Become a Kamen Rider #1-24 [1 week of free videos]</title>
   <desc>Tanzaburo Higashijima, who aspires to be a Kamen Rider, works part-time jobs and spends his life training in the mountains in order to become a Kamen Rider.
@@ -10214,12 +9964,6 @@ Carefully selected games by top pros who have played many great games.
 You can watch by team, so you can enjoy watching in between or watching all at once.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s5_p100000/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261226202000 +0000" stop="20261226234500 +0000" catchup-id="9QBhGpECaR7ohh">
-  <title>Pro Wrestling Noah Yokohama Budokan Tournament 2026.3.8</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah Yokohama Budokan Tournament” to be held on March 8, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p1770020832/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261226203000 +0000" stop="20261226205500 +0000" catchup-id="AkdcixCBfiMWGP">
   <title>Congratulations! Japan debut Hearts2Hearts comedy dojo #1 [Recommended]</title>
   <desc>Hearts2Hearts, an 8-member girl group belonging to SM Entertainment, will try their best at a Japanese variety project to commemorate their debut in Japan!
@@ -10695,12 +10439,6 @@ Yuki Kasahara vs Tenshin Nasukawa</desc>
   <desc>Momo was asked by Café Inko to help promote the shop! I thought about it with Takeshi and Yurugen, but everyone was so free that I couldn&#x27;t get it together.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-683_s1_p1/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261226234500 +0000" stop="20261227000800 +0000" catchup-id="9QBhEhJkiPrfHZ">
-  <title>“THE NEW YEAR” EVE participants</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah Korakuen Hall Tournament” to be held on January 11, 2026 will be streamed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p134/thumb001.png" />
-</programme>
 <programme channel="njpw" start="20261226234500 +0000" stop="20261227034500 +0000" catchup-id="AFJf42ux2J7h5R">
   <title>G1 CLIMAX 36 2026.8.16</title>
   <desc>1st match YOSHI-HASHI &amp; El Desperado &amp; Ryusuke Taguchi &amp; Yutora Yasuda vs Yujiro Takahashi &amp; DOUKI &amp; SHO &amp; Yoshinobu Kanemaru | 2026/8/16 G1 CLIMAX 36 Ryogoku Kokugikan, Tokyo</desc>
@@ -10748,42 +10486,6 @@ We headed deep into the jungle with the aim of conquering the three fish species
   <title>That Time I Got Reincarnated as a Slime #1-25 [3 days of free videos]</title>
   <desc>Office worker Satoru Mikami was stabbed to death by a passerby. However, when Mikami regains consciousness, he has been reincarnated into a slime! Moreover, the storm dragon Veldora, who was sealed away 300 years ago, is speaking to me. The fate of slime Mikami is...!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/420-11_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261227000800 +0000" stop="20261227060500 +0000" catchup-id="9QBhE6fTjkgJTq">
-  <title>NOAH “THE NEW YEAR” 2022.1.1</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-&quot;ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2022&quot; broadcast on January 1, 2022 will be released on ABEMA
-
-Main Event GHC Heavyweight Championship
-Katsuhiko Nakajima vs Go Shiozaki
-
-Game 9 GHC National Championship
-Kenoh vs Kaito Kiyomiya
-
-Match 8: 6-man tag team match
-KENTA &amp; Kazushi Sakuraba &amp; Takashi Sugiura vs Aiki Inamura &amp; Daiki Inaba &amp; Masa Kitamiya
-
-Match 7 GHC Tag Championship
-Naomichi Marufuji &amp; Keiji Muto vs Shigeaki Mochizuki &amp; Masato Tanaka
-
-Match 6 GHC Junior Heavyweight Championship
-HAYATA vs Yoshinari Ogawa
-
-Fifth match tag match
-Kendo Kashin &amp; Kazuyuki Fujita vs Ikuto Hidaka &amp; Masakatsu Funaki
-
-Fourth match 8-man tag team match
-Hajime Ohara &amp; Atsushi Kotoge &amp; Daisuke Harada &amp; Ultimo Dragon vs Kotaro Suzuki &amp; YO-HEY &amp; Eita &amp; NOSAWA Out of the question
-
-Third match tag match
-Shin Yuya &amp; Yoki Yoshioka vs Arekka &amp; Haou
-
-Second match 6-man tag team match
-Akitoshi Saito &amp; Mohamed Yone &amp; King Tunny vs Niou &amp; Tadasuke &amp; Manabu Seiya
-
-First match tag match
-Kinya Okada &amp; Junta Miyawaki vs Yasutaka Yano &amp; Kaei Fujimura</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s10_p5/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261227001000 +0000" stop="20261227020500 +0000" catchup-id="9B9iFE41gGEM6w">
   <title>Apprentice CEO&#x27;s Business Diary #5</title>
@@ -11511,27 +11213,6 @@ The strongest team &quot;Avengers&quot; gathers once again to deal with the thre
   <desc>The students of Class 5, Class 1, who have no plans for summer vacation, go to the Onoe family&#x27;s villa at Karen&#x27;s insistent invitation. However, Koron and his friends felt that the fun of camping was lacking due to too many facilities, so they headed to a nearby campsite. Unfortunately, a typhoon is coming. Karen, who was left alone in the villa, became worried and went to check on the campsite, but almost got lost.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-221_s1_p20/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261227060500 +0000" stop="20261227090000 +0000" catchup-id="9QBhJeMAp6Annb">
-  <title>DESTINATION Nippon Budokan Tournament Part 2 2021.2.12</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-ABEMA will release the footage of &quot;ABEMA presents DESTINATION 2021 ~BACK TO BUDOKAN~ Part 2&quot; held on February 12, 2021 at the &quot;sacred place&quot; Nippon Budokan, which returned after about 11 years!
-
-Main Event GHC Heavyweight Championship Match
-Go Shiozaki vs Keiji Muto
-
-Semi-Final GHC National Championship Match
-Kenoh vs Masakatsu Funaki
-
-Game 7 NOAH GENERATION
-Masamichi Marufuji &amp; Jun Akiyama vs Kaito Kiyomiya &amp; Aiki Inamura
-
-Match 6 GHC Junior Heavyweight Championship Match
-Daisuke Harada vs Yoki Yoshioka
-
-Match 5 GHC Junior Heavyweight Tag Team Championship Match
-Yoshinari Ogawa &amp; HAYATA vs Kotaro Suzuki &amp; Ikuto Hidaka</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-6_s30_p5/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261227061500 +0000" stop="20261227075500 +0000" catchup-id="8xENhg6eXwJyCT">
   <title>Three Meals of Meal Jeongseon Edition (Cheongseon) #5</title>
   <desc>On the second day with Ji Sung, the perfect man who sweeps, polishes, and wipes down the benches is put to the test. Will Ji Sung, who wants a younger brother like Tae Kyung, be able to win Tae Kyung&#x27;s heart, which was taken away by Shin Hye?Also, this time, the animals will have new friends. Who are the new friends following Minky, the Jackson family, and the chicken group? Summer in Jeongseon has started earlier than usual, and the four go to the valley, but even the water in the valley can&#x27;t keep them warm. Making shaved ice from the ice in the refrigerator, ``Bread King Soginy&#x27;&#x27; tries his hand at making bread for the second time.</desc>
@@ -11880,42 +11561,6 @@ What she saw in her eyes was her father, Shoichi, who was brilliantly active in 
 The abandoned past, the unfulfilled daily life, and the growing hatred...
 When Asuka reaches the limit of his uncontrollable emotions, he takes a shocking action.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2038_s1_p11/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261227090000 +0000" stop="20261227145500 +0000" catchup-id="9QBhEhUG5CZ6bh">
-  <title>NOAH “THE NEW YEAR” 2022.1.1</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-&quot;ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2022&quot; broadcast on January 1, 2022 will be released on ABEMA
-
-Main Event GHC Heavyweight Championship
-Katsuhiko Nakajima vs Go Shiozaki
-
-Game 9 GHC National Championship
-Kenoh vs Kaito Kiyomiya
-
-Match 8: 6-man tag team match
-KENTA &amp; Kazushi Sakuraba &amp; Takashi Sugiura vs Aiki Inamura &amp; Daiki Inaba &amp; Masa Kitamiya
-
-Match 7 GHC Tag Championship
-Naomichi Marufuji &amp; Keiji Muto vs Shigeaki Mochizuki &amp; Masato Tanaka
-
-Match 6 GHC Junior Heavyweight Championship
-HAYATA vs Yoshinari Ogawa
-
-Fifth match tag match
-Kendo Kashin &amp; Kazuyuki Fujita vs Ikuto Hidaka &amp; Masakatsu Funaki
-
-Fourth match 8-man tag team match
-Hajime Ohara &amp; Atsushi Kotoge &amp; Daisuke Harada &amp; Ultimo Dragon vs Kotaro Suzuki &amp; YO-HEY &amp; Eita &amp; NOSAWA Out of the question
-
-Third match tag match
-Shin Yuya &amp; Yoki Yoshioka vs Arekka &amp; Haou
-
-Second match 6-man tag team match
-Akitoshi Saito &amp; Mohamed Yone &amp; King Tunny vs Niou &amp; Tadasuke &amp; Manabu Seiya
-
-First match tag match
-Kinya Okada &amp; Junta Miyawaki vs Yasutaka Yano &amp; Kaei Fujimura</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s10_p5/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261227090500 +0000" stop="20261227095500 +0000" catchup-id="8conLsinU6YY4o">
   <title>#1: Winner mentality</title>
@@ -12818,42 +12463,6 @@ The history of agents, which has been passed down since ancient times, begins li
   <desc>Koyomi returns from a time slip with Shinobu. He returned home from Kitahiraja Shrine with Mayoi Hachikuji and returned his backpack to her. However, immediately after that, the two are attacked by an unknown &quot;Kurayami&quot;.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p17/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261227145500 +0000" stop="20261227205000 +0000" catchup-id="9QBhGpJjLa6z2B">
-  <title>NOAH “THE NEW YEAR” 2022.1.1</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-&quot;ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2022&quot; broadcast on January 1, 2022 will be released on ABEMA
-
-Main Event GHC Heavyweight Championship
-Katsuhiko Nakajima vs Go Shiozaki
-
-Game 9 GHC National Championship
-Kenoh vs Kaito Kiyomiya
-
-Match 8: 6-man tag team match
-KENTA &amp; Kazushi Sakuraba &amp; Takashi Sugiura vs Aiki Inamura &amp; Daiki Inaba &amp; Masa Kitamiya
-
-Match 7 GHC Tag Championship
-Naomichi Marufuji &amp; Keiji Muto vs Shigeaki Mochizuki &amp; Masato Tanaka
-
-Match 6 GHC Junior Heavyweight Championship
-HAYATA vs Yoshinari Ogawa
-
-Fifth match tag match
-Kendo Kashin &amp; Kazuyuki Fujita vs Ikuto Hidaka &amp; Masakatsu Funaki
-
-Fourth match 8-man tag team match
-Hajime Ohara &amp; Atsushi Kotoge &amp; Daisuke Harada &amp; Ultimo Dragon vs Kotaro Suzuki &amp; YO-HEY &amp; Eita &amp; NOSAWA Out of the question
-
-Third match tag match
-Shin Yuya &amp; Yoki Yoshioka vs Arekka &amp; Haou
-
-Second match 6-man tag team match
-Akitoshi Saito &amp; Mohamed Yone &amp; King Tunny vs Niou &amp; Tadasuke &amp; Manabu Seiya
-
-First match tag match
-Kinya Okada &amp; Junta Miyawaki vs Yasutaka Yano &amp; Kaei Fujimura</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s10_p5/thumb001.png" />
-</programme>
 <programme channel="abema-anime" start="20261227150000 +0000" stop="20261227153000 +0000" catchup-id="9Lvi9bcfvfc3My">
   <title>Mr. Sato, who can handle salt, is sweet only to me #12 [Latest episode]</title>
   <desc>Koharu&#x27;s last part-time job was at Cafe Tutuji, where Souta works. Koharu works surprisingly hard, but after the incident at the haunted house, she is only able to deal with Souta. What is Koharu&#x27;s true intention? The day of the summer festival date approaches for the two, who still have conflicting feelings.</desc>
@@ -13685,12 +13294,6 @@ Furthermore, the ``Saimon-gumi&#x27;&#x27; led by Dosan Saimon (Shinzo Hotta) of
   <desc>The first thing on Won Hee&#x27;s adult bucket list is to go out for drinks. Together with entertainer Lee Eun Ji, who appeared as a guest for the first time, Won Hee enjoys drinking from the first party to the second party, and enjoys her first drinking party! Won Hee learns everything from knowing how much she drinks to how to drink alcohol and etiquette for her superiors. Furthermore, Eunji, who is also a senior in variety shows, teaches her the secret to being successful on the show, and the two talk in harmony and before they know it, it develops into a story about first love!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-82_s1_p1/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261227205000 +0000" stop="20261227215700 +0000" catchup-id="9QBhGDzrKXpVDZ">
-  <title>“THE NEW YEAR” EVE participants</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“NOAH Nippon Budokan” to be held on January 1, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p106/thumb001.png" />
-</programme>
 <programme channel="asia-historical" start="20261227205500 +0000" stop="20261227213500 +0000" catchup-id="A5XgVZPz71saj9">
   <title>Mung Bean Flower Episode 1 [Today&#x27;s Recommendation!] ]</title>
   <desc>Baek Man-deuk is an unscrupulous official who works with the county governor to exploit the people. His son I-gang, who was born to a servant, helps collect taxes, and his legal wife&#x27;s son, I-hyeon, is preparing to take the imperial examination. Then Jeon Bong-joon, a Donghak believer, plans to take action to wipe out corruption.</desc>
@@ -13827,12 +13430,6 @@ Will he accept a completely different concept and be reborn, or will he choose t
   <title>Secret Women Episode 1 [Today&#x27;s Top Picks! ]</title>
   <desc>One night, while mothers eager for their children&#x27;s entrance exams are partying, a woman falls into the pool. Floating on the blood-stained surface of the water is Min-joon&#x27;s entrance exam nurse. Min-joon&#x27;s mothers, including his mother Yoon-jin, are questioned.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-48_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261227215700 +0000" stop="20261228011500 +0000" catchup-id="9QBhEh7P3gsNzb">
-  <title>Pro Wrestling Noah Nagoya Kinjo Pier Arena Tournament 2026.4.12</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah Nagoya Kinjofuto Arena Tournament” to be held on April 12, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202604_p1772526908/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20261227220000 +0000" stop="20261227224000 +0000" catchup-id="9xmek4X84yxTtK">
   <title>Crayon Shin-chan #1196-1199 [Free video for 1 week]</title>
@@ -14377,12 +13974,6 @@ The spelling of the name ``Book of Friends&#x27;&#x27; that was among Reiko&#x27
 When Kosuke Sagara (Kazuki Sawamura), who had gone to Bhutan to help open a clinic, returns to Japan, Dojo General Hospital has fallen into chaos at the hands of Director ``Arata&#x27;&#x27; Moriyama and the shady management consultant Keisuke Saruwatari (Toru Tezuka) that he brought with him. At a meeting of the Kanto Hospital Directors&#x27; Association, Moriyama is ridiculed by Hidehiko Banzai (Renji Ishibashi) and other hospital directors, and desperately tries to make amends.He ignores the voices of the staff and tries to go out of control in strange directions...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-116_s1_p30/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261228011500 +0000" stop="20261228023700 +0000" catchup-id="9QBhFJdVG2o3Ef">
-  <title>“THE NEW YEAR” EVE participants</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah Yokohama Budokan Tournament” to be held on March 8, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p106/thumb001.png" />
-</programme>
 <programme channel="asia-drama-2" start="20261228012000 +0000" stop="20261228021000 +0000" catchup-id="9B9iKTYXbPt12o">
   <title>Mysterious Girlfriend Episode 3 [Cast by Joo Won]</title>
   <desc>Kyung-woo, who has become Motoko&#x27;s mentor, is surprised when he reunites with Motoko&#x27;s older sister and princess Hae-myeong. Meanwhile, just as the king is worrying about the bad rumors about his daughter Hae-myeong, he witnesses her climbing over the wall of the royal palace. Hae-myeong is punished. However, Hae-myeong, who can&#x27;t give up on the ring, sneaks out of the royal palace and sneaks into a pawnshop run by an unscrupulous loan shark with Kyung-woo. Hae-myeong, who has a strong sense of justice, causes a commotion there.</desc>
@@ -14573,45 +14164,6 @@ One day, he meets a mysterious scholar named Hubert. Hubert is said to have been
   <title>Wakako Sake S6 Episodes 11-12 [1 week free]</title>
   <desc>I came to Wakako on my day off to visit the COEDO beer factory. After taking a tour of the factory while listening to the teacher&#x27;s explanation, it was time for the long-awaited tasting. However, before that, there is a quiz, and Wakako passes it with a perfect score and enjoys the freshly brewed beer.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s6_p11/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261228023700 +0000" stop="20261228075700 +0000" catchup-id="9QBhGDpScUUuhR">
-  <title>NOAH “THE NEW YEAR” 2023.1.1</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-The broadcast of &quot;ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2023&quot; broadcast on January 1, 2023 has been released!
-
-Match 11 Special Singles Match
-Great Muta vs SHINSUKE NAKAMURA
-
-Match 10 GHC Heavyweight Championship Match
-Kaito Kiyomiya vs Kenoh
-
-Match 9 GHC Junior Heavyweight Tag Team Championship
-YO-HEY&amp;Kzy vs Yoshinari Ogawa&amp;Eita
-
-Match 8 GHC Tag Championship Match
-Takashi Sugiura &amp; Satoshi Kojima vs Naomichi Marufuji &amp; KENTA
-
-Match 7 GHC Junior Heavyweight Championship
-AMAKUSA vs Junta Miyawaki
-
-Match 6 Singles match
-Timothy Thatcher vs Jack Morris
-
-Match 5 8-man tag match
-Masakatsu Funaki &amp; Katsuhiko Nakajima &amp; Manabu Seiya &amp; Hajime Ohara vs Hiroshi Hase &amp; Kazuyuki Fujita &amp; Kashin Kendo &amp; NOSAWA Rokugai
-
-Match 4 6-man tag team match
-Ijo de Dr. Wagner Jr. &amp; Atsushi Kotoge &amp; Yoki Yoshioka vs Masaaki Mochizuki &amp; Susumu Mochizuki &amp; Mochizuki Jr.
-
-Match 3: 6-man tag team match
-Ninja Mac &amp; Dante Leon &amp; Alejandro vs Shuji Kondo &amp; Tadasuke &amp; Hi69
-
-2nd match 6-man tag match
-Masa Kitamiya &amp; Daiki Inaba &amp; Aiki Inamura vs Mohamed Yone &amp; Akitoshi Saito &amp; Shuhei Taniguchi
-
-1st match singles match
-Yasutaka Yano vs Daiji Ozawa</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20261228025000 +0000" stop="20261228060500 +0000" catchup-id="9B9jf4ve3wpsAw">
   <title>Numbers - Bill Forest Watchers - Episodes 3-7</title>
@@ -15314,36 +14866,6 @@ Morimoto (Kei Tanaka), a new surgeon, cannot hide his surprise when he sees Mich
   <title>Pocket Monsters the Movie: Mewtwo Strikes Back [1 week of free video]</title>
   <desc>As Satoshi and his friends continue their journey, an invitation arrives. However, it was Mewtwo&#x27;s trap. Without knowing this, Satoshi and his friends cross the turbulent sea and head for an island. What awaited them there was Mewtwo, the strongest Pokemon who had created an even stronger Pokemon from the original and was planning a counterattack against humans.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-8_s2_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261228075700 +0000" stop="20261228144000 +0000" catchup-id="9QBhE5vEjN3qou">
-  <title>NOAH “THE NEW YEAR” 2024.1.2</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-ABEMA will release the footage of &quot;ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2024&quot; to be held on January 2, 2024!
-
-Match 6 Yuruka Sasaki Pro Wrestling Debut
-Takashi Sugiura vs Yuruka Sasaki
-
-Game 5 Gureito Sakuya Advent
-Sakuya Gureito &amp; Nagisa Nozaki vs Haruka Umesaki &amp; Miyuki Takase
-
-Match 4 NOAH vs NJPW
-Go Shiozaki vs Satoshi Kojima
-
-Match 3 NOAH vs NJPW
-Masa Kitamiya vs Tomohiro Ishii
-
-Game 2 International Sensation
-Jake Lee &amp; Jack Morris &amp; Anthony Green vs. Hijo de Dr. Wagner Jr. &amp; Vinnie Massaro &amp; Titus Alexander
-
-Match 1 GHC Junior Heavyweight Tag Team Championship 3WAY Match
-Dragon Bane &amp; Alpha Wolf vs YO-HEY &amp; Tadasuke vs Ninja Mack &amp; Alejandro
-
-Dark match 2nd match
-Mohamed Yone &amp; Atsushi Kotoge &amp; Spell Crazy &amp; TERRY YAKI vs Akitoshi Saito &amp; Hajime Ohara &amp; Hi69 &amp; Kaei Fujimura
-
-Dark match 1st match
-Daiji Ozawa vs Yu Owada</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s10_p5/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228080000 +0000" stop="20261228090000 +0000" catchup-id="A24rwvRG9NNc4F">
   <title>ABEMA NEWS Latest News &amp; Entertainment Information</title>
@@ -16391,45 +15913,6 @@ Tadano, who received a special order from Chairman Kurokawa (Tatsuo Umemiya), ap
   <desc>A series of murders of unknown cause caused a stir in the world, but they were the work of people who accessed the Sundong website. Team Chief Jeon is also manipulated by Seung-dong to try to kill Dae-hyeob, but ends up killing Chief Choi by mistake. Also, taking advantage of the sadness of not being accepted by Dae-hyeob, Jae-young&#x27;s heart is controlled by Seung-dong, and he tries to ensnare Dae-hyeob.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-154_s1_p13/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261228144000 +0000" stop="20261228200000 +0000" catchup-id="9QBhFKDswieFwu">
-  <title>NOAH “THE NEW YEAR” 2023.1.1</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-The broadcast of &quot;ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2023&quot; broadcast on January 1, 2023 has been released!
-
-Match 11 Special Singles Match
-Great Muta vs SHINSUKE NAKAMURA
-
-Match 10 GHC Heavyweight Championship Match
-Kaito Kiyomiya vs Kenoh
-
-Match 9 GHC Junior Heavyweight Tag Team Championship
-YO-HEY&amp;Kzy vs Yoshinari Ogawa&amp;Eita
-
-Match 8 GHC Tag Championship Match
-Takashi Sugiura &amp; Satoshi Kojima vs Naomichi Marufuji &amp; KENTA
-
-Match 7 GHC Junior Heavyweight Championship
-AMAKUSA vs Junta Miyawaki
-
-Match 6 Singles match
-Timothy Thatcher vs Jack Morris
-
-Match 5 8-man tag match
-Masakatsu Funaki &amp; Katsuhiko Nakajima &amp; Manabu Seiya &amp; Hajime Ohara vs Hiroshi Hase &amp; Kazuyuki Fujita &amp; Kashin Kendo &amp; NOSAWA Rokugai
-
-Match 4 6-man tag team match
-Ijo de Dr. Wagner Jr. &amp; Atsushi Kotoge &amp; Yoki Yoshioka vs Masaaki Mochizuki &amp; Susumu Mochizuki &amp; Mochizuki Jr.
-
-Match 3: 6-man tag team match
-Ninja Mac &amp; Dante Leon &amp; Alejandro vs Shuji Kondo &amp; Tadasuke &amp; Hi69
-
-2nd match 6-man tag match
-Masa Kitamiya &amp; Daiki Inaba &amp; Aiki Inamura vs Mohamed Yone &amp; Akitoshi Saito &amp; Shuhei Taniguchi
-
-1st match singles match
-Yasutaka Yano vs Daiji Ozawa</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
-</programme>
 <programme channel="special-plus-2" start="20261228144500 +0000" stop="20261228174000 +0000" catchup-id="9xmejknE9Kh3CT">
   <title>RAPSTAR 2026 #9~11</title>
   <desc>&quot;RAPSTAR 2026&quot; is an audition project to discover the next generation of rappers. 
@@ -17078,12 +16561,6 @@ Iwasaki will be landing on Tsushima for the first time. There is little informat
   <desc>We will send you the video of the press conference as soon as it becomes available.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47926/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261228200000 +0000" stop="20261228215000 +0000" catchup-id="9QBhFuiEqvw3Ys">
-  <title>“THE NEW YEAR” EVE participants</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah Korakuen Hall Tournament” to be held on May 5, 2026 will be streamed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202605_p108/thumb001.png" />
-</programme>
 <programme channel="dailylife-anime" start="20261228200000 +0000" stop="20261229020000 +0000" catchup-id="9xmemHMohhEtyV">
   <title>NEW GAME! #1~12 [2 weeks of free videos]</title>
   <desc>After graduating from high school, Aoba Suzukaze gets a job at Eagle Jump, the game company that produced the game Fairies Story, which she was obsessed with as a child. Aoba, who is celebrating her first day as a new employee, comes to work at Eagle Jump while being jolted by the crowded morning train. Aoba arrives in front of the company, but is hesitant to take a step forward, wondering if it&#x27;s okay to just go inside. At that time, Rin Toyama, one of the senior employees who came to work, calls out to Aoba, and she is safely guided inside Eagle Jump, but...</desc>
@@ -17274,12 +16751,6 @@ What do the members think when they listen to their songs as Japanese-style idol
   <title>When a man loves Episode 1</title>
   <desc>Tae-san comes to the bookstore run by Mi-do&#x27;s father, Kyung-wook, to collect a debt. Worried about his daughter&#x27;s return, Kyung-wook strongly urges him to repay her in a few days. At that time, Mi-do was waiting in line to receive the rice ration, but he happened to meet Jae-hee and asked him to bring the rice to him. On the day of repayment, Tae-san visits Kyung-wook who has attempted suicide, and finds himself repeating his own past in Mi-do&#x27;s resistance. Mi-do suggests that he buy himself in exchange for repayment, but Tae-san&#x27;s consideration gives him new hope.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-302_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261228215000 +0000" stop="20261229014500 +0000" catchup-id="9QBhE6FgcCypFh">
-  <title>Pro Wrestling Noah Intex Osaka Tournament 2026.7.18</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah on ABEMA Intex Osaka Tournament” to be held on July 18, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p1780135272/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261228215000 +0000" stop="20261229040000 +0000" catchup-id="9xmemGvKWa1kfh">
   <title>K-1 WORLD MAX 2026 Part 2 9.12</title>
@@ -17904,12 +17375,6 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=2</de
   <desc>Jeonghan Joshua appears in a refreshing denim style! We have a lot of stories about each other because we are good friends. MC Doyoung is confused by their conflicting claims! There are also plenty of behind-the-scenes stories about Sebuchi!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-51_s1_p6/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261229014500 +0000" stop="20261229021700 +0000" catchup-id="9QBhGWc2ECeRFV">
-  <title>“THE NEW YEAR” EVE participants</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-&quot;LINE Yahoo presents N-1 VICTORY 2026&quot; to be held at Korakuen Hall on September 12, 2026 will be broadcast live on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202609_p106/thumb001.png" />
-</programme>
 <programme channel="abema-news" start="20261229020000 +0000" stop="20261229023000 +0000" catchup-id="9LvhWvwEg3DtF9">
   <title>Telementary Kaiten JK I will tell you</title>
   <desc>A memorial service for the war dead is held every November at Otsushima, Shunan City, Yamaguchi Prefecture, where the training base for the human torpedo Kaiten was located at the end of the Pacific War.
@@ -17976,36 +17441,6 @@ Drunk Shimasa vs Queen Okamoto</desc>
   <title>Skeleton Knight, Now Going to Another World II #1-12 [1 week of free videos]</title>
   <desc>Ark continues his journey with the elf warrior Arian, the beastkin ninja Chiyome, and the spirit beast Ponta, aiming for the Wind Dragon Mountains, where the curse-breaking spring is said to be located. Unable to leave those in trouble alone, he continues to help people and comes to a village far away from his destination, the Furyu Mountains. Then, when all the residents of that village saw Ark and the others, they all got scared and ran away.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-69_s2_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261229021700 +0000" stop="20261229090100 +0000" catchup-id="9QBhGWj1FtvHVq">
-  <title>NOAH “THE NEW YEAR” 2024.1.2</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-ABEMA will release the footage of &quot;ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2024&quot; to be held on January 2, 2024!
-
-Match 6 Yuruka Sasaki Pro Wrestling Debut
-Takashi Sugiura vs Yuruka Sasaki
-
-Game 5 Gureito Sakuya Advent
-Sakuya Gureito &amp; Nagisa Nozaki vs Haruka Umesaki &amp; Miyuki Takase
-
-Match 4 NOAH vs NJPW
-Go Shiozaki vs Satoshi Kojima
-
-Match 3 NOAH vs NJPW
-Masa Kitamiya vs Tomohiro Ishii
-
-Game 2 International Sensation
-Jake Lee &amp; Jack Morris &amp; Anthony Green vs. Hijo de Dr. Wagner Jr. &amp; Vinnie Massaro &amp; Titus Alexander
-
-Match 1 GHC Junior Heavyweight Tag Team Championship 3WAY Match
-Dragon Bane &amp; Alpha Wolf vs YO-HEY &amp; Tadasuke vs Ninja Mack &amp; Alejandro
-
-Dark match 2nd match
-Mohamed Yone &amp; Atsushi Kotoge &amp; Spell Crazy &amp; TERRY YAKI vs Akitoshi Saito &amp; Hajime Ohara &amp; Hi69 &amp; Kaei Fujimura
-
-Dark match 1st match
-Daiji Ozawa vs Yu Owada</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s10_p5/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261229022000 +0000" stop="20261229025000 +0000" catchup-id="9HhvGJzmYQck1m">
   <title>Shiny Starry Sky Camp [Free Video for 1 Week]</title>
@@ -19045,45 +18480,6 @@ https://www.winticket.jp/keirin/takeo/racecard/2026122884/races?index=2</desc>
   <desc>Vero, a liar chameleon who is targeted by the pygmy hippopotamus cub, is a terrible liar that angers everyone. Leo tries to cure his liar disease, but ends up being fooled by Vero&#x27;s lies and gets angry.ベロをジャングルから追放したレオは、ベロが絶望して自ら命を絶とうとしているのを知り、慌ててベロを追いかける。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/815-6_s1_p27/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261229090100 +0000" stop="20261229142100 +0000" catchup-id="9QBhEhYp5LPQVD">
-  <title>NOAH “THE NEW YEAR” 2023.1.1</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-The broadcast of &quot;ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2023&quot; broadcast on January 1, 2023 has been released!
-
-Match 11 Special Singles Match
-Great Muta vs SHINSUKE NAKAMURA
-
-Match 10 GHC Heavyweight Championship Match
-Kaito Kiyomiya vs Kenoh
-
-Match 9 GHC Junior Heavyweight Tag Team Championship
-YO-HEY&amp;Kzy vs Yoshinari Ogawa&amp;Eita
-
-Match 8 GHC Tag Championship Match
-Takashi Sugiura &amp; Satoshi Kojima vs Naomichi Marufuji &amp; KENTA
-
-Match 7 GHC Junior Heavyweight Championship
-AMAKUSA vs Junta Miyawaki
-
-Match 6 Singles match
-Timothy Thatcher vs Jack Morris
-
-Match 5 8-man tag match
-Masakatsu Funaki &amp; Katsuhiko Nakajima &amp; Manabu Seiya &amp; Hajime Ohara vs Hiroshi Hase &amp; Kazuyuki Fujita &amp; Kashin Kendo &amp; NOSAWA Rokugai
-
-Match 4 6-man tag team match
-Ijo de Dr. Wagner Jr. &amp; Atsushi Kotoge &amp; Yoki Yoshioka vs Masaaki Mochizuki &amp; Susumu Mochizuki &amp; Mochizuki Jr.
-
-Match 3: 6-man tag team match
-Ninja Mac &amp; Dante Leon &amp; Alejandro vs Shuji Kondo &amp; Tadasuke &amp; Hi69
-
-2nd match 6-man tag match
-Masa Kitamiya &amp; Daiki Inaba &amp; Aiki Inamura vs Mohamed Yone &amp; Akitoshi Saito &amp; Shuhei Taniguchi
-
-1st match singles match
-Yasutaka Yano vs Daiji Ozawa</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261229090500 +0000" stop="20261229093500 +0000" catchup-id="9xmeiEkfzjRQN3">
   <title>Idols&#x27; stand songs #6</title>
   <desc>AND2BLE, a 5-member group that just debuted, is here. Leaders Hao, Ricky, Gyubin, and Eugene have been active as members of ZEROBASEONE, and Seung-eon has been active with EVNNE for about three years and has gained experience, so they exhibit an aura and stability that is unlike that of a newcomer. In addition, the youngest member, Eugene, is in charge of calmly conducting the show as the store manager for the first time in a while. Through talks and quizzes, you can get to know them deeply, listen to their live songs, and fall in love with them even more!</desc>
@@ -19884,36 +19280,6 @@ Suddenly, a mysterious monkey army appears at the venue, and in the blink of an 
 However, Shinnosuke remembers Action Kamen&#x27;s exploits, and gathers up his courage to go find the adults with the Kasukabe Defense Team, which includes Kazama-kun, Nene-chan, Masao-kun, and Bo-chan. They land on the island, but no matter how hard they try, they can&#x27;t find the adults. Then, an army of monkeys led by a funky Afro-haired king appears again, and this time everyone is kidnapped. In the end, only Shinnosuke and Himawari are left.
 Now I&#x27;m at a loss, what should I do? Shinnosuke decides to go and save everyone while holding Himawari. So, what will happen to Shinnosuke and Himawari&#x27;s great adventure? And the action mask! ?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-55_s0_p8/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261229142100 +0000" stop="20261229210200 +0000" catchup-id="9QBhEPyX9tjonP">
-  <title>NOAH “THE NEW YEAR” 2024.1.2</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-ABEMA will release the footage of &quot;ABEMA presents NOAH &quot;THE NEW YEAR&quot; 2024&quot; to be held on January 2, 2024!
-
-Match 6 Yuruka Sasaki Pro Wrestling Debut
-Takashi Sugiura vs Yuruka Sasaki
-
-Game 5 Gureito Sakuya Advent
-Sakuya Gureito &amp; Nagisa Nozaki vs Haruka Umesaki &amp; Miyuki Takase
-
-Match 4 NOAH vs NJPW
-Go Shiozaki vs Satoshi Kojima
-
-Match 3 NOAH vs NJPW
-Masa Kitamiya vs Tomohiro Ishii
-
-Game 2 International Sensation
-Jake Lee &amp; Jack Morris &amp; Anthony Green vs. Hijo de Dr. Wagner Jr. &amp; Vinnie Massaro &amp; Titus Alexander
-
-Match 1 GHC Junior Heavyweight Tag Team Championship 3WAY Match
-Dragon Bane &amp; Alpha Wolf vs YO-HEY &amp; Tadasuke vs Ninja Mack &amp; Alejandro
-
-Dark match 2nd match
-Mohamed Yone &amp; Atsushi Kotoge &amp; Spell Crazy &amp; TERRY YAKI vs Akitoshi Saito &amp; Hajime Ohara &amp; Hi69 &amp; Kaei Fujimura
-
-Dark match 1st match
-Daiji Ozawa vs Yu Owada</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s10_p5/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261229143000 +0000" stop="20261229150000 +0000" catchup-id="8conMB7k5gavpF">
   <title>Battle Spirits [Re] Zekkai no Sora #12 [Latest episode]</title>
@@ -20780,42 +20146,6 @@ The stage this time is a clear water field reminiscent of a mountain stream in J
   <desc>Vero, a liar chameleon who is targeted by the pygmy hippopotamus cub, is a terrible liar that angers everyone. Leo tries to cure his liar disease, but ends up being fooled by Vero&#x27;s lies and gets angry.ベロをジャングルから追放したレオは、ベロが絶望して自ら命を絶とうとしているのを知り、慌ててベロを追いかける。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/815-6_s1_p27/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261229210200 +0000" stop="20261230020700 +0000" catchup-id="9QBhFcLeKTzW79">
-  <title>Pro Wrestling Noah Ryogoku Kokugikan Tournament 2026.10.25</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Getworks Presents WRESTLE ODYSSEY II” to be held at Ryogoku Kokugikan on October 25, 2026 has been released!
-
-Main Event GHC Heavyweight Championship Match
-(Champion) Tetsuya Naito vs OZAWA
-
-Semi-Final GHC Junior Heavyweight Championship Match
-(Champion) Kai Fujimura vs Dragon Bane
-
-Match 7 GHC Tag Championship Match
-(Champions) Manabu Seiya, Yuki Iino vs. Shane Heist, Mikey Nichols vs. Karl Anderson, Doc Gallows
-
-Game 6 GHC National Championship Game
-(Champion) Naomichi Marufuji vs Luis Mante
-
-Match 5 Special Tag Match ~Rebellion Fang~
-Kaito Kiyomiya Yoshiki Inamura vs Kenoh Kouga
-
-Game 4 GHC200 Championship game
-(Champion) HAYATA vs Shuji Kondo
-
-Match 3 THE FINAL MAYBACH
-KENTA Maybach Taniguchi vs Masa Kitamiya Takashi Sugiura
-
-2nd match 4WAY tag match
-Tetsuya Endo Hayato Koyanagi vs BUSHI RYUSEI vs Alpha Wolf Tadasuke vs Kazuyuki Fujita Black Mensore
-
-Match 1 GHC Junior Heavyweight Tag Team Championship Match
-(Champion group) YO-HEY Jun Masaoka vs. Alejandro Daiki Odashima
-
-dark match
-Atsushi Kotoge Hi69 vs Hiroto Tsuruya Hiroya Namiki</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
-</programme>
 <programme channel="drama" start="20261229211500 +0000" stop="20261229220500 +0000" catchup-id="9QBhvRCCgsKBEP">
   <title>Hitoshi Tadano (2007) Episode 1 [Free 2 days]</title>
   <desc>One day, an incident occurs in which someone hacks into Dennodo&#x27;s computer system and steals the project&#x27;s top secret files. The person in charge of the security system is an employee named Yazaki (Shiro Tsutsumi), but recently he has been hooking up with a woman named Sanae (Tsugumi Nagasawa), and he is even carrying a large amount of debt. Tadano (Katsunori Takahashi) receives orders from Chairman Kurokawa (Tatsuo Umemiya) and begins an investigation with Moriwaki (Nagai University) to discover Sanae&#x27;s true identity.</desc>
@@ -21559,45 +20889,6 @@ This is the second time he has appeared on this program, but last time he was tr
   <desc>★Celebrating the big hit of the latest series of &quot;Doctor Mie even enters the medical office, which is off-limits, and begins serving her signature home-cooked meals to the doctors. Morimoto (Kei Tanaka) and his friends are confused when they try Mie&#x27;s gift, but for some reason, the taste is a little off... Kaji (Masanobu Katsumura) and Hara (Kosuke Suzuki) are attentive and flattering to Mie, but Michiko (Ryoko Yonekura) takes a bite and immediately says, ``It&#x27;s not good.&#x27;&#x27;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-2_s0_p3/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261230020700 +0000" stop="20261230070700 +0000" catchup-id="9QBhFukXkNapvB">
-  <title>NOAH “THE NEW YEAR” 2025.1.1</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-We bring you the details of “ABEMA presents NOAH “THE NEW YEAR” 2025” held on January 1, 2025!
-
-Double Main Event 2 Championship Match
-Kaito Kiyomiya vs OZAWA
-
-Double Main Event 1 Special Singles Match
-Shinsuke Nakamura vs Yuruka Sasaki
-
-GHC Tag Championship Match
-Naomichi Marufuji &amp; Takashi Sugiura vs Jack Morris &amp; Omos
-
-GHC National Championship Match
-Manabu Seiya vs Masa Kitamiya
-
-GHC Junior Championship Match
-Daga vs Eita
-
-single match
-Kenoh vs KENTA
-
-single match
-Hijo de Dr. Wagner Jr. vs Galeno
-
-single match
-Kazuyuki Fujita vs Daiki Odashima
-
-8 man tag match
-Go Shiozaki &amp; Mohammed Yone &amp; Atsushi Kotoge &amp; Hajime Ohara vs Kazuyuki Fujita &amp; Shuji Ishikawa &amp; Tetsuya Endo &amp; Black Mensore
-
-GHC Junior Tag Championship Match 3WAY Match
-HAYATA &amp; YO-HEY vs AMAKUSA &amp; Junta Miyawaki vs Alejandro &amp; Kai Fujimura
-
-Dark Match NOAH THE RUMBLE
-Yu Owada vs Nozomi Haruto vs Shuhei Taniguchi vs Tadasuke vs Yuto Kikuchi vs LJ Cleary vs Saxon Huxley vs Zozaya vs Naruaki Mochizuki vs Titus Alexander vs Masao Inoue vs Dump Matsumoto</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p5/thumb001.png" />
-</programme>
 <programme channel="asia-drama-2" start="20261230022500 +0000" stop="20261230025500 +0000" catchup-id="9B9iFqPTjnQGb9">
   <title>The chairman is a delinquent high school student!? Episode 1 [Today&#x27;s top pick!] ]</title>
   <desc>Na Yi-soo, who is confident in her skills, gets into a fight with the son of consumer finance company Pi Deok-jin and gets into a quarrel with the Deok-jin family at karaoke. That night, Yi-soo receives a call from his father&#x27;s close aide, lawyer Hwang, and the next day he heads to work where he hears about his father&#x27;s death and his will to become president of Pare High School.</desc>
@@ -22283,25 +21574,6 @@ Although Beryl was confused, she accepted the role. However, as things progress,
   <desc>The two All-Kings had nothing to do until the tournament and were getting bored. The Zen-King says that they should start the tournament right away, but the High Priest tells him that he will keep his promise. In return, the high priest would explain the situation in each universe to all the kings. Goku and the members of Universe 7 are now complete. Universe 9, who fought in the all-seeing match, was still showing signs of impatience as only Basil, Lavender, and Bergamo were present. In Universe 6, Hit is trying to find Frost and recruit him. Frost thinks that Hit has come to assassinate him, and uses cowardly tactics to defeat Hit, but...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p91/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261230070700 +0000" stop="20261230090800 +0000" catchup-id="9QBhJLphFsh5yZ">
-  <title>DESTINATION Game 9~11 2024.7.13</title>
-  <desc>&quot;DESTINATION 2024&quot; is Pro Wrestling Noah&#x27;s big match in midsummer, to be held at Nippon Budokan.
-The leading players in Japan&#x27;s professional wrestling world, including Kaito Kiyomiya, Kenoh, Jake Lee, and Takashi Sugiura, gather together!
-And it has been decided that current WWE superstar AJ Styles will be participating!
-Don&#x27;t miss the dream card of Naomichi Marufuji vs. AJ Styles, which is attracting a lot of attention around the world!
-
-double main event 2
-GHC Heavyweight Championship Match
-Kaito Kiyomiya vs YOICHI
-
-double main event 1
-special single match
-Naomichi Marufuji vs AJ Styles
-
-LUCHA LIBRE special tag match
-Hijo de Dr. Wagner Jr. &amp; Galeno del Mar vs. Dragon Bane &amp; Alpha Wolf</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s95_p6/thumb001.png" />
-</programme>
 <programme channel="fighting-sports" start="20261230071500 +0000" stop="20261230100000 +0000" catchup-id="9xmemHNDPc3L7y">
   <title>ReBOOT~K-1 ReBIRTH~ 2023.9.10 Second half</title>
   <desc>“ReBOOT~K-1 ReBIRTH~” held at Yokohama Arena on Sunday, September 10, 2023 will be distributed on ABEMA!
@@ -22549,39 +21821,6 @@ It is announced that it will be a written test.</desc>
   <title>No One Knows Episodes 9-11</title>
   <desc>Sun-woo sees the picture of an angel drawn in Eun-ho&#x27;s notebook and mentions Seo Sang-won&#x27;s name. Young-jin asks why the picture reminded him of Sang-won, and Sun-woo tells him about his childhood. Then, after checking Eun-ho&#x27;s locker, Dong-myung&#x27;s locker is also checked...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-203_s1_p9/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261230090800 +0000" stop="20261230141400 +0000" catchup-id="9QBhH8XpGZmYH5">
-  <title>Pro Wrestling Noah Nippon Budokan Tournament 2026.1.1</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“NOAH Nippon Budokan” to be held on January 1, 2026 will be distributed on ABEMA!
-
-Main Event GHC Heavyweight Championship Match
-(Champion) Yoshiki Inamura vs OZAWA
-
-Semi-Final GHC Junior Heavyweight Championship Match
-(Champion) Hiromu Takahashi vs AMAKUSA
-
-Match 7 GHC Tag Championship Match
-(Champion group) Masamichi Marufuji Kenoh vs Tetsuya Naito BUSHI
-
-Match 6 Special Tag Team Match Invasion
-Kaito Kiyomiya Jack Morris vs Karl Anderson Doc Gallows
-
-Game 5 GHC National Championship Game
-(Champion) Dragon Bane vs Alpha Wolf
-
-Match 4 Break the Silence 8-man tag match
-KENTA Yuruka Sasaki Tetsuya Endo HAYATA vs Atsushi Kotoge Mohamed Yone Hajime Ohara Hi69
-
-Match 3 Progress Atlas Championship Match
-(Champion) Will Cross vs. Saxon Huxley
-
-Match 2 Black New Year 8-man tag match
-Masa Kitamiya Taka Sugiura Tadasuke Jun Masaoka vs Kazuyuki Fujita Minoru Suzuki Shuhei Taniguchi Junta Miyawaki
-
-Match 1 GHC Junior Heavyweight Tag Team Championship Match 3WAY Match
-(Champion group) Daga Daiki Odashima vs. Alejandro Kai Fujimura vs. Eita Shuji Kondo</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus-2" start="20261230091500 +0000" stop="20261230144500 +0000" catchup-id="9xmemb1gyh4iaB">
   <title>Metropolitan Police Department Narcotics Control Division MOGURA - Kuro Tokuru Undercover Investigation - All stories at once</title>
@@ -23347,45 +22586,6 @@ SEVENTEEN、Stray Kids、NewJeans、ENHYPEN、LE SSERAFIMなど豪華アーテ�
 デジタル音源部門大賞はNewJeans、アルバム部門大賞はSEVENTEENが受賞した「第38回 ゴールデンディスクアワード(2024年)」を見逃すな!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-5_s1_p2/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261230141400 +0000" stop="20261230191000 +0000" catchup-id="9QBhJ3GLbvijuR">
-  <title>NOAH “THE NEW YEAR” 2025.1.1</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-We bring you the details of “ABEMA presents NOAH “THE NEW YEAR” 2025” held on January 1, 2025!
-
-Double Main Event 2 Championship Match
-Kaito Kiyomiya vs OZAWA
-
-Double Main Event 1 Special Singles Match
-Shinsuke Nakamura vs Yuruka Sasaki
-
-GHC Tag Championship Match
-Naomichi Marufuji &amp; Takashi Sugiura vs Jack Morris &amp; Omos
-
-GHC National Championship Match
-Manabu Seiya vs Masa Kitamiya
-
-GHC Junior Championship Match
-Daga vs Eita
-
-single match
-Kenoh vs KENTA
-
-single match
-Hijo de Dr. Wagner Jr. vs Galeno
-
-single match
-Kazuyuki Fujita vs Daiki Odashima
-
-8 man tag match
-Go Shiozaki &amp; Mohammed Yone &amp; Atsushi Kotoge &amp; Hajime Ohara vs Kazuyuki Fujita &amp; Shuji Ishikawa &amp; Tetsuya Endo &amp; Black Mensore
-
-GHC Junior Tag Championship Match 3WAY Match
-HAYATA &amp; YO-HEY vs AMAKUSA &amp; Junta Miyawaki vs Alejandro &amp; Kai Fujimura
-
-Dark Match NOAH THE RUMBLE
-Yu Owada vs Nozomi Haruto vs Shuhei Taniguchi vs Tadasuke vs Yuto Kikuchi vs LJ Cleary vs Saxon Huxley vs Zozaya vs Naruaki Mochizuki vs Titus Alexander vs Masao Inoue vs Dump Matsumoto</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p5/thumb001.png" />
-</programme>
 <programme channel="pokemon-1" start="20261230141500 +0000" stop="20261230144000 +0000" catchup-id="9HhvGJiQNuXTqh">
   <title>Pikachu&#x27;s Ghost Carnival [1 week of free videos]</title>
   <desc>ウキウキ楽しいピクニック中、にわか雨にあったピカチュウたち。あわてて雨宿りに駆け込んだ古いお屋敷は、うす暗～くって、何か出てきそうな、ちょっと怖～いカンジ！ドッキドキなピカチュウたちの目の前に、闇の中から‥「で、でた～～っ！！」そこへニャースたちもやってきて、悪だくみをはじめたからも～大変！ All this chaos! What on earth is going on? ?</desc>
@@ -24072,12 +23272,6 @@ Will they be able to enjoy the training camp safely?</desc>
   <desc>After a long struggle, Shun finally defeats Cid and is faced with a new crisis. This is Bado from the Zeta planet Alcor, a divine fighter who is Cid&#x27;s shadow. Shaina saves Shun from a surprise blow from Bud, but the damage he receives in the deadly fight with Sid is so great that Shun is exhausted. At that moment, Ikki came back to life like a phoenix and rushed towards me.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-10hjwcazjicg_s0_p93/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261230191000 +0000" stop="20261230202000 +0000" catchup-id="9QBhFKCjVY3MBm">
-  <title>“THE NEW YEAR” EVE participants</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“NOAH Osaka Tournament” to be held on July 18, 2026 will be distributed on ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p105/thumb001.png" />
-</programme>
 <programme channel="drama" start="20261230191000 +0000" stop="20261230205500 +0000" catchup-id="9HnMrEVuRKNBF5">
   <title>The dignity of a sex friend</title>
   <desc>Shoko Morimura (Aika Yukihira) is a single mother who is raising her only daughter while working as an employee of a mail order company. He returns to a sex friend relationship with his first love, obstetrician and gynecologist Kazuki Kitada (Sho Aoyagi), and they have a number of intense encounters. While staying on a remote island and having the opportunity to receive medical treatment, Kazuki begins to envision a future with Shoshi as he looks down at his feet. Shoko was moved by Kazuki&#x27;s feelings, and the two decided to take a big step toward happiness. Just then, Shoko&#x27;s ex-husband Hiroshi (Toshio Matsumoto), who has turned into a stalker, appears in front of her and tries to break up her relationship with Kazuki.</desc>
@@ -24188,39 +23382,6 @@ Cheat skills are first come, first served, and are already taken care of, and th
   <title>Great Qin Empire Episodes 13-15</title>
   <desc>Yuliang and Jingkan visited Goxuan Duke, the owner of Goxuanzhuang. There, Duke Wu Xuan confessed that he was Baili Yao, a descendant of Bai Liju, the prime minister of the Qin state. Baili Haru suggests that what is necessary for the Qin state to become a powerful nation is to search for outstanding human resources, both domestically and internationally. Yuliang, who returned to Chaodang in the Qin state, created the Guxian Order himself. On the other hand, Ei-kun, who visited Kofujutsu in Korea, meets Hyakuri Haruka and Genki. During the meal, Eimori happens to see Shirayuki. After receiving the Guixian edict promulgated by Yuliang from Shirayuki, Weijun departs for the Qin state. When they part, Emo speaks about his love for Shirayuki for the first time.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/91-68_s1_p13/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261230202000 +0000" stop="20261231013000 +0000" catchup-id="9QBhEi1XuSojs5">
-  <title>Pro Wrestling Noah Nippon Budokan Tournament 2026.1.1</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“NOAH Nippon Budokan” to be held on January 1, 2026 will be distributed on ABEMA!
-
-Main Event GHC Heavyweight Championship Match
-(Champion) Yoshiki Inamura vs OZAWA
-
-Semi-Final GHC Junior Heavyweight Championship Match
-(Champion) Hiromu Takahashi vs AMAKUSA
-
-Match 7 GHC Tag Championship Match
-(Champion group) Masamichi Marufuji Kenoh vs Tetsuya Naito BUSHI
-
-Match 6 Special Tag Team Match Invasion
-Kaito Kiyomiya Jack Morris vs Karl Anderson Doc Gallows
-
-Game 5 GHC National Championship Game
-(Champion) Dragon Bane vs Alpha Wolf
-
-Match 4 Break the Silence 8-man tag match
-KENTA Yuruka Sasaki Tetsuya Endo HAYATA vs Atsushi Kotoge Mohamed Yone Hajime Ohara Hi69
-
-Match 3 Progress Atlas Championship Match
-(Champion) Will Cross vs. Saxon Huxley
-
-Match 2 Black New Year 8-man tag match
-Masa Kitamiya Taka Sugiura Tadasuke Jun Masaoka vs Kazuyuki Fujita Minoru Suzuki Shuhei Taniguchi Junta Miyawaki
-
-Match 1 GHC Junior Heavyweight Tag Team Championship Match 3WAY Match
-(Champion group) Daga Daiki Odashima vs. Alejandro Kai Fujimura vs. Eita Shuji Kondo</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261230203000 +0000" stop="20261230220000 +0000" catchup-id="AFJf1v5rz3mK3d">
   <title>Yakuza Tenka Fubu Act 5 [1 week free]</title>
@@ -24928,33 +24089,6 @@ We visualize the tremors in the world based on the events of 2026, and use the p
   <desc>Hoshiumibozu departed, and Kagura remained in Edo. Kagura, seeing her friends looking down at the snack bar, becomes mischievous and tries to watch from the window. However, the loneliness of not having Kagura suddenly shifts to another topic. Gintoki&#x27;s crotch, the beautiful female doctor, the character development of the female team... The story then shifts to the selection of a new heroine to fill the vacancy at Yorozuya. Sacchan, Otae, and Catherine. As the three of them engage in a fierce battle, who will be the next heroine chosen by the Yorozuya men...!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-20xc-mkyminy_s0_p43/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261231013000 +0000" stop="20261231050000 +0000" catchup-id="9QBhEzpZupa89V">
-  <title>LEGACY RISE 2026 2026.12.6</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“Pro Wrestling Noah Korakuen Hall Tournament” to be held at Korakuen Hall on December 6, 2026 will be streamed on ABEMA!
-
-Main Event GHC Heavyweight Championship Next Challenger Match/60 Minute Ironman Match
-Kaito Kiyomiya vs Yoshiki Inamura,
-
-Semi-final GHC200 championship match
-(Champion) Shuji Kondo vs Tetsuya Endo
-
-Match 5 Tag team match
-Masa Kitamiya Kai Fujimura vs Dragon Bane Alpha Wolf
-
-Match 4 6-man tag team match
-Tetsuya Naito BUSHI RYUSEI vs Manabu Seiya Yuki Iino Kenoh
-
-Match 3: 10-man tag team match
-OZAWA Takashi Sugiura YO-HEY Jun Masaoka Tadasuke vs Naomichi Marufuji Alejandro Daiki Odashima Kid Lycos 1 Kid Lycos 2
-
-2nd match NEO GREEN BOYS LEAGUE
-Hayato Koyanagi vs Hiroto Tsuruya
-
-1st match tag match
-KENTA Spell Crazy vs Atsushi Kotoge Hiroya Namiki</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202612_p1793631425/thumb001.png" />
-</programme>
 <programme channel="keirin-auto" start="20261231013000 +0000" stop="20261231074000 +0000" catchup-id="91MzFT3S66LSSj">
   <title>Auto race Kawaguchi final day (day)</title>
   <desc>You can vote on all races “WINTICKET”!
@@ -25421,12 +24555,6 @@ Yuzu, who is still unmotivated, is in her delusions...?</desc>
   <desc>Dojo General Hospital&#x27;s 100th anniversary is coming up next year, and its director, Takashi Moriyama (Masanobu Takashima), is in talks with an advertising company about a commemorative ceremony. The office manager, Shoichi Momoi (Takehiko Ono), has a sour expression on Moriyama&#x27;s plan to make it a grand event by inviting members of the Diet, the governor of Tokyo, and even popular entertainers. As expected, Reiko Hanamura (Hikari Ishida), the head of the loan department at Tokyo Yotsuba Bank, flatly declines the loan for the ceremony, totaling 14 million yen.
 In fact, two years ago, Moriyama tried to dig a hot spring despite the opposition of those around him. In the end, the hot springs did not open, and as a result of the large losses, Dojo General Hospital was in the red for the second consecutive term. When asked by Reiko, ``Doesn&#x27;t it require fundamental constitutional improvement?&#x27;&#x27; Moriyama decides to work on ``constitutional improvement&#x27;&#x27; = management reform. However, Kosuke Sagara (Kazuki Sawamura) and Kazue Minagawa (Ran Ito) have a feeling that trouble will ensue as Moriyama&#x27;s ``physical improvement&#x27;&#x27; progresses in the wrong direction as usual.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-116_s1_p40/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261231050000 +0000" stop="20261231073000 +0000" catchup-id="9rFfGhEbNcQxiK">
-  <title>You can&#x27;t let the year go by without seeing this! New Year&#x27;s Eve NOAH Yokohama tournament is coming soon! Free SP until the 2nd game</title>
-  <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
-“LINE Yahoo presents NOAH “THE NEW YEAR” EVE 2026” to be held at Yokohama BUNTAI on December 31, 2026 will be broadcast live on ABEMA de Wrestle Universe!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-20_s10000_p3/thumb001.png" />
 </programme>
 <programme channel="dailylife-anime" start="20261231050000 +0000" stop="20261231080000 +0000" catchup-id="8conP11aN6JDcB">
   <title>The Disappearance of Haruhi Suzumiya [2 weeks of free videos]</title>

@@ -208,10 +208,6 @@
   <display-name>新日本プロレスチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/njpw/logo.png" />
 </channel>
-<channel id="noah">
-  <display-name>NOAHチャンネル</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/noah/logo.png" />
-</channel>
 <channel id="onepiece">
   <display-name>ONE PIECEチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/onepiece/logo.png" />
@@ -422,12 +418,6 @@ Suami Kenta (26), pemilik gym yang pernah mengikuti Breaking Down, dan istri Nan
 
 -Bisakah pasangan &quot;terburuk&quot; ini bahagia?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2068_s1_p80/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261223140000 +0000" stop="20261223172500 +0000" catchup-id="9QBhEQPJPdCxi3">
-  <title>Turnamen Gulat Pro Noah Yokohama Budokan 2026.3.8</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Turnamen Pro Wrestling Noah Yokohama Budokan” yang akan diadakan pada tanggal 8 Maret 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p1770020832/thumb001.png" />
 </programme>
 <programme channel="80s-anime-1" start="20261223140000 +0000" stop="20261223190000 +0000" catchup-id="9HhvEVKR5cVCVD">
   <title>Monyet pegolf profesional #63-82 [video gratis 1 minggu]</title>
@@ -842,12 +832,6 @@ Pertunjukan lelucon tentang reinkarnasi ke dunia lain di mana Anda dapat melihat
   <desc>Eun merayakan ulang tahun Yumi bersama untuk pertama kalinya, namun meski gembira, dia akhirnya mengalami sakit perut dan mengunci diri di kamar mandi segera setelah naik ke kamarnya. Meski pestanya berakhir dengan bencana, dengan bantuan Yumi, keduanya menjadi lebih dekat dan memutuskan untuk melakukan perjalanan 2 malam 3 hari. Yumi diminta untuk membuat reservasi di sebuah hotel yang sangat populer yang cepat terisi, dan untuk menyenangkan Eun, dia akhirnya membuat reservasi untuk kamar double dengan pemandangan laut, namun kamar tersebut menyembunyikan rahasia besar.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-345_s1_p6/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261223172500 +0000" stop="20261223204100 +0000" catchup-id="9HnM7CLNcmJebH">
-  <title>Turnamen Pro Wrestling Noah Nagoya Kinjo Pier Arena 2026.4.12</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Turnamen Pro Wrestling Noah Nagoya Kinjofuto Arena” yang diadakan pada 12 April 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202604_p1772526908/thumb001.png" />
-</programme>
 <programme channel="asia-loveromance" start="20261223172500 +0000" stop="20261223222500 +0000" catchup-id="9LviBjeE4Hq4Zu">
   <title>Kebenaran Episode 1 hingga 5 [Perubahan harian]</title>
   <desc>Shin-hee dan Ja-young adalah teman sekelas SMA. Shin-hee adalah siswa inferior yang tidak bisa belajar sama sekali, dan Ja-young adalah siswa teladan yang berada di peringkat teratas di kelasnya dan dipercaya oleh semua orang. Namun, begitu dia meninggalkan sekolah, posisi mereka terbalik: dia adalah putri egois seorang anggota parlemen yang tinggal di rumah mewah, dan dia adalah sopir sewaannya. Shin-hee mendapat banyak tekanan untuk masuk ke universitas bergengsi yang sesuai dengan nama keluarganya, jadi dia meminta Ja-young untuk membantunya belajar, tapi nilainya tidak meningkat sama sekali. Suatu hari, ibu Shin-hee membuat lamaran yang mengejutkan.</desc>
@@ -1168,12 +1152,6 @@ Seorang ``pria berpengetahuan&#x27;&#x27; yang menonjolkan sifat asli para tamu 
   <desc>Kanashi adalah seorang siswa SMA yang merupakan seorang pianis jenius. Dia ditugaskan ke murid pindahan, Subaru, yang tiba-tiba bergabung dengan klub piano beranggotakan satu orang yang ingin bermain piano, dan akhirnya menjaga pemain duet tersebut. Dua orang yang mirip satu sama lain dapat dengan cepat rukun. Dalam perjalanan pulang, Kanashi mengungkapkan kepada Subaru bahwa ayahnya, yang dituduh melakukan penggelapan oleh publik, akan menghadiri pertunjukannya sebulan lagi. Namun, Subaru tidak peduli dan malah menyemangati Kanashi. Subaru meninggalkan kota sendirian dan menghilang ke Hotel di Manusia, sebuah hotel khusus untuk para pembunuh.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/194-78_s2_p14/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261223204100 +0000" stop="20261223220000 +0000" catchup-id="9QBhFJY3hM7T1h">
-  <title>Peserta MALAM “THE NEW YEAR”.</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“NOAH Nippon Budokan” yang akan diadakan pada tanggal 1 Januari 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p100/thumb001.png" />
-</programme>
 <programme channel="abema-special" start="20261223205800 +0000" stop="20261223220300 +0000" catchup-id="9QBhJ2jCtcsxf9">
   <title>Uraraka Uraraka #4: Kebenaran di balik kebakaran besar Ryuji &amp; episode pingsan Ammika yang mengejutkan</title>
   <desc>Kirin Kawashima MC! Variasi pembicaraan &quot;SNS&quot;.
@@ -1342,12 +1320,6 @@ Keduanya yang pertama kali bertemu pada musim lalu akan bertemu kembali. Kisah m
   <title>X-Files Musim 3 Episode 21-24</title>
   <desc>Ketika Skinner bangun setelah berselingkuh dengan seorang wanita, dia dibunuh dan dia tidak tahu apa yang terjadi. Mulder dan Scully curiga bahwa mimpinya yang berulang tentang seorang wanita tua ada hubungannya dengan gangguan tidurnya.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s3_p121/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261223220000 +0000" stop="20261224012500 +0000" catchup-id="9QBhE6SSqsnHbd">
-  <title>Turnamen Gulat Pro Noah Yokohama Budokan 2026.3.8</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Turnamen Pro Wrestling Noah Yokohama Budokan” yang akan diadakan pada tanggal 8 Maret 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p1770020832/thumb001.png" />
 </programme>
 <programme channel="late-night-anime" start="20261223220000 +0000" stop="20261224035000 +0000" catchup-id="8fry1y7GZ2viPh">
   <title>Pemancing Positif Negatif #1-12 [Video gratis hingga 31/12]</title>
@@ -1778,12 +1750,6 @@ Murakami, Kobayashi, Uchikawa, Taro</desc>
   <desc>Mulder mencoba membawa Yeremia Smith ke tempat tidurnya untuk menyelamatkan nyawa ibunya, namun pemburu hadiah yang mengejarnya tidak mudah menyerah.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1464_s4_p101/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261224012500 +0000" stop="20261224025400 +0000" catchup-id="9QBhGpc41j6ZNP">
-  <title>Peserta MALAM “THE NEW YEAR”.</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Turnamen Pro Wrestling Noah Yokohama Budokan” yang akan diadakan pada tanggal 8 Maret 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p103/thumb001.png" />
-</programme>
 <programme channel="abema-anime-2" start="20261224013000 +0000" stop="20261224033000 +0000" catchup-id="9LvhUoFWkshXwD">
   <title>Jujutsu Kaisen the Movie 0 [video gratis 1 minggu]</title>
   <desc>Ketika Yuta Otokotsu masih kecil, dia kehilangan teman masa kecilnya Rika Inorimoto dalam kecelakaan lalu lintas tepat di depan matanya.
@@ -1957,12 +1923,6 @@ Artis mana yang akan memenangkan Grand Prize bergengsi?</desc>
   <desc>Diadakan pada tanggal 3 Oktober 2026 di Nagasaki Stadium City HAPPINESS ARENA
 Program asli ABEMA untuk “RIZIN LANDMARK 16”</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-180_s1_p12/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261224025400 +0000" stop="20261224061000 +0000" catchup-id="9HnM8iFzStGd7m">
-  <title>Turnamen Pro Wrestling Noah Nagoya Kinjo Pier Arena 2026.4.12</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Turnamen Pro Wrestling Noah Nagoya Kinjofuto Arena” yang diadakan pada 12 April 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202604_p1772526908/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261224025500 +0000" stop="20261224044500 +0000" catchup-id="9LvhWJteYmMirb">
   <title>Nagafuto ~Hubungan yang menentukan denganmu~ Episode 19-20</title>
@@ -2388,12 +2348,6 @@ Pada saat ini, ikan bass mulai turun ke laut untuk bertelur. Bidik jalur dengan 
   <title>Fishing Idiot Diary 17 Setelah itu, jadilah ketagihan Noto!</title>
   <desc>Yumiko Sawada (Yuriko Ishida) ditugaskan di bagian penjualan ketiga karyawan tetap Suzuki Construction Densuke Hamasaki (Toshiyuki Nishida), juga dikenal sebagai Hama-chan. Presiden, Ichinosuke (Rentaro Mikuni), dan anggota divisi penjualan ketiga sangat gembira ketika Yumiko, yang pernah bekerja sebagai sekretaris presiden dan memiliki kehadiran seperti Madonna di perusahaan karena bakatnya, kembali bekerja sebagai karyawan kontrak. Tujuh tahun yang lalu, Yumiko menikah dengan seorang sekuritas asing elit dan pensiun, dan dianggap hidup bahagia selamanya, namun kenyataannya, dia memiliki beberapa masalah yang tidak bisa dia ceritakan kepada siapa pun. Suatu hari saat istirahat makan siang, Ichinosuke melihat Yumiko duduk sendirian di bangku taman dan menjadi khawatir, jadi dia meminta Densuke, yang juga bekerja di sana, untuk memeriksanya. Ketika Densuke memanggilnya, Yumiko berkata, ``Maukah kamu mengajakku memancing bersamamu pada liburanmu berikutnya?&#x27;&#x27; Teluk Tokyo tanpa sehelai awan pun. Setelah perjalanan memancing ikan tenggiri yang menyenangkan di Ota Maru yang dikemudikan oleh Hachiro (Ken Nakamoto), Yumiko mampir ke keluarga Hamasaki dan membuat pengakuan tak terduga kepada Densuke dan Michiko (Miyoko Asada). ``Sebenarnya, saya bercerai dua tahun lalu karena kekerasan yang dilakukan suami saya,&#x27;&#x27; katanya. Hachiro, yang sedang mendengarkan cerita bersama Yumiko, membawa Yumiko ke apartemennya, tetapi di kamar sebelah tinggal seorang instruktur seni sekolah menengah yang tampaknya eksentrik, Toru Murai (Hiroshi Oizumi), yang menanyakan sesuatu kepada Yumiko. Beberapa hari kemudian, Densuke, yang sedang mengunjungi Wajima dalam perjalanan bisnis untuk membangun pusat perawatan lansia di Prefektur Ishikawa, penasaran dengan kisah perceraian baru-baru ini dan memutuskan untuk mengunjungi Yumiko, yang telah kembali ke rumah orang tuanya di Wajima untuk upacara peringatan. Kakak laki-laki Yumiko, Seiichi (Tsurutaro Kataoka), seorang seniman pernis Wajima, mendekatinya dengan ide untuk menikah kembali, tetapi Yumiko, yang tidak dapat menenangkan pikirannya karena rasa sakit akibat perceraiannya, tidak dapat menerima kata-kata baik Seiichi karena dia khawatir tentang masa depan adik perempuannya, dan hubungan antara saudara laki-lakinya agak tegang. Densuke segera menghangatkan suasana hati semua orang dengan keceriaannya, dan dengan cepat mengenal istri Seiichi, Kayoko (Yoshiko Miyazaki) dan adik perempuannya Chiaki (Hana Ebise). Namun, Seiichi melihat betapa ramahnya keduanya dan curiga penolakan Yumiko untuk menikah dengannya ada hubungannya dengan Densuke...!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/319-62_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261224061000 +0000" stop="20261224120000 +0000" catchup-id="9QBhGWtmPayHMh">
-  <title>FINAL KEIJI MUTO 2023.2.21</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-Memperkenalkan “KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~” yang diadakan pada tanggal 21 Februari 2023!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261224061500 +0000" stop="20261224073000 +0000" catchup-id="9HhwaidNhuhzKh">
   <title>Saya Jang Bo Ri! episode 42</title>
@@ -3321,11 +3275,6 @@ Garis pantai ria di wilayah Sanriku sangat dekat dengan laut dan pegunungan sehi
   <desc>Kami akan mengirimkan Anda video konferensi pers segera setelah tersedia.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47822/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261224120000 +0000" stop="20261224133000 +0000" catchup-id="8j5kKu88kAbBom">
-  <title>Diperluas 15 menit! Tidak! Kiyomiya! gairah! Siapa yang Anda rekomendasikan di Malam Tahun Baru? Pegulat unggulan muncul satu demi satu SP</title>
-  <desc>Jika Anda menonton ini, Anda dapat memahami Pro Wrestling NOAH! NOAH TIME akan disiarkan langsung dan ditingkatkan skalanya! Pemain terpanas Pro Wrestling NOAH juga akan tampil sebagai tamu! Dokumen close-up dan konten pengenalan NOAH untuk pemula juga super hot!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-19_s10000_p5/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261224120000 +0000" stop="20261224142500 +0000" catchup-id="9QBhHjwc9FYFRZ">
   <title>TUR LE SSERAFIM 2023 &#x27;FLAME RISES&#x27;</title>
   <desc>“2023 LE SSERAFIM TOUR ‘FLAME RISES’” merupakan tur solo pertama setelah debut LE SSERAFIM yang membuat FEARNOT heboh di seluruh dunia.
@@ -3471,12 +3420,6 @@ Kuroiwa (Kazuyoshi Ozawa) membentuk Aliansi Kanto Mutsumi, sebuah federasi sauda
   <desc>Kali ini, kami menyambut pengisi suara Katsuyuki Konishi, yang akan menceritakan semua tentang kisah heroik anime tersebut! Jenderal Toriyama juga sangat senang dengan cerita menarik ini! !</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2075_s1_p4/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261224133000 +0000" stop="20261224135900 +0000" catchup-id="9QBhFvDSy1Sqzo">
-  <title>Peserta MALAM “THE NEW YEAR”.</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-&quot;LINE Yahoo mempersembahkan N-1 VICTORY 2026&quot; yang akan diadakan di Korakuen Hall pada 12 September 2026 akan disiarkan langsung di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p112/thumb001.png" />
-</programme>
 <programme channel="abema-anime" start="20261224133000 +0000" stop="20261224140000 +0000" catchup-id="9LvhVQ5ojtmnDd">
   <title>Black Clover Musim ke-2 #12 [Episode terbaru]</title>
   <desc>Gabungan sihir Nero dan Zola menciptakan celah sesaat, dan Yami menyebarkan sihir gelapnya, ``Taman Bermain Gaki&#x27;&#x27;. Kemudian, pukulan Yami mencapai Lucifero, menyulutnya, dan pertarungan terakhir antara Asta, Yuno, Yami, dan Nacht vs. Lucifero dimulai! Selama pertempuran, Asta melihat ke dalam ingatan Liebe melalui &quot;Asimilasi Iblis (Bersatu)&quot;. Liebe menderita kehilangan Richita karena dia... Setelah saling mengenal dan membentuk ikatan yang lebih kuat, Liebe dan Asta bersumpah untuk bertarung bersama dan akhirnya menjadi &quot;Iblis Berasimilasi (Bersatu)&quot; yang sebenarnya!</desc>
@@ -3491,12 +3434,6 @@ Kuroiwa (Kazuyoshi Ozawa) membentuk Aliansi Kanto Mutsumi, sebuah federasi sauda
   <title>Tidak ada yang bisa menghentikan cinta Episode 1 [Pilihan teratas hari ini! ]</title>
   <desc>Seo Eun-min, seorang siswa sekolah menengah, pergi ke perpustakaan untuk keperluan saudara perempuannya dan akhirnya makan malam bersama Kim Tae-kyung, seorang mahasiswa yang memberinya buku yang dia cari. Eun-joo, kakak perempuan seorang penulis skenario, marah ketika dia mendengar bahwa perusahaan film akan mempekerjakan rekan penulis Hwang Young-min untuk skenarionya.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-120_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261224135900 +0000" stop="20261224175400 +0000" catchup-id="9QBhE5u8C4it3h">
-  <title>Turnamen Gulat Pro Noah Intex Osaka 2026.7.18</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Pro Wrestling Noah di ABEMA Intex Osaka Tournament” yang diadakan pada tanggal 18 Juli 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p1780135272/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261224140000 +0000" stop="20261224150000 +0000" catchup-id="Ah7rd4cSFntmoV">
   <title>[ABEMA Entertainment] Memilih berita hiburan dan hiburan terbaru dengan cermat!</title>
@@ -4017,12 +3954,6 @@ Sambil menunggu Mai di tepi Shichirigahama, seorang siswa sekolah dasar yang mir
   <desc>Suatu hari, Da-kyung, orang yang berselingkuh dengannya, mengunjungi Sun-woo (Kim Hee-ae) di rumah sakit. Saat Sun-woo memeriksa Da-Kyung, yang mengeluh tidak enak badan, dia mengetahui kebenaran yang mengejutkan. Sun-woo kemudian bertanya pada Tae-oh (Park Hae-joon), yang telah kembali dari kamp pelatihan bisbol bersama Joon-young, tentang keberadaan seorang wanita, tapi Tae-oh marah pada Sun-woo, yang tidak mempercayainya, dan menyangkal selingkuh. Sementara itu, Hyun-seo, yang sering menerima kekerasan dalam rumah tangga dari pacar germonya Park In-gyu, diselamatkan oleh Sun-woo...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-1_s1_p4/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261224175400 +0000" stop="20261224215400 +0000" catchup-id="9QBhH7xXD8xJcf">
-  <title>Peserta “THE NEW YEAR” EVE 2026</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Turnamen Pro Wrestling Noah Yokohama Budokan” yang akan diadakan pada tanggal 8 Maret 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p110/thumb001.png" />
-</programme>
 <programme channel="abema-anime" start="20261224180000 +0000" stop="20261224183000 +0000" catchup-id="9LviAowYtqxsk3">
   <title>Girls &amp; Panzer Lebih Banyak Strategi Cinta Cinta! #12 [Episode terbaru]</title>
   <desc>Darjeeling St. Gloriana dan teman-temannya menyamar dan menyusup ke Oarai Joshi. Darjeeling senang bisa menjadi orang biasa yang berbeda dari dirinya biasanya, tapi... (EPISODE_01 Ini strategi yang mendebarkan!) / Chiyo mengirim email ke Shiho yang memberitahukan bahwa dia telah mengirim pakaian Cina. Atas provokasi Chiyo, Shiho memakainya, dan kostum baru tiba satu demi satu, yang menyebabkan pertukaran foto kostum! (EPISODE_02 Perang Iemoto!) dan banyak lagi</desc>
@@ -4415,12 +4346,6 @@ Takizawa, Hiraga, Tatsuya, Shiratori</desc>
   <title>Hitoshi Tadano (2005) Episode 8 [Gratis 2 hari]</title>
   <desc>Suatu hari, rekan sutradara Sagawa, Asama, tiba-tiba menghilang. Dia adalah orang yang bertanggung jawab atas proyek penting yang sedang berjalan, dan tanpa dia, segalanya akan menjadi sangat buruk. Mungkinkah dia terlibat dalam suatu insiden? Tadano yang mendapat misi khusus dari Ketua Kurokawa pertama kali mendekati Sakiko, ibu dari klub &quot;Karine&quot; yang sering dikunjungi Asama. Sepertinya dia cukup dekat dengan Asama sebelum dia menghilang.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-1292t9-kg3za_s0_p8/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261224215400 +0000" stop="20261225014900 +0000" catchup-id="9HnM8Qvg31J5Uj">
-  <title>Turnamen Gulat Pro Noah Intex Osaka 2026.7.18</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Pro Wrestling Noah di ABEMA Intex Osaka Tournament” yang diadakan pada tanggal 18 Juli 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p1780135272/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261224220000 +0000" stop="20261224230000 +0000" catchup-id="9HhvtPZsrtcKjm">
   <title>Ini adalah Stasiun Polisi Katsushika Ward Kameari Koenmae TVSP #25 [Video gratis selama 1 minggu]</title>
@@ -4923,12 +4848,6 @@ Mai menyuruhnya untuk tidak terlibat dengan Kanawagi, tapi Sakuta menjadi penasa
   <desc>istirahat makan siang. Chief Okada kembali dengan aroma teppanyaki. Rupanya dia sempat makan monjayaki bersama rekan bisnisnya. Wakako belum pernah makan Monjayaki sebelumnya, jadi dia pergi ke restoran di Asakusa sendirian. Aku khawatir apakah aku bisa melakukannya dengan baik...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s6_p5/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261225014900 +0000" stop="20261225025400 +0000" catchup-id="AFJf42UaifbMcs">
-  <title>Peserta MALAM “THE NEW YEAR”.</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Turnamen Hall Pro Wrestling Noah Korakuen” yang akan diadakan pada 16 Juni 2026 akan disiarkan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202606_p102/thumb001.png" />
-</programme>
 <programme channel="chinese-drama" start="20261225015500 +0000" stop="20261225025500 +0000" catchup-id="9LvhV7P6Bu5RdR">
   <title>Dokukara ~Keinginan Permaisuri~ Episode 1</title>
   <desc>Selama periode Dinasti Utara dan Selatan, Kaisar Kobu dari Wei Utara, yang menerima ramalan bahwa ``mereka yang menyendiri akan menguasai dunia,&#x27;&#x27; mendirikan ibu kota di Chang&#x27;an dengan dukungan jenderal Dokkoshin, namun direbut oleh pengikut seniornya Yuwen Tai. Waktu berlalu, dan ketika Ubunkaku, pendiri Zhou Utara, mengunjungi tempat berburu yang terpencil...</desc>
@@ -5057,42 +4976,6 @@ Tai, Sasaki, Sarukawa, Fujita</desc>
   <title>Episode 1-Final Saya yang Berusia 30 Tahun</title>
   <desc>Stylist So-eun, yang berada di hari-hari terakhirnya di usia 20-an, diberkati dengan keberuntungan kecil seperti liburan tak terduga dan promosi dari pacarnya Gang-sik, tapi kemudian dia menerima pesan perpisahan dari Gang-sik, dan juga dari satu-satunya kliennya, penyanyi Jung-yoo...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/743-36_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261225025400 +0000" stop="20261225075900 +0000" catchup-id="9HnM7W7EiPeBRZ">
-  <title>Turnamen Gulat Pro Noah Ryogoku Kokugikan 2026.10.25</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Getworks Presents WRESTLE ODYSSEY II” yang akan diadakan di Ryogoku Kokugikan pada tanggal 25 Oktober 2026 telah dirilis!
-
-Pertandingan Kejuaraan Kelas Berat GHC Acara Utama
-(Juara) Tetsuya Naito vs OZAWA
-
-Pertandingan Kejuaraan Kelas Berat Junior GHC Semifinal
-(Juara) Kai Fujimura vs Dragon Bane
-
-Cocokkan 7 Pertandingan Kejuaraan Tag GHC
-(Juara) Manabu Seiya, Yuki Iino vs. Shane Heist, Mikey Nichols vs. Karl Anderson, Doc Gallows
-
-Pertandingan 6 Pertandingan Kejuaraan Nasional GHC
-(Juara) Naomichi Marufuji vs Luis Mante
-
-Cocokkan 5 Pertandingan Tag Spesial ~Rebellion Fang~
-Kaito Kiyomiya Yoshiki Inamura vs Kenoh Kouga
-
-Pertandingan 4 Pertandingan Kejuaraan GHC200
-(Juara) HAYATA vs Shuji Kondo
-
-Cocokkan 3 MAYBACH TERAKHIR
-KENTA Maybach Taniguchi vs Masa Kitamiya Takashi Sugiura
-
-Pertandingan tag 4WAY pertandingan ke-2
-Tetsuya Endo Hayato Koyanagi vs BUSHI RYUSEI vs Alpha Wolf Tadasuke vs Kazuyuki Fujita Black Mensore
-
-Pertandingan 1 Pertandingan Kejuaraan Tim Tag Kelas Berat Junior GHC
-(Juara grup) YO-HEY Jun Masaoka vs. Alejandro Daiki Odashima
-
-pertandingan gelap
-Atsushi Kotoge Hi69 vs Hiroto Tsuruya Hiroya Namiki</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
 </programme>
 <programme channel="chinese-drama" start="20261225025500 +0000" stop="20261225044500 +0000" catchup-id="9Lvi9v59RB3rhV">
   <title>Nagafuto ~Hubungan yang menentukan denganmu~ Episode 21-22</title>
@@ -5635,12 +5518,6 @@ https://www.winticket.jp/keirin/tamano/racecard/2026122361/races?index=3</desc>
   <desc>Kamikoshi Sourao mengetahui keberadaan ``dunia bawah&#x27;&#x27; tempat hantu-hantu yang diceritakan sebagai kisah hantu nyata berkeliaran, dan dia sering menjelajahinya. Suatu hari, seorang gadis cantik muncul di hadapan Sourao, yang tidak dapat bergerak karena pertemuan yang aneh. Dia adalah Toriko Nishina. Saya menjelajahi ``dunia bawah&#x27;&#x27; ini untuk tujuan tertentu. Untuk melarikan diri dari &quot;Kunekune&quot; yang misterius, keduanya bekerja sama.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/149-10_s1_p1/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261225075900 +0000" stop="20261225085500 +0000" catchup-id="EoYHLt6XFqnYym">
-  <title>Peserta MALAM “THE NEW YEAR”.</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Turnamen Hall Pro Wrestling Noah Korakuen” yang akan diadakan pada 11 Januari 2026 akan disiarkan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p131/thumb001.png" />
-</programme>
 <programme channel="commercial" start="20261225080000 +0000" stop="20261225090000 +0000" catchup-id="DGzwUfFvWWpAKZ">
   <title>CM</title>
   <desc>Kami akan menyiarkan iklan yang dipublikasikan di ABEMA.</desc>
@@ -5769,42 +5646,6 @@ Pangeran yang dilahirkan Tony berada dalam kondisi kritis...</desc>
   <title>Wakako Sake S6 Episode 5-6 [Gratis 1 minggu]</title>
   <desc>istirahat makan siang. Chief Okada kembali dengan aroma teppanyaki. Rupanya dia sempat makan monjayaki bersama rekan bisnisnya. Wakako belum pernah makan Monjayaki sebelumnya, jadi dia pergi ke restoran di Asakusa sendirian. Aku khawatir apakah aku bisa melakukannya dengan baik...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s6_p5/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261225085500 +0000" stop="20261225140000 +0000" catchup-id="9QBhH8aKoYC8CX">
-  <title>Turnamen Gulat Pro Noah Ryogoku Kokugikan 2026.10.25</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Getworks Presents WRESTLE ODYSSEY II” yang akan diadakan di Ryogoku Kokugikan pada tanggal 25 Oktober 2026 telah dirilis!
-
-Pertandingan Kejuaraan Kelas Berat GHC Acara Utama
-(Juara) Tetsuya Naito vs OZAWA
-
-Pertandingan Kejuaraan Kelas Berat Junior GHC Semifinal
-(Juara) Kai Fujimura vs Dragon Bane
-
-Cocokkan 7 Pertandingan Kejuaraan Tag GHC
-(Juara) Manabu Seiya, Yuki Iino vs. Shane Heist, Mikey Nichols vs. Karl Anderson, Doc Gallows
-
-Pertandingan 6 Pertandingan Kejuaraan Nasional GHC
-(Juara) Naomichi Marufuji vs Luis Mante
-
-Cocokkan 5 Pertandingan Tag Spesial ~Rebellion Fang~
-Kaito Kiyomiya Yoshiki Inamura vs Kenoh Kouga
-
-Pertandingan 4 Pertandingan Kejuaraan GHC200
-(Juara) HAYATA vs Shuji Kondo
-
-Cocokkan 3 MAYBACH TERAKHIR
-KENTA Maybach Taniguchi vs Masa Kitamiya Takashi Sugiura
-
-Pertandingan tag 4WAY pertandingan ke-2
-Tetsuya Endo Hayato Koyanagi vs BUSHI RYUSEI vs Alpha Wolf Tadasuke vs Kazuyuki Fujita Black Mensore
-
-Pertandingan 1 Pertandingan Kejuaraan Tim Tag Kelas Berat Junior GHC
-(Juara grup) YO-HEY Jun Masaoka vs. Alejandro Daiki Odashima
-
-pertandingan gelap
-Atsushi Kotoge Hi69 vs Hiroto Tsuruya Hiroya Namiki</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261225090000 +0000" stop="20261225100000 +0000" catchup-id="DGzv9MTf1oUdQb">
   <title>CM</title>
@@ -6601,42 +6442,6 @@ Kami akan membawakan Anda komedi hebat dari Tahun Baru!</desc>
   <desc>Pertandingan 0 Katsuya Murashima vs Daiki Nagai | Gulat Dontaku 2025/5/3 2025 Fukuoka/Pusat Internasional Fukuoka</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1831088291488580994/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261225140000 +0000" stop="20261225190500 +0000" catchup-id="EoYHJmE5pJJfA7">
-  <title>Turnamen Gulat Pro Noah Ryogoku Kokugikan 2026.10.25</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Getworks Presents WRESTLE ODYSSEY II” yang akan diadakan di Ryogoku Kokugikan pada tanggal 25 Oktober 2026 telah dirilis!
-
-Pertandingan Kejuaraan Kelas Berat GHC Acara Utama
-(Juara) Tetsuya Naito vs OZAWA
-
-Pertandingan Kejuaraan Kelas Berat Junior GHC Semifinal
-(Juara) Kai Fujimura vs Dragon Bane
-
-Cocokkan 7 Pertandingan Kejuaraan Tag GHC
-(Juara) Manabu Seiya, Yuki Iino vs. Shane Heist, Mikey Nichols vs. Karl Anderson, Doc Gallows
-
-Pertandingan 6 Pertandingan Kejuaraan Nasional GHC
-(Juara) Naomichi Marufuji vs Luis Mante
-
-Cocokkan 5 Pertandingan Tag Spesial ~Rebellion Fang~
-Kaito Kiyomiya Yoshiki Inamura vs Kenoh Kouga
-
-Pertandingan 4 Pertandingan Kejuaraan GHC200
-(Juara) HAYATA vs Shuji Kondo
-
-Cocokkan 3 MAYBACH TERAKHIR
-KENTA Maybach Taniguchi vs Masa Kitamiya Takashi Sugiura
-
-Pertandingan tag 4WAY pertandingan ke-2
-Tetsuya Endo Hayato Koyanagi vs BUSHI RYUSEI vs Alpha Wolf Tadasuke vs Kazuyuki Fujita Black Mensore
-
-Pertandingan 1 Pertandingan Kejuaraan Tim Tag Kelas Berat Junior GHC
-(Juara grup) YO-HEY Jun Masaoka vs. Alejandro Daiki Odashima
-
-pertandingan gelap
-Atsushi Kotoge Hi69 vs Hiroto Tsuruya Hiroya Namiki</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
-</programme>
 <programme channel="isekai-anime-3" start="20261225140000 +0000" stop="20261225200000 +0000" catchup-id="8cZ2dsKuQ6vqKu">
   <title>Piknik Dunia Bawah #1-12 [1 minggu video gratis]</title>
   <desc>Kamikoshi Sourao mengetahui keberadaan ``dunia bawah&#x27;&#x27; tempat hantu-hantu yang diceritakan sebagai kisah hantu nyata berkeliaran, dan dia sering menjelajahinya. Suatu hari, seorang gadis cantik muncul di hadapan Sourao, yang tidak dapat bergerak karena pertemuan yang aneh. Dia adalah Toriko Nishina. Saya menjelajahi ``dunia bawah&#x27;&#x27; ini untuk tujuan tertentu. Untuk melarikan diri dari &quot;Kunekune&quot; yang misterius, keduanya bekerja sama.</desc>
@@ -7339,11 +7144,6 @@ Jennie adalah seorang tutor yang mengajarinya sihir air karena dia memiliki jamb
   <desc>Haineko, yang mengejar monster pedang, bertemu Narunosuke, monster pedang yang sekarat. Haineko jatuh cinta pada pandangan pertama dengan Narunosuke, yang memiliki penampilan luar biasa. Sejak saat itu, Haineko mulai mengunjungi Narunosuke. Meskipun diberitahu oleh Rangiku bahwa ``makhluk pedang itu harus dikalahkan,&#x27;&#x27; dia dengan setia merawat yang terluka dan mendapatkan makanan. Narunosuke juga tampaknya tidak merasa buruk. Keduanya secara bertahap menjadi lebih dekat satu sama lain. Namun, sama seperti monster pedang lainnya, Narunosuke secara bertahap mulai menunjukkan tanda-tanda menjadi lepas kendali...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/15-22_s1_p262/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261225190500 +0000" stop="20261225205300 +0000" catchup-id="AFJf2pKhYHt8WT">
-  <title>Peserta MALAM “THE NEW YEAR”.</title>
-  <desc>-</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202611_p104/thumb001.png" />
-</programme>
 <programme channel="asia-drama-4" start="20261225190500 +0000" stop="20261225222000 +0000" catchup-id="9LvisjsKH4XoAX">
   <title>Temui Aku dalam Cinta Episode 1-3 [Perubahan harian]</title>
   <desc>Jisook adalah seorang wanita lajang berusia 31 tahun. Dia bekerja di Bawi Publishing, sebuah perusahaan penerbitan kecil yang dijalankan oleh saudara laki-lakinya Jihoon, dan juga menjadi pekerja lepas di rumah saudara laki-lakinya dan istrinya. Suatu hari, Ji-sook diperkenalkan dengan Joon-bong, seorang guru di sekolah tempat kakak iparnya bekerja, sebagai mak comblang, dan dia dengan enggan menyetujuinya. Namun, dia terlambat dari waktu yang ditentukan, dan Ji-sook terkejut saat dia mendengar alasan dia memutuskan untuk pergi kencan buta dengannya.</desc>
@@ -7487,12 +7287,6 @@ Seorang ``pria berpengetahuan&#x27;&#x27; yang menonjolkan sifat asli para tamu 
   <title>Glory of the Kamon Episode 1 [Pilihan teratas hari ini! ]</title>
   <desc>Mangi mendapat telepon bahwa kondisi ayahnya kritis. Ia mencoba menghubungi anak dan cucunya, namun tidak ada yang bisa menghubunginya. Kenyataannya, mereka tidak dapat menjawab telepon karena keadaan mereka yang rumit. Sementara itu, Dana melihat Ganseok menguntit gurunya, Profesor No...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-138_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261225205300 +0000" stop="20261226024400 +0000" catchup-id="AFJf4dgcFqDis9">
-  <title>FINAL KEIJI MUTO 2023.2.21</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-Memperkenalkan “KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~” yang diadakan pada tanggal 21 Februari 2023!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261225210000 +0000" stop="20261225220000 +0000" catchup-id="DGzwVa1TQ2eA15">
   <title>CM</title>
@@ -8086,12 +7880,6 @@ Sementara itu, berita bahwa ``Shocker muncul&#x27;&#x27; menarik perhatiannya...
 Sorotan semua pertandingan akan disiarkan langsung secara gratis! Jangan lewatkan aktivitas para talenta muda yang membawa masa depan bola basket di pundak mereka!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/16-95_s2_p1/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261226024400 +0000" stop="20261226030700 +0000" catchup-id="AFJf1uYzAotHVq">
-  <title>Peserta MALAM “THE NEW YEAR”.</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“NOAH Nippon Budokan” yang akan diadakan pada tanggal 1 Januari 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p105/thumb001.png" />
-</programme>
 <programme channel="chinese-drama" start="20261226025000 +0000" stop="20261226072000 +0000" catchup-id="9HhvwRW8nxo2bh">
   <title>Pernikahan ini adalah rahasia perusahaan Episode 16-20</title>
   <desc>Ditemukan oleh Rao Jing dan Zhao Fanggang di sebuah hotel, Yu Heng berpura-pura datang dalam perjalanan bisnis dan lolos begitu saja. Ling Weiyi memperkenalkan Qi Yu kepada ayahnya, namun hubungan mereka terhenti. Saat Festival Musim Semi semakin dekat, Zhao Fanggang mengunjungi Rao Jing, yang tinggal sendirian, membawa perbekalan Tahun Baru.</desc>
@@ -8197,12 +7985,6 @@ Brankas toko tembikar dibobol dan seorang pria yang diyakini sebagai salah satu 
   <title>Guru yang gagal Ranmaru Kishitani! Kelas kegagalan AI #332~333</title>
   <desc>``Failure Sensei&#x27;&#x27; adalah variety show di mana ``Failure Sensei&#x27;&#x27;, yang pernah mengalami kegagalan besar di masa lalu, mengajari murid-muridnya tentang kegagalannya di masa lalu! Kali ini juga, kami akan mengadakan kelas penuh semangat yang dibawakan oleh “Tuan Fukujiri”! Ruang kelas diguncang oleh episode mengejutkan yang muncul satu demi satu! Di akhir pelajaran, guru memberikan pesan penuh semangat yang memenuhi kelas dengan kegembiraan!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/88-77_s1_p370/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261226030700 +0000" stop="20261226085800 +0000" catchup-id="AFJf3Rv6kVRgwh">
-  <title>FINAL KEIJI MUTO 2023.2.21</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-Memperkenalkan “KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~” yang diadakan pada tanggal 21 Februari 2023!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261226031500 +0000" stop="20261226052000 +0000" catchup-id="8fwQdiBdHLidQb">
   <title>Solitary Gourmet S6 Episode 5-8 [gratis 1 minggu]</title>
@@ -8748,32 +8530,6 @@ Jangan lewatkan pertunjukan menakjubkan yang hanya berlangsung satu hari ini!
 Untuk lebih menikmati kontes lagu tahun ini, mari kita lihat kembali medley idola tahun lalu yang sukses besar!
 Semua penampilan artis tersedia gratis di ABEMA!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/351-9_s200_p1001/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261226085800 +0000" stop="20261226143000 +0000" catchup-id="9QBhGXc7sKXQtf">
-  <title>TUJUAN 2022.7.16</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-Cuplikan “STAR NAVIGATION 2022” yang tayang pada 8 Juni 2022 telah dirilis!
-
-Pertandingan 10 Kejuaraan Kelas Berat GHC &lt;Juara&gt; Satoshi Kojima VS Kenoh &lt;Challenger&gt;
-
-Pertandingan 9 Kejuaraan Kelas Berat GHC Jr. &lt;Juara&gt; HAYATA VS Yoki Yoshioka &lt;Challenger&gt;
-
-Pertandingan 8 Pertandingan Kejuaraan Tim Tag GHC Masa Kitamiya &amp; Aiki Inamura VS Hideki Suzuki &amp; Timothy Thatcher
-
-Pertandingan 7 Keiji Muto VS Kaito Kiyomiya
-
-Pertandingan 6 Go Shiozaki &amp; Takashi Sugiura &amp; Kazuyuki Fujita VS Masakatsu Funaki &amp; Katsuhiko Nakajima &amp; Manabu Seiya
-
-Cocokkan 5 Rob Van Dam &amp; Masato Tanaka VS NOSAWA Nongai &amp; Mantra Gila
-
-Cocokkan 4 Ninja Mac VS Dante Leon
-
-Pertandingan ke-3 Yoshinari Ogawa &amp; Yuya Susumu VS Eita &amp; Kotaro Suzuki
-
-Cocokkan 2 Sakuraba &amp; Mochizuki &amp; Taniguchi &amp; Inaba &amp; Okada VS Hiho de Dr. Wagner Jr. &amp; Rene Dupri &amp; Simon Gotch &amp; Stallion Rogers &amp; Anthony Green
-
-Pertandingan pertama Daisuke Harada &amp; Atsushi Kotoge &amp; YO-HEY &amp; Extreme Tiger VS Shuji Kondo &amp; Tadasuke &amp; Hajime Ohara &amp; Hi69</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s130_p5/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261226090000 +0000" stop="20261226094000 +0000" catchup-id="9QBhH7xcp55ES3">
   <title>Rose Walk #8 Edisi Makoto Shinryu</title>
@@ -9565,12 +9321,6 @@ Berdasarkan konsep tersebut, program ramalan cuaca ini menyiarkan informasi cuac
   <desc>Ceritanya tentang Ikkyu, yang dihukum karena meniup lampu di depan Buddha suci dengan nafasnya, dan menggunakan pukulan untuk mengalahkan pendeta tersebut. Ada juga cerita tentang Pak Ikkyu yang berusaha mengantarkan obat kepada Ibunda di tengah hujan salju lebat.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p8/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261226143000 +0000" stop="20261226202000 +0000" catchup-id="9QBhJe5BRJoou1">
-  <title>FINAL KEIJI MUTO 2023.2.21</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-Memperkenalkan “KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~” yang diadakan pada tanggal 21 Februari 2023!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
-</programme>
 <programme channel="late-night-anime" start="20261226143000 +0000" stop="20261227023000 +0000" catchup-id="8frzNVEuu6haDM">
   <title>Tanzaburo Higashijima Ingin Menjadi Kamen Rider #1-24 [1 minggu video gratis]</title>
   <desc>Tanzaburo Higashijima, yang bercita-cita menjadi Kamen Rider, bekerja paruh waktu dan menghabiskan hidupnya berlatih di pegunungan untuk menjadi Kamen Rider.
@@ -10214,12 +9964,6 @@ Game yang dipilih dengan cermat oleh para profesional top yang telah memainkan b
 Anda dapat menonton secara tim, sehingga Anda dapat menikmati menonton di sela-sela atau menonton semuanya sekaligus.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s5_p100000/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261226202000 +0000" stop="20261226234500 +0000" catchup-id="9QBhGpECaR7ohh">
-  <title>Turnamen Gulat Pro Noah Yokohama Budokan 2026.3.8</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Turnamen Pro Wrestling Noah Yokohama Budokan” yang akan diadakan pada tanggal 8 Maret 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p1770020832/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261226203000 +0000" stop="20261226205500 +0000" catchup-id="AkdcixCBfiMWGP">
   <title>Selamat! Dojo komedi Hearts2Hearts debut Jepang #1 [Direkomendasikan]</title>
   <desc>Hearts2Hearts, girl grup beranggotakan 8 orang milik SM Entertainment, akan mencoba yang terbaik di proyek variety Jepang untuk memperingati debut mereka di Jepang!
@@ -10695,12 +10439,6 @@ Yuki Kasahara vs Tenshin Nasukawa</desc>
   <desc>Momo diminta oleh Café Inko untuk membantu mempromosikan tokonya! Aku memikirkannya dengan Takeshi dan Yurugen, tapi semua orang begitu bebas sehingga aku tidak bisa menyatukannya.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-683_s1_p1/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261226234500 +0000" stop="20261227000800 +0000" catchup-id="9QBhEhJkiPrfHZ">
-  <title>Peserta MALAM “THE NEW YEAR”.</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Turnamen Hall Pro Wrestling Noah Korakuen” yang akan diadakan pada 11 Januari 2026 akan disiarkan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p134/thumb001.png" />
-</programme>
 <programme channel="njpw" start="20261226234500 +0000" stop="20261227034500 +0000" catchup-id="AFJf42ux2J7h5R">
   <title>G1 KLIMAX 36 2026.8.16</title>
   <desc>Pertandingan pertama YOSHI-HASHI &amp; El Desperado &amp; Ryusuke Taguchi &amp; Yutora Yasuda vs Yujiro Takahashi &amp; DOUKI &amp; SHO &amp; Yoshinobu Kanemaru | 2026/8/16 G1 CLIMAX 36 Ryogoku Kokugikan, Tokyo</desc>
@@ -10748,42 +10486,6 @@ Kami menuju jauh ke dalam hutan dengan tujuan menaklukkan tiga spesies ikan yang
   <title>Saat Itu Saya Bereinkarnasi sebagai Slime #1-25 [video gratis 3 hari]</title>
   <desc>Pekerja kantoran Satoru Mikami ditikam hingga tewas oleh seorang pejalan kaki. Namun, saat Mikami sadar kembali, dia telah bereinkarnasi menjadi slime! Terlebih lagi, naga badai Veldora, yang disegel 300 tahun lalu, sedang berbicara kepadaku. Nasib slime Mikami adalah...!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/420-11_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261227000800 +0000" stop="20261227060500 +0000" catchup-id="9QBhE6fTjkgJTq">
-  <title>NUH “TAHUN BARU” 2022.1.1</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-&quot;ABEMA mempersembahkan NOAH &quot;THE NEW YEAR&quot; 2022&quot; yang tayang pada 1 Januari 2022 akan dirilis di ABEMA
-
-Acara Utama Kejuaraan Kelas Berat GHC
-Katsuhiko Nakajima vs Go Shiozaki
-
-Pertandingan 9 Kejuaraan Nasional GHC
-Kenoh vs Kaito Kiyomiya
-
-Pertandingan 8: Pertandingan tim tag 6 orang
-KENTA &amp; Kazushi Sakuraba &amp; Takashi Sugiura vs Aiki Inamura &amp; Daiki Inaba &amp; Masa Kitamiya
-
-Cocokkan 7 Kejuaraan Tag GHC
-Naomichi Marufuji &amp; Keiji Muto vs Shigeaki Mochizuki &amp; Masato Tanaka
-
-Pertandingan 6 Kejuaraan Kelas Berat Junior GHC
-HAYATA vs Yoshinari Ogawa
-
-Pertandingan tag pertandingan kelima
-Kendo Kashin &amp; Kazuyuki Fujita vs Ikuto Hidaka &amp; Masakatsu Funaki
-
-Pertandingan keempat pertandingan tim tag 8 orang
-Hajime Ohara &amp; Atsushi Kotoge &amp; Daisuke Harada &amp; Ultimo Dragon vs Kotaro Suzuki &amp; YO-HEY &amp; Eita &amp; NOSAWA Tidak ada pertanyaan
-
-Pertandingan tag pertandingan ketiga
-Shin Yuya &amp; Yoki Yoshioka vs Arekka &amp; Haou
-
-Pertandingan tim tag 6 orang pertandingan kedua
-Akitoshi Saito &amp; Mohamed Yone &amp; Raja Tunny vs Niou &amp; Tadasuke &amp; Manabu Seiya
-
-Pertandingan tag pertandingan pertama
-Kinya Okada &amp; Junta Miyawaki vs Yasutaka Yano &amp; Kaei Fujimura</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s10_p5/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261227001000 +0000" stop="20261227020500 +0000" catchup-id="9B9iFE41gGEM6w">
   <title>Buku Harian Bisnis CEO Magang #5</title>
@@ -11511,27 +11213,6 @@ Tim terkuat &quot;Avengers&quot; kembali berkumpul untuk menghadapi ancaman kepu
   <desc>Para siswa Kelas 5, Kelas 1, yang tidak memiliki rencana untuk liburan musim panas, pergi ke vila keluarga Onoe atas undangan mendesak dari Karen. Namun Koron dan teman-temannya merasa keasyikan berkemah kurang karena fasilitas yang terlalu banyak, sehingga mereka menuju ke tempat perkemahan terdekat. Sayangnya, topan akan datang. Karen yang ditinggal sendirian di vila menjadi khawatir dan pergi untuk memeriksa lokasi perkemahan, namun hampir tersesat.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-221_s1_p20/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261227060500 +0000" stop="20261227090000 +0000" catchup-id="9QBhJeMAp6Annb">
-  <title>TUJUAN Turnamen Nippon Budokan Bagian 2 2021.2.12</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-ABEMA akan merilis cuplikan &quot;ABEMA mempersembahkan DESTINATION 2021 ~BACK TO BUDOKAN~ Part 2&quot; yang diadakan pada tanggal 12 Februari 2021 di &quot;tempat suci&quot; Nippon Budokan, yang kembali setelah sekitar 11 tahun!
-
-Pertandingan Kejuaraan Kelas Berat GHC Acara Utama
-Go Shiozaki vs Keiji Muto
-
-Pertandingan Kejuaraan Nasional GHC Semifinal
-Kenoh vs Masakatsu Funaki
-
-Game 7 GENERASI NOAH
-Masamichi Marufuji &amp; Jun Akiyama vs Kaito Kiyomiya &amp; Aiki Inamura
-
-Pertandingan 6 Pertandingan Kejuaraan Kelas Berat Junior GHC
-Daisuke Harada vs Yoki Yoshioka
-
-Cocokkan 5 Pertandingan Kejuaraan Tim Tag Kelas Berat Junior GHC
-Yoshinari Ogawa &amp; HAYATA vs Kotaro Suzuki &amp; Ikuto Hidaka</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-6_s30_p5/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261227061500 +0000" stop="20261227075500 +0000" catchup-id="8xENhg6eXwJyCT">
   <title>Tiga Kali Makan Edisi Jeongseon (Cheongseon) #5</title>
   <desc>Di hari kedua bersama Ji Sung, pria sempurna yang menyapu, memoles, dan mengepel bangku diuji. Akankah Ji Sung yang menginginkan adik seperti Tae Kyung mampu memenangkan hati Tae Kyung yang direnggut oleh Shin Hye? Selain itu, kali ini para hewan akan mendapat teman baru. Siapa sajakah teman baru yang mengikuti Minky, keluarga Jackson, dan grup ayam? Musim panas di Jeongseon dimulai lebih awal dari biasanya, dan keempatnya pergi ke lembah, namun bahkan air di lembah tidak dapat membuat mereka tetap hangat. Membuat es serut dari es di lemari es, ``Raja Roti Soginy&#x27;&#x27; mencoba membuat roti untuk kedua kalinya.</desc>
@@ -11880,42 +11561,6 @@ Apa yang dia lihat di matanya adalah ayahnya, Shoichi, yang sangat aktif di duni
 Masa lalu yang ditinggalkan, kehidupan sehari-hari yang tidak terpenuhi, dan kebencian yang semakin besar...
 Ketika Asuka mencapai batas emosinya yang tak terkendali, ia mengambil tindakan yang mengejutkan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2038_s1_p11/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261227090000 +0000" stop="20261227145500 +0000" catchup-id="9QBhEhUG5CZ6bh">
-  <title>NUH “TAHUN BARU” 2022.1.1</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-&quot;ABEMA mempersembahkan NOAH &quot;THE NEW YEAR&quot; 2022&quot; yang tayang pada 1 Januari 2022 akan dirilis di ABEMA
-
-Acara Utama Kejuaraan Kelas Berat GHC
-Katsuhiko Nakajima vs Go Shiozaki
-
-Pertandingan 9 Kejuaraan Nasional GHC
-Kenoh vs Kaito Kiyomiya
-
-Pertandingan 8: Pertandingan tim tag 6 orang
-KENTA &amp; Kazushi Sakuraba &amp; Takashi Sugiura vs Aiki Inamura &amp; Daiki Inaba &amp; Masa Kitamiya
-
-Cocokkan 7 Kejuaraan Tag GHC
-Naomichi Marufuji &amp; Keiji Muto vs Shigeaki Mochizuki &amp; Masato Tanaka
-
-Pertandingan 6 Kejuaraan Kelas Berat Junior GHC
-HAYATA vs Yoshinari Ogawa
-
-Pertandingan tag pertandingan kelima
-Kendo Kashin &amp; Kazuyuki Fujita vs Ikuto Hidaka &amp; Masakatsu Funaki
-
-Pertandingan keempat pertandingan tim tag 8 orang
-Hajime Ohara &amp; Atsushi Kotoge &amp; Daisuke Harada &amp; Ultimo Dragon vs Kotaro Suzuki &amp; YO-HEY &amp; Eita &amp; NOSAWA Tidak ada pertanyaan
-
-Pertandingan tag pertandingan ketiga
-Shin Yuya &amp; Yoki Yoshioka vs Arekka &amp; Haou
-
-Pertandingan tim tag 6 orang pertandingan kedua
-Akitoshi Saito &amp; Mohamed Yone &amp; Raja Tunny vs Niou &amp; Tadasuke &amp; Manabu Seiya
-
-Pertandingan tag pertandingan pertama
-Kinya Okada &amp; Junta Miyawaki vs Yasutaka Yano &amp; Kaei Fujimura</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s10_p5/thumb001.png" />
 </programme>
 <programme channel="world-sports" start="20261227090500 +0000" stop="20261227095500 +0000" catchup-id="8conLsinU6YY4o">
   <title>#1: Mentalitas pemenang</title>
@@ -12818,42 +12463,6 @@ Sejarah agen yang telah diwariskan sejak zaman kuno dimulai seperti ini.
   <desc>Koyomi kembali dari selisih waktu dengan Shinobu. Dia pulang dari Kuil Kitahiraja bersama Mayoi Hachikuji dan mengembalikan ranselnya padanya. Namun, segera setelah itu, keduanya diserang oleh “Kurayami” yang tidak diketahui.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p17/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261227145500 +0000" stop="20261227205000 +0000" catchup-id="9QBhGpJjLa6z2B">
-  <title>NUH “TAHUN BARU” 2022.1.1</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-&quot;ABEMA mempersembahkan NOAH &quot;THE NEW YEAR&quot; 2022&quot; yang tayang pada 1 Januari 2022 akan dirilis di ABEMA
-
-Acara Utama Kejuaraan Kelas Berat GHC
-Katsuhiko Nakajima vs Go Shiozaki
-
-Pertandingan 9 Kejuaraan Nasional GHC
-Kenoh vs Kaito Kiyomiya
-
-Pertandingan 8: Pertandingan tim tag 6 orang
-KENTA &amp; Kazushi Sakuraba &amp; Takashi Sugiura vs Aiki Inamura &amp; Daiki Inaba &amp; Masa Kitamiya
-
-Cocokkan 7 Kejuaraan Tag GHC
-Naomichi Marufuji &amp; Keiji Muto vs Shigeaki Mochizuki &amp; Masato Tanaka
-
-Pertandingan 6 Kejuaraan Kelas Berat Junior GHC
-HAYATA vs Yoshinari Ogawa
-
-Pertandingan tag pertandingan kelima
-Kendo Kashin &amp; Kazuyuki Fujita vs Ikuto Hidaka &amp; Masakatsu Funaki
-
-Pertandingan keempat pertandingan tim tag 8 orang
-Hajime Ohara &amp; Atsushi Kotoge &amp; Daisuke Harada &amp; Ultimo Dragon vs Kotaro Suzuki &amp; YO-HEY &amp; Eita &amp; NOSAWA Tidak ada pertanyaan
-
-Pertandingan tag pertandingan ketiga
-Shin Yuya &amp; Yoki Yoshioka vs Arekka &amp; Haou
-
-Pertandingan tim tag 6 orang pertandingan kedua
-Akitoshi Saito &amp; Mohamed Yone &amp; Raja Tunny vs Niou &amp; Tadasuke &amp; Manabu Seiya
-
-Pertandingan tag pertandingan pertama
-Kinya Okada &amp; Junta Miyawaki vs Yasutaka Yano &amp; Kaei Fujimura</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s10_p5/thumb001.png" />
-</programme>
 <programme channel="abema-anime" start="20261227150000 +0000" stop="20261227153000 +0000" catchup-id="9Lvi9bcfvfc3My">
   <title>Pak Sato, yang bisa menangani garam, hanya manis bagiku #12 [Episode terbaru]</title>
   <desc>Pekerjaan paruh waktu terakhir Koharu adalah di Cafe Tutuji, tempat Souta bekerja. Koharu bekerja sangat keras, tapi setelah kejadian di rumah hantu, dia hanya mampu menghadapi Souta. Apa niat sebenarnya Koharu? Hari festival musim panas semakin dekat bagi keduanya, yang masih memiliki perasaan yang bertentangan.</desc>
@@ -13685,12 +13294,6 @@ Selanjutnya, ``Saimon-gumi&#x27;&#x27; yang dipimpin oleh Dosan Saimon (Shinzo H
   <desc>Hal pertama yang ada dalam daftar keinginan dewasa Won Hee adalah pergi keluar untuk minum. Bersama dengan entertainer Lee Eun Ji, yang tampil sebagai tamu untuk pertama kalinya, Won Hee menikmati minuman dari pesta pertama hingga pesta kedua, dan menikmati pesta minum pertamanya! Won Hee mempelajari segalanya mulai dari mengetahui seberapa banyak dia minum hingga cara minum alkohol dan etika kepada atasannya. Selanjutnya, Eunji, yang juga senior di variety show, mengajarinya rahasia sukses di acara tersebut, dan keduanya berbicara secara harmonis dan sebelum mereka menyadarinya, itu berkembang menjadi cerita tentang cinta pertama!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-82_s1_p1/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261227205000 +0000" stop="20261227215700 +0000" catchup-id="9QBhGDzrKXpVDZ">
-  <title>Peserta MALAM “THE NEW YEAR”.</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“NOAH Nippon Budokan” yang akan diadakan pada tanggal 1 Januari 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p106/thumb001.png" />
-</programme>
 <programme channel="asia-historical" start="20261227205500 +0000" stop="20261227213500 +0000" catchup-id="A5XgVZPz71saj9">
   <title>Bunga Kacang Hijau Episode 1 [Rekomendasi Hari Ini!] ]</title>
   <desc>Baek Man-deuk adalah pejabat tidak bermoral yang bekerja dengan gubernur daerah untuk mengeksploitasi rakyat. Putranya I-geng, yang lahir dari seorang pelayan, membantu memungut pajak, dan putra istri sahnya, I-hyeon, bersiap untuk mengikuti ujian kekaisaran. Kemudian Jeon Bong-joon, seorang penganut Donghak, berencana mengambil tindakan untuk memberantas korupsi.</desc>
@@ -13827,12 +13430,6 @@ Apakah dia akan menerima konsep yang benar-benar berbeda dan terlahir kembali, a
   <title>Secret Women Episode 1 [Pilihan Teratas Hari Ini! ]</title>
   <desc>Suatu malam, ketika para ibu yang ingin sekali ujian masuk anaknya sedang berpesta, seorang wanita terjatuh ke dalam kolam. Mengambang di permukaan air yang berlumuran darah adalah perawat ujian masuk Min-joon. Ibu Min-joon, termasuk ibunya Yoon-jin, ditanyai.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-48_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261227215700 +0000" stop="20261228011500 +0000" catchup-id="9QBhEh7P3gsNzb">
-  <title>Turnamen Pro Wrestling Noah Nagoya Kinjo Pier Arena 2026.4.12</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Turnamen Pro Wrestling Noah Nagoya Kinjofuto Arena” yang diadakan pada 12 April 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202604_p1772526908/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20261227220000 +0000" stop="20261227224000 +0000" catchup-id="9xmek4X84yxTtK">
   <title>Crayon Shin-chan #1196-1199 [Video gratis selama 1 minggu]</title>
@@ -14377,12 +13974,6 @@ Ejaan nama ``Book of Friends&#x27;&#x27; yang ada di antara barang-barang Reiko 
 Ketika Kosuke Sagara (Kazuki Sawamura), yang pergi ke Bhutan untuk membantu membuka klinik, kembali ke Jepang, Rumah Sakit Umum Dojo mengalami kekacauan di tangan Direktur ``Arata&#x27;&#x27; Moriyama dan konsultan manajemen licik Keisuke Saruwatari (Toru Tezuka) yang dia bawa. Pada pertemuan Asosiasi Direktur Rumah Sakit Kanto, Moriyama diejek oleh Hidehiko Banzai (Renji Ishibashi) dan direktur rumah sakit lainnya, dan berusaha mati-matian untuk menebus kesalahannya. Dia mengabaikan suara staf dan mencoba lepas kendali ke arah yang aneh...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-116_s1_p30/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261228011500 +0000" stop="20261228023700 +0000" catchup-id="9QBhFJdVG2o3Ef">
-  <title>Peserta MALAM “THE NEW YEAR”.</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Turnamen Pro Wrestling Noah Yokohama Budokan” yang akan diadakan pada tanggal 8 Maret 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p106/thumb001.png" />
-</programme>
 <programme channel="asia-drama-2" start="20261228012000 +0000" stop="20261228021000 +0000" catchup-id="9B9iKTYXbPt12o">
   <title>Pacar Misterius Episode 3 [Pemeran oleh Joo Won]</title>
   <desc>Kyung-woo, yang menjadi mentor Motoko, terkejut saat dia bertemu kembali dengan kakak perempuan Motoko dan putri Hae-myeong. Sementara itu, saat raja mengkhawatirkan rumor buruk tentang putrinya Hae-myeong, dia menyaksikan putrinya memanjat tembok istana kerajaan. Hae-myeong dihukum. Namun, Hae-myeong, yang tidak bisa menyerah pada cincin itu, menyelinap keluar dari istana kerajaan dan menyelinap ke pegadaian yang dikelola oleh rentenir yang tidak bermoral bersama Kyung-woo. Hae-myeong yang memiliki rasa keadilan yang kuat membuat keributan di sana.</desc>
@@ -14573,45 +14164,6 @@ Suatu hari, dia bertemu dengan seorang sarjana misterius bernama Hubert. Hubert 
   <title>Wakako Sake S6 Episode 11-12 [gratis 1 minggu]</title>
   <desc>Saya datang ke Wakako pada hari libur untuk mengunjungi pabrik bir COEDO. Setelah berkeliling pabrik sambil mendengarkan penjelasan guru, tibalah waktunya mencicipi yang telah lama ditunggu-tunggu. Namun, sebelum itu, ada kuis, dan Wakako lulus dengan nilai sempurna dan menikmati bir yang baru diseduh.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s6_p11/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261228023700 +0000" stop="20261228075700 +0000" catchup-id="9QBhGDpScUUuhR">
-  <title>NUH “TAHUN BARU” 2023.1.1</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-Tayangan &quot;ABEMA mempersembahkan NOAH &quot;THE NEW YEAR&quot; 2023&quot; yang tayang pada 1 Januari 2023 telah dirilis!
-
-Cocokkan 11 Pertandingan Tunggal Spesial
-Muta Hebat vs SHINSUKE NAKAMURA
-
-Cocokkan 10 Pertandingan Kejuaraan Kelas Berat GHC
-Kaito Kiyomiya vs Kenoh
-
-Pertandingan 9 Kejuaraan Tim Tag Kelas Berat Junior GHC
-YO-HEY&amp;Kzy vs Yoshinari Ogawa&amp;Eita
-
-Cocokkan 8 Pertandingan Kejuaraan Tag GHC
-Takashi Sugiura &amp; Satoshi Kojima vs Naomichi Marufuji &amp; KENTA
-
-Pertandingan 7 Kejuaraan Kelas Berat Junior GHC
-AMAKUSA vs Junta Miyawaki
-
-Pertandingan 6 Pertandingan Tunggal
-Timotius Thatcher vs Jack Morris
-
-Cocokkan 5 pertandingan tag 8 orang
-Masakatsu Funaki &amp; Katsuhiko Nakajima &amp; Manabu Seiya &amp; Hajime Ohara vs Hiroshi Hase &amp; Kazuyuki Fujita &amp; Kashin Kendo &amp; NOSAWA Rokugai
-
-Cocokkan 4 pertandingan tim tag 6 orang
-Ijo de Dr. Wagner Jr. &amp; Atsushi Kotoge &amp; Yoki Yoshioka vs Masaaki Mochizuki &amp; Susumu Mochizuki &amp; Mochizuki Jr.
-
-Pertandingan 3: Pertandingan tim tag 6 orang
-Ninja Mac &amp; Dante Leon &amp; Alejandro vs Shuji Kondo &amp; Tadasuke &amp; Hi69
-
-Pertandingan kedua pertandingan tag 6 orang
-Masa Kitamiya &amp; Daiki Inaba &amp; Aiki Inamura vs Mohamed Yone &amp; Akitoshi Saito &amp; Shuhei Taniguchi
-
-Pertandingan tunggal pertandingan pertama
-Yasutaka Yano vs Daiji Ozawa</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20261228025000 +0000" stop="20261228060500 +0000" catchup-id="9B9jf4ve3wpsAw">
   <title>Angka - Bill Forest Watchers - Episode 3-7</title>
@@ -15314,36 +14866,6 @@ Morimoto (Kei Tanaka), seorang ahli bedah baru, tidak bisa menyembunyikan keterk
   <title>Pocket Monsters the Movie: Mewtwo Strikes Back [video gratis 1 minggu]</title>
   <desc>Saat Satoshi dan teman-temannya melanjutkan perjalanan, sebuah undangan datang. Namun, itu adalah jebakan Mewtwo. Tanpa menyadarinya, Satoshi dan teman-temannya menyeberangi lautan yang bergejolak dan menuju sebuah pulau. Yang menunggu mereka di sana adalah Mewtwo, Pokemon terkuat yang telah menciptakan Pokemon yang lebih kuat dari aslinya dan merencanakan serangan balik terhadap manusia.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-8_s2_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261228075700 +0000" stop="20261228144000 +0000" catchup-id="9QBhE5vEjN3qou">
-  <title>NUH “TAHUN BARU” 2024.1.2</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-ABEMA akan merilis cuplikan &quot;ABEMA mempersembahkan NOAH &quot;THE NEW YEAR&quot; 2024&quot; yang akan diadakan pada tanggal 2 Januari 2024!
-
-Pertandingan 6 Debut Gulat Pro Yuruka Sasaki
-Takashi Sugiura vs Yuruka Sasaki
-
-Game 5 Kedatangan Gureito Sakuya
-Sakuya Gureito &amp; Nagisa Nozaki vs Haruka Umesaki &amp; Miyuki Takase
-
-Pertandingan 4 NOAH vs NJPW
-Go Shiozaki vs Satoshi Kojima
-
-Pertandingan 3 NOAH vs NJPW
-Masa Kitamiya vs Tomohiro Ishii
-
-Game 2 Sensasi Internasional
-Jake Lee &amp; Jack Morris &amp; Anthony Green vs. Hijo de Dr. Wagner Jr. &amp; Vinnie Massaro &amp; Titus Alexander
-
-Pertandingan 1 Pertandingan 3WAY Kejuaraan Tim Tag Kelas Berat Junior GHC
-Dragon Bane &amp; Serigala Alfa vs YO-HEY &amp; Tadasuke vs Ninja Mack &amp; Alejandro
-
-Pertandingan gelap pertandingan ke-2
-Mohamed Yone &amp; Atsushi Kotoge &amp; Mantra Gila &amp; TERRY YAKI vs Akitoshi Saito &amp; Hajime Ohara &amp; Hi69 &amp; Kaei Fujimura
-
-Pertandingan gelap pertandingan pertama
-Daiji Ozawa vs Yu Owada</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s10_p5/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20261228080000 +0000" stop="20261228090000 +0000" catchup-id="A24rwvRG9NNc4F">
   <title>ABEMA NEWS Berita Terkini &amp; Informasi Hiburan</title>
@@ -16391,45 +15913,6 @@ Tadano, yang mendapat perintah khusus dari Ketua Kurokawa (Tatsuo Umemiya), mend
   <desc>Serangkaian pembunuhan yang tidak diketahui penyebabnya menimbulkan kegemparan di dunia, namun itu adalah ulah orang-orang yang mengakses situs Sundong. Ketua Tim Jeon juga dimanipulasi oleh Seung-dong untuk mencoba membunuh Dae-hyeob, namun akhirnya membunuh Ketua Choi karena kesalahan. Selain itu, memanfaatkan kesedihan karena tidak diterima oleh Dae-hyeob, hati Jae-young dikendalikan oleh Seung-dong, dan dia mencoba menjerat Dae-hyeob.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-154_s1_p13/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261228144000 +0000" stop="20261228200000 +0000" catchup-id="9QBhFKDswieFwu">
-  <title>NUH “TAHUN BARU” 2023.1.1</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-Tayangan &quot;ABEMA mempersembahkan NOAH &quot;THE NEW YEAR&quot; 2023&quot; yang tayang pada 1 Januari 2023 telah dirilis!
-
-Cocokkan 11 Pertandingan Tunggal Spesial
-Muta Hebat vs SHINSUKE NAKAMURA
-
-Cocokkan 10 Pertandingan Kejuaraan Kelas Berat GHC
-Kaito Kiyomiya vs Kenoh
-
-Pertandingan 9 Kejuaraan Tim Tag Kelas Berat Junior GHC
-YO-HEY&amp;Kzy vs Yoshinari Ogawa&amp;Eita
-
-Cocokkan 8 Pertandingan Kejuaraan Tag GHC
-Takashi Sugiura &amp; Satoshi Kojima vs Naomichi Marufuji &amp; KENTA
-
-Pertandingan 7 Kejuaraan Kelas Berat Junior GHC
-AMAKUSA vs Junta Miyawaki
-
-Pertandingan 6 Pertandingan Tunggal
-Timotius Thatcher vs Jack Morris
-
-Cocokkan 5 pertandingan tag 8 orang
-Masakatsu Funaki &amp; Katsuhiko Nakajima &amp; Manabu Seiya &amp; Hajime Ohara vs Hiroshi Hase &amp; Kazuyuki Fujita &amp; Kashin Kendo &amp; NOSAWA Rokugai
-
-Cocokkan 4 pertandingan tim tag 6 orang
-Ijo de Dr. Wagner Jr. &amp; Atsushi Kotoge &amp; Yoki Yoshioka vs Masaaki Mochizuki &amp; Susumu Mochizuki &amp; Mochizuki Jr.
-
-Pertandingan 3: Pertandingan tim tag 6 orang
-Ninja Mac &amp; Dante Leon &amp; Alejandro vs Shuji Kondo &amp; Tadasuke &amp; Hi69
-
-Pertandingan kedua pertandingan tag 6 orang
-Masa Kitamiya &amp; Daiki Inaba &amp; Aiki Inamura vs Mohamed Yone &amp; Akitoshi Saito &amp; Shuhei Taniguchi
-
-Pertandingan tunggal pertandingan pertama
-Yasutaka Yano vs Daiji Ozawa</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
-</programme>
 <programme channel="special-plus-2" start="20261228144500 +0000" stop="20261228174000 +0000" catchup-id="9xmejknE9Kh3CT">
   <title>RAPSTAR 2026 #9~11</title>
   <desc>&quot;RAPSTAR 2026&quot; adalah proyek audisi untuk menemukan rapper generasi berikutnya. 
@@ -17078,12 +16561,6 @@ Iwasaki akan mendarat di Tsushima untuk pertama kalinya. Hanya ada sedikit infor
   <desc>Kami akan mengirimkan Anda video konferensi pers segera setelah tersedia.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47926/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261228200000 +0000" stop="20261228215000 +0000" catchup-id="9QBhFuiEqvw3Ys">
-  <title>Peserta MALAM “THE NEW YEAR”.</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Turnamen Hall Pro Wrestling Noah Korakuen” yang akan diadakan pada tanggal 5 Mei 2026 akan disiarkan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202605_p108/thumb001.png" />
-</programme>
 <programme channel="dailylife-anime" start="20261228200000 +0000" stop="20261229020000 +0000" catchup-id="9xmemHMohhEtyV">
   <title>PERMAINAN BARU! #1~12 [video gratis selama 2 minggu]</title>
   <desc>Setelah lulus SMA, Aoba Suzukaze mendapat pekerjaan di Eagle Jump, perusahaan game yang memproduksi game Fairies Story, yang menjadi obsesinya sejak kecil. Aoba yang sedang merayakan hari pertamanya sebagai karyawan baru datang bekerja di Eagle Jump sambil tersentak oleh padatnya kereta pagi. Aoba tiba di depan perusahaan, namun ragu untuk melangkah maju, bertanya-tanya apakah boleh masuk ke dalam saja. Pada saat itu, Rin Toyama, salah satu karyawan senior yang datang untuk bekerja, memanggil Aoba, dan dia dipandu dengan aman ke dalam Eagle Jump, tapi...</desc>
@@ -17274,12 +16751,6 @@ Apa yang dipikirkan para member ketika mendengarkan lagu mereka sebagai idola al
   <title>Ketika seorang pria menyukai Episode 1</title>
   <desc>Tae-san datang ke toko buku yang dijalankan oleh ayah Mi-do, Kyung-wook, untuk menagih hutang. Khawatir tentang kembalinya putrinya, Kyung-wook sangat mendesak dia untuk membayarnya kembali dalam beberapa hari. Saat itu, Mi-do sedang mengantri untuk menerima jatah beras, namun kebetulan dia bertemu Jae-hee dan memintanya untuk membawakan beras untuknya. Pada hari pelunasan, Tae-san mengunjungi Kyung-wook yang telah mencoba bunuh diri, dan mendapati dirinya mengulangi masa lalunya dalam perlawanan Mi-do. Mi-do menyarankan agar dia membeli dirinya sendiri dengan imbalan pembayaran kembali, namun pertimbangan Tae-san memberinya harapan baru.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-302_s1_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261228215000 +0000" stop="20261229014500 +0000" catchup-id="9QBhE6FgcCypFh">
-  <title>Turnamen Gulat Pro Noah Intex Osaka 2026.7.18</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Pro Wrestling Noah di ABEMA Intex Osaka Tournament” yang diadakan pada tanggal 18 Juli 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p1780135272/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20261228215000 +0000" stop="20261229040000 +0000" catchup-id="9xmemGvKWa1kfh">
   <title>K-1 WORLD MAX 2026 Bagian 2 9.12</title>
@@ -17904,12 +17375,6 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=2</de
   <desc>Jeonghan Joshua tampil dengan gaya denim yang menyegarkan! Kami punya banyak cerita tentang satu sama lain karena kami adalah teman baik. MC Doyoung bingung dengan klaim mereka yang bertentangan! Ada juga banyak cerita di balik layar tentang Sebuchi!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-51_s1_p6/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261229014500 +0000" stop="20261229021700 +0000" catchup-id="9QBhGWc2ECeRFV">
-  <title>Peserta MALAM “THE NEW YEAR”.</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-&quot;LINE Yahoo mempersembahkan N-1 VICTORY 2026&quot; yang akan diadakan di Korakuen Hall pada 12 September 2026 akan disiarkan langsung di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202609_p106/thumb001.png" />
-</programme>
 <programme channel="abema-news" start="20261229020000 +0000" stop="20261229023000 +0000" catchup-id="9LvhWvwEg3DtF9">
   <title>Telementary Kaiten JK Saya akan memberitahu Anda</title>
   <desc>Upacara peringatan bagi korban perang diadakan setiap bulan November di Otsushima, Kota Shunan, Prefektur Yamaguchi, di mana pangkalan pelatihan torpedo manusia Kaiten berada pada akhir Perang Pasifik.
@@ -17976,36 +17441,6 @@ Shimasa Mabuk vs Ratu Okamoto</desc>
   <title>Skeleton Knight, Sekarang Menuju Dunia Lain II #1-12 [1 minggu video gratis]</title>
   <desc>Ark melanjutkan perjalanannya dengan prajurit elf Arian, ninja beastkin Chiyome, dan monster roh Ponta, menuju Pegunungan Naga Angin, tempat mata air pemecah kutukan dikatakan berada. Tidak dapat meninggalkan mereka yang berada dalam kesulitan sendirian, dia terus membantu orang-orang dan datang ke desa yang jauh dari tujuannya, Pegunungan Furyu. Lalu, saat semua warga desa itu melihat Ark dan yang lainnya, mereka semua ketakutan dan lari.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/54-69_s2_p1/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261229021700 +0000" stop="20261229090100 +0000" catchup-id="9QBhGWj1FtvHVq">
-  <title>NUH “TAHUN BARU” 2024.1.2</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-ABEMA akan merilis cuplikan &quot;ABEMA mempersembahkan NOAH &quot;THE NEW YEAR&quot; 2024&quot; yang akan diadakan pada tanggal 2 Januari 2024!
-
-Pertandingan 6 Debut Gulat Pro Yuruka Sasaki
-Takashi Sugiura vs Yuruka Sasaki
-
-Game 5 Kedatangan Gureito Sakuya
-Sakuya Gureito &amp; Nagisa Nozaki vs Haruka Umesaki &amp; Miyuki Takase
-
-Pertandingan 4 NOAH vs NJPW
-Go Shiozaki vs Satoshi Kojima
-
-Pertandingan 3 NOAH vs NJPW
-Masa Kitamiya vs Tomohiro Ishii
-
-Game 2 Sensasi Internasional
-Jake Lee &amp; Jack Morris &amp; Anthony Green vs. Hijo de Dr. Wagner Jr. &amp; Vinnie Massaro &amp; Titus Alexander
-
-Pertandingan 1 Pertandingan 3WAY Kejuaraan Tim Tag Kelas Berat Junior GHC
-Dragon Bane &amp; Serigala Alfa vs YO-HEY &amp; Tadasuke vs Ninja Mack &amp; Alejandro
-
-Pertandingan gelap pertandingan ke-2
-Mohamed Yone &amp; Atsushi Kotoge &amp; Mantra Gila &amp; TERRY YAKI vs Akitoshi Saito &amp; Hajime Ohara &amp; Hi69 &amp; Kaei Fujimura
-
-Pertandingan gelap pertandingan pertama
-Daiji Ozawa vs Yu Owada</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s10_p5/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261229022000 +0000" stop="20261229025000 +0000" catchup-id="9HhvGJzmYQck1m">
   <title>Shiny Starry Sky Camp [Video Gratis selama 1 Minggu]</title>
@@ -19045,45 +18480,6 @@ https://www.winticket.jp/keirin/takeo/racecard/2026122884/races?index=2</desc>
   <desc>Vero, bunglon pembohong yang menjadi sasaran anak kuda nil kerdil, adalah pembohong mengerikan yang membuat marah semua orang. Leo mencoba menyembuhkan penyakit pembohongnya, namun akhirnya tertipu oleh kebohongan Vero dan marah. Setelah mengusir Vero dari hutan, Leo mengetahui bahwa Vero akan bunuh diri karena putus asa, jadi dia bergegas mengejar Vero.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/815-6_s1_p27/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261229090100 +0000" stop="20261229142100 +0000" catchup-id="9QBhEhYp5LPQVD">
-  <title>NUH “TAHUN BARU” 2023.1.1</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-Tayangan &quot;ABEMA mempersembahkan NOAH &quot;THE NEW YEAR&quot; 2023&quot; yang tayang pada 1 Januari 2023 telah dirilis!
-
-Cocokkan 11 Pertandingan Tunggal Spesial
-Muta Hebat vs SHINSUKE NAKAMURA
-
-Cocokkan 10 Pertandingan Kejuaraan Kelas Berat GHC
-Kaito Kiyomiya vs Kenoh
-
-Pertandingan 9 Kejuaraan Tim Tag Kelas Berat Junior GHC
-YO-HEY&amp;Kzy vs Yoshinari Ogawa&amp;Eita
-
-Cocokkan 8 Pertandingan Kejuaraan Tag GHC
-Takashi Sugiura &amp; Satoshi Kojima vs Naomichi Marufuji &amp; KENTA
-
-Pertandingan 7 Kejuaraan Kelas Berat Junior GHC
-AMAKUSA vs Junta Miyawaki
-
-Pertandingan 6 Pertandingan Tunggal
-Timotius Thatcher vs Jack Morris
-
-Cocokkan 5 pertandingan tag 8 orang
-Masakatsu Funaki &amp; Katsuhiko Nakajima &amp; Manabu Seiya &amp; Hajime Ohara vs Hiroshi Hase &amp; Kazuyuki Fujita &amp; Kashin Kendo &amp; NOSAWA Rokugai
-
-Cocokkan 4 pertandingan tim tag 6 orang
-Ijo de Dr. Wagner Jr. &amp; Atsushi Kotoge &amp; Yoki Yoshioka vs Masaaki Mochizuki &amp; Susumu Mochizuki &amp; Mochizuki Jr.
-
-Pertandingan 3: Pertandingan tim tag 6 orang
-Ninja Mac &amp; Dante Leon &amp; Alejandro vs Shuji Kondo &amp; Tadasuke &amp; Hi69
-
-Pertandingan kedua pertandingan tag 6 orang
-Masa Kitamiya &amp; Daiki Inaba &amp; Aiki Inamura vs Mohamed Yone &amp; Akitoshi Saito &amp; Shuhei Taniguchi
-
-Pertandingan tunggal pertandingan pertama
-Yasutaka Yano vs Daiji Ozawa</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261229090500 +0000" stop="20261229093500 +0000" catchup-id="9xmeiEkfzjRQN3">
   <title>Lagu stand idola #6</title>
   <desc>AND2BLE, grup beranggotakan lima orang yang baru saja debut, telah hadir. Leader Hao, Ricky, Gyubin, dan Eugene telah aktif sebagai anggota ZEROBASEONE, dan Seung-eon telah aktif dengan EVNNE selama sekitar tiga tahun dan telah memperoleh pengalaman, sehingga mereka menunjukkan aura dan stabilitas yang tidak seperti pendatang baru. Selain itu, anggota termuda, Eugene, bertugas dengan tenang memimpin acara sebagai manajer ``Kiokan Kayo&#x27;&#x27; untuk pertama kalinya setelah sekian lama. Melalui diskusi dan kuis, Anda dapat mengenal mereka secara mendalam, mendengarkan lagu live mereka, dan semakin jatuh cinta kepada mereka!</desc>
@@ -19884,36 +19280,6 @@ Tiba-tiba, pasukan monyet misterius muncul di tempat tersebut, dan dalam sekejap
 Namun, Shinnosuke mengingat eksploitasi Action Kamen, dan mengumpulkan keberaniannya untuk mencari orang dewasa bersama Tim Pertahanan Kasukabe, yang meliputi Kazama-kun, Nene-chan, Masao-kun, dan Bo-chan. Mereka mendarat di pulau itu, tetapi sekeras apa pun mereka berusaha, mereka tidak dapat menemukan orang dewasa. Kemudian, pasukan monyet yang dipimpin oleh raja berambut Afro yang funky muncul lagi, dan kali ini semua orang diculik. Pada akhirnya hanya Shinnosuke dan Himawari yang tersisa.
 Sekarang saya bingung, apa yang harus saya lakukan? Shinnosuke memutuskan untuk pergi dan menyelamatkan semua orang sambil menahan Himawari. Lantas, bagaimana nasib petualangan hebat Shinnosuke dan Himawari? Dan topeng aksinya! ?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-55_s0_p8/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261229142100 +0000" stop="20261229210200 +0000" catchup-id="9QBhEPyX9tjonP">
-  <title>NUH “TAHUN BARU” 2024.1.2</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-ABEMA akan merilis cuplikan &quot;ABEMA mempersembahkan NOAH &quot;THE NEW YEAR&quot; 2024&quot; yang akan diadakan pada tanggal 2 Januari 2024!
-
-Pertandingan 6 Debut Gulat Pro Yuruka Sasaki
-Takashi Sugiura vs Yuruka Sasaki
-
-Game 5 Kedatangan Gureito Sakuya
-Sakuya Gureito &amp; Nagisa Nozaki vs Haruka Umesaki &amp; Miyuki Takase
-
-Pertandingan 4 NOAH vs NJPW
-Go Shiozaki vs Satoshi Kojima
-
-Pertandingan 3 NOAH vs NJPW
-Masa Kitamiya vs Tomohiro Ishii
-
-Game 2 Sensasi Internasional
-Jake Lee &amp; Jack Morris &amp; Anthony Green vs. Hijo de Dr. Wagner Jr. &amp; Vinnie Massaro &amp; Titus Alexander
-
-Pertandingan 1 Pertandingan 3WAY Kejuaraan Tim Tag Kelas Berat Junior GHC
-Dragon Bane &amp; Serigala Alfa vs YO-HEY &amp; Tadasuke vs Ninja Mack &amp; Alejandro
-
-Pertandingan gelap pertandingan ke-2
-Mohamed Yone &amp; Atsushi Kotoge &amp; Mantra Gila &amp; TERRY YAKI vs Akitoshi Saito &amp; Hajime Ohara &amp; Hi69 &amp; Kaei Fujimura
-
-Pertandingan gelap pertandingan pertama
-Daiji Ozawa vs Yu Owada</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s10_p5/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261229143000 +0000" stop="20261229150000 +0000" catchup-id="8conMB7k5gavpF">
   <title>Battle Spirits [Re] Zekkai no Sora #12 [Episode terbaru]</title>
@@ -20780,42 +20146,6 @@ Panggung kali ini berupa hamparan air jernih yang mengingatkan kita pada aliran 
   <desc>Vero, bunglon pembohong yang menjadi sasaran anak kuda nil kerdil, adalah pembohong mengerikan yang membuat marah semua orang. Leo mencoba menyembuhkan penyakit pembohongnya, namun akhirnya tertipu oleh kebohongan Vero dan marah. Setelah mengusir Vero dari hutan, Leo mengetahui bahwa Vero akan bunuh diri karena putus asa, jadi dia bergegas mengejar Vero.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/815-6_s1_p27/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261229210200 +0000" stop="20261230020700 +0000" catchup-id="9QBhFcLeKTzW79">
-  <title>Turnamen Gulat Pro Noah Ryogoku Kokugikan 2026.10.25</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Getworks Presents WRESTLE ODYSSEY II” yang akan diadakan di Ryogoku Kokugikan pada tanggal 25 Oktober 2026 telah dirilis!
-
-Pertandingan Kejuaraan Kelas Berat GHC Acara Utama
-(Juara) Tetsuya Naito vs OZAWA
-
-Pertandingan Kejuaraan Kelas Berat Junior GHC Semifinal
-(Juara) Kai Fujimura vs Dragon Bane
-
-Cocokkan 7 Pertandingan Kejuaraan Tag GHC
-(Juara) Manabu Seiya, Yuki Iino vs. Shane Heist, Mikey Nichols vs. Karl Anderson, Doc Gallows
-
-Pertandingan 6 Pertandingan Kejuaraan Nasional GHC
-(Juara) Naomichi Marufuji vs Luis Mante
-
-Cocokkan 5 Pertandingan Tag Spesial ~Rebellion Fang~
-Kaito Kiyomiya Yoshiki Inamura vs Kenoh Kouga
-
-Pertandingan 4 Pertandingan Kejuaraan GHC200
-(Juara) HAYATA vs Shuji Kondo
-
-Cocokkan 3 MAYBACH TERAKHIR
-KENTA Maybach Taniguchi vs Masa Kitamiya Takashi Sugiura
-
-Pertandingan tag 4WAY pertandingan ke-2
-Tetsuya Endo Hayato Koyanagi vs BUSHI RYUSEI vs Alpha Wolf Tadasuke vs Kazuyuki Fujita Black Mensore
-
-Pertandingan 1 Pertandingan Kejuaraan Tim Tag Kelas Berat Junior GHC
-(Juara grup) YO-HEY Jun Masaoka vs. Alejandro Daiki Odashima
-
-pertandingan gelap
-Atsushi Kotoge Hi69 vs Hiroto Tsuruya Hiroya Namiki</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
-</programme>
 <programme channel="drama" start="20261229211500 +0000" stop="20261229220500 +0000" catchup-id="9QBhvRCCgsKBEP">
   <title>Hitoshi Tadano (2007) Episode 1 [Gratis 2 hari]</title>
   <desc>Suatu hari, sebuah insiden terjadi di mana seseorang meretas sistem komputer Dennodo dan mencuri file rahasia proyek tersebut. Penanggung jawab sistem keamanan adalah seorang karyawan bernama Yazaki (Shiro Tsutsumi), namun baru-baru ini dia menjalin hubungan dengan seorang wanita bernama Sanae (Tsugumi Nagasawa), dan dia bahkan memiliki hutang dalam jumlah besar. Tadano (Katsunori Takahashi) menerima perintah dari Ketua Kurokawa (Tatsuo Umemiya) dan memulai penyelidikan dengan Moriwaki (Universitas Nagai) untuk menemukan identitas asli Sanae.</desc>
@@ -21559,45 +20889,6 @@ Ini adalah kedua kalinya dia tampil di program ini, namun terakhir kali dia terg
   <desc>★ Merayakan kesuksesan besar dari seri terbaru &quot;Dokter Mie bahkan memasuki kantor medis, yang terlarang, dan mulai menyajikan makanan khas rumahannya kepada para dokter. Morimoto (Kei Tanaka) dan teman-temannya bingung saat mencoba hadiah Mie, tapi entah kenapa, rasanya sedikit aneh... Kaji (Masanobu Katsumura) dan Hara (Kosuke Suzuki) penuh perhatian dan menyanjung Mie, tapi Michiko (Ryoko Yonekura) menggigitnya dan langsung berkata, ``Ini tidak enak.&#x27;&#x27;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-2_s0_p3/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261230020700 +0000" stop="20261230070700 +0000" catchup-id="9QBhFukXkNapvB">
-  <title>NUH “TAHUN BARU” 2025.1.1</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-Kami memberikan Anda detail “ABEMA mempersembahkan NOAH “THE NEW YEAR” 2025” yang diadakan pada tanggal 1 Januari 2025!
-
-Pertandingan Kejuaraan Acara Utama Ganda 2
-Kaito Kiyomiya vs OZAWA
-
-Acara Utama Ganda 1 Pertandingan Tunggal Spesial
-Shinsuke Nakamura vs Yuruka Sasaki
-
-Pertandingan Kejuaraan Tag GHC
-Naomichi Marufuji &amp; Takashi Sugiura vs Jack Morris &amp; Omos
-
-Pertandingan Kejuaraan Nasional GHC
-Manabu Seiya vs Masa Kitamiya
-
-Pertandingan Kejuaraan Junior GHC
-Daga vs Eita
-
-pertandingan tunggal
-Kenoh vs KENTA
-
-pertandingan tunggal
-Hijo de Dr. Wagner Jr vs Galeno
-
-pertandingan tunggal
-Kazuyuki Fujita vs Daiki Odashima
-
-Pertandingan tag 8 orang
-Go Shiozaki &amp; Mohammed Yone &amp; Atsushi Kotoge &amp; Hajime Ohara vs Kazuyuki Fujita &amp; Shuji Ishikawa &amp; Tetsuya Endo &amp; Black Mensore
-
-Pertandingan 3WAY Pertandingan Kejuaraan Tag Junior GHC
-HAYATA &amp; YO-HEY vs AMAKUSA &amp; Junta Miyawaki vs Alejandro &amp; Kai Fujimura
-
-Pertandingan Gelap NOAH THE RUMBLE
-Yu Owada vs Nozomi Haruto vs Shuhei Taniguchi vs Tadasuke vs Yuto Kikuchi vs LJ Cleary vs Saxon Huxley vs Zozaya vs Naruaki Mochizuki vs Titus Alexander vs Masao Inoue vs Dump Matsumoto</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p5/thumb001.png" />
-</programme>
 <programme channel="asia-drama-2" start="20261230022500 +0000" stop="20261230025500 +0000" catchup-id="9B9iFqPTjnQGb9">
   <title>Ketuanya adalah siswa SMA nakal!? Episode 1 [Pilihan teratas hari ini!] ]</title>
   <desc>Na Yi-soo, yang percaya diri dengan kemampuannya, bertengkar dengan putra perusahaan pembiayaan konsumen Pi Deok-jin dan bertengkar dengan keluarga Deok-jin di karaoke. Malam itu, Yi-soo menerima telepon dari ajudan dekat ayahnya, pengacara Hwang, dan keesokan harinya dia berangkat kerja di mana dia mendengar tentang kematian ayahnya dan keinginannya untuk menjadi presiden SMA Pare.</desc>
@@ -22283,25 +21574,6 @@ Meski Beryl bingung, dia menerima peran itu. Namun, seiring berjalannya waktu, w
   <desc>Kedua All-Kings tidak melakukan apa pun sampai turnamen dan mulai bosan. Raja Zen mengatakan bahwa mereka harus memulai turnamen segera, tapi Imam Besar mengatakan kepadanya bahwa dia akan menepati janjinya. Sebagai imbalannya, Imam Besar akan menjelaskan situasi di setiap alam semesta kepada semua raja. Goku dan anggota Universe 7 sekarang sudah lengkap. Universe 9 yang bertarung di all-seeing match masih menunjukkan tanda-tanda ketidaksabaran karena hanya Basil, Lavender, dan Bergamo yang hadir. Di Universe 6, Hit mencoba mencari Frost dan merekrutnya. Frost mengira Hit datang untuk membunuhnya, dan menggunakan taktik pengecut untuk mengalahkan Hit, tapi...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-30_s3_p91/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261230070700 +0000" stop="20261230090800 +0000" catchup-id="9QBhJLphFsh5yZ">
-  <title>TUJUAN Permainan 9~11 2024.7.13</title>
-  <desc>&quot;DESTINATION 2024&quot; adalah pertandingan besar Pro Wrestling Noah di pertengahan musim panas, yang akan diadakan di Nippon Budokan.
-Para pemain terkemuka di dunia gulat profesional Jepang, termasuk Kaito Kiyomiya, Kenoh, Jake Lee, dan Takashi Sugiura, berkumpul bersama!
-Dan telah diputuskan bahwa superstar WWE saat ini, AJ Styles, akan berpartisipasi!
-Jangan lewatkan kartu impian Naomichi Marufuji vs. AJ Styles yang menarik banyak perhatian di seluruh dunia!
-
-acara utama ganda 2
-Pertandingan Kejuaraan Kelas Berat GHC
-Kaito Kiyomiya vs YOICHI
-
-acara utama ganda 1
-pertandingan tunggal khusus
-Naomichi Marufuji vs Gaya AJ
-
-Pertandingan tag khusus LUCHA LIBRE
-Hijo de Dr. Wagner Jr. &amp; Galeno del Mar vs. Dragon Bane &amp; Serigala Alfa</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s95_p6/thumb001.png" />
-</programme>
 <programme channel="fighting-sports" start="20261230071500 +0000" stop="20261230100000 +0000" catchup-id="9xmemHNDPc3L7y">
   <title>ReBOOT~K-1 ReBIRTH~ 2023.9.10 Babak kedua</title>
   <desc>“ReBOOT~K-1 ReBIRTH~” yang diadakan di Yokohama Arena pada hari Minggu, 10 September 2023 akan didistribusikan di ABEMA!
@@ -22549,39 +21821,6 @@ Diumumkan bahwa ini akan menjadi tes tertulis.</desc>
   <title>Tidak Ada yang Tahu Episode 9-11</title>
   <desc>Sun-woo melihat gambar malaikat di buku catatan Eun-ho dan menyebutkan nama Seo Sang-won. Young-jin bertanya mengapa gambar itu mengingatkannya pada Sang-won, dan Sun-woo bercerita tentang masa kecilnya. Lalu setelah memeriksa loker Eun-ho, loker Dong-myung juga diperiksa...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-203_s1_p9/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261230090800 +0000" stop="20261230141400 +0000" catchup-id="9QBhH8XpGZmYH5">
-  <title>Turnamen Gulat Pro Noah Nippon Budokan 2026.1.1</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“NOAH Nippon Budokan” yang akan diadakan pada tanggal 1 Januari 2026 akan didistribusikan di ABEMA!
-
-Pertandingan Kejuaraan Kelas Berat GHC Acara Utama
-(Juara) Yoshiki Inamura vs OZAWA
-
-Pertandingan Kejuaraan Kelas Berat Junior GHC Semifinal
-(Juara) Hiromu Takahashi vs AMAKUSA
-
-Cocokkan 7 Pertandingan Kejuaraan Tag GHC
-(Juara grup) Masamichi Marufuji Kenoh vs Tetsuya Naito BUSHI
-
-Cocokkan 6 Invasi Pertandingan Tim Tag Khusus
-Kaito Kiyomiya Jack Morris vs Karl Anderson Doc Gallows
-
-Pertandingan 5 Pertandingan Kejuaraan Nasional GHC
-(Juara) Dragon Bane vs Alpha Wolf
-
-Cocokkan 4 Pecahkan Kesunyian Pertandingan tag 8 orang
-KENTA Yuruka Sasaki Tetsuya Endo HAYATA vs Atsushi Kotoge Mohamed Yone Hajime Ohara Hi69
-
-Pertandingan 3 Kemajuan Pertandingan Kejuaraan Atlas
-(Juara) Will Cross vs Saxon Huxley
-
-Cocokkan 2 pertandingan tag 8 orang Tahun Baru Hitam
-Masa Kitamiya Taka Sugiura Tadasuke Jun Masaoka vs Kazuyuki Fujita Minoru Suzuki Shuhei Taniguchi Junta Miyawaki
-
-Pertandingan 1 Pertandingan Kejuaraan Tim Tag Kelas Berat Junior GHC Pertandingan 3WAY
-(Juara grup) Daga Daiki Odashima vs. Alejandro Kai Fujimura vs. Eita Shuji Kondo</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus-2" start="20261230091500 +0000" stop="20261230144500 +0000" catchup-id="9xmemb1gyh4iaB">
   <title>Divisi Pengendalian Narkotika Departemen Kepolisian Metropolitan MOGURA - Investigasi Rahasia Kuro Tokuru - Semua cerita sekaligus</title>
@@ -23347,45 +22586,6 @@ Banyak artis cantik seperti SEVENTEEN, Stray Kids, NewJeans, ENHYPEN, dan LE SSE
 Jangan lewatkan Golden Disk Awards ke-38 (2024), di mana NewJeans berhasil meraih hadiah utama pada kategori sumber suara digital dan SEVENTEEN memenangkan hadiah utama pada kategori album!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-5_s1_p2/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261230141400 +0000" stop="20261230191000 +0000" catchup-id="9QBhJ3GLbvijuR">
-  <title>NUH “TAHUN BARU” 2025.1.1</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-Kami memberikan Anda detail “ABEMA mempersembahkan NOAH “THE NEW YEAR” 2025” yang diadakan pada tanggal 1 Januari 2025!
-
-Pertandingan Kejuaraan Acara Utama Ganda 2
-Kaito Kiyomiya vs OZAWA
-
-Acara Utama Ganda 1 Pertandingan Tunggal Spesial
-Shinsuke Nakamura vs Yuruka Sasaki
-
-Pertandingan Kejuaraan Tag GHC
-Naomichi Marufuji &amp; Takashi Sugiura vs Jack Morris &amp; Omos
-
-Pertandingan Kejuaraan Nasional GHC
-Manabu Seiya vs Masa Kitamiya
-
-Pertandingan Kejuaraan Junior GHC
-Daga vs Eita
-
-pertandingan tunggal
-Kenoh vs KENTA
-
-pertandingan tunggal
-Hijo de Dr. Wagner Jr vs Galeno
-
-pertandingan tunggal
-Kazuyuki Fujita vs Daiki Odashima
-
-Pertandingan tag 8 orang
-Go Shiozaki &amp; Mohammed Yone &amp; Atsushi Kotoge &amp; Hajime Ohara vs Kazuyuki Fujita &amp; Shuji Ishikawa &amp; Tetsuya Endo &amp; Black Mensore
-
-Pertandingan 3WAY Pertandingan Kejuaraan Tag Junior GHC
-HAYATA &amp; YO-HEY vs AMAKUSA &amp; Junta Miyawaki vs Alejandro &amp; Kai Fujimura
-
-Pertandingan Gelap NOAH THE RUMBLE
-Yu Owada vs Nozomi Haruto vs Shuhei Taniguchi vs Tadasuke vs Yuto Kikuchi vs LJ Cleary vs Saxon Huxley vs Zozaya vs Naruaki Mochizuki vs Titus Alexander vs Masao Inoue vs Dump Matsumoto</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p5/thumb001.png" />
-</programme>
 <programme channel="pokemon-1" start="20261230141500 +0000" stop="20261230144000 +0000" catchup-id="9HhvGJiQNuXTqh">
   <title>Karnaval Hantu Pikachu [1 minggu video gratis]</title>
   <desc>Pikachu dan teman-temannya terjebak dalam pancuran hujan saat piknik yang menyenangkan. Saya buru-buru berlari ke rumah tua untuk berlindung dari hujan, dan saat itu sangat gelap sehingga saya merasa seperti ada sesuatu yang akan keluar, dan itu agak menakutkan! Di depan Pikachu yang bersemangat dan teman-temannya, keluar dari kegelapan... ``Ada di sini!!&#x27;&#x27; Kemudian Meowth dan teman-temannya juga datang dan memulai rencana jahat mereka, yang membuat segalanya semakin sulit! Semua kekacauan ini! Apa yang sedang terjadi? ?</desc>
@@ -24072,12 +23272,6 @@ Akankah mereka dapat menikmati kamp pelatihan dengan aman?</desc>
   <desc>Setelah perjuangan panjang, Shun akhirnya mengalahkan Cid dan dihadapkan pada krisis baru. Ini Bado dari planet Zeta Alcor, petarung dewa yang merupakan bayangan Cid. Shaina menyelamatkan Shun dari pukulan mendadak Bud, namun damage yang diterimanya dalam pertarungan maut dengan Sid sangat besar hingga Shun kelelahan. Pada saat itu, Ikki hidup kembali seperti burung phoenix dan bergegas ke arahku.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-10hjwcazjicg_s0_p93/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261230191000 +0000" stop="20261230202000 +0000" catchup-id="9QBhFKCjVY3MBm">
-  <title>Peserta MALAM “THE NEW YEAR”.</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“NOAH Osaka Tournament” yang akan diadakan pada tanggal 18 Juli 2026 akan didistribusikan di ABEMA!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p105/thumb001.png" />
-</programme>
 <programme channel="drama" start="20261230191000 +0000" stop="20261230205500 +0000" catchup-id="9HnMrEVuRKNBF5">
   <title>Martabat seorang teman seks</title>
   <desc>Shoko Morimura (Aika Yukihira) adalah seorang ibu tunggal yang membesarkan putri satu-satunya sambil bekerja sebagai karyawan sebuah perusahaan pesanan lewat pos. Dia kembali ke hubungan teman seks dengan cinta pertamanya, dokter kandungan dan ginekolog Kazuki Kitada (Sho Aoyagi), dan mereka mengalami sejumlah pertemuan yang intens. Saat tinggal di pulau terpencil dan berkesempatan menerima perawatan medis, Kazuki mulai membayangkan masa depan bersama Shoshi sambil menunduk. Shoko tergerak oleh perasaan Kazuki, dan keduanya memutuskan untuk mengambil langkah besar menuju kebahagiaan. Saat itu, mantan suami Shoko, Hiroshi (Toshio Matsumoto), yang telah berubah menjadi penguntit, muncul di hadapannya dan mencoba memutuskan hubungannya dengan Kazuki.</desc>
@@ -24188,39 +23382,6 @@ Skill cheat adalah yang pertama datang, yang pertama dilayani, dan sudah diurus,
   <title>Kekaisaran Qin Besar Episode 13-15</title>
   <desc>Yuliang dan Jingkan mengunjungi Adipati Goxuan, pemilik Goxuanzhuang. Di sana, Adipati Wu Xuan mengaku bahwa dia adalah Baili Yao, keturunan Bai Liju, perdana menteri negara bagian Qin. Baili Haru berpendapat, yang diperlukan negara Qin untuk menjadi negara kuat adalah mencari sumber daya manusia yang unggul, baik di dalam negeri maupun internasional. Yuliang, yang kembali ke Chaodang di negara bagian Qin, mendirikan Ordo Guxian sendiri. Di sisi lain, Ei-kun yang mengunjungi Kofujutsu di Korea bertemu dengan Hyakuri Haruka dan Genki. Saat makan, Eimori kebetulan melihat Shirayuki. Setelah menerima dekrit Guixian yang diumumkan oleh Yuliang dari Shirayuki, Weijun berangkat ke negara bagian Qin. Saat mereka berpisah, Emo berbicara tentang cintanya pada Shirayuki untuk pertama kalinya.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/91-68_s1_p13/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261230202000 +0000" stop="20261231013000 +0000" catchup-id="9QBhEi1XuSojs5">
-  <title>Turnamen Gulat Pro Noah Nippon Budokan 2026.1.1</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“NOAH Nippon Budokan” yang akan diadakan pada tanggal 1 Januari 2026 akan didistribusikan di ABEMA!
-
-Pertandingan Kejuaraan Kelas Berat GHC Acara Utama
-(Juara) Yoshiki Inamura vs OZAWA
-
-Pertandingan Kejuaraan Kelas Berat Junior GHC Semifinal
-(Juara) Hiromu Takahashi vs AMAKUSA
-
-Cocokkan 7 Pertandingan Kejuaraan Tag GHC
-(Juara grup) Masamichi Marufuji Kenoh vs Tetsuya Naito BUSHI
-
-Cocokkan 6 Invasi Pertandingan Tim Tag Khusus
-Kaito Kiyomiya Jack Morris vs Karl Anderson Doc Gallows
-
-Pertandingan 5 Pertandingan Kejuaraan Nasional GHC
-(Juara) Dragon Bane vs Alpha Wolf
-
-Cocokkan 4 Pecahkan Kesunyian Pertandingan tag 8 orang
-KENTA Yuruka Sasaki Tetsuya Endo HAYATA vs Atsushi Kotoge Mohamed Yone Hajime Ohara Hi69
-
-Pertandingan 3 Kemajuan Pertandingan Kejuaraan Atlas
-(Juara) Will Cross vs Saxon Huxley
-
-Cocokkan 2 pertandingan tag 8 orang Tahun Baru Hitam
-Masa Kitamiya Taka Sugiura Tadasuke Jun Masaoka vs Kazuyuki Fujita Minoru Suzuki Shuhei Taniguchi Junta Miyawaki
-
-Pertandingan 1 Pertandingan Kejuaraan Tim Tag Kelas Berat Junior GHC Pertandingan 3WAY
-(Juara grup) Daga Daiki Odashima vs. Alejandro Kai Fujimura vs. Eita Shuji Kondo</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p1/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20261230203000 +0000" stop="20261230220000 +0000" catchup-id="AFJf1v5rz3mK3d">
   <title>Yakuza Tenka Fubu Act 5 [gratis 1 minggu]</title>
@@ -24928,33 +24089,6 @@ Kami memvisualisasikan guncangan yang terjadi di dunia berdasarkan peristiwa tah
   <desc>Hoshiumibozu berangkat, dan Kagura tetap di Edo. Kagura yang melihat teman-temannya melihat ke arah snack bar, menjadi nakal dan mencoba melihat dari jendela. Namun, rasa kesepian karena tidak memiliki Kagura tiba-tiba beralih ke topik lain. Selangkangan Gintoki, dokter wanita cantik, pengembangan karakter tim wanita... Cerita kemudian beralih ke pemilihan heroine baru untuk mengisi kekosongan di Yorozuya. Sacchan, Otae, dan Catherine. Saat mereka bertiga terlibat dalam pertarungan sengit, siapa yang akan menjadi pahlawan wanita berikutnya yang dipilih oleh para pria Yorozuya...!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-20xc-mkyminy_s0_p43/thumb001.png" />
 </programme>
-<programme channel="noah" start="20261231013000 +0000" stop="20261231050000 +0000" catchup-id="9QBhEzpZupa89V">
-  <title>WARISAN BANGKIT 2026 2026.12.6</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“Turnamen Hall Noah Korakuen Gulat Pro” yang akan diadakan di Korakuen Hall pada tanggal 6 Desember 2026 akan disiarkan di ABEMA!
-
-Acara Utama Kejuaraan Kelas Berat GHC Pertandingan Penantang Berikutnya/Pertandingan Ironman 60 Menit
-Kaito Kiyomiya vs Yoshiki Inamura,
-
-Pertandingan kejuaraan semi final GHC200
-(Juara) Shuji Kondo vs Tetsuya Endo
-
-Pertandingan 5 pertandingan tim Tag
-Masa Kitamiya Kai Fujimura vs Serigala Naga Bane Alpha
-
-Cocokkan 4 pertandingan tim tag 6 orang
-Tetsuya Naito BUSHI RYUSEI vs Manabu Seiya Yuki Iino Kenoh
-
-Pertandingan 3: Pertandingan tim tag 10 orang
-OZAWA Takashi Sugiura YO-HEY Jun Masaoka Tadasuke vs Naomichi Marufuji Alejandro Daiki Odashima Kid Lycos 1 Kid Lycos 2
-
-Pertandingan ke-2 NEO GREEN BOYS LEAGUE
-Hayato Koyanagi vs Hiroto Tsuruya
-
-Pertandingan tag pertandingan pertama
-KENTA Mantra Gila vs Atsushi Kotoge Hiroya Namiki</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202612_p1793631425/thumb001.png" />
-</programme>
 <programme channel="keirin-auto" start="20261231013000 +0000" stop="20261231074000 +0000" catchup-id="91MzFT3S66LSSj">
   <title>Balapan mobil Kawaguchi hari terakhir (hari)</title>
   <desc>Anda dapat memilih semua balapan “WINTICKET”!
@@ -25421,12 +24555,6 @@ Yuzu, yang masih tidak termotivasi, masih dalam khayalannya...?</desc>
   <desc>Peringatan 100 tahun Rumah Sakit Umum Dojo akan segera tiba tahun depan, dan direkturnya, Takashi Moriyama (Masanobu Takashima), sedang dalam pembicaraan dengan perusahaan periklanan tentang upacara peringatan tersebut. Manajer kantor, Shoichi Momoi (Takehiko Ono), memiliki ekspresi masam atas rencana Moriyama untuk menjadikannya acara akbar dengan mengundang anggota Diet, gubernur Tokyo, dan bahkan penghibur populer. Seperti yang diharapkan, Reiko Hanamura (Hikari Ishida), kepala departemen pinjaman di Tokyo Yotsuba Bank, dengan tegas menolak pinjaman untuk upacara tersebut, dengan total 14 juta yen.
 Faktanya, dua tahun lalu, Moriyama mencoba menggali sumber air panas meski mendapat tentangan dari orang-orang di sekitarnya. Pada akhirnya sumber air panas tersebut tidak dibuka, dan akibat kerugian yang besar, RSUD Dojo berada di zona merah untuk kedua kalinya berturut-turut. Ketika ditanya oleh Reiko, ``Bukankah hal ini memerlukan perbaikan konstitusional yang mendasar?&#x27;&#x27; Moriyama memutuskan untuk mengerjakan ``perbaikan konstitusional&#x27;&#x27; = reformasi manajemen. Namun, Kosuke Sagara (Kazuki Sawamura) dan Kazue Minagawa (Ran Ito) merasa bahwa masalah akan terjadi karena ``peningkatan fisik&#x27;&#x27; Moriyama berkembang ke arah yang salah seperti biasanya.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-116_s1_p40/thumb001.png" />
-</programme>
-<programme channel="noah" start="20261231050000 +0000" stop="20261231073000 +0000" catchup-id="9rFfGhEbNcQxiK">
-  <title>Anda tidak bisa membiarkan tahun berlalu tanpa melihat ini! Turnamen NOAH Yokohama Malam Tahun Baru akan segera hadir! SP gratis hingga game ke-2</title>
-  <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
-“LINE Yahoo mempersembahkan NOAH “THE NEW YEAR” EVE 2026” yang akan diadakan di Yokohama BUNTAI pada tanggal 31 Desember 2026 akan disiarkan langsung di ABEMA de Wrestle Universe!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-20_s10000_p3/thumb001.png" />
 </programme>
 <programme channel="dailylife-anime" start="20261231050000 +0000" stop="20261231080000 +0000" catchup-id="8conP11aN6JDcB">
   <title>Hilangnya Haruhi Suzumiya [video gratis 2 minggu]</title>
@@ -43843,7 +42971,7 @@ Goro dengan cepat meninggalkan Takahara dan menuju ke ruang makan. Goro mencari 
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-17_s1_p33/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20270105230000 +0000" stop="20270106030000 +0000" catchup-id="9QBhv7uxJRvzSj">
-  <title>GTO #16〜23【無料ビデオ1週間】</title>
+  <title>GTO #16-23 [Video gratis selama 1 minggu]</title>
   <desc>Onizuka menyesali bahwa dia menginginkan seorang kekasih, tetapi seorang wanita cantik yang menyebut dirinya ``Kanzaki Urumi&#x27;&#x27; muncul di hadapannya. Keduanya mampir ke binatu untuk mengeringkan pakaian mereka yang basah kuyup, namun Onizuka tertipu tanpa menyadarinya dan dituduh melakukan pelecehan.
 Keesokan harinya, Reimi muncul lagi di depan Onizuka, yang suasana hatinya sedang buruk saat mengajar kelas. Meskipun Reimi tidak bersekolah, dia adalah siswa di kelas 3 dan 4, dan merupakan anak paling berbakat sejak sekolah dimulai, dengan IQ lebih dari 200.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p16/thumb001.png" />
@@ -44661,7 +43789,7 @@ Susun permainan umpan Anda dengan fokus pada ikan flounder, flatfish, dan bahkan
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p95/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20270106070000 +0000" stop="20270106110000 +0000" catchup-id="9QBhvRVoGGYKfu">
-  <title>GTO #16〜23【無料ビデオ1週間】</title>
+  <title>GTO #16-23 [Video gratis selama 1 minggu]</title>
   <desc>Onizuka menyesali bahwa dia menginginkan seorang kekasih, tetapi seorang wanita cantik yang menyebut dirinya ``Kanzaki Urumi&#x27;&#x27; muncul di hadapannya. Keduanya mampir ke binatu untuk mengeringkan pakaian mereka yang basah kuyup, namun Onizuka tertipu tanpa menyadarinya dan dituduh melakukan pelecehan.
 Keesokan harinya, Reimi muncul lagi di depan Onizuka, yang suasana hatinya sedang buruk saat mengajar kelas. Meskipun Reimi tidak bersekolah, dia adalah siswa di kelas 3 dan 4, dan merupakan anak paling berbakat sejak sekolah dimulai, dengan IQ lebih dari 200.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p16/thumb001.png" />
@@ -46481,7 +45609,7 @@ Dikatakan bahwa begitu seseorang berubah menjadi binatang, mereka kehilangan ing
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-17_s1_p36/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20270106230000 +0000" stop="20270107030000 +0000" catchup-id="9QBhw2fVBwkz8F">
-  <title>GTO #24〜31【無料ビデオ1週間】</title>
+  <title>GTO #24-31 [Video gratis selama 1 minggu]</title>
   <desc>Hiroshi Uchiyamada, 51 tahun. Wakil kepala sekolah Sekolah Seirin Gakuen yang bergengsi. Dia bekerja sebagai manajer menengah dan berada di bawah banyak tekanan. Rumah Iruma seharusnya menjadi satu-satunya tempat di mana dia bisa merasa damai...tapi baru-baru ini, Onizuka mulai keluar masuk rumah itu sebagai guru untuk putrinya Yoshiko.
 Suatu hari, Profesor Sannomaru kebetulan membawa foto adegan kencan yang dibantu Onizuka di kawasan hotel Shibuya. Namun, siapa orang itu...?!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p24/thumb001.png" />
@@ -47287,7 +46415,7 @@ Dikatakan bahwa begitu seseorang berubah menjadi binatang, mereka kehilangan ing
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p103/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20270107070000 +0000" stop="20270107110000 +0000" catchup-id="9QBhwLFL9nNKMR">
-  <title>GTO #24〜31【無料ビデオ1週間】</title>
+  <title>GTO #24-31 [Video gratis selama 1 minggu]</title>
   <desc>Hiroshi Uchiyamada, 51 tahun. Wakil kepala sekolah Sekolah Seirin Gakuen yang bergengsi. Dia bekerja sebagai manajer menengah dan berada di bawah banyak tekanan. Rumah Iruma seharusnya menjadi satu-satunya tempat di mana dia bisa merasa damai...tapi baru-baru ini, Onizuka mulai keluar masuk rumah itu sebagai guru untuk putrinya Yoshiko.
 Suatu hari, Profesor Sannomaru kebetulan membawa foto adegan kencan yang dibantu Onizuka di kawasan hotel Shibuya. Namun, siapa orang itu...?!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p24/thumb001.png" />

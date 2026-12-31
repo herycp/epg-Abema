@@ -1,50 +1,50 @@
 {
-  "generated_at_utc": "2026-12-31T07:01:45.865583+00:00",
+  "generated_at_utc": "2026-12-31T09:00:54.897463+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
-  "channels": 64,
+  "channels": 63,
   "catchup_slots": {
     "file": "catchup_slots.json",
     "updated": true,
-    "slots_count": 7322,
-    "channels_count": 62,
-    "slots_hash": "08cdd7d8fe7a4f95709f8aff8963ebaa03311ee2fda804d32b2321ec5c9f9b32"
+    "slots_count": 7272,
+    "channels_count": 61,
+    "slots_hash": "9cc769f5023d256a5089cfac4a6fa331de16e037b441622809f3a2a85308d9c9"
   },
   "languages": {
     "ja": {
       "file": "abema.xml",
-      "slots": 7322,
+      "slots": 7272,
       "mode": "full"
     },
     "en": {
       "file": "abema-en.xml",
-      "slots": 7322,
-      "raw_total": 14644,
-      "unique_after_dedup": 7371,
-      "dedup_removed": 7273,
-      "dedup_percent": 49.7,
-      "total_unique": 7371,
-      "cached_before": 7338,
-      "batch_budget": 33,
-      "translated_now": 33,
+      "slots": 7272,
+      "raw_total": 14544,
+      "unique_after_dedup": 7331,
+      "dedup_removed": 7213,
+      "dedup_percent": 49.6,
+      "total_unique": 7331,
+      "cached_before": 7331,
+      "batch_budget": 0,
+      "translated_now": 0,
       "remaining_after_run": 0,
       "coverage_pct": 100.0,
-      "elapsed_sec": 21.5
+      "elapsed_sec": 0.1
     },
     "id": {
       "file": "abema-id.xml",
-      "slots": 7322,
-      "raw_total": 14644,
-      "unique_after_dedup": 7371,
-      "dedup_removed": 7273,
-      "dedup_percent": 49.7,
-      "total_unique": 7371,
-      "cached_before": 7338,
-      "batch_budget": 33,
-      "translated_now": 31,
-      "remaining_after_run": 2,
+      "slots": 7272,
+      "raw_total": 14544,
+      "unique_after_dedup": 7331,
+      "dedup_removed": 7213,
+      "dedup_percent": 49.6,
+      "total_unique": 7331,
+      "cached_before": 7329,
+      "batch_budget": 2,
+      "translated_now": 2,
+      "remaining_after_run": 0,
       "coverage_pct": 100.0,
-      "elapsed_sec": 40.0
+      "elapsed_sec": 2.7
     }
   }
 }
