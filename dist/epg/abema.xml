@@ -84,6 +84,10 @@
   <display-name>あたしンちチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/atashinchi/logo.png" />
 </channel>
+<channel id="boatrace">
+  <display-name>BOATRACEチャンネル</display-name>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/boatrace/logo.png" />
+</channel>
 <channel id="bungosd">
   <display-name>文豪ストレイドッグスチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/bungosd/logo.png" />
@@ -712,6 +716,11 @@ M-1に狂わされた男、野澤輸出の再挑戦に完全密着！
 楽曲そしてアーティストをさらに知ることができる番組を目指します。
 本エピソードでは、MIKADOが &quot;ADHDTHC” の歌詞(LYRIC)について語ります。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-67_s3_p3785/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261224160000 +0000" stop="20261225060000 +0000" catchup-id="8xENhgKwxqp4iK">
+  <title>番組休止</title>
+  <desc>-</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p401/thumb001.png" />
 </programme>
 <programme channel="asia-loveromance" start="20261224161500 +0000" stop="20261224173500 +0000" catchup-id="9LvhXqhhiXgdBM">
   <title>今、別れの途中です 第1話</title>
@@ -2261,6 +2270,13 @@ https://abema.tv/video/title/444-15?s=444-15_s40
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47840/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261225060000 +0000" stop="20261225080000 +0000" catchup-id="AkdckmWqVz2Z4T">
+  <title>『ときめきファンファーレSECOND』#37再放送</title>
+  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
+準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
+ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p37/thumb001.png" />
+</programme>
 <programme channel="drama-4" start="20261225060000 +0000" stop="20261225080000 +0000" catchup-id="8cookRPv8cgUdd">
   <title>ドクターY～外科医・加地秀樹～（2020）【無料2日間】</title>
   <desc>東帝大学病院を追われ、私立の名門・成鏡大学病院に客員准教授として招かれていた加地秀樹(勝村政信)。そこで、医師や患者から絶大な信頼を集める主任准教授・那須浩一(佐藤隆太)という外科医と出会う。
@@ -2487,6 +2503,13 @@ https://www.winticket.jp/keirin/tamano/racecard/2026122361/races?index=3</desc>
   <title>”私的訓練”で特別防衛監察 小泉大臣が記者会見 17:30～</title>
   <desc>17時には最新ニュースをお届け。「わたしとニュース」の人気コーナー「モヤハレプラス」で話題のSNSをチェック！緊急ニュースは最速でジャストイン！注目会見は生中継でまるっとお届けします</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p256/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261225080000 +0000" stop="20261225100000 +0000" catchup-id="AkdcnHf1NEcq4j">
+  <title>『ときめきファンファーレSECOND』#38再放送</title>
+  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
+準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
+ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p38/thumb001.png" />
 </programme>
 <programme channel="90s-anime-1" start="20261225080000 +0000" stop="20261225110000 +0000" catchup-id="9HhvCg8ndGtPWo">
   <title>スラムダンク #29〜34【無料ビデオ1週間】</title>
@@ -2736,6 +2759,20 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 週末のボートレースはABEMAで！
 【提供】BOATRACE振興会</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s10000_p1039/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261225100000 +0000" stop="20261225120000 +0000" catchup-id="8conN65XJ42sRH">
+  <title>『ときめきファンファーレSECOND』#39</title>
+  <desc>クロちゃん（安田大サーカス）をMCに迎え、田中れいな、岡部麟、そしてクルーちゃんと呼ばれるアイドル・モデルたちが3つのチームを結成。 
+各チームがボートレース予想や様々な企画でポイントを積み上げながら対決。 
+新シーズンとなる今回は、クルーちゃんたちがボートレース場を巡りグルメなど場内の魅力を幅広く紹介するロケ企画も不定期で放送。 
+レース予想対決をはじめ、「正しく歌いきれ！ワンコーラスカラオケ」「謎解き！推しレーサークイズ」など、チームの団結力が試される企画でガチンコバトル！
+ レース場の特徴や出走表にフォーカスした情報など、ボートレース予想をより楽しめる情報もお届けします。 
+シーズンを通して最もポイントを獲得したチームには番組から豪華なご褒美を、最下位チームには過酷な罰ゲームを用意。
+視聴者からのコメント数も重要になります。チーム戦ならではのドラマも見どころのひとつです。
+
+週末のボートレースはABEMAで！
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s10000_p39/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261225100000 +0000" stop="20261225121000 +0000" catchup-id="8fwQcVrFRzHJVu">
   <title>釣りバカ日誌18 ハマちゃんスーさん瀬戸の約束</title>
@@ -3017,6 +3054,12 @@ https://www.winticket.jp/keirin/matsusaka/racecard/2026122447/races?index=2</des
 全アーティストのパフォーマンスは、ABEMAにて無料見逃し配信中！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/351-9_s200_p1001/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261225120000 +0000" stop="20261225123500 +0000" catchup-id="9xmejm2Eukzh7m">
+  <title>クイーンズクライマックスSP VTRコンテンツ</title>
+  <desc>土屋南選手と實森美祐選手がクロちゃん・クルーちゃんと共に様々な企画に挑戦!
+ガチンコ対決を制するのはどのチーム?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p500/thumb001.png" />
+</programme>
 <programme channel="90s-anime-1" start="20261225120000 +0000" stop="20261225130000 +0000" catchup-id="9HhvCyidb7Vijy">
   <title>こちら葛飾区亀有公園前派出所 TVSP #26【無料ビデオ1週間】</title>
   <desc>近所の幼稚園で、交通安全教室を開催することになった両津たち。しかし、自らの体をはって交通安全を訴える両津そっちのけでダントツの歓声を集めたのは、麗子・小町・奈緒子で結成された即興ユニットによる歌と踊りであった。園児たちだけでなく、大人まで熱狂する様子をまざまざと見せつけられる両津。
@@ -3121,6 +3164,23 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>世界最強の後衛 ～迷宮国の新人探索者～ #1〜12【無料ビデオ1週間】</title>
   <desc>後部有人が目を覚ますと、人々が列を作って並んでいる、不思議な空間の中にいた。案内嬢から『探索者の札』と呼ばれる札を渡される。「――ようこそ、『迷宮国』へ」迷宮国と呼ばれる異世界で新人探索者となったアリヒトは、リザードマンの女傭兵、テレジアと共に、『曙の野原』と呼ばれる最初のダンジョンへと挑む。アリヒトが就いた『後衛』という職業は、これまでに前例のない、未知の力だった！その支援は、力と絆を強化する――最強支援職の冒険譚、開幕！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/115-132_s1_p1/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261225123500 +0000" stop="20261225125500 +0000" catchup-id="AkdcnHF82ngh1R">
+  <title>このボートレーサーがすごい #3 魚谷香織</title>
+  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
+ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
+プロならではの独自の着眼点。
+ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
+ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p130/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261225125500 +0000" stop="20261225132500 +0000" catchup-id="9xmekgDfnrP6Pq">
+  <title>NextSwitch #2 【神里琴音・沖縄の木登り娘がボートレーサーに】</title>
+  <desc>ボートレーサーのインタビューと漫画で紡ぐ新感覚ドキュメンタリー番組【NextSwitch(ネクストスイッチ)】。
+ボートレーサーたちの様々な背景や、意外な過去、ボートレーサーになったきっかけなどを深堀していく。
+レーサーたちが大切にしているものは何か?勝利とは何か?どこに向かっているのか?
+ボートレースファン必見のドキュメンタリー。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-310_s1_p120/thumb001.png" />
 </programme>
 <programme channel="anime-special-2" start="20261225125800 +0000" stop="20261225130000 +0000" catchup-id="9HnM8iWYKjQAP9">
   <title>アニメのトリこ #4</title>
@@ -3229,6 +3289,14 @@ ABEMA公式SNSでの事前投票でコンセプトを決定するスペシャル
 
 ただ観るだけじゃない、あなたも一緒に参加して最高のステージを創り上げていく双方向エンタメ！ファンとアーティストがひとつになって完成させる、ワクワクが詰まった空間をお楽しみに！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/327-127_s1_p80/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261225132500 +0000" stop="20261225140000 +0000" catchup-id="AkdcnaZXknRc1d">
+  <title>NextSwitch【山口真喜子】</title>
+  <desc>ボートレーサーのインタビューと漫画で紡ぐ新感覚ドキュメンタリー番組【NextSwitch(ネクストスイッチ)】。
+ボートレーサーたちの様々な背景や、意外な過去、ボートレーサーになったきっかけなどを深堀していく。
+レーサーたちが大切にしているものは何か?勝利とは何か?どこに向かっているのか?
+ボートレースファン必見のドキュメンタリー。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-310_s1_p170/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261225133000 +0000" stop="20261225140000 +0000" catchup-id="9LvhWcRBbFD78K">
   <title>夜桜さんちの大作戦　第2期 #50【最新話】</title>
@@ -3374,6 +3442,11 @@ Delgermuru拳信王 vs 相内 誠</desc>
   <title>【再】第74期 王座戦 五番勝負 第1局 伊藤匠王座 対 広瀬章人九段</title>
   <desc>王座戦は全棋士と女流棋士4名で行われます。一次予選、二次予選のトーナメント戦を行い、二次予選を勝ち抜いた棋士とシード棋士の16名によって、挑戦者決定トーナメントを行い、挑戦者を決めます。例年9月から10月にかけて王座と挑戦者が五番勝負を行います。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/268-17_s74_p23/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261225140000 +0000" stop="20261226060000 +0000" catchup-id="9xmeirH83NqpW3">
+  <title>番組休止</title>
+  <desc>-</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p401/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261225140500 +0000" stop="20261225154500 +0000" catchup-id="9HhvrsgUqpuoQ3">
   <title>不滅の恋人 第6話【ユン・シユン主演】</title>
@@ -5163,6 +5236,15 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
 開始5秒でバレてしまったミッションとは、エミリアとのデートコースの下見で……。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-134_s0_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261226060000 +0000" stop="20261226080000 +0000" catchup-id="9xmejTzGe8QVxs">
+  <title>『波乗りSPLASH CAFE 2号店』#37再放送</title>
+  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
+ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+
+週末のボートレースはABEMAで!
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p37/thumb001.png" />
+</programme>
 <programme channel="drama-4" start="20261226060000 +0000" stop="20261226080000 +0000" catchup-id="8coo2tTm7yJZ3d">
   <title>ドクターY～外科医・加地秀樹～（2021）【無料2日間】</title>
   <desc>「腹腔鏡の魔術師」と呼ばれたスーパードクター・加地秀樹(勝村政信)の前に、とんでもなく高い壁が立ちはだかった! 現在、帝都医科大学付属横浜分院で働いている加地だが、なんと得意の腹腔鏡オペでミスを連発してしまうことに...。実はこのところ視力も落ちるわ、腰も痛いわ...見て見ぬふりをしていた《老い》が本格化し、思うようなパフォーマンスができなくなっていたのだ。そんな加地に病院長・植地正人(手塚とおる)から突き付けられたのは、離島にある分院の病院長ポスト打診という《事実上の戦力外通告》!しかも続けざまに、植地の秘書として働くカノジョ・江頭早苗(武田玲奈)が加地に見切りをつけ、莫大な資産を持つ余命6カ月の起業家・六車航平(満島真之介)に乗り換えていたことも判明する。手術ミスに失恋...と、ここに来て踏んだり蹴ったりの加地。そんな中、六車が最期までやり残したことをまっとうすべく入院を拒否し、なぜか加地を付き添いの主治医に指名!2人は行動を共にすることになるのだが...。</desc>
@@ -5377,6 +5459,15 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <desc>17時には最新ニュースをお届け。「わたしとニュース」の人気コーナー「モヤハレプラス」で話題のSNSをチェック！緊急ニュースは最速でジャストイン！注目会見は生中継でまるっとお届けします</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p273/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261226080000 +0000" stop="20261226100000 +0000" catchup-id="Akdcie23mJRaqm">
+  <title>『波乗りSPLASH CAFE 2号店』#38再放送</title>
+  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
+ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+
+週末のボートレースはABEMAで!
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p38/thumb001.png" />
+</programme>
 <programme channel="chibimaruko" start="20261226080000 +0000" stop="20261226160000 +0000" catchup-id="8cZmWRXGM8WJFy">
   <title>ちびまる子ちゃん 1期 #40〜55【無料ビデオ1週間】</title>
   <desc>男の子たちはスナックに付くおまけのカード集めに夢中だ。ところがそのカード集めに熱中するあまり、おまけのカードだけを抜いてスナックを捨ててしまう子供が続出。クラスの男の子たちがスナックを捨てているのを見たまる子は、それを学級会で先生に報告する。おもしろくない男の子たちと女の子たちとで放課後のもぐら山で男子対女子の決闘となった。</desc>
@@ -5568,6 +5659,16 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <title>実録・若頭 完結編【無料1週間】</title>
   <desc>相次ぐトップの死により、一枚岩の団結を誇っていた巨大組織・山神組は揺れに揺れていた。三宅勝(的場浩司)は本部長補佐に昇格。新体制を発足をしたものの跡目をめぐり、遂に組織は分裂へと向かう。反四代目一派は、新たなる組織「神和会」を結成。山神組も間髪入れず、全国に「絶縁状」を送りつける。互いに譲れぬ自らの極道!極道史上、未曾有の巨大組織が辿った激動の歴史がここに!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-80_s1_p2/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261226100000 +0000" stop="20261226120000 +0000" catchup-id="8coo2tmaXL1JVM">
+  <title>『波乗りSPLASH CAFE 2号店』#39</title>
+  <desc>MCの藤森慎吾がボートレース好きが集まるカフェのマスターに扮し、カフェスタッフ（男性アイドル・俳優）や見習いパティシエ（女性タレント）たちとともに、さまざまな企画に挑戦します！
+ レース予想はもちろん、ボートレース場の大時計にちなんだ12秒間で○×を決める「12秒チャレンジ」や、レーサーの特徴やバックボーンを紹介し、そのレーサーの出身地にちなんだドルチェをレコメンドする「本日のドルチェ」などの企画で盛り上がります。
+毎週変わるメンバーと、ここでしか見られないトークや企画を通じて、ボートレースをより身近に楽しめるひとときをお届けします。
+
+週末のボートレースはABEMAで！
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s10000_p39/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261226100000 +0000" stop="20261226120000 +0000" catchup-id="A5Xfq4a8QBvfPd">
   <title>『波乗りSPLASH CAFE 2号店』#39</title>
@@ -5854,6 +5955,13 @@ https://www.winticket.jp/keirin/matsusaka/racecard/2026122447/races?index=3</des
   <desc>紗都子を連れ戻そうとする康太郎と、彼女を手放さないと誓う進平。二人の強固な想いが 激しくぶつかり合う中、紗都子は自らの未来と向き合い、ある決断を下す。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-300_s1_p12/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261226120000 +0000" stop="20261226124000 +0000" catchup-id="9xmejTQv6CshJf">
+  <title>輝け！スピードクイーン決定戦SP ペアボート対決&amp;レーサー密着ロケ</title>
+  <desc>ときめきファンファーレ 番組初となるボートレーサー養成所での「ペアボート試乗」を敢行!
+井上未都選手による操縦で、チーム対抗の実況対決!
+さらに、兵庫支部の人気女子レーサー武井莉里佳選手と登みひ果選手が、クロちゃんと共にロケへ!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p510/thumb001.png" />
+</programme>
 <programme channel="special-plus" start="20261226120000 +0000" stop="20261226125500 +0000" catchup-id="9QBhEzoYuSc2xX">
   <title>#1：赤西仁の知られざる素顔が全開!! 三浦翔平ら豪華スターがゴルフで大激突!!</title>
   <desc>豪華スターが集うゴルフバトル「STAR CHIP GOLF」シーズン3開幕!!
@@ -5940,6 +6048,13 @@ MCは昨年に引き続き、ソン・シギョン、ムン・ガヨンが就任
   <desc>剥がし屋のユウのいる町に到着したペル、ソナ、モク。やっと仮面を剥がせるとよろこぶモクだったが、剥がすのに1ヶ月かかると知らされガッカリするも、逆に楽しい思い出を作ろうと張り切る。そんな3人が街外れの廃墟を歩いていると、秤聯隊（通称：天秤）が姿を見せる。彼らは世界中から集められた実力のある仮面使い、被仮面人からなる特殊警察部隊。4番隊隊長のカクは罪が重なったペルを捕まえにきたと伝えるのだが——。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-301_s1_p12/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261226124000 +0000" stop="20261226130000 +0000" catchup-id="AkdcnaKbjBSp5u">
+  <title>A DAY #1 清水愛海</title>
+  <desc>ボートレーサーの「ある一日」に密着!
+彼らは今何を思い、走っているのか?
+ボートレースにかける青春の苦さと輝きが織りなす感動作【A DAY】</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-332_s1_p1/thumb001.png" />
+</programme>
 <programme channel="special-plus" start="20261226125500 +0000" stop="20261226125800 +0000" catchup-id="9QBhHRSpJFqhcs">
   <title>ダイキン空気予報 12/26</title>
   <desc>人々の生活をよりよくする空気をお届けしたい。
@@ -5980,6 +6095,12 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <title>どうも、好きな人に惚れ薬を依頼された魔女です。#12【最新話】</title>
   <desc>惚れ薬の誤飲騒動から数ヶ月。ようやくお互いの気持ちを確かめ合うことができたロゼとハリージェだが、ロゼはまだ求婚への返事ができずにいた。そんなロゼにハリージュは、庵で一緒に暮らすことを提案していたが……。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-341_s1_p12/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261226130000 +0000" stop="20261226133500 +0000" catchup-id="AkdcmgPNfAyYZM">
+  <title>クイーンズクライマックスSP VTRコンテンツ</title>
+  <desc>土屋南選手と實森美祐選手がクロちゃん・クルーちゃんと共に様々な企画に挑戦!
+ガチンコ対決を制するのはどのチーム?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p500/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261226130000 +0000" stop="20261226140000 +0000" catchup-id="A24ry8e6JyGK6X">
   <title>RAPSTAR 2026 #12</title>
@@ -6109,6 +6230,13 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <desc>アスラ王国の王族の庭園で、突如現れた魔物に襲われた第二王女・アリエル。魔物の手によって護衛も倒れる中、彼女の危機を救ったのは「空から降ってきた」謎の白髪の人物だった。それから月日がたち、王位継承の権力争いの空気が渦巻く王宮で、アリエルの傍らには“無言のフィッツ”と呼ばれる人物の姿が…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/149-11_s2_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261226133500 +0000" stop="20261226141000 +0000" catchup-id="Akdcm4hK2SZi3R">
+  <title>ぼ～っと女子バナ日和#56 孫崎百世 ・ 中嶋世奈 ・ 井澤聖奈</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p56/thumb001.png" />
+</programme>
 <programme channel="shogi" start="20261226135400 +0000" stop="20261226233000 +0000" catchup-id="9HnMAXGgW2xaUw">
   <title>【再】第51期棋王戦コナミグループ杯五番勝負第5局藤井聡太棋王対増田康宏八段</title>
   <desc>棋王戦は、全棋士と女流名人、アマ名人で行います。予選をトーナメントで行い、その通過者とシード者で本戦トーナメントを行います。なお、本戦はベスト4以上は2敗失格制となり、敗者復活戦があります。挑戦者決定戦は変則2番勝負で、勝者組優勝者は2局のうち1回勝てば挑戦権を得ますが、敗者復活戦優勝者は2連勝が挑戦の条件となります。棋王とその優勝者が、例年2月から3月にかけて五番勝負を行います。</desc>
@@ -6215,6 +6343,11 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <desc>念願だった「感染研究センター」の完成を目前に控えた「東帝大学病院」の「メディカルソリューション本部」長・蜂須賀隆太郎(野村萬斎)は、大門未知子(米倉涼子)を誘い、昔なじみの大将(小堺一機)が営む鮨屋「十兵衛」へ。世界中の“未来の命”を感染症から救うため、医師人生のすべてを捧げてきた蜂須賀は、自らの理想と今後のプランについて熱弁をふるう。ところが未知子を店から見送った直後、ふと蜂須賀の顔色が変わり...!?
 そんな中、蜂須賀は“組織の腐敗”をも防ぐため、強硬手段に出る。なんと院長代理・蛭間重勝(西田敏行)から権力を剥奪すべく、アメリカにいる病院長と秘密裏に協議。病院長以外の役員の任期を1期1年に制限すると決定したのだ! もちろん、今も昔も“権力の権化”である蛭間が、素直に引き下がるわけがない。具合が悪いと言って来院した妻・蛭間華子(藤真利子)のことも「気のせいだろ」とぞんざいに扱い、反撃の策を練ることだけに集中する蛭間。ところが...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-99_s1_p9/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261226141000 +0000" stop="20261227060000 +0000" catchup-id="9xmehwU7CjY3Qj">
+  <title>番組休止</title>
+  <desc>-</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p401/thumb001.png" />
 </programme>
 <programme channel="anime-live" start="20261226143000 +0000" stop="20261226143300 +0000" catchup-id="9QBhEzegyLbhou">
   <title>ダイキン空気予報 12/26</title>
@@ -8118,6 +8251,18 @@ Delgermuru拳信王 vs 相内 誠</desc>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47888/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261227060000 +0000" stop="20261227080000 +0000" catchup-id="AkdciwZRZFVazs">
+  <title>『スナックさざなみ』#67再放送</title>
+  <desc>ミッドナイトボートレースに熱狂する人達が集まる「スナックさざなみ」。
+
+日曜日にミッドナイトボートレースが開催されている日だけ開店(放送)します!
+毎回新しいゲストを迎え、様々な企画で大盛りあがり!
+
+さらに、ここでしか見れないゲストのディープな1面も!?
+
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-229_s1_p68/thumb001.png" />
+</programme>
 <programme channel="drama-4" start="20261227060000 +0000" stop="20261227080000 +0000" catchup-id="8coo51YfrqZsdq">
   <title>BORDER 衝動～検視官・比嘉ミカ～ 前篇・後篇【無料2日間】</title>
   <desc>永正大学医学部法医学教室の教授・浅川透(石丸幹二)のもとで働く助手・比嘉ミカ(波瑠)は、どんなに検案・解剖の経験を積んでも独り立ちさせてもらえない現状に、鬱屈とした感情を抱えていた。そんな折、都内にある西原署の管轄内で、女子中学生が絞殺体となって見つかる。しかも、遺体は誰もが閉口するほど無残な状態だった!突然、同級生を襲った非業の死...。知らせを受けた同級生・小椋明音(清原果耶)らはそれぞれ、悲しみや恐怖の表情をにじませる。</desc>
@@ -8337,6 +8482,18 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47890/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261227080000 +0000" stop="20261227100000 +0000" catchup-id="Akdci3MmvfLt71">
+  <title>『スナックさざなみ』#68再放送</title>
+  <desc>ミッドナイトボートレースに熱狂する人達が集まる「スナックさざなみ」。
+
+日曜日にミッドナイトボートレースが開催されている日だけ開店(放送)します!
+毎回新しいゲストを迎え、様々な企画で大盛りあがり!
+
+さらに、ここでしか見れないゲストのディープな1面も!?
+
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-229_s1_p69/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261227080000 +0000" stop="20261227131200 +0000" catchup-id="9QBhJeZEsGYxzK">
   <title>第10回 侍゛</title>
@@ -8562,6 +8719,13 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
 2026-27シーズン、宮市亮を追った完全密着独占ドキュメンタリー。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-188_s10_p10/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261227100000 +0000" stop="20261227103100 +0000" catchup-id="AkdcjYd9oC2zFy">
+  <title>ぼ～っと女子バナ日和#46 西橋奈未・土屋南・福岡泉水</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p46/thumb001.png" />
+</programme>
 <programme channel="abema-special" start="20261227100000 +0000" stop="20261227110000 +0000" catchup-id="9xmemHGw47tUP1">
   <title>ひみつのスピ会#4：予約必須！運気爆上げ神社&amp;占いでマユリカ中谷の熱愛的中！</title>
   <desc>【きょうのマイスピ】
@@ -8672,6 +8836,13 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <desc>マリンフォード頂上決戦から２年、海賊を休み、覇気を自分のものにする修行を重ねたルフィが、再び麦わら帽子をかぶる。また始まる冒険！　それぞれに成長した麦わらの一味が、シャボンディ諸島に姿を現す。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-38_s21_p517/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261227103100 +0000" stop="20261227110000 +0000" catchup-id="AkdcmfY718HJS3">
+  <title>ぼ～っと女子バナ日和#40 小芦るり華・香川素子・原田佑実</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p40/thumb001.png" />
+</programme>
 <programme channel="poker" start="20261227104000 +0000" stop="20261227114000 +0000" catchup-id="9B9iHMSF3jEUrs">
   <title>POKER SONIC＃4大事故…あり得ない大物手同士の争い</title>
   <desc>「こんなことある？」
@@ -8726,6 +8897,13 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 「絶対見逃せない戦い」や「いま覚えてほしい注目の選手」などを紹介!
 より一層スポーツが楽しくなる番組!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-152_s10_p110/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261227110000 +0000" stop="20261227113600 +0000" catchup-id="AkdckA3HRT2kAb">
+  <title>ぼ～っと女子バナ日和#53 野田彩加・米丸乃絵・刑部亜里紗</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p53/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261227110000 +0000" stop="20261227115300 +0000" catchup-id="CtNHNyE9WDGqxK">
   <title>ななにー 地下ABEMA #148 スターに激似！イケメン＆美女大集合！</title>
@@ -8882,6 +9060,13 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=1</desc>
   <desc>「カスカベキッズエンタメフェスティバル」のダンス大会で優勝するとインドに招待され、さらに現地のステージで踊ることができると聞いたしんのすけと、カスカベ防衛隊の５人は力を合わせ、ダンス大会で優勝しインドへ出発する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-135_s1_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261227113600 +0000" stop="20261227121200 +0000" catchup-id="AkdcmyvkuJAsHZ">
+  <title>ぼ～っと女子バナ日和#54 中村桃佳・山田理央・門田栞</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p54/thumb001.png" />
+</programme>
 <programme channel="asia-drama" start="20261227114000 +0000" stop="20261227120000 +0000" catchup-id="9QBhE6N7Zb6YMu">
   <title>旅先で恋に落ちる確率シーズン3 第1話【今日のイチオシ！】</title>
   <desc>あるお店を探すためにアメリカからやってきたジヌ。お店を探そうと街に出ると1通のメールが届く。一方でダウォンは番組プロデューサーとして働いている。しかし制作予定の番組で出演者と連絡がつかなくなってしまい途方に暮れているが...</desc>
@@ -9001,6 +9186,13 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=1</desc>
 日本トッププロサーファーが宮城県仙台市・仙台新港に集結!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/145-33_s10_p19/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261227121200 +0000" stop="20261227124600 +0000" catchup-id="AkdcjYYg5iQDnw">
+  <title>ぼ～っと女子バナ日和#56 孫崎百世 ・ 中嶋世奈 ・ 井澤聖奈</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p56/thumb001.png" />
+</programme>
 <programme channel="drama" start="20261227121500 +0000" stop="20261227142000 +0000" catchup-id="8fwPvUqKEXx33m">
   <title>孤独のグルメS6 第9〜12話【無料1週間】</title>
   <desc>旗の台商店街を歩いていた井之頭五郎(松重豊)は、喫茶店で久しぶりのクリームソーダを堪能した後、もともと銭湯だった趣のある建物にたどり着く。五郎はフィンランド人のクライアントからの依頼で銭湯の建物を別の事に使えないかと視察に来たのだった。オーナー藤堂(神尾佑)の案内で、建物内を見て回り、構想を膨らませる五郎。参考に撮ったデジカメの写真を確認していると、パリで撮ったある写真が現れて...。 かつての思い出に浸りながら腹が減った五郎だったが、店が見つからないまま大通りに出てしまう。すると前方にスペイン国旗が...。スペイン料理店の看板に闘牛の如く店に突進した五郎は、店の奥さん(佐藤仁美)に案内される。店内のとある張り紙に五郎は――。</desc>
@@ -9046,6 +9238,14 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=1</desc>
 大どんでん返しのファイナルテーブル！
 誰が”芸能界ポーカー最強王者”を名乗るのか？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s1_p6/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261227124700 +0000" stop="20261227130300 +0000" catchup-id="AkdcmyrmxT5mCs">
+  <title>Vlog休日の過ごし方#1 刑部亜里沙の休日の過ごし方</title>
+  <desc>ボートレーサーが自撮り動画で休日の過ごし方を紹介!
+普段は見せないプライベートな一面からアスリートとしての一面まで
+自撮り動画で紹介します!
+ボートレーサー同士での旅行や、勉強会、支部での素顔など!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-327_s1_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261227130000 +0000" stop="20261227133000 +0000" catchup-id="9LvhZLfnFnh6As">
   <title>獣王武神ダンデヴァイン #12【最新話】</title>
@@ -9148,6 +9348,13 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=1</desc>
   <desc>パルテノスから告げられたこの世界の真実と真竜の存在を前に、女神への逆襲を誓ったルファス。しかし、自身の意識が本来のルファスに呑まれつつあることを自覚する。新たな「乙女」ウィルゴを仲間に加え、一行は覇道十二星天「蠍」スコルピウスの標的・機動王都ブルートガングを目指す。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-76_s2_p13/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261227130300 +0000" stop="20261227133200 +0000" catchup-id="AkdciwH1gVnV9R">
+  <title>ぼ～っと女子バナ日和#41 西岡育未・井上遥妃・樫葉新心</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p41/thumb001.png" />
+</programme>
 <programme channel="shogi" start="20261227131200 +0000" stop="20261227224800 +0000" catchup-id="9xmejkmpu9p8qD">
   <title>【再】ヒューリック杯第97期棋聖戦五番勝負第3局藤井聡太棋聖対服部慎一郎七段</title>
   <desc>棋聖戦は、全棋士と女流棋士2名で行う。一次予選・二次予選をトーナメントで行い、その勝ち上がり者とシード棋士の16名で決勝トーナメントを行う。その優勝者と棋聖が、例年6月から8月にかけて五番勝負を行う。(第81期よりシステム変更)</desc>
@@ -9172,6 +9379,13 @@ https://www.winticket.jp/keirin/matsudo/racecard/2026122731/races?index=1</desc>
   <title>とある魔術の禁書目録Ⅱ#1〜24</title>
   <desc>夏休みも終わりに近づいた頃。美琴との疑似デートに連れ回されたり、そのついでにアステカの魔術師と戦うハメになったりと、上条の日常は相変わらずにぎやかで忙しかった。当然、山積していた夏休みの課題はまったく手つかず。学生寮の彼の部屋ではインデックスが『超機動少女カナミン』を垂れ流し、スフィンクスがぐったりしている。まったく先の見えない状況の中、上条の孤独な戦いは続いていた。 上条が夏休みの宿題に追われていた頃。学園都市近くの海中から、テトラポッドの上に上陸する者たちの姿があった。金属鎧で全身を包んだ彼ら--イギリス清教の騎士たちの背後で、突然響く鍔鳴りの音。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-5at-idi-yic_s0_p1/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261227133200 +0000" stop="20261227140200 +0000" catchup-id="8g5Wuh4WY4KDPu">
+  <title>ぼ～っと女子バナ日和#42 武井莉里佳・佐藤ほのか・田上凜</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p42/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20261227133500 +0000" stop="20261227152000 +0000" catchup-id="9xmej9PA7fabfM">
   <title>映画クレヨンしんちゃん ブリブリ王国の秘宝【無料ビデオ1週間】</title>
@@ -9304,6 +9518,11 @@ WHO IS THE KING OF JAPAN!? 群雄割拠のMC BATTLEシーンにおいてKINGの�
   <title>ポケットモンスター（2023） #68〜89</title>
   <desc>テラスタル研修を終えたリコたちは、復活したブレイブアサギ号に乗り、再び六英雄ポケモンを探す旅に出る！ライジングボルテッカーズのメンバー・ポケモンとの再会を喜ぶリコたちに、フリードが預かっていた「いにしえのモンスターボール」を返す。すると、中から六英雄たちが現れて、リコ・ロイ・ドットは六英雄とバトルすることに！？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-14_s10_p68/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261227140200 +0000" stop="20261228060000 +0000" catchup-id="9xmekNDLr177yh">
+  <title>番組休止</title>
+  <desc>-</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p401/thumb001.png" />
 </programme>
 <programme channel="drama" start="20261227142000 +0000" stop="20261227152000 +0000" catchup-id="8fwQbHXNTovU7q">
   <title>ドクターX~外科医・大門未知子~(2021) 第10話【無料2日間】</title>
@@ -11487,6 +11706,13 @@ BOYS II PLANETは徹底したランク制で、スターの数でランクが分
 2026-27シーズン、宮市亮を追った完全密着独占ドキュメンタリー。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-188_s10_p10/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261228060000 +0000" stop="20261228064000 +0000" catchup-id="8g5Wxj5opaxzZu">
+  <title>輝け！スピードクイーン決定戦SP ペアボート対決&amp;レーサー密着ロケ</title>
+  <desc>ときめきファンファーレ 番組初となるボートレーサー養成所での「ペアボート試乗」を敢行!
+井上未都選手による操縦で、チーム対抗の実況対決!
+さらに、兵庫支部の人気女子レーサー武井莉里佳選手と登みひ果選手が、クロちゃんと共にロケへ!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p510/thumb001.png" />
+</programme>
 <programme channel="abema-news" start="20261228060000 +0000" stop="20261228070000 +0000" catchup-id="9HhvGccoCWL1BM">
   <title>ABEMA NEWS　最新ニュース＆話題の企画</title>
   <desc>15時に最新ニュースをお届け。緊急ニュースは最速でジャストイン！注目会見は生中継でまるっとお届けします。すきま時間にチェック！</desc>
@@ -11572,6 +11798,13 @@ NBAへの切符を再び掴みことはできるのか——</desc>
   <desc>李敏徳(りびんとく)は叱雲柔(しつうんじゅう)を殺して母親の仇を討とうとするが失敗。その頃、拓跋翰(たくばつかん)は銀山で働いていた君桃(くんとう)の父・明叔(めいしゅく)を含む涼(りょう)の奴隷たちを口封じのため殺そうと考えていた。彼らの命が危ないと知った李未央(りびおう)と君桃は...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-58_s1_p22/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261228064000 +0000" stop="20261228070000 +0000" catchup-id="8g5WwWXz2S8Cby">
+  <title>A DAY #1 清水愛海</title>
+  <desc>ボートレーサーの「ある一日」に密着!
+彼らは今何を思い、走っているのか?
+ボートレースにかける青春の苦さと輝きが織りなす感動作【A DAY】</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-332_s1_p1/thumb001.png" />
+</programme>
 <programme channel="world-sports" start="20261228065000 +0000" stop="20261228085500 +0000" catchup-id="8coo3CN8DNYJfR">
   <title>【再】Rd.10 ラリー・フィンランド　SS14｜WRC世界ラリー選手権</title>
   <desc>WRC世界ラリー選手権 2026 ABEMAモータースポーツで全14戦&quot;無料&quot;生中継決定!
@@ -11621,6 +11854,17 @@ Rd.10 ラリー・フィンランド厳選SSを8月1日(土)〜2日(日)で放�
   <desc>川谷(小沢仁志)の妻・みなみ(飛鳥凛)を助け出した氷室(本宮泰風)と田村(山口祥行)だったが、殺したはずの襲撃犯・菊村(結城貴史)が現場から姿を消した。氷室たちは武器商人・ジミー尾形(野村祐人)から襲撃した連中が所持していた拳銃が中国製であることをつきとめる。菊村の死体を探すとともに、菊村と仲の良かった丸神会の辰巳(武田幸三)がどのような行動に出るかが侠和会では議論となっていた。
 そして、氷室は鶴見組があった名古屋へと向かうのだが・・・。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p39/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261228070000 +0000" stop="20261228090000 +0000" catchup-id="9QBhFusEenXSMM">
+  <title>クイーンズクライマックス開催記念​ SIX QUEENS PRIDE SP</title>
+  <desc>女子レーサーの頂点を決める年末の大一番「PGⅠ第15回クイーンズクライマックス」を、田中れいな、生田衣梨奈、岡部麟、高城亜樹、佐藤楓、高本彩花の６名が盛り上げます！
+スタジオでは、「PGⅠ第15回クイーンズクライマックス」の見どころとレース予想をお届けするほか、VTRから出題されるクイズで挑みます！
+また、VTRでは期待の若手ヤングレーサー、佐賀支部・小芦るり華選手と福岡支部・田中博子選手が登場！岡部麟と解説のLLR福田が、2人の&quot;推し&quot;にまつわる福岡のスポットを巡る推し活ツアーでおもてなしします。猫グッズ、K-POP、初挑戦の麻辣湯と素顔がのぞくロケを通じて、ボートレースへの想いやその意気込みに迫ります！
+
+栄光のティアラは誰に手に！？
+
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-368_s10000_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261228070000 +0000" stop="20261228090000 +0000" catchup-id="9QBhGWk19GmXZy">
   <title>クイーンズクライマックス開催記念​ SIX QUEENS PRIDE SP</title>
@@ -11919,6 +12163,13 @@ J1“初昇格”チーム「FC町田ゼルビア」躍進の裏側に迫る…!
   <desc>休日にワカコやってきたのはCOEDOビール工場。先生の説明を聞きながら工場見学をした後は、待ちに待った試飲。しかし、その前に小テストがあり、無事満点でクリアしたワカコは、出来立てのビールを満喫する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s6_p11/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261228090000 +0000" stop="20261228092900 +0000" catchup-id="8g5WvuGKdDWTxT">
+  <title>ぼ～っと女子バナ日和#40 小芦るり華・香川素子・原田佑実</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p40/thumb001.png" />
+</programme>
 <programme channel="special-plus" start="20261228090000 +0000" stop="20261228093000 +0000" catchup-id="9xmehdgux7ri6s">
   <title>ももいろ歌合戦2025 振り返りダイジェスト｜今年も大晦日に無料生放送が決定！</title>
   <desc>ももいろクローバーZが超豪華出場者とともにお届けする、大晦日恒例の音楽の祭典『ももいろ歌合戦』
@@ -12002,6 +12253,13 @@ J1“初昇格”チーム「FC町田ゼルビア」躍進の裏側に迫る…!
   <desc>今回のお客様はTOMORROW X TOGETHER。以前「人気歌謡」でMCを務めたヨンジュンが理事長として登場。店内の新商品をチェックしつつ、メンバーの好きなカップラーメンのベスト3を選ぶことに。恒例の&quot;メンバー深堀りクイズ”ではヒュニンカイとヨンジュンが出題に挑戦。果たしてIVEの持つ14問成功の記録を破ることができるのか?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-74_s1_p1040/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261228092900 +0000" stop="20261228095900 +0000" catchup-id="8g5Wxj2LtMGgSb">
+  <title>ぼ～っと女子バナ日和#41 西岡育未・井上遥妃・樫葉新心</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p41/thumb001.png" />
+</programme>
 <programme channel="special-plus" start="20261228093000 +0000" stop="20261228094500 +0000" catchup-id="9xmehLPWDZLSST">
   <title>【1/9、10】 GDA放送記念!歴代受賞の女性アーティストのパフォーマンス集!</title>
   <desc>ゴールデンディスクアワード (GDA) は、1年間、ファンたちに多くの愛を受けた大韓民国の大衆音楽を選定、表彰する韓国最大の音楽授賞式であり、1986年の第1回開催以来、公正性と客観性、権威が認められ「歌手たちが最も受賞したがる賞」と言われています。
@@ -12060,6 +12318,13 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>交換ウソ日記【~1/3無料！青春・恋愛映画が毎月入荷＆毎週無料】</title>
   <desc>「好きだ!」―高校二年生の希美は、ある日移動教室の机の中に、ただひと言、そう書かれた手紙を見つける。送り主は、学校イチのモテ男子・瀬戸山。イタズラかなと戸惑いつつも、返事を靴箱に入れたところから、ふたりのヒミツの交換日記が始まる。ところが、実はその手紙や交換日記が親友宛てのものだったことが判明。勘違いから始まった交換日記だったが、本当のことが言い出せないまま、ついやり取りを続けてしまう。いつも空気を読みすぎてしまう話し下手な希美は、自分とは真逆の、思ったことをはっきりと口にするド直球な瀬戸山を最初は苦手に思っていたが、彼を知るうちに惹かれていく。その一方で、打ち明けるきっかけをどんどん失っていき、事態は思わぬ方向へ...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-1284_s1_p1/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261228100000 +0000" stop="20261228103000 +0000" catchup-id="8g5WxQkAZyvLbR">
+  <title>ぼ～っと女子バナ日和#42 武井莉里佳・佐藤ほのか・田上凜</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p42/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20261228100000 +0000" stop="20261228104000 +0000" catchup-id="9xmehLptypa7Sf">
   <title>クレヨンしんちゃん #1212〜1215【無料ビデオ1週間】</title>
@@ -12132,6 +12397,13 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>Jグループのオ会長の孫のウンソクは、日本で出会った女性に一目惚れする。その女性とは、人気デザイナーのジェニーだった。一方、元警官のドンジュは、バイク便の配達中に、自分を婿だと思い込んだ女性につきまとわれて...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-50_s1_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261228103000 +0000" stop="20261228110000 +0000" catchup-id="8g5WvuDrLnSJk7">
+  <title>ぼ～っと女子バナ日和#39 岩崎芳美・平高奈菜・西岡成美</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p39/thumb001.png" />
+</programme>
 <programme channel="poker" start="20261228103000 +0000" stop="20261228113000 +0000" catchup-id="8j5kKJEV5rUUJK">
   <title>AQOP シーズン2 #7 選ばれし6名による決勝戦が始まる</title>
   <desc>予選3試合の結果で6名に絞られた決勝戦がスタート。予選で圧倒的強さを見せつけたちょめが圧倒的なチップを持つがちょめの牙城を崩す「クイーン」が現れる...?</desc>
@@ -12169,6 +12441,13 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 「絶対見逃せない戦い」や「いま覚えてほしい注目の選手」などを紹介!
 より一層スポーツが楽しくなる番組!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-152_s10_p114/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261228110000 +0000" stop="20261228113000 +0000" catchup-id="8g5WyvgPG4eovo">
+  <title>ぼ～っと女子バナ日和#45 深川麻奈美・西澤日花里・米丸乃絵</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p45/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20261228110000 +0000" stop="20261228113000 +0000" catchup-id="AkdcjFWEA2B66j">
   <title>日本デビュー記念！ALPHA DRIVE ONEのワンダフルデイズ #4</title>
@@ -12294,6 +12573,13 @@ ALD1のリアリティショー「僕たち、ケミになります」が開幕�
 BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティストが多数出演し、圧巻のパフォーマンスを披露!
 果たして栄光の「大賞」を受賞するのはどのアーティストか?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20040/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261228113000 +0000" stop="20261228120100 +0000" catchup-id="8g5WuzTpge4egF">
+  <title>ぼ～っと女子バナ日和#46 西橋奈未・土屋南・福岡泉水</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p46/thumb001.png" />
 </programme>
 <programme channel="poker" start="20261228113000 +0000" stop="20261228123000 +0000" catchup-id="8conQWe26Q9gum">
   <title>AQOP シーズン2 #8 優勝は誰の手に</title>
@@ -12440,6 +12726,12 @@ KYOUSUKI MUSIC STAGE 2026
   <desc>神原駿河に忍野メメの姪と自称する転校生の少女、忍野扇を紹介された阿良々木暦。 学校を移るたびに校舎の図面を作成している扇は直江津高校の図面に存在する不思議な点を発見し、その隠し部屋に暦を誘ったのだが…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-10_s6_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261228120100 +0000" stop="20261228124100 +0000" catchup-id="9xmeky2ft35LpF">
+  <title>クイーンズクライマックスSP VTRコンテンツ</title>
+  <desc>土屋南選手と實森美祐選手がクロちゃん・クルーちゃんと共に様々な企画に挑戦!
+ガチンコ対決を制するのはどのチーム?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p500/thumb001.png" />
+</programme>
 <programme channel="abema-anime" start="20261228123000 +0000" stop="20261228130000 +0000" catchup-id="8fwPvBcce7qKYs">
   <title>帰還者の魔法は特別です 第2期 #24・見逃し放送</title>
   <desc>仲間の死に、“帰還前”の惨劇を思い出すデジール。ジョードからある情報を得た彼は、学園を襲った事件の真相へと迫る。季節は冬へと移り、ヘブリオン帝国の街は建国祭の賑わいに包まれる。デジールもロマンティカたちと出店を巡り、束の間の楽しいひとときを過ごす。そして夕方、ブリジットから「会わせたい人がいる」と告げられていたデジールは、ひとり学園へ戻る。そこで待っていたのは――。</desc>
@@ -12477,6 +12769,15 @@ KYOUSUKI MUSIC STAGE 2026
   <title>クレバテスⅡ-魔獣の王と偽りの勇者伝承- #1〜13【無料ビデオ2週間】</title>
   <desc>長い戦いの末、再会を果たしたハイデン王太后トアラとその息子ルナ。クレンたち一行はトアラからルナを保護していたことへの褒美を与えられ、クレンは希望通りルナ専属の魔術教師に任命された。しかし、ルナの教育が始まるのは３歳から。それまでの約２年間、クレンはアリシアと共に神学校ソルセインに通うことにする。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-293_s2_p1/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261228124100 +0000" stop="20261228130500 +0000" catchup-id="8g5WzF72oUPB35">
+  <title>このボートレーサーがすごい #3 魚谷香織</title>
+  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
+ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
+プロならではの独自の着眼点。
+ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
+ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p130/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261228130000 +0000" stop="20261228133000 +0000" catchup-id="8fwQazJfsPokcw">
   <title>探偵はもう、死んでいる。Season2 #12【最新話】</title>
@@ -12582,6 +12883,16 @@ KYOUSUKI MUSIC STAGE 2026
   <desc>梅郷中学に通う一年生・有田春雪。丸っこい身体に内気な性格の彼は、学内格差の最底辺にいた。昼休みは学内で唯一、心の休まる場所――トイレの個室からフルダイブしてゲームに興じる惨めな毎日。ひた隠しにしていたそんな姿を、幼馴染のチユリに知られてしまったある日、ハルユキは意外な人物に声をかけられる。もっと先へ――≪加速≫したくはないか、少年。その言葉の主は、誰もが憧れる上級生、黒雪姫であった―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-8cwxyxikzsj_s0_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261228130500 +0000" stop="20261228134000 +0000" catchup-id="8g5Wvu1uWFAzW3">
+  <title>theKeys #1 【浜田亜理沙×植木通彦】</title>
+  <desc>憧れた夢を追った先が、想い描いたものであったのかどうか・・・
+それはその先を選んだ者飲みが知り得ることであり
+その先へ進んだ者のみが、答えを導き出せるのかも知れない
+ひたすらに夢を掴む努力、真っ直ぐに道を切り開く勇気
+その途中には挫折や諦め、さまざまな想いが雑然と芽生え
+その選択への鍵を紐解く</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-314_s1_p1/thumb001.png" />
+</programme>
 <programme channel="k-world" start="20261228130500 +0000" stop="20261228164000 +0000" catchup-id="9xmekyaZboRdVy">
   <title>LE SSERAFIM東京ドーム公演</title>
   <desc>日本の4都市 (名古屋・大阪・北九州・さいたま) と、台北・香港・マニラ・バンコク・シンガポール、そして北米地域を含む合計10以上の都市で開催したワールドツアーの日本公演『2025 LE SSERAFIM TOUR ‘EASY CRAZY HOT’ IN JAPAN』。
@@ -12672,6 +12983,15 @@ K-1 WORLD MAX 2026 -70kg世界最強決定トーナメント・開幕戦
   <desc>『学園都市』。一八〇万人を超える学生が集い、超能力開発が行われている巨大区域。教師によるボランティア組織『警備員(アンチスキル)』や学生による『風紀委員(ジャッジメント)』によって守られたその日常の裏側には、今日も路地裏でいたいけな少女に絡む不良学生たちの姿があった。そんな不良学生たちを、一筋の電光が一蹴する。しびれて地に伏す不良たちの中に傲然と立つその人の名は、御坂美琴。学園都市に七人しかいない『超能力者(レベル5)』の第三位にして、『超電磁砲(レールガン)』の異名を持つ少女の姿だった。そして、白井黒子、初春飾利、佐天涙子。四人による学園都市の日常が、ふたたび幕を開ける。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-27jhh4r7j72j_s0_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261228134000 +0000" stop="20261228140000 +0000" catchup-id="8g5WvJE8QDMyH1">
+  <title>このボートレーサーがすごい #1 守田俊介</title>
+  <desc>ボートレーサーが同じプロの目線で見つけた「すごいレーサー」を紹介する番組。
+ターンがすごいレーサー・スタートがすごいレーサー・モーター調整がすごいレーサーなど、
+プロならではの独自の着眼点。
+ボートレーサー同士が切磋琢磨し、更なる高みを目指していく。
+ボートレーサーにとっての「心・技・体」とは何か?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-311_s1_p110/thumb001.png" />
+</programme>
 <programme channel="shinchan" start="20261228134500 +0000" stop="20261228154500 +0000" catchup-id="AkdcmyXpHHhQtw">
   <title>映画クレヨンしんちゃん オラたちの恐竜日記【無料ビデオ1週間】</title>
   <desc>現代に恐竜をよみがえらせた一大テーマパーク“ディノズアイランド”が東京にオープン！子どもも大人も恐竜にムチュ～！世はまさに恐竜フィーバー！！しんのすけたちはその頃、シロが出会った小さな恐竜“ナナ”と、特別な夏を過ごしていた。「シロともこうやって、家族になっていったんだなぁ...」と、新たな絆も生まれる野原一家。そんなナナを巡って、アンビリ～バボ～な争奪戦がスタート！ディノズアイランドをオープンさせたバブル・オドロキーは、あの手この手でナナの居場所を探す。「ある秘密」がバレる前に...。
@@ -12719,6 +13039,29 @@ K-1 WORLD MAX 2026 -70kg世界最強決定トーナメント・開幕戦
 ご褒美がさらにパワーアップ！往年のご褒美も...??
 お正月からとびきりのお笑いをお届けします！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1612_s2026_p10/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20261228140000 +0000" stop="20261228160000 +0000" catchup-id="9B9iKAGtwQHX99">
+  <title>番組休止</title>
+  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
+クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
+スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+ 
+あなたの推しはどのチーム!?
+ 
+注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
+MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
+レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+ 
+毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+ 
+注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
+ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+ 
+他にも毎週違ったコンテンツが盛りだくさん!
+週末のボートレースはABEMAで!
+ 
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p4/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20261228140000 +0000" stop="20261228170000 +0000" catchup-id="Ae7dDk96189EnB">
   <title>【再放送】KOK 2022 -GRAND CHAMPIONSHIP FINAL-</title>
@@ -23254,6 +23597,29 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
 ズバ抜けた推理力で事件を解決したが乗客の中にいた怪しげな黒服の男たちが現金受け渡しする犯罪現場に遭遇。現場の証拠を押さえようとするが背後から襲われ気を失ってしまい･･･。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s1_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20261231160000 +0000" stop="20270101060000 +0000" catchup-id="8g5WwoymTKYCAs">
+  <title>番組休止</title>
+  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
+クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
+スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+ 
+あなたの推しはどのチーム!?
+ 
+注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
+MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
+レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+ 
+毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+ 
+注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
+ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+ 
+他にも毎週違ったコンテンツが盛りだくさん!
+週末のボートレースはABEMAで!
+ 
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p3/thumb001.png" />
+</programme>
 <programme channel="special-plus-2" start="20261231160500 +0000" stop="20261231200000 +0000" catchup-id="AkdcjYg96EVwRh">
   <title>「山本裕典、ホストになる。 」最強カリスマ集団衝突編【2026年人気バラエティ】</title>
   <desc>「山本裕典、ホストになる。」新章開幕
@@ -25275,6 +25641,13 @@ AGFCからは会長・井阪が参加。強いうねりと強風に耐えつつ�
 果たして山添は、モンスターの牙城を崩せるのか。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2077_s1_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270101060000 +0000" stop="20270101080000 +0000" catchup-id="9xmejAArQh9TGK">
+  <title>『ときめきファンファーレSECOND』#38再放送</title>
+  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
+準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
+ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p38/thumb001.png" />
+</programme>
 <programme channel="special-plus" start="20270101060000 +0000" stop="20270101082200 +0000" catchup-id="8g5WyKj9yHxBgj">
   <title>木更津キャッツアイ 日本シリーズ【~1/3平成名作映画5作品無料】</title>
   <desc>21歳にして余命半年と宣告されたぶっさん(岡田准一)。死の淵から甦って半年が過ぎたが、相変わらず野球にビールに明け暮れるいつもと変わらない毎日を送っている。だがこの夏、大規模なロックフェスティバルが木更津で開催されることに。そして、出演アーティスト・氣志團(氣志團)の推薦で、キャッツのメンバーもぶっさん作詞作曲のラブソングをひっさげ参加が決定する。そんな中、みんなの前に死んだはずのオジー(古田新太)が突然現れ、キャッツたちは大騒ぎ。そして、山口先輩(山口智充)は出所した猫田(阿部サダヲ)を店長に木更津ホールを韓国パブに改装。そこで働く韓国人・ユッケ(ユンソナ)と出会ったぶっさんは、ひょんなことから一緒に伝説の赤い橋を彼女と渡り、ふたりは急接近する。</desc>
@@ -25577,6 +25950,13 @@ https://www.winticket.jp/keirin/nagoya/racecard/2026123042/races?index=3</desc>
 これがギャンブラー！
 岡野のあり得ない連続ツキ</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s1_p2/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270101080000 +0000" stop="20270101100000 +0000" catchup-id="AkdcieZoTn1cGX">
+  <title>『ときめきファンファーレSECOND』#39再放送</title>
+  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
+準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
+ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p39/thumb001.png" />
 </programme>
 <programme channel="chibimaruko" start="20270101080000 +0000" stop="20270101110000 +0000" catchup-id="9QBhE6D9VEsTdH">
   <title>ちびまる子ちゃん 1期 #137〜142【無料ビデオ1週間】</title>
@@ -25894,6 +26274,20 @@ Den決死の見せ場に
 週末のボートレースはABEMAで！
 【提供】BOATRACE振興会</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s10000_p1040/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270101100000 +0000" stop="20270101120000 +0000" catchup-id="9xmehLYs7WifCs">
+  <title>『ときめきファンファーレSECOND』#40</title>
+  <desc>クロちゃん（安田大サーカス）をMCに迎え、田中れいな、岡部麟、そしてクルーちゃんと呼ばれるアイドル・モデルたちが3つのチームを結成。 
+各チームがボートレース予想や様々な企画でポイントを積み上げながら対決。 
+新シーズンとなる今回は、クルーちゃんたちがボートレース場を巡りグルメなど場内の魅力を幅広く紹介するロケ企画も不定期で放送。 
+レース予想対決をはじめ、「正しく歌いきれ！ワンコーラスカラオケ」「謎解き！推しレーサークイズ」など、チームの団結力が試される企画でガチンコバトル！
+ レース場の特徴や出走表にフォーカスした情報など、ボートレース予想をより楽しめる情報もお届けします。 
+シーズンを通して最もポイントを獲得したチームには番組から豪華なご褒美を、最下位チームには過酷な罰ゲームを用意。
+視聴者からのコメント数も重要になります。チーム戦ならではのドラマも見どころのひとつです。
+
+週末のボートレースはABEMAで！
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s10000_p40/thumb001.png" />
 </programme>
 <programme channel="drama" start="20270101100000 +0000" stop="20270101122500 +0000" catchup-id="9QBhww8v9abJx7">
   <title>木更津キャッツアイ 日本シリーズ</title>
@@ -26257,6 +26651,12 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>数学が苦手な高校3年生のダンビは、たった一度の試験で人生が左右されることに嫌気がさし、大学入試当日、試験から逃げ出してしまう。雨の降る中、行く当てもなく公園で佇んでいたダンビは、水たまりを見つめているうちに引き込まれるように足を踏み入れ、そのまま水中へ飲み込まれる。そして、水面から顔をだすと、そこは朝鮮時代で、人々は深刻な日照りに苦しんでいた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/513-47_s1_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270101120000 +0000" stop="20270101124000 +0000" catchup-id="8g5WzEJ9aQTmd9">
+  <title>2026イースタンウエスタン 特番VTRコンテンツ</title>
+  <desc>次世代を担う若手人気男性タレントとボートレーサーが東京スカイツリーを舞台にボートレースにまつわるバラエティ企画に挑戦!
+さらに、ボートレースのピット裏にも潜入!戦いの場のリアルとは!?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-361_s1_p500/thumb001.png" />
+</programme>
 <programme channel="abema-news" start="20270101120000 +0000" stop="20270101130000 +0000" catchup-id="9HhvEVdsqZCPCs">
   <title>アベプラ特別編 あの人は、いま～バックラー、ホス狂、多数整形</title>
   <desc>キャッチコピーは｢みんなでしゃべるとニュースはおもしろい｣。これまでの常識や価値観が大きく変わる中、今の時代らしい新しいネット言論に挑戦します。レギュラーメンバーは70人。色んなバックグラウンドをもつ論客たちと多様で新しい議論をお届けします。テーマ楽曲はKREVAの｢Expert｣です。（MC）EXIT、岸谷蘭丸、午前0時のプリンセス、松陰寺太勇、田村淳、ひろゆき、益若つばさ（コメンテーター）あおちゃんぺ、アレン様、安部敏樹、安藤美姫、池澤あやか、岩澤直美、岩田温、宇佐美典也、ウスビ・サコ、大槻奈那、小澤健祐、小原ブラス、カマたく、河崎環、国山ハセン、後藤寛勝、佐々木俊尚、柴田阿弥、鈴木涼美、孫辰洋、たかまつなな、竹中平蔵、武井亜樹、田端信太郎、辻伸弘、てぃ先生、當間ローズ、Tehu、中川淳一郎、長谷川ミラ、夏野剛、成田修造、西岡壱誠、ネルソン・バビンコイ、はましゃか、パックン、速水健朗、堀潤、松尾潔、南和行、室井佑月、茂木健一郎、森脇透青、ヤマトパンクス、山田邦子、山田俊浩、山田真央、山内萌、山本昌子、山本康二、Yuna、ヨッピー、呂布カルマ、若新雄純（進行）平石直之、小松靖（ナレーター）新井里美、榎本温子、篠田みなみ、田所あずさ</desc>
@@ -26353,6 +26753,14 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 お正月からとびきりのお笑いをお届けします！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1612_s2026_p10/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270101124000 +0000" stop="20270101130000 +0000" catchup-id="8g5WydfqEg86Ru">
+  <title>ヤングレーサーCHALLENGEMATCH#10 仲道大輔vs石本裕武</title>
+  <desc>ボートレーサーに必要な”様々なスキル”が試される!?
+ヤングレーサーCHALLENGEMATCH企画はパーティーゲーム対決や料理対決、
+スポーツ対決にクイズ対決と盛りだくさん!
+ボートレース初心者からファンの方まで楽しめる、ボートレーサーの意外な魅力を発見できるコンテンツです!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-315_s1_p10/thumb001.png" />
+</programme>
 <programme channel="pokemon-2" start="20270101124000 +0000" stop="20270101154000 +0000" catchup-id="9xmehdVtpFgYej">
   <title>ポケットモンスターXY #131〜136【無料ビデオ1週間】</title>
   <desc>カロスリーグもいよいよ佳境。準決勝からは6対6のフルバトル！サトシの前にたちはだかるのはショータ！前回の対戦でショータに負けているサトシだったが、その頃より強くなったと気負いはない。一方ショータも憧れの存在であるサトシと最高の舞台で戦える喜びを感じていた。二人のバトルは最初からフルスロットル！！</desc>
@@ -26367,6 +26775,16 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>アニメのトリこ #5</title>
   <desc>今回は声優の日髙のり子を迎え、2026年３大ニュースを発表！約30年ぶりに演じた役でまさかの筋肉痛！！一体何が！？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2075_s1_p5/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270101130000 +0000" stop="20270101133500 +0000" catchup-id="8g5WwCWhMcNEfR">
+  <title>theKeys #2 【茅原悠紀×植木通彦】</title>
+  <desc>憧れた夢を追った先が、想い描いたものであったのかどうか・・・
+それはその先を選んだ者飲みが知り得ることであり
+その先へ進んだ者のみが、答えを導き出せるのかも知れない
+ひたすらに夢を掴む努力、真っ直ぐに道を切り開く勇気
+その途中には挫折や諦め、さまざまな想いが雑然と芽生え
+その選択への鍵を紐解く</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-314_s1_p2/thumb001.png" />
 </programme>
 <programme channel="abema-news" start="20270101130000 +0000" stop="20270101140000 +0000" catchup-id="9LvhW2Dp5s5eX1">
   <title>愛子さまの1年 英語力＆スペイン語に関心も 記者が見た舞台裏</title>
@@ -26472,6 +26890,14 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>霊幻新隆が営む「霊とか相談所」にかかってきた、一本の電話。依頼主は畑に現れた不気味な黒い影の正体を突き止めてほしいというのだが……。一方、モブが通う塩中学校では、生徒会長を務める神室がいきなりの辞任。新たな生徒会長を決めるための、選挙が開かれることに。モブを「人の上に立つ人間」に成長させようと、クラスメイトの米里はモブを焚きつけ、生徒会長に立候補させるのだが…</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/199-25_s2_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270101133500 +0000" stop="20270101135000 +0000" catchup-id="8g5Wwp3oDkv3pT">
+  <title>ヤングレーサーCHALLENGEMATCH#1 宮之原輝紀vs竹下大樹</title>
+  <desc>ボートレーサーに必要な”様々なスキル”が試される!?
+ヤングレーサーCHALLENGEMATCH企画はパーティーゲーム対決や料理対決、
+スポーツ対決にクイズ対決と盛りだくさん!
+ボートレース初心者からファンの方まで楽しめる、ボートレーサーの意外な魅力を発見できるコンテンツです!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-315_s1_p1/thumb001.png" />
+</programme>
 <programme channel="k-world" start="20270101133500 +0000" stop="20270101141500 +0000" catchup-id="9xmek4f6eaPLwy">
   <title>アイドルたちの売店歌謡 #13</title>
   <desc>デビュー2周年を迎えたタイミングでBOYNEXTDOORが出演。オープニングからウナクが最年少とは思えないウィットあふれたMCを務め盛り上げる。イチ押しメニューとしてデザートをチョイスし、“ボウルかき氷”を作ることになったメンバーだが、その仕上がりはいかに?さらに風船割りゲームでは思わぬ展開に大パニック!ステージでの安定したパフォーマンスとはひと味違う、等身大の彼らの姿は必見!</desc>
@@ -26481,6 +26907,14 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>元敬（ウォンギョン）～欲望の王妃～ 第1〜3話【今日のイチオシ！】</title>
   <desc>1400年開京。第2次王子の乱を経てイ・バンウォンは王位に就き、王宮では王妃の内助の功をたたえる華麗な式典が開かれる。その夜、厳しい王宮の掟をよそに女官たちの制止をも振り切り、バンウォンと王妃は激しく愛し合う。一方、2度の王子の乱で我が子を失った太上王イ・ソンゲはバンウォンと王妃に対する憎しみを募らせていた。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-224_s1_p1/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270101135000 +0000" stop="20270101140000 +0000" catchup-id="8g5WxRau5uTryV">
+  <title>ヤングレーサーCHALLENGEMATCH#2 尾上雅也vs黒野元基</title>
+  <desc>ボートレーサーに必要な”様々なスキル”が試される!?
+ヤングレーサーCHALLENGEMATCH企画はパーティーゲーム対決や料理対決、
+スポーツ対決にクイズ対決と盛りだくさん!
+ボートレース初心者からファンの方まで楽しめる、ボートレーサーの意外な魅力を発見できるコンテンツです!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-315_s1_p2/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20270101135000 +0000" stop="20270101151000 +0000" catchup-id="9B9ixTSqboSHhh">
   <title>ナイショの恋していいですか！？ 第15話【ソ・イングク主演】</title>
@@ -26548,6 +26982,29 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 賞金総額約720億円という圧倒的なスケールを誇る世界最大のポーカートーナメント『ワールドシリーズオブポーカー(WSOP)2026』。ABEMAポーカーチャンネルでは、聖地ラスベガスを舞台に繰り広げられる世界最高峰の頭脳戦の模様を、国内独占・無料放送でお届けいたします。
 世界の頂点を目指し並み居る海外の強豪プロたちを相手に、緻密な戦略と大胆な心理戦で挑む世界のヨコサワや岡本詩菜をはじめとした、日本のトッププレイヤーたちの激闘の軌跡を中継。いま最も勢いのある日本人選手たちが、世界のポーカー史にその名を刻むため限界へ挑む姿、そして運命の「ファイナルテーブル」へ向かう興奮とドラマのすべてを余すところなくリアルに伝えます。世界一をかけた、最も熱く、最もヒリヒリする至高のマインドスポーツの闘いをお見逃しなく。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/804-1_s20_p17/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270101140000 +0000" stop="20270102060000 +0000" catchup-id="8g5WzF8uZUMiDu">
+  <title>番組休止</title>
+  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
+クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
+スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+ 
+あなたの推しはどのチーム!?
+ 
+注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
+MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
+レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+ 
+毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+ 
+注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
+ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+ 
+他にも毎週違ったコンテンツが盛りだくさん!
+週末のボートレースはABEMAで!
+ 
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p3/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20270101141500 +0000" stop="20270101175000 +0000" catchup-id="Akdcix1g6YGh1y">
   <title>LE SSERAFIM東京ドーム公演</title>
@@ -28684,6 +29141,15 @@ AGFCからは会長・井阪が参加。強いうねりと強風に耐えつつ�
   <desc>会見映像が入り次第お送りします。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p48032/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270102060000 +0000" stop="20270102080000 +0000" catchup-id="8g5WyvjrRJy9yZ">
+  <title>『波乗りSPLASH CAFE 2号店』#38再放送</title>
+  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
+ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+
+週末のボートレースはABEMAで!
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p38/thumb001.png" />
+</programme>
 <programme channel="drama-3" start="20270102060000 +0000" stop="20270102083000 +0000" catchup-id="AFJfg6rRKmnhkT">
   <title>アベンジャーズ</title>
   <desc>世界を救うために集められた
@@ -28939,6 +29405,15 @@ https://www.winticket.jp/keirin/hiroshima/racecard/2027010162/races?index=2</des
 　果たしてしんのすけ達はどうなってしまうのか？
  　そして、変えられてしまった歴史はどうなるのか？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-55_s0_p10/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270102080000 +0000" stop="20270102100000 +0000" catchup-id="9xmejTGSJRMsXm">
+  <title>『波乗りSPLASH CAFE 2号店』#39再放送</title>
+  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
+ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+
+週末のボートレースはABEMAで!
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p39/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20270102080000 +0000" stop="20270102102000 +0000" catchup-id="9B9iHLtGkjzg9D">
   <title>私の名前はキムサムスン 第1〜2話【今日のイチオシ！】</title>
@@ -29202,6 +29677,16 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>若者たちはそれぞれの思いを胸に、新たに旅立つ…
 「オレたちの県外遠征チームに加わらないか？」。拓海の元に走り屋チーム・レッドサンズのリーダー高橋涼介が訪れた。即答できずに悩む拓海。そんなとき、SW20を駆る男、小柏カイが現れ拓海にバトルを迫る。数々のバトルを経験し、人間としても成長をしていく拓海。卒業を間近に控え、なつきが大切な人であることに気づいた拓海は、自分の素直な気持ちを伝える。そして、春。拓海はひとつの結論を下した…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-49_s3_p1/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270102100000 +0000" stop="20270102120000 +0000" catchup-id="9xmehe8i5MKzS3">
+  <title>『波乗りSPLASH CAFE 2号店』#40</title>
+  <desc>MCの藤森慎吾がボートレース好きが集まるカフェのマスターに扮し、カフェスタッフ（男性アイドル・俳優）や見習いパティシエ（女性タレント）たちとともに、さまざまな企画に挑戦します！
+ レース予想はもちろん、ボートレース場の大時計にちなんだ12秒間で○×を決める「12秒チャレンジ」や、レーサーの特徴やバックボーンを紹介し、そのレーサーの出身地にちなんだドルチェをレコメンドする「本日のドルチェ」などの企画で盛り上がります。
+毎週変わるメンバーと、ここでしか見られないトークや企画を通じて、ボートレースをより身近に楽しめるひとときをお届けします。
+
+週末のボートレースはABEMAで！
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s10000_p40/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20270102100000 +0000" stop="20270102120000 +0000" catchup-id="9xmeh2uSfxYr95">
   <title>『波乗りSPLASH CAFE 2号店』#40</title>
@@ -29512,6 +29997,11 @@ https://www.winticket.jp/keirin/kokura/racecard/2027010281/races?index=1</desc>
   <desc>病院を辞めたカン・シヨンは父の友人で刑務所の所長オ・ジョンナムに頼まれ、矯正医官としてバイトすることにする。受刑者が相手でも物怖じしないシヨンだが、急患を前に処置に戸惑っていると、そこにチャ・ヨハンが現れる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-29_s1_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270102120000 +0000" stop="20270102123000 +0000" catchup-id="9xmejAPvudmrYw">
+  <title>【イースタン×ウエスタンヤング】MATSURI VS ボートレーサー</title>
+  <desc>波乗りSPLASH CAFEに出演してるMATSURIのメンバーが期待のヤングボートレーサーと対決!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-308_s1_p601/thumb001.png" />
+</programme>
 <programme channel="late-night-anime" start="20270102120000 +0000" stop="20270102123000 +0000" catchup-id="9QBhE6RwQuRCW3">
   <title>デート・ア・バレット　デッド・オア・バレット【無料ビデオ2週間】</title>
   <desc>隣界——かつて災厄と呼ぶほどの力を持った精霊たちが存在したとされる世界。
@@ -29594,6 +30084,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>ウンソンがソウルにいると確信したピョンジュンは、ソウルに残るとソンヒに告げる。さらに、スンミからファンがウンソンを好きだと聞き、ショックを受けるソンヒ。一方、ファンと大ゲンカをし車を降りたウンソンは、トラックに轢かれそうになるがファンに助けられる。それがきっかけでファンは父の死の原因を思い出すのだった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-177_s1_p18/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270102123000 +0000" stop="20270102124600 +0000" catchup-id="9xmemaMMVTkWh5">
+  <title>【イースタン×ウエスタンヤング】ボートレース場出張研修</title>
+  <desc>波乗りSPLASH CAFEに出演してるメンバーたちがボートレース場で出張研修!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-308_s1_p600/thumb001.png" />
+</programme>
 <programme channel="abema-anime" start="20270102123000 +0000" stop="20270102125700 +0000" catchup-id="9xmekfi8arFBoD">
   <title>猫と竜 #13【地上波1週間先行・WEB最速】</title>
   <desc>深い深い、森の奥。
@@ -29658,6 +30153,14 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>独創的な韓服作りで評判のオクチョン。彼女は幼い日に父を失い、母や兄とも生き別れになっていた。父の従兄弟、チャン・ヒョンは王宮の有力者ミン・ユジュンへの恨みを晴らすため、そんなオクチョンを利用しようと画策していた。ある日、仕立ての寸法を取りに行ったオクチョンはそこで偶然世子イ・スンと遭遇する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-12_s1_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270102124600 +0000" stop="20270102130000 +0000" catchup-id="8g5WwpErcPnrzj">
+  <title>ヤングレーサーCHALLENGEMATCH#2 尾上雅也vs黒野元基</title>
+  <desc>ボートレーサーに必要な”様々なスキル”が試される!?
+ヤングレーサーCHALLENGEMATCH企画はパーティーゲーム対決や料理対決、
+スポーツ対決にクイズ対決と盛りだくさん!
+ボートレース初心者からファンの方まで楽しめる、ボートレーサーの意外な魅力を発見できるコンテンツです!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-315_s1_p2/thumb001.png" />
+</programme>
 <programme channel="abema-special" start="20270102125500 +0000" stop="20270102140000 +0000" catchup-id="8g5Wy2QimHSwQB">
   <title>裏垢ウララカ#4：リュウジが大炎上の真相激白&amp;アンミカ衝撃の気絶エピソード</title>
   <desc>麒麟川島MC！&quot;&quot;SNS&quot;&quot;トークバラエティ
@@ -29677,6 +30180,12 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <title>ちいかわ #195【無料ビデオ1週間】</title>
   <desc>脱獄しておにぎりを頬張るちいかわたち、具で入っていたミートボールを見てオデが心配になり…</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-181_s1_p195/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270102130000 +0000" stop="20270102131100 +0000" catchup-id="8g5WuzBRbcdjTd">
+  <title>2人のスプラッシュリサーチ#7　若松</title>
+  <desc>波乗りSPLASH CAFÉのスタッフが全国のボートレース場周辺のスポットをリサーチ!
+注目のスイーツやアクティビティー、施設などをご案内。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-308_s1_p507/thumb001.png" />
 </programme>
 <programme channel="00s-anime-1" start="20270102130000 +0000" stop="20270102140000 +0000" catchup-id="8conQWxQbSx9Ao">
   <title>頭文字[イニシャル]D Battle Stage【無料ビデオ72時間】</title>
@@ -29739,6 +30248,11 @@ First StageからThird Stageまでの17バトルをリメイク。
   <desc>暴行を受けていたムジャを助けようとしてスヨンは負傷してしまう。ムジャはスヨンの超人的な力とウェアラブルから煙が出ているのを目の当たりにしソグンを問い詰めるが、スヨンの秘密を守って欲しいと頼まれる。ミスター・チャンはスヨンにウェアラブルの着用を禁止し、ヨルムはスヨンと音信不通となり困惑するのだった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-24_s1_p17/thumb001.png" />
 </programme>
+<programme channel="anime-live" start="20270102130000 +0000" stop="20270102190000 +0000" catchup-id="8fwQa4yaMaiEkw">
+  <title>落第騎士の英雄譚 #1〜12【無料ビデオ1週間】</title>
+  <desc>魂を魔剣に変えて戦う「魔導騎士」。黒鉄一輝はその育成を目的とする破軍学園で、あまりの能力の低さから「落第騎士（ワースト・ワン）」と呼ばれていた。ある日、志を胸に修行に励む彼のもとに「最強の天才騎士」と呼ばれるステラ・ヴァーミリオンが転校してきた。出会った二人は不幸なアクシデントから決闘する事に……。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-5_s0_p1/thumb001.png" />
+</programme>
 <programme channel="anime-live3" start="20270102130000 +0000" stop="20270102190000 +0000" catchup-id="8coo3oXd1uoA6j">
   <title>夏目友人帳 漆 #1〜13【無料ビデオ1週間】</title>
   <desc>小さい頃から妖怪を見ることができた少年・夏目貴志は、祖母レイコが遺した「友人帳」を継ぎ、自称用心棒の妖（あやかし）・ニャンコ先生と共に、妖達に名を返す日々を送る。
@@ -29753,11 +30267,6 @@ First StageからThird Stageまでの17バトルをリメイク。
 だが、三森灯河だけは最低ランクのE級判定……いわゆるハズレ勇者の烙印を押されてしまう。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/189-68_s1_p1/thumb001.png" />
 </programme>
-<programme channel="anime-live" start="20270102130000 +0000" stop="20270102233000 +0000" catchup-id="8fwQa4yaMaiEkw">
-  <title>落第騎士の英雄譚 #1〜12【無料ビデオ1週間】</title>
-  <desc>魂を魔剣に変えて戦う「魔導騎士」。黒鉄一輝はその育成を目的とする破軍学園で、あまりの能力の低さから「落第騎士（ワースト・ワン）」と呼ばれていた。ある日、志を胸に修行に励む彼のもとに「最強の天才騎士」と呼ばれるステラ・ヴァーミリオンが転校してきた。出会った二人は不幸なアクシデントから決闘する事に……。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-5_s0_p1/thumb001.png" />
-</programme>
 <programme channel="anime-special-2" start="20270102130000 +0000" stop="20270103010000 +0000" catchup-id="EoYHJAZeAA7qkb">
   <title>キルラキル #1〜24【無料ビデオ1週間】</title>
   <desc>『本能字学園（ほんのうじがくえん）』、そこは『極制服（ごくせいふく）』という特異な制服を身にまとった生徒たちにより管理される学園。生徒会長・鬼龍院皐月（きりゅういんさつき）は「人は服を着た豚だ」と豪語し、忠実な部下本能字学園四天王と共に学園を絶対的な支配下に置いていた。そこへ現れる流浪の転校生、纏流子（まといりゅうこ）。父の亡骸に突き刺さっていた片太刀バサミの片方を持ち、もう片方の持ち主を探っていた。流子の片太刀バサミを知る皐月から話を聞き出そうとするが…。</desc>
@@ -29767,6 +30276,12 @@ First StageからThird Stageまでの17バトルをリメイク。
   <title>ゼロの使い魔 #1〜13【無料ビデオ2週間】</title>
   <desc>メイジと呼ばれる魔法使いの貴族と平民が暮らす異世界ハルケギニア、トリステイン王国。全寮制のトリステイン魔法学院では、いつものようにルイズ・ド・ラ・ヴァリエールが授業中に魔法を失敗し、教室を滅茶苦茶にしている。「魔法属性を持たないゼロのルイズ」と他の生徒にからかわれる中、プライドが高いルイズはあくまでも強気。そんなルイズは学校の使い魔召喚の儀式で、他の生徒が次々と召喚獣の呼び出しに成功する中、こともあろうに平民らしき男の子を呼び出してしまう…?!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-24ymbcanddfj_s1_p1/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270102131100 +0000" stop="20270102133500 +0000" catchup-id="9xmek4mZCbFsHh">
+  <title>2人のスプラッシュリサーチ#8　常滑</title>
+  <desc>波乗りSPLASH CAFÉのスタッフが全国のボートレース場周辺のスポットをリサーチ!
+注目のスイーツやアクティビティー、施設などをご案内。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-308_s1_p508/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20270102132000 +0000" stop="20270102162000 +0000" catchup-id="9B9ixTAAwraSST">
   <title>30だけど17です 第21〜最終話</title>
@@ -29802,6 +30317,12 @@ First StageからThird Stageまでの17バトルをリメイク。
   <title>ダイヤのA actⅡ #31〜52【無料1週間】</title>
   <desc>夏の大会での不測の事態に備え、選手たちに複数のポジションを守らせる片岡監督。沢村はレフトで練習試合に出場し、降谷は内野ノックを受けさせられる。一軍入りした一年生由井にも片岡監督は複数ポジションを守れるかと問う。捕手一筋の野球人生を歩んできた由井の答えはーー？ 一方、二軍でブルペン捕手を務める奥村は、沢村の球を受けろと監督に指示される。奥村の思わぬ回答に周囲はざわめき立つ。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/316-1_s30_p31/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270102133500 +0000" stop="20270102140000 +0000" catchup-id="9xmehw4o3kwxq5">
+  <title>2人のスプラッシュリサーチ#9　浜名湖</title>
+  <desc>波乗りSPLASH CAFÉのスタッフが全国のボートレース場周辺のスポットをリサーチ!
+注目のスイーツやアクティビティー、施設などをご案内。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-308_s1_p509/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20270102134000 +0000" stop="20270102153000 +0000" catchup-id="9xmeirRA7frWJB">
   <title>映画クレヨンしんちゃん 暗黒タマタマ大追跡【無料ビデオ1週間】</title>
@@ -29860,6 +30381,29 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
   <title>ヘルモード #1〜12【無料ビデオ1週間】</title>
   <desc>名も無き小さな開拓村で生まれた赤ん坊・アレン。前世がヌルゲーを嫌う廃ゲーマーのサラリーマンだったアレンは、最高難易度「ヘルモード」で異世界を生きていくことになる。ヌルくない設定で世界最強を目指すことにしたアレンは幼い身でありながら鍛錬を開始。謎多き職業「召喚士」として、スキル入手やレベルアップを試みるのだが……。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/593-14_s1_p1/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270102140000 +0000" stop="20270103060000 +0000" catchup-id="8g5WwDPSkq3KEP">
+  <title>番組休止</title>
+  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
+クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
+スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+ 
+あなたの推しはどのチーム!?
+ 
+注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
+MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
+レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+ 
+毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+ 
+注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
+ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+ 
+他にも毎週違ったコンテンツが盛りだくさん!
+週末のボートレースはABEMAで!
+ 
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p3/thumb001.png" />
 </programme>
 <programme channel="fighting-sports" start="20270102140500 +0000" stop="20270102155500 +0000" catchup-id="9xmeiYFpqKQeiB">
   <title>Krush.63</title>
@@ -30525,6 +31069,11 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>スポンジ・ボブ Season5 第10〜17話</title>
   <desc>&lt;ツリードームでノミ退治&gt;科学の大会に出場するためにテキサスへ行ったサンディが、もうすぐ帰ってくる。スポンジ・ボブとパトリックは「おかえりなさいパーティー」をするため、ケーキを作ったり、プレゼントを用意したり &lt;悪魔のドーナツ&gt;スポンジ・ボブとのパーティーで大騒ぎし、スポンジ・ボブの家で寝てしまったパトリック。&lt;お皿はキレイに&gt;カニカーニの閉店時間。すべての片づけを終えて帰ろうとした時、1枚のお皿に汚れが残っていたのを発見!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s5_p10/thumb001.png" />
+</programme>
+<programme channel="anime-live" start="20270102190000 +0000" stop="20270102233000 +0000" catchup-id="8g5Wvu8FHwwu9H">
+  <title>落第騎士の英雄譚 #1～9【無料ビデオ1週間】</title>
+  <desc>ショッピングモールへ映画を観に行く事になった一輝とステラ、珠雫とそのルームメイトの有栖院凪。そこで偶然、謎の武装集団と遭遇してしまう。武装集団が女子供ばかりを人質に取る中、素性を隠して人質の中に潜むステラと珠雫であったが、ある出来事からステラの素性が犯人達に判ってしまい、屈辱的な命令をされてしまう。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-5_s0_p3/thumb001.png" />
 </programme>
 <programme channel="isekai-anime-3" start="20270102190000 +0000" stop="20270103003000 +0000" catchup-id="AFJf1uzzVLrbEo">
   <title>ハズレ枠の【状態異常スキル】で最強 #1〜12【無料ビデオ1週間】</title>
@@ -31895,6 +32444,18 @@ KYOUSUKI MUSIC STAGE 2026
   <desc>★「ドクターX」最新シリーズ大ヒット記念!シリーズ第1作をAbemaTVで一挙放送!★肝門部胆管ガンを発症している第二外科部長の鳥井(段田安則)は、毒島院長(伊東四朗)や事務長の金子(室井滋)の前で、未知子(米倉涼子)から一刻を争う病状だと指摘されたにもかかわらず、病気であること自体を認めず、国際会議での論文発表に向け、執筆に没頭する。本院から、若きスター医師・土方幾也(山本耕史)が赴任してくると決まったいま、鳥井は自分の命に代えてでも論文発表を成功させ、外科部長の座を死守する覚悟だった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-2_s0_p7/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270103060000 +0000" stop="20270103080000 +0000" catchup-id="9xmeirk7E395Xd">
+  <title>『スナックさざなみ』#67再放送</title>
+  <desc>ミッドナイトボートレースに熱狂する人達が集まる「スナックさざなみ」。
+
+日曜日にミッドナイトボートレースが開催されている日だけ開店(放送)します!
+毎回新しいゲストを迎え、様々な企画で大盛りあがり!
+
+さらに、ここでしか見れないゲストのディープな1面も!?
+
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-229_s1_p68/thumb001.png" />
+</programme>
 <programme channel="drama-3" start="20270103060000 +0000" stop="20270103083000 +0000" catchup-id="AFJfiDwL4e42Lf">
   <title>アベンジャーズ/エイジ・オブ・ウルトロン</title>
   <desc>史上空前の戦いが始まる
@@ -32147,6 +32708,18 @@ https://www.winticket.jp/keirin/gifu/racecard/2027010343/races?index=1</desc>
 酔っぱらい嶋佐vs女王岡本</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s2_p5/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270103080000 +0000" stop="20270103100000 +0000" catchup-id="9xmej9fcN3KNFH">
+  <title>『スナックさざなみ』#68再放送</title>
+  <desc>ミッドナイトボートレースに熱狂する人達が集まる「スナックさざなみ」。
+
+日曜日にミッドナイトボートレースが開催されている日だけ開店(放送)します!
+毎回新しいゲストを迎え、様々な企画で大盛りあがり!
+
+さらに、ここでしか見れないゲストのディープな1面も!?
+
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-229_s1_p69/thumb001.png" />
+</programme>
 <programme channel="lovecomedy-anime" start="20270103080000 +0000" stop="20270103143000 +0000" catchup-id="8coo3o4qoN1z2s">
   <title>ホリミヤ-piece- #1〜13【無料ビデオ1週間】</title>
   <desc>高校二年生の堀京子と宮村伊澄はお互いの“秘密”の共有者。
@@ -32360,6 +32933,12 @@ https://www.winticket.jp/keirin/gifu/racecard/2027010343/races?index=1</desc>
   <desc>19時には最新ニュースをお届け。緊急ニュースは最速でジャストイン！注目会見は生中継でまるっとお届けします</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p353/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270103100000 +0000" stop="20270103104000 +0000" catchup-id="8g5WwDA9r5wcFR">
+  <title>2026イースタンウエスタン 特番VTRコンテンツ</title>
+  <desc>次世代を担う若手人気男性タレントとボートレーサーが東京スカイツリーを舞台にボートレースにまつわるバラエティ企画に挑戦!
+さらに、ボートレースのピット裏にも潜入!戦いの場のリアルとは!?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-361_s1_p500/thumb001.png" />
+</programme>
 <programme channel="shinchan" start="20270103100000 +0000" stop="20270103104000 +0000" catchup-id="9xmemH2zwm9z39">
   <title>クレヨンしんちゃん #1244〜1247【無料ビデオ1週間】</title>
   <desc>九州の実家からみさえ宛に荷物が届く。受け取ったむさえとしんのすけは勝手に中を開けてみると、「たからもの」と書かれた箱が出て来て……？</desc>
@@ -32565,6 +33144,14 @@ SAHO vs ソフィア・ツォラキドゥ
   <desc>魔法都市オイサーストを後にし、北側諸国の道を行くフリーレン、フェルン、シュタルク。その道中、緩んだ地盤から穴の中へ落ちてしまう。そこは魔法を無効化する力を持った鉱石“封魔鉱”が一面に広がっていた。フリーレンとフェルンが魔法を使うことができず、地上に続く道を探すが、そこに魔物が現れて…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-171_s2_p29/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270103104000 +0000" stop="20270103110000 +0000" catchup-id="8g5WvtsyXibGQF">
+  <title>ヤングレーサーCHALLENGEMATCH#10 仲道大輔vs石本裕武</title>
+  <desc>ボートレーサーに必要な”様々なスキル”が試される!?
+ヤングレーサーCHALLENGEMATCH企画はパーティーゲーム対決や料理対決、
+スポーツ対決にクイズ対決と盛りだくさん!
+ボートレース初心者からファンの方まで楽しめる、ボートレーサーの意外な魅力を発見できるコンテンツです!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-315_s1_p10/thumb001.png" />
+</programme>
 <programme channel="shinchan" start="20270103104000 +0000" stop="20270103123000 +0000" catchup-id="9xmej9pZLfZKSF">
   <title>映画クレヨンしんちゃん ガチンコ！逆襲のロボとーちゃん【無料ビデオ1週間】</title>
   <desc>ある日、ギックリ腰を治しにマッサージに行ったとーちゃん。
@@ -32596,6 +33183,12 @@ SAHO vs ソフィア・ツォラキドゥ
 気になるオーディションでの秘話や、他では聞けない財テクの話などに注目！
 メインステージはそれぞれの新曲、VERIVERYが「Don&#x27;t Panic!」、EVNNEが「LOOK AT MA」を披露。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/327-127_s1_p70/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270103110000 +0000" stop="20270103111500 +0000" catchup-id="8g5WxRCbp5H3MH">
+  <title>2人のスプラッシュリサーチ#4　芦屋</title>
+  <desc>波乗りSPLASH CAFÉのスタッフが全国のボートレース場周辺のスポットをリサーチ!
+注目のスイーツやアクティビティー、施設などをご案内。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-308_s1_p504/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20270103110000 +0000" stop="20270103120000 +0000" catchup-id="CtNHMTLRLYTfQK">
   <title>ななにー 地下ABEMA #149 綾瀬はるかに激似&amp;壮絶…14歳の母</title>
@@ -32711,6 +33304,12 @@ SAHO vs ソフィア・ツォラキドゥ
   <desc>オーキド研究所で仲間となるポケモンをもらうはずが、大寝坊をしてしまったサトシに残されていたのは、人間に懐こうとしないピカチュウだった。ぶつかり合いながらも、少しずつ友情を深めていくふたりは、旅立ちの日に空を飛んでいた伝説のポケモン・ホウオウを見上げ、「いつか一緒に、あいつに会いに行こうぜ！」と誓う。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-8_s1_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270103111500 +0000" stop="20270103113200 +0000" catchup-id="8g5WxRiUkVvZ2X">
+  <title>2人のスプラッシュリサーチ#5　蒲郡</title>
+  <desc>波乗りSPLASH CAFÉのスタッフが全国のボートレース場周辺のスポットをリサーチ!
+注目のスイーツやアクティビティー、施設などをご案内。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-308_s1_p505/thumb001.png" />
+</programme>
 <programme channel="asia-drama-4" start="20270103112000 +0000" stop="20270103120000 +0000" catchup-id="9B9iKAKxLNHDNX">
   <title>もう止まらない 第8話【今日のイチオシ！】</title>
   <desc>ヨンシはビョンジュから受け取ったお金を、借金を肩代わりしたボンジャに渡すことを決心する。一方、ヒョソンがある焼き肉屋で“奥様”を待ち続けていると知ったヨンシは彼女のもとへ向かう。 スリがヨンシの家で一緒に暮らしているという事実を知ったビョンジュは不安になり、 結局ヨンシに結婚をしようと言うが…·</desc>
@@ -32758,6 +33357,12 @@ https://www.winticket.jp/keirin/kokura/odds/
 ▼小倉 F2 第2日 前検日コメならウィンチケット杯
 https://www.winticket.jp/keirin/kokura/racecard/2027010281/races?index=2</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-4_s1_p2834/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270103113200 +0000" stop="20270103120000 +0000" catchup-id="8g5WyvqtWFNnjZ">
+  <title>2人のスプラッシュリサーチ#6　桐生</title>
+  <desc>波乗りSPLASH CAFÉのスタッフが全国のボートレース場周辺のスポットをリサーチ!
+注目のスイーツやアクティビティー、施設などをご案内。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-308_s1_p506/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20270103113500 +0000" stop="20270103120000 +0000" catchup-id="8xENhgV2mV2Qr3">
   <title>私たちの(偽)結婚シミュレーション 第1話【今日のイチオシ！】</title>
@@ -32827,6 +33432,27 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>#アベプラ 【傑作選】① 見逃し配信</title>
   <desc>キャッチコピーは｢みんなでしゃべるとニュースはおもしろい｣。これまでの常識や価値観が大きく変わる中、今の時代らしい新しいネット言論に挑戦します。レギュラーメンバーは70人。色んなバックグラウンドをもつ論客たちと多様で新しい議論をお届けします。テーマ楽曲はKREVAの｢Expert｣です。（MC）EXIT、岸谷蘭丸、午前0時のプリンセス、松陰寺太勇、田村淳、ひろゆき、益若つばさ（コメンテーター）あおちゃんぺ、アレン様、安部敏樹、安藤美姫、池澤あやか、岩澤直美、岩田温、宇佐美典也、ウスビ・サコ、大槻奈那、小澤健祐、小原ブラス、カマたく、河崎環、国山ハセン、後藤寛勝、佐々木俊尚、柴田阿弥、鈴木涼美、孫辰洋、たかまつなな、竹中平蔵、武井亜樹、田端信太郎、辻伸弘、てぃ先生、當間ローズ、Tehu、中川淳一郎、長谷川ミラ、夏野剛、成田修造、西岡壱誠、ネルソン・バビンコイ、はましゃか、パックン、速水健朗、堀潤、松尾潔、南和行、室井佑月、茂木健一郎、森脇透青、ヤマトパンクス、山田邦子、山田俊浩、山田真央、山内萌、山本昌子、山本康二、Yuna、ヨッピー、呂布カルマ、若新雄純（進行）平石直之、小松靖（ナレーター）新井里美、榎本温子、篠田みなみ、田所あずさ</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-6umtaxzfzfx_s0_p7283/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270103120000 +0000" stop="20270103140000 +0000" catchup-id="8g5Wvu3tpU116F">
+  <title>『スナックさざなみ』#69</title>
+  <desc>来店したゲストが、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画など、
+様々な企画で大盛りあがり！
+
+さらに、ここでしか見れないゲストのディープな1面も！？
+
+ボートレースを知り尽くした講師のレクチャーを参考にして、みんなで予想してみよう!
+ボートレースの基礎からレース直前の最新情報まで全てをお届け!
+
+今後の「スナックさざなみ」開店予定
+
+1/3 （日）放送時間21:00～23:00
+1/10（日）放送時間21:00～23:00
+1/17（日）放送時間21:00～23:00
+1/31（日）放送時間21:00～23:00
+
+
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-228_s10000_p69/thumb001.png" />
 </programme>
 <programme channel="special-plus-2" start="20270103120000 +0000" stop="20270103140000 +0000" catchup-id="9xmeiqwf4Uesr7">
   <title>『スナックさざなみ』#69</title>
@@ -32909,7 +33535,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-40xx2hk3u5ai_s30_p1/thumb001.png" />
 </programme>
 <programme channel="dailylife-anime" start="20270103123000 +0000" stop="20270103190000 +0000" catchup-id="8conQWvoBHLsk3">
-  <title>ゆるキャン△ SEASON3 #1〜12【無料ビデオ1週間】</title>
+  <title>ゆるキャン△ SEASON3 #1〜12+OVA【無料ビデオ1週間】</title>
   <desc>放課後、久々に野外活動サークルの部室に集まったなでしこ、千明、あおいの３人。最近はバイトを頑張って贅沢なキャンプをしていたけれど、今日は初心に帰ってお金をかけずにアルコールストーブを作ってみることに。理科室に移動して、柔らかいアルミ缶の穴あけに苦戦しつつ、なでしこはスチール缶に素材を変えるなどして、アルコールストーブを完成させると、途中で合流した恵那と一緒に、実際に火を着けにいくことになり……。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/247-5_s30_p1/thumb001.png" />
 </programme>
@@ -33107,6 +33733,29 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 
 何者かになるための夢さえ、何者かに利用される街で。 仲間を、未来を、受け継いだ誇りを守るため、彼らは己の“ラップ＝言葉”で巨大な闇に挑む。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p1/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270103140000 +0000" stop="20270104060000 +0000" catchup-id="9xmemGbuJYoajR">
+  <title>番組休止</title>
+  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
+クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
+スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+ 
+あなたの推しはどのチーム!?
+ 
+注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
+MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
+レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+ 
+毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+ 
+注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
+ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+ 
+他にも毎週違ったコンテンツが盛りだくさん!
+週末のボートレースはABEMAで!
+ 
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p3/thumb001.png" />
 </programme>
 <programme channel="asia-love-comedy" start="20270103141000 +0000" stop="20270103160000 +0000" catchup-id="8g5Wx7Zjd1K76w">
   <title>恋愛体質〜30歳になれば大丈夫 第1〜2話【美女チュセヨ】チョン・ウヒ出演作</title>
@@ -33823,7 +34472,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-19_s3_p3/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20270103190000 +0000" stop="20270103230000 +0000" catchup-id="9xmeiYCX31qd1q">
-  <title>ケロロ軍曹 6thシーズン #285〜291【無料ビデオ1週間】</title>
+  <title>ケロロ軍曹 6thシーズン #284〜291【無料ビデオ1週間】</title>
   <desc>「ドロロ さらば小隊 であります」
 ペコポン侵略を早めるため、指揮をとりにきたゲリリ少佐。除隊命令が下されてしまったドロロは小隊を立ち去ることになり、ケロロたちと気まずい雰囲気になっていく…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-49_s6_p28/thumb001.png" />
@@ -35047,7 +35696,7 @@ https://www.winticket.jp/keirin/tachikawa/racecard/2027010428/races?index=1</des
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-156_s1_p9/thumb001.png" />
 </programme>
 <programme channel="special-plus-7" start="20270104050000 +0000" stop="20270104110000 +0000" catchup-id="EoYHJAbhebYWkP">
-  <title>ウマ娘 プリティーダービー #1〜13</title>
+  <title>ウマ娘 プリティーダービー #1〜13【無料ビデオ1週間】</title>
   <desc>「日本一のウマ娘」を目指すため、トレセン学園へ転入してきたスペシャルウィーク。初めてのレース観戦でサイレンススズカに心を奪われた彼女は、スズカのチームに入部を希望し、入部テストを受けるのだが……。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-71_s1_p1/thumb001.png" />
 </programme>
@@ -35140,6 +35789,13 @@ https://www.winticket.jp/keirin/tachikawa/racecard/2027010428/races?index=1</des
   <title>ポケモンアニメシリーズ「POKÉTOON」#9〜13【無料ビデオ1週間】</title>
   <desc>ともだちのオコリザルが怒っていないところを絶対に見てみたい少年が、夏休みの観察日記をつけながら、いろいろやってみた！何度も作戦失敗しながらも、少年はついに1つの答えを導き出す!?そしてオコリザルと共に迎えた衝撃のラストとは…！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-43_s1_p9/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270104060000 +0000" stop="20270104080000 +0000" catchup-id="9xmek55Jp56o9H">
+  <title>『ときめきファンファーレSECOND』#39再放送</title>
+  <desc>MCにクロちゃん(安田大サーカス)と先輩アイドル・田中れいな、岡部麟が毎週交互に出演。
+準レギュラーメンバーであるアイドルたちを加えて、クロちゃん・田中れいなさん・岡部麟さんがそれぞれのチームを結成!
+ボートレースの予想や、ボートレースに関するクイズなど様々な企画をチームで対決!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-352_s2_p39/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20270104060000 +0000" stop="20270104084000 +0000" catchup-id="AkdcjFWBN1oa1D">
   <title>【国内独占配信】BOYS ll PLANET #6</title>
@@ -35449,6 +36105,15 @@ https://www.winticket.jp/keirin/gifu/racecard/2027010343/races?index=2</desc>
   <desc>17時には最新ニュースをお届け。「わたしとニュース」の人気コーナー「モヤハレプラス」で話題のSNSをチェック！緊急ニュースは最速でジャストイン！注目会見は生中継でまるっとお届けします</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p394/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270104080000 +0000" stop="20270104100000 +0000" catchup-id="9xmek4BWpuyyxB">
+  <title>『波乗りSPLASH CAFE 2号店』#39再放送</title>
+  <desc>MC藤森慎吾(オリエンタルラジオ)がカフェのオーナーに扮し、カフェスタッフにイケメン男性アイドルや2.5次元俳優などが週替わりに登場、様々な企画に挑戦!
+ボートレース予想に加え、ボートレース場周辺のホットスポットをイケメンたちが紹介するVTR企画や、レーサーをイメージしたドルチェの紹介なども!
+
+週末のボートレースはABEMAで!
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s2_p39/thumb001.png" />
+</programme>
 <programme channel="hiphop" start="20270104080000 +0000" stop="20270104120000 +0000" catchup-id="A5Xfor4iAf2aLf">
   <title>【再放送】フリースタイルダンジョン：3rd 5-1~6-1</title>
   <desc>Rec5-1
@@ -35671,6 +36336,14 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 果たして栄光の「大賞」を受賞するのはどのアーティストか?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20070/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270104100000 +0000" stop="20270104102400 +0000" catchup-id="8g5WxifM6AjXCB">
+  <title>NextSwitch 【西岡顕心】</title>
+  <desc>ボートレーサーのインタビューと漫画で紡ぐ新感覚ドキュメンタリー番組【NextSwitch(ネクストスイッチ)】。
+ボートレーサーたちの様々な背景や、意外な過去、ボートレーサーになったきっかけなどを深堀していく。
+レーサーたちが大切にしているものは何か?勝利とは何か?どこに向かっているのか?
+ボートレースファン必見のドキュメンタリー。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-310_s1_p160/thumb001.png" />
+</programme>
 <programme channel="asia-loveromance" start="20270104100000 +0000" stop="20270104110000 +0000" catchup-id="EoYHLbMsHJkxTR">
   <title>私が死ぬ一週間前 第1話【今日のイチオシ！】</title>
   <desc>ある出来事をきっかけに生きる意欲をなくし、荒んだ生活を送るチョン・ヒワンの前に、高校時代の友人であるキム・ラムが死神となって現れる。突然のことに戸惑うヒワンだが、ラムから一週間後に死ぬと宣告され...。</desc>
@@ -35753,6 +36426,14 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
 代議士たちのために動く警察組織の中で揺れる島(青柳翔)と早見(藤原樹)は、J・P・Tと代議士たちの関係を暴こうとする侠和会と共闘するのか―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/143-85_s1_p7/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270104102400 +0000" stop="20270104105100 +0000" catchup-id="8g5WuhLnQDHibh">
+  <title>NextSwitch【山口真喜子】</title>
+  <desc>ボートレーサーのインタビューと漫画で紡ぐ新感覚ドキュメンタリー番組【NextSwitch(ネクストスイッチ)】。
+ボートレーサーたちの様々な背景や、意外な過去、ボートレーサーになったきっかけなどを深堀していく。
+レーサーたちが大切にしているものは何か?勝利とは何か?どこに向かっているのか?
+ボートレースファン必見のドキュメンタリー。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-310_s1_p170/thumb001.png" />
+</programme>
 <programme channel="shinchan" start="20270104103000 +0000" stop="20270104121500 +0000" catchup-id="9xmeh34bbU9UmD">
   <title>映画クレヨンしんちゃん 伝説を呼ぶ 踊れ！アミーゴ！【無料ビデオ1週間】</title>
   <desc>ニセモノォ？本物そっくりなんだけど、でも本物じゃないんだ。「ただいま」ってウチに帰るのはそっくりさんの方らしい…カスカベ都市伝説…本物はどこへ？そんな噂がしんのすけたちの間でも広がっていた。そしてある日、買い物をしている野原一家。しんのすけはお菓子売り場を物色していたが案の定、迷子に。そこにみさえがしんのすけに近づいてくる。妙に優しく、いつもなら絶対に買ってくれないお菓子を買ってくれるみさえにしんのすけは大はしゃぎ。しかし、そのみさえこそ、恐怖の“そっくり人間”だったのだ…。しんのすけに危機迫る！が、そこにフィーニー特捜官が現れ、間一髪の所で救う！颯爽と現れたラテン美女にしんのすけはすっかり夢中！フィーニーと共にカスカベを脱出しようとするホンモノの野原一家。しかし、追っ手の執拗な追跡にとうとう敵の基地に拉致されてしまう。
@@ -35768,6 +36449,12 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
 「絶対見逃せない戦い」や「いま覚えてほしい注目の選手」などを紹介!
 より一層スポーツが楽しくなる番組!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-152_s10_p132/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270104105100 +0000" stop="20270104112500 +0000" catchup-id="9xmemaGFu8Zn8f">
+  <title>クイーンズクライマックスSP VTRコンテンツ</title>
+  <desc>土屋南選手と實森美祐選手がクロちゃん・クルーちゃんと共に様々な企画に挑戦!
+ガチンコ対決を制するのはどのチーム?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-307_s1_p500/thumb001.png" />
 </programme>
 <programme channel="k-world" start="20270104110000 +0000" stop="20270104113000 +0000" catchup-id="9xmemaKgUiZxEb">
   <title>日本デビュー記念！ALPHA DRIVE ONEのワンダフルデイズ #5</title>
@@ -35836,7 +36523,7 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1166_s2_p4/thumb001.png" />
 </programme>
 <programme channel="special-plus-7" start="20270104110000 +0000" stop="20270104170000 +0000" catchup-id="9xmekNBKRSpNf9">
-  <title>ウマ娘 プリティーダービー Season 2 #1〜13</title>
+  <title>ウマ娘 プリティーダービー Season 2 #1〜13【無料ビデオ1週間】</title>
   <desc>シンボリルドルフに憧れて無敗の三冠を目指すトウカイテイオーは、次走の日本ダービーを目前に日本中の注目を集めていた。そして迎えた本番、入場規制が敷かれるほど盛り上がる中、トウカイテイオーは一番運のあるウマ娘が勝つとされるレースに挑む！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-66_s2_p1/thumb001.png" />
 </programme>
@@ -35859,6 +36546,13 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
   <title>劇場版ポケットモンスター ココ【無料ビデオ1週間】</title>
   <desc>本当の親子って？育てるって何だ？？ポケモンと人間の、ちょっと変わった親子の物語。厳しい掟で守られたポケモンたちの楽園、オコヤの森があった。頑固者のザルードは、ある日川辺で人間の赤ん坊を見つける。見捨てられないザルードは、森の掟に反して、赤ん坊をココと名付け、群れを離れてふたりで暮らすことを決意する。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-8_s2_p24/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270104112500 +0000" stop="20270104115900 +0000" catchup-id="8g5WxRNSEnHk4P">
+  <title>ぼ～っと女子バナ日和#56 孫崎百世 ・ 中嶋世奈 ・ 井澤聖奈</title>
+  <desc>動物、スポーツ、元アスリート、バイク・・毎回1つのテーマで女子レーサーたちが集結!オンライン女子会をご覧あれ!!
+知られざる女子レーサーのプライベートが垣間見える貴重なエピソードたち!
+ボートレースファンはもちろん、そうでない方も楽しく見ることが出来る、ボートレースの魅力等が存分に詰まった番組です!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-316_s1_p56/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20270104113000 +0000" stop="20270104120000 +0000" catchup-id="9FgXx6KDFWkPRq">
   <title>英雄たち 第9話【今日のイチオシ！】</title>
@@ -35946,6 +36640,13 @@ SEVENTEEN、Stray Kids、NewJeans、ENHYPEN、LE SSERAFIMなど豪華アーテ�
 【提供】ダイキン工業</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p82/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270104115900 +0000" stop="20270104120900 +0000" catchup-id="9xmeh2H9kQsMcb">
+  <title>BOAT SCOOP #49 ボートレーサーのトレーニングは何をしているの？</title>
+  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
+ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
+徹底解明していきます!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p49/thumb001.png" />
+</programme>
 <programme channel="abema-anime" start="20270104120000 +0000" stop="20270104130000 +0000" catchup-id="Akdcm4bnhyhiQ7">
   <title>業物語 かれんオウガ・見逃し放送</title>
   <desc>高校一年生になった阿良々木火憐。
@@ -36030,6 +36731,13 @@ SEVENTEEN、Stray Kids、NewJeans、ENHYPEN、LE SSERAFIMなど豪華アーテ�
 地元のプライドを賭けた新たな戦いとは!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/88-114_s3_p3/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270104121000 +0000" stop="20270104122000 +0000" catchup-id="8g5WvuFGMxv7Pu">
+  <title>BOAT SCOOP #51 黄金のヘルメットって？</title>
+  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
+ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
+徹底解明していきます!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p51/thumb001.png" />
+</programme>
 <programme channel="shinchan" start="20270104121500 +0000" stop="20270104141000 +0000" catchup-id="9xmemaAuyZ1PiX">
   <title>映画クレヨンしんちゃん 爆睡！ユメミーワールド大突撃【無料ビデオ1週間】</title>
   <desc>ある夜、それぞれに楽しい夢をみていた野原一家は、いきなり大きな魚に飲み込まれるという不思議な夢を見た。
@@ -36048,10 +36756,31 @@ SEVENTEEN、Stray Kids、NewJeans、ENHYPEN、LE SSERAFIMなど豪華アーテ�
 宇佐美のきれいな空気を味わいながら海を眺める五郎は気づけばすっかり空腹に。海沿いにある宇佐美の旨い魚料理の店を探すことに決めた五郎は歩き出す。しかし、魚料理どころか、のどかすぎて飲食店が一軒も見当たらず、ギラギラと照り続ける太陽に体力を奪われて次第に五郎はバテバテになる。するとそこに現れたのは「焼肉」の看板。精肉店と隣接する「お肉屋さんが営む焼き肉」五郎は喜び勇み店に入り...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-24_s9_p5/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270104122000 +0000" stop="20270104123500 +0000" catchup-id="8g5WvJUyuTLZkj">
+  <title>BOAT SCOOP#52 女子レーサーの宿舎での様子が見たい！2前編</title>
+  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
+ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
+徹底解明していきます!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p52/thumb001.png" />
+</programme>
 <programme channel="shogi" start="20270104122600 +0000" stop="20270105020900 +0000" catchup-id="9xmej9X4yaHxqM">
   <title>【再】第39期 竜王戦 七番勝負 第2局 藤井聡太竜王 対 服部慎一郎七段</title>
   <desc>竜王戦は全棋士と女流棋士4名・奨励会員1名・アマチュア5名で行われます。1組から6組に分けてトーナメント戦を行い、各組の上位者の計11名で挑戦者決定トーナメントを行い、挑戦者を決めます。例年10月から12月にかけて竜王と挑戦者が七番勝負を行います。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/268-12_s40_p25/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270104123500 +0000" stop="20270104125000 +0000" catchup-id="9xmejTArWBHdJP">
+  <title>BOAT SCOOP#53 女子レーサーの宿舎での様子が見たい！2後編</title>
+  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
+ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
+徹底解明していきます!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p53/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270104125000 +0000" stop="20270104130000 +0000" catchup-id="9xmek4yPiiEgpf">
+  <title>BOAT SCOOP #54 レース中の選手代表の仕事って?</title>
+  <desc>レース中の食事事情、実況アナウンサー、部品交換、宿舎の過ごし方、ボートレーサーのなり方、などなど。ボートレースに関するなかなか知れない・まとめの無い疑問を動画にしました。ボートスクープ。
+ボートレースに携わる人々のあらゆる情報と、意外と知られていないレーステクニックの解説も!
+徹底解明していきます!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-317_s1_p54/thumb001.png" />
 </programme>
 <programme channel="pokemon-2" start="20270104125000 +0000" stop="20270104140500 +0000" catchup-id="9HhvGcNJa3ZYKH">
   <title>ポケモンアニメシリーズ「POKÉTOON」#9〜13【無料ビデオ1週間】</title>
@@ -36081,6 +36810,16 @@ SEVENTEEN、Stray Kids、NewJeans、ENHYPEN、LE SSERAFIMなど豪華アーテ�
 部屋は散らかり放題で酒癖も悪い彼女は、酔った勢いで家事用のロボットを購入してしまう。
 後日、そんな彼女の元に届いたのはまさかまさかの「大人用」アンドロイド、撫子で……？</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/643-18_s1_p1/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270104130000 +0000" stop="20270104133300 +0000" catchup-id="8g5WzEK919WFXu">
+  <title>theKeys #2 【茅原悠紀×植木通彦】</title>
+  <desc>憧れた夢を追った先が、想い描いたものであったのかどうか・・・
+それはその先を選んだ者飲みが知り得ることであり
+その先へ進んだ者のみが、答えを導き出せるのかも知れない
+ひたすらに夢を掴む努力、真っ直ぐに道を切り開く勇気
+その途中には挫折や諦め、さまざまな想いが雑然と芽生え
+その選択への鍵を紐解く</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-314_s1_p2/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20270104130000 +0000" stop="20270104135700 +0000" catchup-id="9xmek47YTgSFy1">
   <title>すーぱーのびしろたいむ by 今日、好きになりました。 #88</title>
@@ -36193,6 +36932,22 @@ SEVENTEEN、Stray Kids、NewJeans、ENHYPEN、LE SSERAFIMなど豪華アーテ�
 ある日、ダンジョンに参加した旬。ダンジョンをクリアするも、その奥にはもう一つの入り口があった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-215_s1_p1/thumb001.png" />
 </programme>
+<programme channel="boatrace" start="20270104133300 +0000" stop="20270104135000 +0000" catchup-id="8g5WydcLirU9b5">
+  <title>ヤングレーサーCHALLENGEMATCH#1 宮之原輝紀vs竹下大樹</title>
+  <desc>ボートレーサーに必要な”様々なスキル”が試される!?
+ヤングレーサーCHALLENGEMATCH企画はパーティーゲーム対決や料理対決、
+スポーツ対決にクイズ対決と盛りだくさん!
+ボートレース初心者からファンの方まで楽しめる、ボートレーサーの意外な魅力を発見できるコンテンツです!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-315_s1_p1/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270104135000 +0000" stop="20270104140000 +0000" catchup-id="8g5WvbE2jtxBfu">
+  <title>ヤングレーサーCHALLENGEMATCH#2 尾上雅也vs黒野元基</title>
+  <desc>ボートレーサーに必要な”様々なスキル”が試される!?
+ヤングレーサーCHALLENGEMATCH企画はパーティーゲーム対決や料理対決、
+スポーツ対決にクイズ対決と盛りだくさん!
+ボートレース初心者からファンの方まで楽しめる、ボートレーサーの意外な魅力を発見できるコンテンツです!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-315_s1_p2/thumb001.png" />
+</programme>
 <programme channel="abema-anime" start="20270104140000 +0000" stop="20270104150000 +0000" catchup-id="9xmema1P93LUWB">
   <title>探偵はもう、死んでいる。Season2 #13【最新話】</title>
   <desc>「君、私の助手になってよ」巻き込まれ体質の少年・君塚君彦は、上空一万メートルを飛ぶ飛行機の中、《世界の敵》と戦う《名探偵》の少女・シエスタの助手となった。それから二人は、三年にもわたって世界中を飛び回り、目も眩むような冒険劇を繰り広げ、そして激闘の果てに――死に別れた。シエスタの死から一年。一人生き残ってしまった君塚の元に、依頼人を名乗る少女・夏凪渚が現れる。彼女の依頼を受けて再び助手となった君塚は、やがて《名探偵》の死の真相に辿り着いた――。しかし、その真相に触れて、君塚たちは知っていく。完全無欠の名探偵が犯したミスを。《名探偵》の遺志を継ぐことの真の意味を。探偵はもう、死んでいる。死の真相も明かされた。でも、エピローグにはまだ早い</desc>
@@ -36229,6 +36984,29 @@ SEVENTEEN、Stray Kids、NewJeans、ENHYPEN、LE SSERAFIMなど豪華アーテ�
 現世が生きづらいと感じる理由！スターシードの秘密
 前世をみて今世の因縁を鑑定 共感型霊媒師</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2070_s1_p5/thumb001.png" />
+</programme>
+<programme channel="boatrace" start="20270104140000 +0000" stop="20270104160000 +0000" catchup-id="8g5WyKk2cUFf67">
+  <title>番組休止</title>
+  <desc>注目番組1 ときめきファンファーレ SECOND(毎週金曜 よる7時〜)
+クロちゃん、田中れいな、岡部麟がアイドルを率いてチームを結成。ボートレース予想やクイズで、ポイントをかけたガチバトルを繰り広げます!
+スタジオだけでなく、全国のボートレース場をアイドルたちが巡るロケ企画も見どころ!
+ 
+あなたの推しはどのチーム!?
+ 
+注目番組2 波乗りSPLASH CAFE2号店(毎週土曜 よる7時〜)
+MCの藤森慎吾がマスターのボートレース好きが集まるカフェを舞台に、毎回変わるゲストたちとさまざまな企画に挑戦!
+レース予想はもちろん、ボートレース場の大時計にちなんだ「12秒チャレンジ」や、イチオシのヤングレーサーを紹介する「本日のドルチェ」などボートレースの魅力をお届け!
+ 
+毎週変わるメンバーと、ここでしか見られないトークや企画は必見です!
+ 
+注目番組3 スナックさざなみ(日曜 夜 ミッドナイトボートレース開催時)
+ミッドナイトボートレースを嗜む人達が集まる「スナックさざなみ」では、西野美姫と西澤由夏が来店したゲストと、ミッドナイトボートレース予想や、オリジナルボードゲーム、カラオケ企画に挑戦!こここでしか見れないゲストのディープな1面も!?
+ 
+他にも毎週違ったコンテンツが盛りだくさん!
+週末のボートレースはABEMAで!
+ 
+【提供】BOATRACE振興会</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-344_s2_p4/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20270104140000 +0000" stop="20270104160600 +0000" catchup-id="9xmejAJJ5jeNFy">
   <title>恋を知らない僕たちは【~1/10無料！青春・恋愛映画が毎月入荷＆毎週無料】</title>
@@ -36363,7 +37141,7 @@ SEVENTEEN、Stray Kids、NewJeans、ENHYPEN、LE SSERAFIMなど豪華アーテ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-19_s3_p7/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20270104150000 +0000" stop="20270104190000 +0000" catchup-id="9xmekMi6NUm5m9">
-  <title>ケロロ軍曹 6thシーズン #285〜291【無料ビデオ1週間】</title>
+  <title>ケロロ軍曹 6thシーズン #284〜291【無料ビデオ1週間】</title>
   <desc>「ドロロ さらば小隊 であります」
 ペコポン侵略を早めるため、指揮をとりにきたゲリリ少佐。除隊命令が下されてしまったドロロは小隊を立ち去ることになり、ケロロたちと気まずい雰囲気になっていく…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-49_s6_p28/thumb001.png" />
@@ -36852,7 +37630,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/173-10_s1_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus-7" start="20270104190000 +0000" stop="20270105010000 +0000" catchup-id="EoYHxyHkssWwpT">
-  <title>ウマ娘 プリティーダービー #1〜13</title>
+  <title>ウマ娘 プリティーダービー #1〜13【無料ビデオ1週間】</title>
   <desc>「日本一のウマ娘」を目指すため、トレセン学園へ転入してきたスペシャルウィーク。初めてのレース観戦でサイレンススズカに心を奪われた彼女は、スズカのチームに入部を希望し、入部テストを受けるのだが……。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-71_s1_p1/thumb001.png" />
 </programme>
@@ -37481,7 +38259,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/149-37_s1_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus-7" start="20270105010000 +0000" stop="20270105070000 +0000" catchup-id="9xmeiYxfBYGzij">
-  <title>ウマ娘 プリティーダービー Season 2 #1〜13</title>
+  <title>ウマ娘 プリティーダービー Season 2 #1〜13【無料ビデオ1週間】</title>
   <desc>シンボリルドルフに憧れて無敗の三冠を目指すトウカイテイオーは、次走の日本ダービーを目前に日本中の注目を集めていた。そして迎えた本番、入場規制が敷かれるほど盛り上がる中、トウカイテイオーは一番運のあるウマ娘が勝つとされるレースに挑む！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-66_s2_p1/thumb001.png" />
 </programme>
@@ -38111,7 +38889,7 @@ FIBAアジアカップ2025 メンバーの生き残りを懸けたアピール�
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/149-37_s1_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus-7" start="20270105070000 +0000" stop="20270105130000 +0000" catchup-id="EoYJdmyp79VNtX">
-  <title>ウマ娘 プリティーダービー3期 #1〜13</title>
+  <title>ウマ娘 プリティーダービー3期 #1〜13【無料ビデオ1週間】</title>
   <desc>憧れのトウカイテイオーのようなウマ娘を目指して、トレセン学園に入学したキタサンブラック。テイオーと同じチーム＜スピカ＞に加入し、デビューから無傷の３連勝で勢いに乗るキタサンは、無敗の三冠ウマ娘へ向けて『皐月賞』に出走する！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-71_s3_p1/thumb001.png" />
 </programme>
@@ -38884,7 +39662,7 @@ https://www.winticket.jp/keirin/kurume/racecard/2027010583/races?index=1</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/189-60_s1_p1/thumb001.png" />
 </programme>
 <programme channel="special-plus-7" start="20270105130000 +0000" stop="20270105190000 +0000" catchup-id="EoYHJUBYcS9qyZ">
-  <title>ウマ娘 プリティーダービー3期 #1〜13</title>
+  <title>ウマ娘 プリティーダービー3期 #1〜13【無料ビデオ1週間】</title>
   <desc>憧れのトウカイテイオーのようなウマ娘を目指して、トレセン学園に入学したキタサンブラック。テイオーと同じチーム＜スピカ＞に加入し、デビューから無傷の３連勝で勢いに乗るキタサンは、無敗の三冠ウマ娘へ向けて『皐月賞』に出走する！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-71_s3_p1/thumb001.png" />
 </programme>

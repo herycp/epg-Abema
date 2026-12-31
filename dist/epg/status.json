@@ -1,50 +1,50 @@
 {
-  "generated_at_utc": "2026-12-31T15:04:28.696908+00:00",
+  "generated_at_utc": "2026-12-31T17:05:04.079158+00:00",
   "keep_days": 0,
   "cron_interval_minutes": 30,
-  "channels": 63,
+  "channels": 64,
   "catchup_slots": {
     "file": "catchup_slots.json",
     "updated": true,
-    "slots_count": 7195,
-    "channels_count": 61,
-    "slots_hash": "9c81e6a2d90d9d8c1d540c2444a48d3b291773d3bc5c64b99130fa9f309805b9"
+    "slots_count": 7282,
+    "channels_count": 62,
+    "slots_hash": "10ac87d607b3984b5f51f21c85a4693e0f5f830d623dad27fe236056f7f0b284"
   },
   "languages": {
     "ja": {
       "file": "abema.xml",
-      "slots": 7195,
+      "slots": 7282,
       "mode": "full"
     },
     "en": {
       "file": "abema-en.xml",
-      "slots": 7195,
-      "raw_total": 14390,
-      "unique_after_dedup": 7244,
-      "dedup_removed": 7146,
-      "dedup_percent": 49.7,
-      "total_unique": 7244,
-      "cached_before": 6915,
+      "slots": 7282,
+      "raw_total": 14564,
+      "unique_after_dedup": 7310,
+      "dedup_removed": 7254,
+      "dedup_percent": 49.8,
+      "total_unique": 7310,
+      "cached_before": 7093,
       "batch_budget": 120,
-      "translated_now": 119,
-      "remaining_after_run": 210,
-      "coverage_pct": 97.1,
-      "elapsed_sec": 92.2
+      "translated_now": 120,
+      "remaining_after_run": 97,
+      "coverage_pct": 98.7,
+      "elapsed_sec": 107.6
     },
     "id": {
       "file": "abema-id.xml",
-      "slots": 7195,
-      "raw_total": 14390,
-      "unique_after_dedup": 7244,
-      "dedup_removed": 7146,
-      "dedup_percent": 49.7,
-      "total_unique": 7244,
-      "cached_before": 6915,
+      "slots": 7282,
+      "raw_total": 14564,
+      "unique_after_dedup": 7310,
+      "dedup_removed": 7254,
+      "dedup_percent": 49.8,
+      "total_unique": 7310,
+      "cached_before": 7094,
       "batch_budget": 120,
       "translated_now": 120,
-      "remaining_after_run": 209,
-      "coverage_pct": 97.1,
-      "elapsed_sec": 129.3
+      "remaining_after_run": 96,
+      "coverage_pct": 98.7,
+      "elapsed_sec": 144.8
     }
   }
 }
