@@ -228,10 +228,6 @@
   <display-name>ポーカーチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/poker/logo.png" />
 </channel>
-<channel id="rizin">
-  <display-name>RIZINチャンネル</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/rizin/logo.png" />
-</channel>
 <channel id="shinchan">
   <display-name>クレヨンしんちゃんチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/shinchan/logo.png" />
@@ -405,11 +401,6 @@ In a city where even your dreams of becoming someone are being used by someone. 
   <title>[Re-run] 11th Eio match, 5th match, Takumi Ito vs. Shintaro Saito, 8th Dan</title>
   <desc>In the Eio match, the two players who make it through the preliminaries and the main tournament for all tiers will compete in the final match, and the player who wins three games first will win the title of &quot;Eio&quot; (from the 4th round onwards, the winner of the main tournament will get the right to challenge Eio).</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/268-89_s11_p29/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261223135900 +0000" stop="20261223205900 +0000" catchup-id="9QBhFcVFmGoZdy">
-  <title>RIZIN.55</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p69/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261223140000 +0000" stop="20261223151700 +0000" catchup-id="9CHRAFZqspYTL3">
   <title>#8: Final episode! Finally, this &quot;worst&quot; couple ends!</title>
@@ -1198,11 +1189,6 @@ Guests will have candid talks on the theme of forbidden true feelings that canno
 A talk variety show where you can express your feelings that you can&#x27;t usually express and you&#x27;ll definitely feel happy at the end!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2067_s1_p8/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261223205900 +0000" stop="20261223211500 +0000" catchup-id="9QBhH7yfYEtyoD">
-  <title>Sheidulaev [Super RIZIN.6 participant]</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p118/thumb001.png" />
-</programme>
 <programme channel="late-night-anime" start="20261223210000 +0000" stop="20261223213000 +0000" catchup-id="9QBhGWY3xFz8bh">
   <title>Jardugal in the Tent [Trial #1 For more, go to ABEMA video]</title>
   <desc>1213, Tous, a city in eastern Iran. Sitara, a young girl who lost her mother and was separated from her hometown, is picked up by Fatima, the kind-hearted wife of a family of scholars. At first, Sitara hates studying and tries to run away to return to her hometown, but Fatima&#x27;s son Muhammad, who aspires to be a scholar, teaches her the importance of studying, saying, ``If you become wise, you will know what is the best thing to do no matter how difficult things are.&#x27;&#x27;</desc>
@@ -1248,11 +1234,6 @@ Carefully selected games by top pros who have played many great games.
 ``Quick one-shot Tsumo&#x27;&#x27;, ``Unimaginable winning route&#x27;&#x27;, ``Bitter stop&#x27;&#x27;, etc.
 You can watch by team, so you can enjoy watching in between or watching all at once.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s5_p100000/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261223211500 +0000" stop="20261224060000 +0000" catchup-id="9QBhH86QMTgFM9">
-  <title>RIZIN.40</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p8/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20261223212500 +0000" stop="20261223220000 +0000" catchup-id="8xENg9fXA2WUoH">
   <title>I am the heroine! ~Nemesis Byul Sisters~ Episode 1 [Today&#x27;s Top Picks!] ]</title>
@@ -2402,11 +2383,6 @@ At this time of year, sea bass begin to descend to the sea to spawn. Aim at the 
   <title>Torture part-time worker&#x27;s daily life #1-12 [2 weeks of free videos]</title>
   <desc>Sero, a part-time worker at the torture contractor ``Spiritus,&#x27;&#x27; continues to work hard against stubborn villains. The reward is the time to smoke a cigarette alongside my reliable senior, Siu. Then, just as the company was suffering from a lack of manpower, two new employees, Mike and Hugh, arrived...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-307_s1_p1/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261224060000 +0000" stop="20261224144500 +0000" catchup-id="9QBhJ2X56gWTFM">
-  <title>RIZIN.40</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p8/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261224060100 +0000" stop="20261224080300 +0000" catchup-id="AFJf2CpSHqgjdR">
   <title>Fishing Idiot Diary 17 After that, become addicted to Noto!</title>
@@ -3665,11 +3641,6 @@ Himuro and Tamura are shocked. Who can stop Kasuga&#x27;s outrageous behavior?</
   <desc>Panya decides to join forces with Suryongae in order to gain power. Thanks to Suryeongae, he was able to regain his feelings as a king again. However, in the midst of all this, the queen gave birth to a stillborn baby, and the queen also took her last breath, following the baby&#x27;s footsteps. Meanwhile, Panya, who is pregnant with the king&#x27;s child, safely gives birth to a boy. And Shindong was entrusted with the government of the country by the king. Seong-gye also tries to receive instruction from Mugak-Daishi in order to study hard. There, an uneducated person asked me, ``Are you ready to become a traitor to Goryeo?&#x27;&#x27;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-150_s1_p17/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261224144500 +0000" stop="20261224214300 +0000" catchup-id="EoYHMCK59TsGR5">
-  <title>RIZIN.40</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p9/thumb001.png" />
-</programme>
 <programme channel="asia-loveromance" start="20261224145500 +0000" stop="20261224161500 +0000" catchup-id="9LviCLouyy3j2F">
   <title>Scent of a Woman Episode 12</title>
   <desc>Young-jae pushes Ji-wook away because he doesn&#x27;t want Ji-wook to be unhappy. Ji-wook tells Young-jae that he will never see him again and leaves. Young-jae goes to see his high school teacher, Dong-myung, who was fired because of him. Young-jae apologizes for lying because he wanted to separate Dong-myung and his mother. Meanwhile, Se-kyung tries to get back together with Ji-wook, but...</desc>
@@ -4440,11 +4411,6 @@ Takizawa, Hiraga, Tatsuya, Shiratori</desc>
   <desc>Kang Chae Yoon and So Yi finally see each other. However, Yoon Byeong&#x27;s sword attacks her, and Soi regains her voice in order to save Kang Chae Yoon. Lee Do lets the two run away, but So Yi returns to Lee Do to complete the letter creation project. On the other hand, Jung Ki-joon gets back the &quot;Milbong Book&quot; from Kang Chae-yoon and solidifies the unity of the Milbon Book. That night, Kang Chae Yoon heads to the royal palace.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-92_s1_p13/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261224214300 +0000" stop="20261224223300 +0000" catchup-id="9xmej9zPC3LAfh">
-  <title>Sheidulaev [Super RIZIN.6 participant]</title>
-  <desc>To enjoy New Year&#x27;s Eve even more. December 31st (Thursday) We will carefully select and deliver the fierce battles of the contestants of &quot;Cho RIZIN.6 December Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p136/thumb001.png" />
-</programme>
 <programme channel="drama" start="20261224215000 +0000" stop="20261224224000 +0000" catchup-id="8fwPvnQfKCUskK">
   <title>Hitoshi Tadano (2005) Episode 8 [Free 2 days]</title>
   <desc>One day, Sagawa&#x27;s fellow director, Asama, suddenly goes missing. He is the person in charge of the important project that is currently underway, and without him, things will be very bad. Could it be that he was involved in some kind of incident? Tadano, who received a special mission from Chairman Kurokawa, first approached Sakiko, the mother of the club &quot;Karine&quot; that Asama frequented. It seems that she was quite close to Asama before she disappeared.</desc>
@@ -4578,11 +4544,6 @@ Today, Goblin Slayer heads out to exterminate goblins with the priestess, fairy 
 *Applicable to TV anime works that have been announced to start distribution on domestic video distribution services from October 1, 2023.
 *In-house research</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-10_s2_p1/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261224223300 +0000" stop="20261225021800 +0000" catchup-id="9xmfPxgSRKJbjm">
-  <title>RIZIN.45 [Second half]</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p14/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261224223500 +0000" stop="20261224230000 +0000" catchup-id="9QBhJLorV5P7SF">
   <title>Your Love Experiment ~Three-Colored Fantasy~ Episode 1 [Today&#x27;s Recommendation!] ]</title>
@@ -5013,11 +4974,6 @@ This time it&#x27;s an actual fishing test on Tokunoshima. Giant amberjack hits 
   <title>The chairman is a delinquent high school student!? Episode 1 [Today&#x27;s top pick!] ]</title>
   <desc>Na Yi-soo, who is confident in her skills, gets into a fight with the son of consumer finance company Pi Deok-jin and gets into a quarrel with the Deok-jin family at karaoke. That night, Yi-soo receives a call from his father&#x27;s close aide, lawyer Hwang, and the next day he heads to work where he hears about his father&#x27;s death and his will to become president of Pare High School.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-144_s1_p1/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261225021800 +0000" stop="20261225060300 +0000" catchup-id="9xmg4mNVebH2oq">
-  <title>RIZIN.45 [Second half]</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p14/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261225022300 +0000" stop="20261225024000 +0000" catchup-id="EoYHJmPK9obH5h">
   <title>[1/9, 10] GDA broadcast commemoration! Performance collection of past award-winning artists!</title>
@@ -5514,11 +5470,6 @@ Kaji is not amused by the fact that Nasu is an honest man who has a good track r
   <title>Haibara-kun’s strong and youthful new game #1-12 [1 week of free videos]</title>
   <desc>Natsuki Haibara is a young man who is about to get a job. Natsuki, who has lived a gray youth ever since she failed in her high school debut, one day, just before entering high school, time leaps. Natsuki, who has the opportunity to start over in high school, decides to rewrite her gray youth into rainbow colors. Immediately after entering the school, he joins a group of beautiful men and women who are at the top of his class caste, and suddenly becomes close to Yokari Hoshimiya, a beautiful girl he had an unrequited love for.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/173-9_s1_p1/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261225060300 +0000" stop="20261225144200 +0000" catchup-id="9xmejTaE9swVts">
-  <title>RIZIN.45</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p12/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261225062000 +0000" stop="20261225074000 +0000" catchup-id="9HhwYHy7tNuq2w">
   <title>I&#x27;m Jang Bo Ri! Episode 43</title>
@@ -6746,11 +6697,6 @@ A variety show that pursues adrenaline and challenges various things.
   <desc>Shina Kuse is a hunter girl who is in charge of exterminating ``invasive species&#x27;&#x27; while attending high school on a remote island. The girls were living peacefully with their younger sister Setsuna, but when a mysterious man attacked them, Shiina became entangled in the fate surrounding the &quot;Majin.&quot;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/115-133_s1_p1/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261225144200 +0000" stop="20261225204700 +0000" catchup-id="9xmfQGGHP9uvxw">
-  <title>RIZIN.45</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p13/thumb001.png" />
-</programme>
 <programme channel="hiphop" start="20261225145000 +0000" stop="20261225152000 +0000" catchup-id="AFJezhFEXwRTAo">
   <title>[Missed] THIS IS LEX -Episode 1-</title>
   <desc>LEX has released their new album &quot;SPEEDSTAR&quot; and is preparing to perform their first arena performance in their career &quot;LEX LIVE AT TOYOTA ARENA&quot; on October 30th (Friday).
@@ -7542,11 +7488,6 @@ A ``knowing guy&#x27;&#x27; who brings out the true nature of guests with his ow
   <desc>Mangi receives a call that her father&#x27;s condition is critical. He tries to contact his children and grandchildren, but no one can reach him. In reality, they were unable to answer the phone due to their own complicated circumstances. Meanwhile, Dana sees Ganseok stalking her teacher, Professor No...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-138_s1_p1/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261225204700 +0000" stop="20261225215300 +0000" catchup-id="9xmg54xLcRtN31">
-  <title>Mirai Asakura / Luis Gustavo</title>
-  <desc>To enjoy New Year&#x27;s Eve even more. December 31st (Thursday) We will carefully select and deliver the fierce battles of the contestants of &quot;Cho RIZIN.6 December Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p124/thumb001.png" />
-</programme>
 <programme channel="noah" start="20261225205300 +0000" stop="20261226024400 +0000" catchup-id="AFJf4dgcFqDis9">
   <title>KEIJI MUTO GRAND FINAL 2023.2.21</title>
   <desc>NOAH, a professional wrestling organization, was founded on August 5, 2000 with the aim of becoming the &quot;ark&quot; of the professional wrestling world.
@@ -7621,11 +7562,6 @@ You can watch by team, so you can enjoy watching in between or watching all at o
   <title>Hitoshi Tadano (2005) Episode 9 [Free 2 days]</title>
   <desc>Miki, a temporary employee, came to the General Affairs Division 2. Unlike Tadano, she is talented and quickly adapts to the workplace and becomes popular with everyone. At that time, Chairman Kurokawa gives him a new special mission. It is said that Dennodo&#x27;s new commercial plan has been leaked to outside parties. It seems like it&#x27;s not just one case. Tadano and Moriwaki immediately investigate the planning department. On the way, Tadano witnesses Miki having a secret meeting with Kobayashi from the planning department in the conference room. According to Moriwaki&#x27;s research, the two were lovers during their university days. It was three months ago that the leak of the project began, and it was also three months ago that Miki&#x27;s temporary staffing company signed a contract with Den&#x27;odo...I wonder if this is some kind of coincidence...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-1292t9-kg3za_s0_p9/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261225215300 +0000" stop="20261226015500 +0000" catchup-id="9xmejmA57iYq83">
-  <title>RIZIN.49 [Second half]</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p40/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261225215500 +0000" stop="20261225230000 +0000" catchup-id="AkdcidrRPpS9yR">
   <title>Final episode Love is so much fun, it was because of him that I thought so, I love you today #5</title>
@@ -8067,11 +8003,6 @@ https://www.winticket.jp/keirin/toride/racecard/2026122523/races?index=2</desc>
   <title>House on wheels 3 #8</title>
   <desc>The family enjoys the late autumn forest with Jung Ji Hoon (RAIN) and Uee as guests. After enjoying the thrilling ride of an amphibious vehicle through a forest of colorful autumn leaves and a clear valley, it&#x27;s time for the long-awaited dinner. Jihoon&#x27;s gift was a large chunk of bone-in beef short ribs. While everyone is overwhelmed by the visuals, Jihoon prepares the beef himself and enjoys the beef prepared in various ways. What was the lavish dinner that even Gong-myung, a big eater, was so full that he gave up?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-376_s3_p8/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261226015500 +0000" stop="20261226100000 +0000" catchup-id="9xmfQZr8LzXGC7">
-  <title>RIZIN.49</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p39/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261226020000 +0000" stop="20261226030000 +0000" catchup-id="DGzxAgHMb9DvJK">
   <title>CM</title>
@@ -8954,42 +8885,6 @@ Yamamoto previously had a difficult time filming the Kumano River. This time, I 
   <desc>We will send you the video of the press conference as soon as it becomes available.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47868/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261226100000 +0000" stop="20261226112000 +0000" catchup-id="9xmeirHAy9uaGP">
-  <title>BACK TO THE FIGHT - A great fight with the person himself - YA-MAN edition -</title>
-  <desc>``BACK TO THE FIGHT&#x27;&#x27; is where RIZIN fighters look back on their famous fights while watching their own match footage.
- 
- This time, YA-MAN player appears! Ryo Chonan looks back on his match with RIZIN announcer Suzuki! We will deliver a supplementary audio commentary that only the person himself can talk about, such as his state of mind and tactics during the match!
-
-
-=====
-
-It will be held at Vantelin Dome Nagoya on Thursday, December 31st.
-Streaming tickets for “Chou RIZIN.6 December Owari Nagoya Gekokujo Festival” are now on sale.
-
-Luis Gustavo vs. Mirai Asakura
-Rajabuali Sheidulaev vs. Koshin Akimoto
-Danny Sabatello vs. Ilisbek Tirenov
-Chihiro Suzuki vs. YA-MAN
-Shinya Aoki vs. Daiyo Sakuraba
-Tsuyoshi Sudario vs. Ed Polo King
-Saori Oshima vs. Natasha Kujutina
-Kleber Koike vs. Touma Yasui
-Vugal Keramov vs. Toshiki Mitsui
-Jose Torres vs. Yamazato Enzo Masami
-Hiroya vs. Takeshi Hiramoto
-Daichi Tomizawa vs. Donmai Kawabata
-Yutaro Muramoto vs. Arsen Yamamoto
-Phoenix vs. Tatsuki Shinozuka
-Genji Umeno vs. Ryotaro Ihara
-
-Akira Matsuo Christian vs. Sora Kaneko
-Masaru Inada vs. Kosuke Kindaichi
-Alan “Hiro” Yamaniha vs. Yuto Yamamoto
-Kanade Hamaguchi vs. Daisuke Kobayashi
-
-===</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s320_p550/thumb001.png" />
-</programme>
 <programme channel="drama-2" start="20261226100000 +0000" stop="20261226113000 +0000" catchup-id="8fwPvmtVE37FFm">
   <title>True story Wakagashira final edition [1 week free]</title>
   <desc>The Yamagami-gumi, a gigantic organization that prided itself on its monolithic unity, is shaken by the successive deaths of its top leaders. Masaru Miyake (Koji Matoba) is promoted to assistant general manager. Although a new system has been established, the organization eventually begins to split over the question of who will succeed it. The anti-Yondaime faction formed a new organization, the Shinwa-kai. The Yamagami-gumi wasted no time in sending out ``letters of insulation&#x27;&#x27; throughout the country. A Yakuza group that refuses to yield to each other!Here is the turbulent history of an unprecedentedly huge organization in the history of Yakuza!</desc>
@@ -9183,11 +9078,6 @@ A pottery shop&#x27;s safe is broken into and a man believed to be one of the cu
   <title>Idols&#x27; stand songs #1 [Today&#x27;s top picks! ]</title>
   <desc>Season 2 of &quot;Kioten Kayo&quot; with &amp;TEAM&#x27;s EJ as the store manager. The memorable first customer was ALPHA DRIVE ONE. Members will introduce the most recommended products lined up at the shop, and challenge themselves to karaoke and quizzes against each other.棒状のお菓子を両端からかじり、より短く残した方が勝利となるゲームでは、メンバーが新記録を目指して大盛り上がり!メンバー同士の絆を深めていく。 What will be the result of the game?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-74_s1_p1000/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261226112000 +0000" stop="20261226130000 +0000" catchup-id="9xmg5NYBaGVhGB">
-  <title>YA-MAN [Super RIZIN.6 participant]</title>
-  <desc>To enjoy New Year&#x27;s Eve even more. December 31st (Thursday) We will carefully select and deliver the fierce battles of the contestants of &quot;Cho RIZIN.6 December Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p113/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261226112000 +0000" stop="20261226153500 +0000" catchup-id="9HhvCgA7YEA2nK">
   <title>Kantech ~Fateful Love~ Episodes 25-30</title>
@@ -9478,11 +9368,6 @@ Meanwhile, Yanagida finally finds out Tsunami&#x27;s whereabouts and heads out f
   <title>&lt;Monogatari&gt; Series Second Season #1-16 [1 week of free video]</title>
   <desc>On the morning of the first day of the second term, Tsubasa Hanekawa talks to a ghost girl, Mayoi Hachikuji, on the way to school. Immediately after that, I witnessed a monster of a huge &quot;tiger&quot;. On the same day, his house was completely destroyed by fire.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p1/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261226130000 +0000" stop="20261226210500 +0000" catchup-id="9xmek4jv5ZAAMD">
-  <title>RIZIN.49</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p39/thumb001.png" />
 </programme>
 <programme channel="anime-special-2" start="20261226130000 +0000" stop="20261227010000 +0000" catchup-id="9HnM7C5SoLBbGK">
   <title>Gifu Dodo!! Kanetsugu and Keiji #1-25 [1 week of free videos]</title>
@@ -10415,11 +10300,6 @@ Some of them are extremely powerful drugs...!?</desc>
   <desc>Koyomi returns from a time slip with Shinobu. He returned home from Kitahiraja Shrine with Mayoi Hachikuji and returned his backpack to her. However, immediately after that, the two are attacked by an unknown &quot;Kurayami&quot;.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p17/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261226210500 +0000" stop="20261226230000 +0000" catchup-id="9xmfQsRyJq8bRH">
-  <title>Mirai Asakura [Super RIZIN.6 participant]</title>
-  <desc>To enjoy New Year&#x27;s Eve even more. December 31st (Thursday) We will carefully select and deliver the fierce battles of the contestants of &quot;Cho RIZIN.6 December Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p4/thumb001.png" />
-</programme>
 <programme channel="fighting-sports" start="20261226212000 +0000" stop="20261226231000 +0000" catchup-id="AFJf4e79TN21QK">
   <title>Krush.62</title>
   <desc>Krush.62 was held at Korakuen Hall on January 17, 2016. In this tournament, champion Keita Makihira and challenger Taiki Watanabe will clash in a Krush -67kg title match. In the match that took place in March 2015, Makihira narrowly defended his title due to a draw decision. Watabe, who is hoping to win the title, wins the challenger match against Hitoshi Tsukagoshi and once again challenges the stronghold of champion Makihira. (The match announcements in the main story are of matches held in the past.)
@@ -10642,11 +10522,6 @@ The target is tarpon, a monster fish that weighs up to 2m and weighs over 100kg.
   <title>One Piece Marineford Edition #510-516</title>
   <desc>Luffy hijacks the warship and returns to Marineford. Chopper rushes from the Kingdom of Turin to the Sabaody Archipelago on the back of a bird, and is surprised to see an article about the incident caused by Luffy! Robin smiles, and Sanji gasps after being defeated by Ivankov.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-38_s20_p510/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261226230000 +0000" stop="20261227024000 +0000" catchup-id="9xmg5g82Y772VM">
-  <title>RIZIN December Super Strong Festival [Second Half]</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p59/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261226230000 +0000" stop="20261227025500 +0000" catchup-id="9QBhFJD5owahEf">
   <title>The end of this worst couple #5~8 [2026 Popular Love Ria]</title>
@@ -11178,11 +11053,6 @@ Himuro senses that some kind of third force is preparing for an all-out war with
   <title>AQOP#4: The result of the 2nd match of the qualifying stage is...!?</title>
   <desc>ABEMA Queen Of Poker (AQOP) is a new ABEMA original poker tournament in which eight of the strongest female poker players compete to be crowned &quot;Poker Queen.&quot; Compete in 3 games in the qualifying stage, and the top 6 players with points will advance to the final stage.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p4/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261227024000 +0000" stop="20261227100000 +0000" catchup-id="9xmekNKm3PmVaP">
-  <title>RIZIN December Super Strong Festival</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p58/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20261227024500 +0000" stop="20261227044000 +0000" catchup-id="EoYHJTccebJCdd">
   <title>Crayon Shin-chan movie: Super brilliant! Scorching Kasukabe Dancers [1 week of free videos]</title>
@@ -12163,42 +12033,6 @@ Approach from a variety of situations such as rocky shores, surf, and Gorota Bea
   <desc>We will send you the video of the press conference as soon as it becomes available.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47892/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261227100000 +0000" stop="20261227110900 +0000" catchup-id="9xmejkUqW6JvJT">
-  <title>BACK TO THE FIGHT - Famous fights discussed with the person himself - Chihiro Suzuki edition -</title>
-  <desc>``BACK TO THE FIGHT&#x27;&#x27; is where RIZIN fighters look back on their famous fights while watching their own match footage.
- 
- This time, Chihiro Suzuki appears! Ryo Takagi looks back on his match with RIZIN announcer Suzuki! We will deliver a supplementary audio commentary that only the person himself can talk about, such as his state of mind and tactics during the match!
-
-
-=====
-
-It will be held at Vantelin Dome Nagoya on Thursday, December 31st.
-Streaming tickets for “Chou RIZIN.6 December Owari Nagoya Gekokujo Festival” are now on sale.
-
-Luis Gustavo vs. Mirai Asakura
-Rajabuali Sheidulaev vs. Koshin Akimoto
-Danny Sabatello vs. Ilisbek Tirenov
-Chihiro Suzuki vs. YA-MAN
-Shinya Aoki vs. Daiyo Sakuraba
-Tsuyoshi Sudario vs. Ed Polo King
-Saori Oshima vs. Natasha Kujutina
-Kleber Koike vs. Touma Yasui
-Vugal Keramov vs. Toshiki Mitsui
-Jose Torres vs. Yamazato Enzo Masami
-Hiroya vs. Takeshi Hiramoto
-Daichi Tomizawa vs. Donmai Kawabata
-Yutaro Muramoto vs. Arsen Yamamoto
-Phoenix vs. Tatsuki Shinozuka
-Genji Umeno vs. Ryotaro Ihara
-
-Akira Matsuo Christian vs. Sora Kaneko
-Masaru Inada vs. Kosuke Kindaichi
-Alan “Hiro” Yamaniha vs. Yuto Yamamoto
-Kanade Hamaguchi vs. Daisuke Kobayashi
-
-===</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s320_p560/thumb001.png" />
-</programme>
 <programme channel="abema-news" start="20261227100000 +0000" stop="20261227113000 +0000" catchup-id="Ah7rbrNYncVqZH">
   <title>ABEMA news 4 and a half years on the run Beppu hit-and-run suspect chased</title>
   <desc>&quot;Junior&#x27;s Case&quot; Saturday night we go deeper into the case! A case-based news show in which Chihara Jr. cuts into the core ``target&#x27;&#x27; of cases that make a fuss around the world. Battle-hardened specialists come together! What is the reality revealed by former detectives and investigators who know the ins and outs of crime scenes? We will explore the mechanics and mysteries of the incident.</desc>
@@ -12398,11 +12232,6 @@ A man jogging in a park was attacked and killed by a large animal. The victim&#x
   <title>Atashinchi #573-624 [Free video for 1 week]</title>
   <desc>Mikan is in the wrong place for the men&#x27;s and women&#x27;s toilets. Shimi-chan tells me that it&#x27;s the &quot;imprinting effect.&quot; When I told my family, they surprisingly seemed to agree...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-34_s1_p573/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261227110900 +0000" stop="20261227130000 +0000" catchup-id="9xmfRB1pGfjveT">
-  <title>Chihiro Suzuki [Super RIZIN.6 participant]</title>
-  <desc>To enjoy New Year&#x27;s Eve even more. December 31st (Thursday) We will carefully select and deliver the fierce battles of the contestants of &quot;Cho RIZIN.6 December Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p57/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20261227111000 +0000" stop="20261227120000 +0000" catchup-id="9LvhZLpafs2Fw5">
   <title>I can&#x27;t stop anymore Episode 7 [Today&#x27;s top pick! ]</title>
@@ -12750,11 +12579,6 @@ Under a strict examination by a prestigious panel of judges, the winner who make
   <title>The wild final boss has appeared! 2nd period #13-24 [2 weeks of free video]</title>
   <desc>Faced with the truth of this world and the existence of true dragons that Parthenos has told him, Ruphas vows to strike back against the goddess. However, he realizes that his consciousness is being swallowed up by the original Ruphas. Adding a new ``maiden&#x27;&#x27; Virgo to their group, the group heads for the mobile royal capital Blutgang, the target of the Twelve Stars of Domination, ``Scorpius&#x27;&#x27; Scorpius.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-76_s2_p13/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261227130000 +0000" stop="20261227202000 +0000" catchup-id="9xmg5yhsVwiMiX">
-  <title>RIZIN December Super Strong Festival</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p58/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261227131200 +0000" stop="20261227224800 +0000" catchup-id="9xmejkmpu9p8qD">
   <title>[Repeat] Hulic Cup 97th Kiseisen 5th match 3rd round Sota Fujii Kisei vs. Shinichiro Hattori 7th Dan</title>
@@ -13805,11 +13629,6 @@ The large squid &quot;Sodeika&quot; is also called red squid or tarika. The Engl
   <desc>Deul-ho, who was napping in front of a convenience store in shabby clothes, goes to an internet cafe and steals money from his partner Man-soo, who is absorbed in a game, and ends up running away with his wallet. When he goes to the office where he is on the verge of being kicked out for not paying his rent and utilities, he finds So-mi crouched down in front of the door. So-mi&#x27;s father, Prosecutor Yoon, goes missing and asks to be found. Based on the notebook left behind by Detective Yoon, Deul-ho begins searching for him and approaches a certain person.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-41_s2_p1/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261227202000 +0000" stop="20261227210000 +0000" catchup-id="9xmekfuc1ENpoZ">
-  <title>Sheidulaev [Super RIZIN.6 participant]</title>
-  <desc>To enjoy New Year&#x27;s Eve even more. December 31st (Thursday) We will carefully select and deliver the fierce battles of the contestants of &quot;Cho RIZIN.6 December Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p178/thumb001.png" />
-</programme>
 <programme channel="chinese-drama" start="20261227202000 +0000" stop="20261227230000 +0000" catchup-id="9B9ixTKNUjojvf">
   <title>Great Qin Empire Episodes 4-6</title>
   <desc>Yu Liang, who became the ruler, told his senior vassals that he would ``prepare for war with the Wei army, but come up with a plan to force them to abandon the invasion.&#x27;&#x27; This was because he believed that the current poor and weak Qin state, with little food, iron for weapons, troops, and land, would not be able to win. Meanwhile, Gongshuza&#x27;s patron and disciple Wei-ku (later Shang-ku) visited the Qin state on his own initiative. Wei Kui complains to Yu Liang about the difference of opinion between Pang Ching, the commander-in-chief of the Wei army, and Gongshuza, and the rescue of Gongshuza and measures to save the Qin state. While Ying Jian and his sister, Ji Yu, oppose this, Do Liang decides to release Gongshuza in order to protect Qin.</desc>
@@ -13892,11 +13711,6 @@ Although there are a lot of red sea bream in the area, there are almost no Thai 
   <title>Live streaming so you don&#x27;t miss out on the hottest news conferences. The latest news is also constantly updated.</title>
   <desc>We will send you the video of the press conference as soon as it becomes available.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47903/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261227210000 +0000" stop="20261228000000 +0000" catchup-id="9xmfRUbfEWMFsd">
-  <title>Super RIZIN</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p2/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261227210200 +0000" stop="20261227220300 +0000" catchup-id="AFJf4LMqCz5eHV">
   <title>Roppongi Class Episode 1 [Free 2 days]</title>
@@ -14366,11 +14180,6 @@ In late November, we targeted spots from the middle reaches of the river to the 
   <desc>Koyomi Araragi, who is studying hard for entrance exams, is taking a bath with her younger sister, Tsukihi Araragi. At that moment, Koyomi notices a change in her body that she cannot ignore.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-9_s5_p1/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261228000000 +0000" stop="20261228024000 +0000" catchup-id="9xmg6HHiTnKgwh">
-  <title>Super RIZIN.3 [second half]</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p29/thumb001.png" />
-</programme>
 <programme channel="chibimaruko" start="20261228000000 +0000" stop="20261228080000 +0000" catchup-id="8j5kKu5d9EMrF1">
   <title>Chibi Maruko-chan Season 1 #72-88 [1 week of free videos]</title>
   <desc>Sakura Tomozo, 76, ended up participating in the Belt Quiz Q&amp;Q by chance. What exactly awaits this old man who has passed the qualifying round? In front of Maruko, who had skipped school to go cheer for her, Grandpa answered one after another...</desc>
@@ -14804,11 +14613,6 @@ Masa Kitamiya &amp; Daiki Inaba &amp; Aiki Inamura vs Mohamed Yone &amp; Akitosh
 Yasutaka Yano vs Daiji Ozawa</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261228024000 +0000" stop="20261228030000 +0000" catchup-id="9xmekyVSy4zA2j">
-  <title>Luis Gustavo special feature</title>
-  <desc>To enjoy New Year&#x27;s Eve even more. December 31st (Thursday) We will carefully select and deliver the fierce battles of the contestants of &quot;Cho RIZIN.6 December Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p186/thumb001.png" />
-</programme>
 <programme channel="asia-drama-2" start="20261228025000 +0000" stop="20261228060500 +0000" catchup-id="9B9jf4ve3wpsAw">
   <title>Numbers - Bill Forest Watchers - Episodes 3-7</title>
   <desc>Just before the audit report for People&#x27;s Entertainment, which Accountant Kang&#x27;s team is in charge of, a problem arises that important documents are missing. Hou, who was watching the situation, volunteered to collect the documents and went to the financial institution. When Hou successfully retrieves the documents, he is assigned to Accountant Kang&#x27;s team...</desc>
@@ -14873,11 +14677,6 @@ Improved accuracy of deep warming during trial and error! Furthermore, enjoy Oki
   <title>Fukujiri Sensei M-1 Champion Takuro #339~340 [2026 Carefully Selected Episode]</title>
   <desc>``Failure Sensei&#x27;&#x27; is a variety show where ``Failure Sensei&#x27;&#x27;, who has experienced a big failure in the past, teaches his students about his past failures! This time too, we will be holding a passionate class by “Mr. Fukujiri”! The classroom is shaken by the shocking episodes that pop out one after another! At the end of the lesson, the teacher gave a passionate message that filled the classroom with excitement!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/88-77_s1_p377/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261228030000 +0000" stop="20261228060000 +0000" catchup-id="9xmfRnBWCLxb6o">
-  <title>Super RIZIN</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p2/thumb001.png" />
 </programme>
 <programme channel="drama-5" start="20261228030000 +0000" stop="20261228070000 +0000" catchup-id="9HnM9KLs2eG1y9">
   <title>CSI: Forensic Investigation Team Season 2 Episodes 2-5</title>
@@ -15233,11 +15032,6 @@ Fly fishing originated in England. Sugisaka takes on the target that can be call
   <title>Live streaming so you don&#x27;t miss out on the hottest news conferences. The latest news is also constantly updated.</title>
   <desc>We will send you the video of the press conference as soon as it becomes available.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47912/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261228060000 +0000" stop="20261228084000 +0000" catchup-id="9xmg6asZRcw2As">
-  <title>Super RIZIN.3 [second half]</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p29/thumb001.png" />
 </programme>
 <programme channel="anime-live2" start="20261228060000 +0000" stop="20261228123000 +0000" catchup-id="8fwQeKeF6MZCPR">
   <title>I want to love you until I die #1-13 [2 weeks of free videos]</title>
@@ -15658,11 +15452,6 @@ Furthermore, the ``Saimon-gumi&#x27;&#x27; led by Dosan Saimon (Shinzo Hotta) of
 Meanwhile, six years have passed, and Kumu has grown up to be a prince, possessing the awareness and pride of being a prince, and possessing outstanding abilities. One day, Geum enters the palace among the children of the commoners who are invited to a dinner party...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-18_s0_p45/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261228084000 +0000" stop="20261228090000 +0000" catchup-id="9xmemH5HvubVFu">
-  <title>Mirai Asakura / Shinya Aoki [Super RIZIN.6 participants]</title>
-  <desc>To enjoy New Year&#x27;s Eve even more. December 31st (Thursday) We will carefully select and deliver the fierce battles of the contestants of &quot;Cho RIZIN.6 December Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p187/thumb001.png" />
-</programme>
 <programme channel="atashinchi" start="20261228085000 +0000" stop="20261228110000 +0000" catchup-id="EoYHNQmzzcNBAw">
   <title>Atashinchi #1-14 [1 week of free videos]</title>
   <desc>Mikan wants to improve the lunch box her mother makes!
@@ -15721,11 +15510,6 @@ A simple yet profound popular game in which you operate a jig head worm using li
   <title>Cat in the Roof Room Episodes 4-5</title>
   <desc>Jeong-eun offers to take over the repayment of Kyung-min&#x27;s salary. A loan of 7 million won was repaid for 10 months at 700,000 won per month. The interest rate is 20%, the same as the salary, and the condition is that Kyung-min will do all the housework and study properly.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-97_s1_p4/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261228090000 +0000" stop="20261228120000 +0000" catchup-id="9xmfS5mMABZvKy">
-  <title>Super RIZIN</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p2/thumb001.png" />
 </programme>
 <programme channel="special-plus-2" start="20261228090000 +0000" stop="20261228142800 +0000" catchup-id="9xmeheGi6gaJhM">
   <title>Scandal Eve [2026 NY Festival Silver Award &amp; Asia International Award W Nominee]</title>
@@ -16206,11 +15990,6 @@ Covering many songs that became a hot topic in 2026!</desc>
   <desc>T&amp;T Mobile&#x27;s general manager Dominique is a strong worker and is the most likely candidate to become the next representative director. Min-ik&#x27;s secretary, Jeon Gali, endures under the harsh management of Min-ik in order to support her family, but Min-ik always changes secretaries every year, and Gali&#x27;s contract is about to expire.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-21_s1_p1/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261228120000 +0000" stop="20261228144000 +0000" catchup-id="9xmg6tTQPTYMQ3">
-  <title>Super RIZIN.3 [second half]</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p29/thumb001.png" />
-</programme>
 <programme channel="monogatari" start="20261228120000 +0000" stop="20261228183000 +0000" catchup-id="AFJf1uurHyKMxj">
   <title>Owarimonogatari (Part 1/Medium) #1-12 [1 week of free video]</title>
   <desc>Araragi Koyomi is introduced to Kanbaru Suruga by a transfer student girl, Ogi Ogi, who calls herself Meme Oshino&#x27;s niece. Ogi, who creates drawings of the school building every time he moves to another school, discovers a mysterious point in the drawings of Naoetsu High School and invites Koyomi to the hidden room, but...</desc>
@@ -16611,11 +16390,6 @@ Tadano, who received a special order from Chairman Kurokawa (Tatsuo Umemiya), ap
   <title>Ghost ~Eternal Love~ Episode 13</title>
   <desc>A series of murders of unknown cause caused a stir in the world, but they were the work of people who accessed the Sundong website. Team Chief Jeon is also manipulated by Seung-dong to try to kill Dae-hyeob, but ends up killing Chief Choi by mistake. Also, taking advantage of the sadness of not being accepted by Dae-hyeob, Jae-young&#x27;s heart is controlled by Seung-dong, and he tries to ensnare Dae-hyeob.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-154_s1_p13/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261228144000 +0000" stop="20261228182000 +0000" catchup-id="9xmemaf8tkCpV5">
-  <title>RIZIN December Super Strong Festival [Second Half]</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p59/thumb001.png" />
 </programme>
 <programme channel="noah" start="20261228144000 +0000" stop="20261228200000 +0000" catchup-id="9QBhFKDswieFwu">
   <title>NOAH “THE NEW YEAR” 2023.1.1</title>
@@ -17086,11 +16860,6 @@ A series of psychological battles that continue until you&#x27;re the last one s
   <desc>Min Chae-rin is a talented managing director at Make Pacific, a major cosmetics company. However, Chaerin had a secret. When he was a child, he was brought here by Na Hae-geum, the founder of Pacific Corporation, for a ritual to remove the evil spirits of Hae-geum&#x27;s grandson Soo-ah. When Soo-ah went missing 20 years ago, she was raised as the Min family&#x27;s biological child despite being shunned by Hae-geum. Meanwhile, Ha Young-joo, a door-to-door salesman at Pacific, is on the countdown to getting married to his girlfriend, Cha Eun-hyuk.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-141_s1_p1/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261228182000 +0000" stop="20261228204500 +0000" catchup-id="9xmfSPMC82BFZ9">
-  <title>Sheidulaev / Kyoma Akimoto [Super RIZIN.6 participants]</title>
-  <desc>To enjoy New Year&#x27;s Eve even more. December 31st (Thursday) We will carefully select and deliver the fierce battles of the contestants of &quot;Cho RIZIN.6 December Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p120/thumb001.png" />
-</programme>
 <programme channel="abema-anime" start="20261228183000 +0000" stop="20261229003000 +0000" catchup-id="8fwQbHtWqER5r7">
   <title>Shangri-La Frontier #13-25 [1 week of free videos]</title>
   <desc>Sanraku and his friends meet the unique NPC ``Setuna of the Far Days&#x27;&#x27; in the hidden area of ​​``Senshimanku Jukai Cave&#x27;&#x27;. Sanraku and Oikatso are surprised to see Pencilgon working to make Setsuna&#x27;s wish come true. In preparation for the battle with the tomb keeper Weatheremon, Sanrak once again plays the bug-infested fighting game ``Constipation&#x27;&#x27;.</desc>
@@ -17371,11 +17140,6 @@ And various sparks are born, centering on Owari. The Iwasaki group in Kiyosu is 
   <title>Falling in love with you #1-12 [Free video until 12/31]</title>
   <desc>Mari, a high school student at Yonha High School, is heading to school just in time to be late when she notices a male student standing in front of the closed school gate. When I called out to him to help him get over the wall of the detour, the male student turned out to be a beastman of the dog breed. That day, Tsuna enters Mari&#x27;s class as a beastman special student.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/750-3_s1_p1/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261228204500 +0000" stop="20261229010500 +0000" catchup-id="9xmg7C3FMJ9gdD">
-  <title>RIZIN men&#x27;s festival [second half]</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p46/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20261228205000 +0000" stop="20261228213000 +0000" catchup-id="9xmeirVCE9Yet7">
   <title>Crayon Shin-chan #1204-1207 [Free video for 1 week]</title>
@@ -18054,11 +17818,6 @@ As he spends his days with his bodyguard, the demon Nyanko-sensei, returning the
   <title>Wakako Sake S7 Episodes 1-2 [1 week free]</title>
   <desc>On her way home from work, Wakako spots a clam specialty store in a building scheduled for demolition and immediately goes inside. After enjoying the clam shabu-shabu and sake, Wakako sees the clam opening its mouth in the pot and wants to talk to someone...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s7_p1/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261229010500 +0000" stop="20261229054000 +0000" catchup-id="9xmeh2uyLM9Lc7">
-  <title>Super RIZIN.4 Midsummer Fight Festival [Second Half]</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p57/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261229012000 +0000" stop="20261229025000 +0000" catchup-id="9B9iH2xXQJYJwR">
   <title>The youngest son of a chaebol family ~Reborn Rich~ Episode 7</title>
@@ -18770,11 +18529,6 @@ This tournament is the first step in strengthening the actual competition for th
 Free live broadcast on Abema TV Asahi!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/38-438_s10_p2/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261229054000 +0000" stop="20261229100000 +0000" catchup-id="9xmfMqc2Zd7mgB">
-  <title>RIZIN men&#x27;s festival [second half]</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p46/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261229055500 +0000" stop="20261229082000 +0000" catchup-id="9xmejmK7CSbgFR">
   <title>[Domestic exclusive distribution] BOYS ll PLANET [C] #1</title>
   <desc>“BOYS II PLANET C” has finally begun!
@@ -19440,11 +19194,6 @@ On the other hand, college student Suga (Yutaro Furudate) learns that Yasunaga i
   <title>Initial [Initial]D First Stage #13-18 [1 week of free video]</title>
   <desc>Shingo engages in a ``duct tape death match&#x27;&#x27; where he challenges downhill with his right hand tied to the steering wheel. The challenge is so dangerous that Ikeya and his fellow Speedsters try to ignore it. However, after a certain incident, the situation begins to take a sudden turn. Itsuki&#x27;s Hachigo, who is excited on their first date, is provoked by EG-6 and causes an accident, resulting in Itsuki being injured. Takumi, who is usually calm, becomes angry at this and decides to accept Shingo&#x27;s challenge.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-49_s1_p13/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261229100000 +0000" stop="20261229143500 +0000" catchup-id="9xmg2eJ5nu6CkF">
-  <title>Super RIZIN.4 Midsummer Fight Festival [Second Half]</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p57/thumb001.png" />
 </programme>
 <programme channel="doraemon" start="20261229101000 +0000" stop="20261229120000 +0000" catchup-id="AkdciMBXnYCmRR">
   <title>Doraemon #1071～1076</title>
@@ -20197,11 +19946,6 @@ Representative from international competitions (this year&#x27;s Pampashi Swimmi
 Top student swimmers gather!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/38-465_s10_p2/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261229143500 +0000" stop="20261229193500 +0000" catchup-id="9xmehLVpJBkfqH">
-  <title>Super RIZIN.5 Naniwa&#x27;s Super Revival Festival</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p67/thumb001.png" />
-</programme>
 <programme channel="asia-love-comedy" start="20261229145000 +0000" stop="20261229155000 +0000" catchup-id="9B9jdGPpPwUqUB">
   <title>The Prime Minister and I Episode 5</title>
   <desc>The day of the wedding dinner for both families arrives. Da-jeong&#x27;s father is worried about his daughter who suddenly becomes a mother of three children, but he sees Yul&#x27;s sincere personality and accepts her as a marriage partner. On the other hand, Da-jeong had requested to cancel the marriage due to the pressure of being the prime minister&#x27;s wife, but when she learned that Yul was also fighting against the pressure, she vowed to keep working hard and not run away, and the wedding day finally arrived.</desc>
@@ -20918,11 +20662,6 @@ Matsushita Musashi vs Jianjian Sea Labayan
 YAYA Wirasakrek vs KOKOZ</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/464-19_s110_p5/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261229193500 +0000" stop="20261229220000 +0000" catchup-id="9xmfN9BsXTj6uM">
-  <title>Sheidulaev / Kyoma Akimoto [Super RIZIN.6 participants]</title>
-  <desc>To enjoy New Year&#x27;s Eve even more. December 31st (Thursday) We will carefully select and deliver the fierce battles of the contestants of &quot;Cho RIZIN.6 December Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p118/thumb001.png" />
-</programme>
 <programme channel="mahjong" start="20261229193700 +0000" stop="20261229211700 +0000" catchup-id="EoYJ2J4Za8J2oy">
   <title>Mondo Mahjong Pro League 12/13 7th Meijin Match #3</title>
   <desc>&quot;Meijin-sen&quot; is one of the three major title matches of Mondo TV Mahjong Pro League. Mature techniques and skillful psychological warfare performed by 8 selected veteran professionals (over 50 years old). Each player&#x27;s unique tactics create a drama that goes beyond the boundaries of competition. The top 4 players with total points from 14 qualifying rounds (7 rounds each) will advance to the finals!The final will be a two-game match with no carryover of scores to determine the winner of the ``7th Meijin Tournament&#x27;&#x27;!!The winner will be given the right to participate in the Mahjong Pro League&#x27;s highest title tournament, the ``Champion Tournament.&#x27;&#x27;
@@ -21245,11 +20984,6 @@ Will the members be able to find their destined love?</desc>
   <title>Pokemon XY #95-106 [Free video 1 week]</title>
   <desc>Serena&#x27;s Trypokaron challenge has ended successfully, and now it&#x27;s time for Satoshi&#x27;s Hyakkoku Gym challenge! On their way to the gym, the group passes by the sundial, the symbol of Hyakkoku City, and witness Dr. Platanu and his assistants being attacked by a mysterious woman. When Satoshi and his friends come to help, the mysterious woman suddenly starts a battle, saying that she is there to save Kalos!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-26_s1_p95/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261229220000 +0000" stop="20261230052000 +0000" catchup-id="9xmg2wsvkjhXyR">
-  <title>RIZIN December Super Strong Festival</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p58/thumb001.png" />
 </programme>
 <programme channel="family-anime-2" start="20261229220000 +0000" stop="20261230070000 +0000" catchup-id="8g5XcchwLfY1G3">
   <title>Dragon Ball Super #73-90 [Free video until December 31st]</title>
@@ -22273,11 +22007,6 @@ As a result of the rank change, who will receive the glory of the signal song?</
   <desc>Kong-gal treats Yeon&#x27;s wound from Shifu&#x27;s stabbing and learns Yeon&#x27;s true identity from the tattoo on his chest. Yon wakes up and prepares to sneak into his next target, the mansion, with his wounds still unhealed. Meanwhile, Shi-hoo guesses from Eun-chae&#x27;s behavior that Ilji-mae has stolen the Cheonyu-kai&#x27;s list, and realizes that the target is a member&#x27;s house. All the members&#x27; houses are under strict security, and Ilji-mae is injured by Shi-hoo. In order to achieve his goal, Yong asks Kong-gar to teach him martial arts. Similarly, Shifu also asked Sacheon to teach him martial arts.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-10_s1_p12/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261230052000 +0000" stop="20261230063000 +0000" catchup-id="9xmghkZyz1fy3V">
-  <title>Luis Gustavo / Mirai Asakura special feature</title>
-  <desc>To enjoy New Year&#x27;s Eve even more. December 31st (Thursday) We will carefully select and deliver the fierce battles of the contestants of &quot;Cho RIZIN.6 December Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p4/thumb001.png" />
-</programme>
 <programme channel="poker" start="20261230053000 +0000" stop="20261230063000 +0000" catchup-id="8conMURxgVQ4Ej">
   <title>AQOP Season 3 #8 Everyone is on the line! The final judgment that will decide your fate Qualifying D</title>
   <desc>The qualifying rounds are finally here! With one person dropping out, the power balance on the table completely collapses.
@@ -22389,41 +22118,6 @@ Ki-woo captures the hearts of the Park family and then introduces his younger si
 The loser&#x27;s repechage match begins with a chance to climb up the ladder. However, the story turns into a chaotic situation, with talented people who are also active overseas disappearing in the early stages. The studio was in tears as she left, so beautiful and full of professional pride.
 Who will win this fierce battle where poker faces break down and people clash with their raw emotions?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s3_p9/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261230063000 +0000" stop="20261230083000 +0000" catchup-id="AkdcmfoLieXUX9">
-  <title>Super RIZIN.6 Public weigh-in the day before</title>
-  <desc>On New Year&#x27;s Eve, December 31, 2026, the weigh-in the day before the &quot;Cho RIZIN.6 December Owari Nagoya Shikokujo Festival&quot; to be held at Bantelin Dome Nagoya will be broadcast live for free on ABEMA!
-
-=====
-
-*The match &quot;Luis Gustavo vs. Mirai Asakura&quot; was canceled due to Gustavo&#x27;s injury.
-*Please check the tournament page for information on PPV refunds.
-
-It will be held at Vantelin Dome Nagoya on Thursday, December 31st.
-Streaming tickets for “Chou RIZIN.6 December Owari Nagoya Gekokujo Festival” are now on sale.
-
-Rajabuali Sheidulaev vs. Koshin Akimoto
-Danny Sabatello vs. Irisbek Tirenov
-Chihiro Suzuki vs. YA-MAN
-Shinya Aoki vs. Daiyo Sakuraba
-Tsuyoshi Sudario vs. Ed Polo King
-Saori Oshima vs. Natasha Kujutina
-Kleber Koike vs. Touma Yasui
-Vugal Keramov vs. Toshiki Mitsui
-Jose Torres vs. Yamazato Enzo Masami
-Hiroya vs. Takeshi Hiramoto
-Daichi Tomizawa vs. Donmai Kawabata
-Yutaro Muramoto vs. Arsen Yamamoto
-Phoenix vs. Tatsuki Shinozuka
-Genji Umeno vs. Ryotaro Ihara
-
-Akira Matsuo Christian vs. Sora Kaneko
-Masaru Inada vs. Kosuke Kindaichi
-Alan &quot;Hiro&quot; Yamaniha vs. Yuto Yamamoto
-Kanade Hamaguchi vs. Daisuke Kobayashi
-
-=====</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s10001_p8/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261230063000 +0000" stop="20261230123000 +0000" catchup-id="8coo3C9BAJzgo1">
   <title>Pharmacist&#x27;s Monologue Season 3 #49-60</title>
@@ -22767,11 +22461,6 @@ Get a dream-like experience from former Japan national soccer player Yoichiro Ka
 Higashi Bukuro Alicon comes up with a secret plan to invite battlefield photographer Yoichi Watabe to the studio, but...!?
 Shinichi Nishida aims to increase sales with a legal strategy</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2071_s1_p5/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261230083000 +0000" stop="20261230121000 +0000" catchup-id="9xmehe5fG2N14T">
-  <title>RIZIN December Super Strong Festival [Second Half]</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p59/thumb001.png" />
 </programme>
 <programme channel="lovecomedy-anime" start="20261230083000 +0000" stop="20261230210000 +0000" catchup-id="8conN6L1BUCBif">
   <title>Kimi ni Todoke #1-25 [1 week of free videos]</title>
@@ -23333,11 +23022,6 @@ This time, we will focus on the big dorado lurking in the main stream and use a 
   <desc>Rimuru returns from the Demon King&#x27;s Banquet (Walpurgis) after defeating Clayman. However, internal operations in the Kingdom of Farmus are underway. Diablo, who is in charge of the strategy, reveals the entirety of his diabolical plan to Rimuru.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/420-11_s3_p49/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261230121000 +0000" stop="20261230130000 +0000" catchup-id="9xmfNSmiVJLS8X">
-  <title>Strongest Guy A Team #2 “Goshin, let’s go to the title match”</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2073_s10_p2/thumb001.png" />
-</programme>
 <programme channel="anime-live" start="20261230123000 +0000" stop="20261230123300 +0000" catchup-id="AFJf4dnZPSLYpw">
   <title>Daikin Air Forecast 12/30</title>
   <desc>We want to deliver an atmosphere that makes people&#x27;s lives better.
@@ -23460,41 +23144,6 @@ The winner will be Kotaro Kawamura, a legend in the Okappari world, and Ken Iyob
   <desc>News has arrived that Yukitoshi Urushibara (Toshinori Omi), a charismatic businessman famous as a ``millionaire&#x27;&#x27;, has been murdered in a back alley in Asakusa. Junichi Oiwa (Takashi Naito), head of the First Investigative Division, arrives at the scene and is shocked to see the body. Urushihara&#x27;s trademark was always wearing sharp suits, but he also wore casual clothes that were too loose. The murder weapon, a bright red scarf, was still tied around her neck.
 Oiwa begins an investigation with Chiyoko Takai (Yoshiko Miyazaki), who has been promoted to administrator, and Keiji Hirano (Kazuki Horie), a new detective. Immediately before the incident, Urushibara wandered into an izakaya, ordered umekyu and shochu from the owner, Kayo Miyazawa (Kayoko Okubo), and was drinking quietly by herself, but apparently suddenly got up and went outside.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-155_s1_p12/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261230130000 +0000" stop="20261230153000 +0000" catchup-id="AkdcnaiQYQ7cYF">
-  <title>Super RIZIN.6 emergency special program! Live TV up to the top</title>
-  <desc>On New Year&#x27;s Eve, December 31, 2026, the special program on the day before the &quot;Cho RIZIN.6 December Owari Nagoya Downhill Festival&quot; to be held at Vantelin Dome Nagoya will be broadcast live for free on ABEMA!
-
-=====
-
-*The match &quot;Luis Gustavo vs. Mirai Asakura&quot; was canceled due to Gustavo&#x27;s injury.
-*Please check the tournament page for information on PPV refunds.
-
-It will be held at Vantelin Dome Nagoya on Thursday, December 31st.
-Streaming tickets for “Chou RIZIN.6 December Owari Nagoya Gekokujo Festival” are now on sale.
-
-Rajabuali Sheidulaev vs. Koshin Akimoto
-Danny Sabatello vs. Irisbek Tirenov
-Chihiro Suzuki vs. YA-MAN
-Shinya Aoki vs. Daiyo Sakuraba
-Tsuyoshi Sudario vs. Ed Polo King
-Saori Oshima vs. Natasha Kujutina
-Kleber Koike vs. Touma Yasui
-Vugal Keramov vs. Toshiki Mitsui
-Jose Torres vs. Yamazato Enzo Masami
-Hiroya vs. Takeshi Hiramoto
-Daichi Tomizawa vs. Donmai Kawabata
-Yutaro Muramoto vs. Arsen Yamamoto
-Phoenix vs. Tatsuki Shinozuka
-Genji Umeno vs. Ryotaro Ihara
-
-Akira Matsuo Christian vs. Sora Kaneko
-Masaru Inada vs. Kosuke Kindaichi
-Alan &quot;Hiro&quot; Yamaniha vs. Yuto Yamamoto
-Kanade Hamaguchi vs. Daisuke Kobayashi
-
-=====</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s10001_p10/thumb001.png" />
 </programme>
 <programme channel="00s-anime-1" start="20261230130000 +0000" stop="20261230160000 +0000" catchup-id="9HnMAEGnvRHMQT">
   <title>Gintama #37-42 [Free video for 1 week]</title>
@@ -23956,11 +23605,6 @@ Ryuta Nakano vs Petr Morali</desc>
   <desc>&quot;Astral&quot; members and Rei confront the revived Seven Sages in various places. While the Seven Sages are defeated one after another by the efforts of the Seven Great Magicians, memories from the Far East War are awakened in Ray as he confronts Bianca. Finally, a direct confrontation with Linus Rosenkreutz, the leader of the Eugenics Agency, begins. The battle over &quot;magic&quot; and &quot;magic&quot; is coming to a conclusion. What is the outcome of various fates...?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/194-30_s2_p12/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261230153000 +0000" stop="20261230160000 +0000" catchup-id="9xmehwfWDryLHd">
-  <title>Sheidulaev / Kyoma Akimoto [Super RIZIN.6 participants]</title>
-  <desc>To enjoy New Year&#x27;s Eve even more. December 31st (Thursday) We will carefully select and deliver the fierce battles of the contestants of &quot;Cho RIZIN.6 December Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p182/thumb001.png" />
-</programme>
 <programme channel="special-plus" start="20261230153000 +0000" stop="20261230173000 +0000" catchup-id="8g5WwpHJnFwxt7">
   <title>Time of opportunity #377#379 [Carefully selected in 2026]</title>
   <desc>[Urgent event! Consultation center where there is a long line]
@@ -24062,11 +23706,6 @@ Meanwhile, Ezaki (Cho Min-wa), who once suffered a crushing defeat at the hands 
   <title>Tottoko Hamtaro #116-121 [Free video for 1 week]</title>
   <desc>A teacher lets the school&#x27;s villainous trio of chickens escape from the coop. The teacher desperately tries to bring the chicken back. Rocco-chan, Kana-chan, and other students from the school try to help, but it doesn&#x27;t go well at all. The teacher wanted to catch three chickens on his own before the sun set and overcome his fear of chickens. Hamchanzu decides to cooperate with such a teacher, but...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-34_s1_p116/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261230160000 +0000" stop="20261230210000 +0000" catchup-id="9xmfNkMZT8wmMh">
-  <title>Super RIZIN.5 Naniwa&#x27;s Super Revival Festival</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p67/thumb001.png" />
 </programme>
 <programme channel="chibimaruko" start="20261230160000 +0000" stop="20261231000000 +0000" catchup-id="8j5kM7QzzaoB9h">
   <title>Chibi Maruko-chan Season 1 #121-136 [1 week of free videos]</title>
@@ -24659,11 +24298,6 @@ The secret of the Saturn chair that brings you good luck while sitting on it</de
   <title>Live streaming so you don&#x27;t miss out on the hottest news conferences. The latest news is also constantly updated.</title>
   <desc>We will send you the video of the press conference as soon as it becomes available.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47975/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261230210000 +0000" stop="20261231020000 +0000" catchup-id="9xmg3Z3cgQvCRm">
-  <title>Super RIZIN.5 Naniwa&#x27;s Super Revival Festival</title>
-  <desc>Before New Year&#x27;s Eve, let&#x27;s have that tournament again. In preparation for the “Super RIZIN.6 December Owari Nagoya Gekokujo Festival” on December 31st (Thursday), we will bring you past RIZIN tournaments!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p67/thumb001.png" />
 </programme>
 <programme channel="anime-live2" start="20261230210000 +0000" stop="20261231030000 +0000" catchup-id="8fwPusxZCCMH7u">
   <title>Chicken Fighter #1-12 [1 week of free videos]</title>
@@ -25388,41 +25022,6 @@ Which one will control?</desc>
   <title>Dokkokara ~The Empress&#x27;s Wish~ Episodes 11-13</title>
   <desc>That night, Li Chou became suspicious of the relationship between Kara and Ubunyou, made a fuss, and got drunk. Encouraged by the nurse, Banta sneaks into Li Cheng&#x27;s bed. However, the person sleeping there was his father, Li Hei. The next morning, Manda plays the role of a pitiful girl as her nanny tells her to do, and complains that the whole thing is Kara&#x27;s conspiracy...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-75_s1_p11/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261231020000 +0000" stop="20261231050000 +0000" catchup-id="EoYHLHtdWgkgHV">
-  <title>Super RIZIN.6 just before! Highlights thorough commentary SP &amp; first 4 games free</title>
-  <desc>On New Year&#x27;s Eve, December 31, 2026, the last-minute special program and opening fight of &quot;Cho RIZIN.6 December Owari Nagoya Gekokujo Festival&quot; to be held at Bantelin Dome Nagoya will be broadcast live for free on ABEMA!
-
-=====
-
-*The match &quot;Luis Gustavo vs. Mirai Asakura&quot; was canceled due to Gustavo&#x27;s injury.
-*Please check the tournament page for information on PPV refunds.
-
-It will be held at Vantelin Dome Nagoya on Thursday, December 31st.
-Streaming tickets for “Chou RIZIN.6 December Owari Nagoya Gekokujo Festival” are now on sale.
-
-Rajabuali Sheidulaev vs. Koshin Akimoto
-Danny Sabatello vs. Irisbek Tirenov
-Chihiro Suzuki vs. YA-MAN
-Shinya Aoki vs. Daiyo Sakuraba
-Tsuyoshi Sudario vs. Ed Polo King
-Saori Oshima vs. Natasha Kujutina
-Kleber Koike vs. Touma Yasui
-Vugal Keramov vs. Toshiki Mitsui
-Jose Torres vs. Yamazato Enzo Masami
-Hiroya vs. Takeshi Hiramoto
-Daichi Tomizawa vs. Donmai Kawabata
-Yutaro Muramoto vs. Arsen Yamamoto
-Phoenix vs. Tatsuki Shinozuka
-Genji Umeno vs. Ryotaro Ihara
-
-Akira Matsuo Christian vs. Sora Kaneko
-Masaru Inada vs. Kosuke Kindaichi
-Alan &quot;Hiro&quot; Yamaniha vs. Yuto Yamamoto
-Kanade Hamaguchi vs. Daisuke Kobayashi
-
-=====</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s10001_p9/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261231020000 +0000" stop="20261231073000 +0000" catchup-id="8fwPwzu91Zudu9">
   <title>SAKAMOTO DAYS #1～11</title>
@@ -38118,6 +37717,16 @@ The president of Yoda Painting, Yoda, had borrowed a large amount of money from 
   <desc>Match 1 NJPW WORLD Certified TV Championship Match Hiroshi Tanahashi vs Ryusuke Taguchi | 2024/1/5 NEW YEAR DASH!! Tokyo/Sumida-ku General Gymnasium</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1787242374429055806/thumb001.png" />
 </programme>
+<programme channel="80s-anime-1" start="20270103190000 +0000" stop="20270103230000 +0000" catchup-id="9QBhF1hXcGhgzB">
+  <title>Ikkyu-san #78-85 [Free video for 1 week]</title>
+  <desc>退屈のあまりごゴキゲンナナメなやんちゃ姫こと露姫さま。一休さんは将軍さまに呼ばれて仕方なく露姫さまのゴキゲンをとることに。 They decide to go boating together, but due to Tsuyuhime&#x27;s selfish request that she row the oar, the oar is washed away and the boat turns over. Ikkyu, who can&#x27;t swim, is in big trouble!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p78/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270103190000 +0000" stop="20270103230000 +0000" catchup-id="9QBhJM3qpMyP7m">
+  <title>This is Katsushika Ward Kameari Koenmae Police Station #1-8 [Free video for 1 week]</title>
+  <desc>After paying off his debt, Ryotsu&#x27;s salary balance was 150 yen. The takoyaki he got on a bet was crushed by a car and he exploded in anger.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s1_p1/thumb001.png" />
+</programme>
 <programme channel="atashinchi" start="20270103190000 +0000" stop="20270103230000 +0000" catchup-id="AkdcmN2ASkd12P">
   <title>New Atashinchi #18-26 [1 week of free videos]</title>
   <desc>``Mothers, parents of students taking entrance exams.&#x27;&#x27; Ms. Toyama, whose daughter is in the midst of an entrance exam battle. After being even more nervous and driven than her daughter, she becomes obsessed with dreams of taking the entrance exam. Her mother bursts out laughing when she hears this, but her embarrassing past is revealed...! ?</desc>
@@ -38573,6 +38182,12 @@ At the end of their great adventure, the two arrived on a southern island and wh
   <desc>Han Supreme Sang Gung and Jang Geum decide to cook duck again to prove its safety. Tastings are held in front of a large crowd. Meanwhile, Oh Gyeong-ho and his friends try to somehow connect Min Jeong-ho with Cho Kwang-jo, who was exiled during the recent political upheaval. He then proposes the death penalty for all the rebels to King Jungjong...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-17_s1_p27/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270103230000 +0000" stop="20270104030000 +0000" catchup-id="9QBhy9ju3dwpBq">
+  <title>GTO #1~7 [Free video for 1 week]</title>
+  <desc>``Eikichi Onizuka&#x27;&#x27; (22 years old) was a famous biker gang member in his hometown when he was in high school. Onizuka ends up doing teaching training in order to become a teacher, which is his dream.
+After becoming a teacher, Onizuka was looking forward to a forbidden love affair with a high school girl, but the class he was assigned to was filled with delinquents. There, Onizuka meets a beautiful girl named Nanako Mizuki. At that time, Onizuka feels happy when he ends up inviting Nanako to his room. However, it was actually a trap set up by Nanoko delinquents.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p1/thumb001.png" />
+</programme>
 <programme channel="asia-drama-4" start="20270103230000 +0000" stop="20270104030000 +0000" catchup-id="9FgXwV9XKqXiyV">
   <title>Tokimeki☆Sungkyunkwan Scandal Episodes 8-10</title>
   <desc>Today is my second day home in a month. In contrast to the cheerful atmosphere, there is still an awkward atmosphere between Sung-joon and Yoon-hee. Sung-joon offers medicine to Yoon-hee’s younger brother. Ha In-soo arrives and humiliates Yoon-hee in front of the Confucian students. Yuni heads home feeling depressed, but a figure quietly follows her. What exactly is that...</desc>
@@ -38599,6 +38214,11 @@ Meanwhile, a high school girl&#x27;s internal organs are brutally torn out...</d
   <title>Dragon Ball Super Beerus #1-12 [1 week of free video]</title>
   <desc>Several years after the battle with the greatest enemy in history, Majin Buu, Son Goku, the savior of the earth, is living a peaceful life. Meanwhile, on a certain planet in space, Beerus, the god of destruction, wakes up from a long sleep!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-87_s1_p1/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270103230000 +0000" stop="20270104070000 +0000" catchup-id="9QBhFKHNa7K2DM">
+  <title>Oishinbo #97-112 [1 week of free videos]</title>
+  <desc>The young man at Shibahama, a top-class restaurant, says, ``Cooking is a comprehensive art.I&#x27;m a producer,&#x27;&#x27; and downplays the idea of ​​being on the board. However, upon seeing his paintings at his solo exhibition, Shirou points out that he has no discernment when it comes to selecting ingredients for cooking.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p97/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20270103230000 +0000" stop="20270104070000 +0000" catchup-id="9QBhH8Aaia2Xmy">
   <title>Inuyasha #97-112 [1 week of free videos]</title>
@@ -39126,6 +38746,11 @@ Live broadcast every weekday from 12:00 noon at Shibuya UDAGAWA BASE studio! !</
 Jae-min treats Soo-jung coldly, contrary to his true feelings, and regrets it after she leaves. Jae-min&#x27;s father offers to entrust Jae-min&#x27;s distribution business, which is the mainstay of the company, to Jae-min, who is about to marry Young-joo. Jaemin&#x27;s brother is surprised by those words. That night, Young-joo says she will stay at Jae-min&#x27;s house...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-160_s1_p10/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270104030000 +0000" stop="20270104070000 +0000" catchup-id="9QBhJedgnCaiLw">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #1-8 [1 week of free video]</title>
+  <desc>After the hero defeated the Demon King, the monsters who escaped from the Demon King&#x27;s control lived peacefully on Delmurin Island. Dai, the only human who grew up there, was still training to become a magician, but a group of fake heroes appeared there and kidnapped Dai&#x27;s best friend, the Golden Slime.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p1/thumb001.png" />
+</programme>
 <programme channel="atashinchi" start="20270104030000 +0000" stop="20270104070000 +0000" catchup-id="AkdcmNjzZM8KNX">
   <title>New Atashinchi #18-26 [1 week of free videos]</title>
   <desc>``Mothers, parents of students taking entrance exams.&#x27;&#x27; Ms. Toyama, whose daughter is in the midst of an entrance exam battle. After being even more nervous and driven than her daughter, she becomes obsessed with dreams of taking the entrance exam. Her mother bursts out laughing when she hears this, but her embarrassing past is revealed...! ?</desc>
@@ -39526,6 +39151,17 @@ Spring a few years ago. A 45cm visible bass that King accidentally discovered wh
   <title>Eyeshield 21 #49-54 [Free video for 1 week]</title>
   <desc>A man in a suit that Senna and his friends encountered on their way home from practice. The man&#x27;s name is Onihei Yamamoto, although he is small in stature, but has more dignity than an ordinary person. He was said to be number one in high school, and was a man whom Kurita admired as his mentor. Kurita talks about that encounter and says that it was because of Onihei that he truly fell in love with American football. Then, after learning that there are still great rivals in the high school football world, Sena and his friends go to watch a game between the Hashiratani Dears, led by Onihei, but...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-24_s1_p49/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270104070000 +0000" stop="20270104110000 +0000" catchup-id="9QBhv7yRoPHTHR">
+  <title>Ikkyu-san #78-85 [Free video for 1 week]</title>
+  <desc>退屈のあまりごゴキゲンナナメなやんちゃ姫こと露姫さま。一休さんは将軍さまに呼ばれて仕方なく露姫さまのゴキゲンをとることに。 They decide to go boating together, but due to Tsuyuhime&#x27;s selfish request that she row the oar, the oar is washed away and the boat turns over. Ikkyu, who can&#x27;t swim, is in big trouble!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p78/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270104070000 +0000" stop="20270104110000 +0000" catchup-id="9QBhyTKk1UZ9R1">
+  <title>GTO #1~7 [Free video for 1 week]</title>
+  <desc>``Eikichi Onizuka&#x27;&#x27; (22 years old) was a famous biker gang member in his hometown when he was in high school. Onizuka ends up doing teaching training in order to become a teacher, which is his dream.
+After becoming a teacher, Onizuka was looking forward to a forbidden love affair with a high school girl, but the class he was assigned to was filled with delinquents. There, Onizuka meets a beautiful girl named Nanako Mizuki. At that time, Onizuka feels happy when he ends up inviting Nanako to his room. However, it was actually a trap set up by Nanoko delinquents.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p1/thumb001.png" />
 </programme>
 <programme channel="atashinchi" start="20270104070000 +0000" stop="20270104110000 +0000" catchup-id="8g5Wyw8n78Srw9">
   <title>Atashinchi #260-285 [Free video for 1 week]</title>
@@ -40089,6 +39725,11 @@ How to tighten and store Uekatsu, which is essential for delicious eating. We wi
   <desc>Park Ha and Lee Gak confirm their feelings for each other, but Park Ha tries to break off their feelings as soon as possible, thinking that Lee Gak will return to the Joseon Dynasty someday. At that time, Park Ha learns that the envelope he received from Lee Gak contains a plane ticket and disappears without saying anything. Lee Gak and his friends are worried about Park Ha&#x27;s disappearance, but Manbo learns Park Ha&#x27;s whereabouts from Mimi and sends Lee Gak to Park Ha.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-166_s1_p13/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270104110000 +0000" stop="20270104150000 +0000" catchup-id="9QBhE6tXDoXETy">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #1-8 [1 week of free video]</title>
+  <desc>After the hero defeated the Demon King, the monsters who escaped from the Demon King&#x27;s control lived peacefully on Delmurin Island. Dai, the only human who grew up there, was still training to become a magician, but a group of fake heroes appeared there and kidnapped Dai&#x27;s best friend, the Golden Slime.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p1/thumb001.png" />
+</programme>
 <programme channel="atashinchi" start="20270104110000 +0000" stop="20270104150000 +0000" catchup-id="9xmejStzR6bPef">
   <title>New Atashinchi #18-26 [1 week of free videos]</title>
   <desc>``Mothers, parents of students taking entrance exams.&#x27;&#x27; Ms. Toyama, whose daughter is in the midst of an entrance exam battle. After being even more nervous and driven than her daughter, she becomes obsessed with dreams of taking the entrance exam. Her mother bursts out laughing when she hears this, but her embarrassing past is revealed...! ?</desc>
@@ -40115,6 +39756,11 @@ Meanwhile, all the jewelry at the jewelry store is stolen...</desc>
   <title>Uma Musume Pretty Derby Season 2 #1~13</title>
   <desc>Teio Tokai, who admires Symboli Rudolph and aims for an undefeated triple crown, is attracting attention from all over Japan as his next race, the Japan Derby, approaches. Then, the actual event gets so exciting that entry restrictions are in place, and Tokai Teio takes on a race where the luckiest horse girl will win!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-66_s2_p1/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270104110000 +0000" stop="20270104190000 +0000" catchup-id="9QBhFcsDXwvMSX">
+  <title>Oishinbo #97-112 [1 week of free videos]</title>
+  <desc>The young man at Shibahama, a top-class restaurant, says, ``Cooking is a comprehensive art.I&#x27;m a producer,&#x27;&#x27; and downplays the idea of ​​being on the board. However, upon seeing his paintings at his solo exhibition, Shirou points out that he has no discernment when it comes to selecting ingredients for cooking.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p97/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20270104110500 +0000" stop="20270104115000 +0000" catchup-id="9rFfGNmaMqwV4s">
   <title>Oh Ja Ryung Goes Episode 34</title>
@@ -40616,6 +40262,11 @@ moreover!芸能界を震撼させた渡部の&quot;あの騒動&quot;にも、�
 Chidori MC “Time of Chance”! This is a program that takes up the quirky questions that are familiar to people around us, where young comedians we are interested in face off against each other, and where we discover new stars who will be active in the future!千鳥もこの番組に出る人も、またこの番組を観る人もチャンスをつかむための時間！</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-979_s1_p377/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270104150000 +0000" stop="20270104190000 +0000" catchup-id="9QBhtuaaT5VfY3">
+  <title>This is Katsushika Ward Kameari Koenmae Police Station #1-8 [Free video for 1 week]</title>
+  <desc>After paying off his debt, Ryotsu&#x27;s salary balance was 150 yen. The takoyaki he got on a bet was crushed by a car and he exploded in anger.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s1_p1/thumb001.png" />
+</programme>
 <programme channel="atashinchi" start="20270104150000 +0000" stop="20270104190000 +0000" catchup-id="8g5WwokwUu5eY7">
   <title>Atashinchi #260-285 [Free video for 1 week]</title>
   <desc>At dinner, a bowl of meat was placed on the table. Mikan sees this and complains about the continued use of meat dishes these days. My mother also understands, but says that my father is the reason why. Mikan and Yuzuhiko look at their father as if they have noticed. Then my father said, ``After all, there&#x27;s meat in red wine,&#x27;&#x27; and he drank the wine. The three people who saw this were stunned. In fact, my father became addicted to wine after receiving it as a gift.</desc>
@@ -41069,6 +40720,11 @@ Akiho Yoshizawa captivates the love of adults filled with passion and violence!!
   <desc>Unfortunately it&#x27;s raining, and Ham-chan&#x27;s energy is low, but he gets excited talking about hydrangeas. Then Chibimaru-chan started to whisper that he really wanted to see the hydrangeas. So the Hamchans put on their raincoats and headed for the park together. The group often finds themselves in trouble, with puddles appearing in front of them and cars splashing them with water, but they manage to make their way to the park. Meanwhile, Muffler-chan, Megane-kun, and Maido-kun arrive at the basement house late, and are saddened to learn that everyone has gone out in the rain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-34_s1_p152/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270104190000 +0000" stop="20270104230000 +0000" catchup-id="9QBhEQUNBe8Zh9">
+  <title>This is Katsushika Ward Kameari Koenmae Police Station #9-16 [Free video for 1 week]</title>
+  <desc>Wanting to impress Ohara, who loves sumo, Ryotsu wins an invitation ticket to a box seat in a lottery. Ohara was unable to watch the game at his leisure due to interference from Ryotsu.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s1_p9/thumb001.png" />
+</programme>
 <programme channel="drama-3" start="20270104190000 +0000" stop="20270104230000 +0000" catchup-id="AkddQ4Bbui8fqZ">
   <title>Good Trouble Season 2 Episodes 4-7</title>
   <desc>Davia&#x27;s mother comes and brings up old issues. Carrie and Marika make mistakes while trying to help others. Mariana confronts the other women on the complaints committee as she tries to figure out what to do about the app&#x27;s beta test issue.</desc>
@@ -41091,6 +40747,11 @@ Meanwhile, all the jewelry at the jewelry store is stolen...</desc>
   <title>SpongeBob Season 6 Episodes 6-13</title>
   <desc>&lt;Let&#x27;s live in the moment!&gt; While SpongeBob and Patrick are enjoying a swim in the sea, a dashing motorcycle rider named Larry appears. Impressed by how cool he is, Patrick decides to ``live like Larry&#x27;&#x27; and continues to take on reckless challenges. &lt;Be careful of sunburn&gt; SpongeBob and Patrick come to the beach again. A celebrity named Craig, famous for having the world&#x27;s best tan, was there. Craig holds a party on the weekend, but only those with tanned skin can attend.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s6_p6/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270104190000 +0000" stop="20270104233000 +0000" catchup-id="9QBhvRZGmDtnWb">
+  <title>Ikkyu-san #86-94 [Free video for 1 week]</title>
+  <desc>Tsuyuhime-sama, a mischievous princess, hates the visitors from Suma and runs away. The guest is a boy with a nice name, Gojo Shinamaro, also known as Shirakemaro. Shirakemaro&#x27;s favorite phrase is that everything is boring. Concerned about Lady Tsuyuhime, who was sent to Suma to be disciplined, Ikkyu goes to Suma and directly meets Yumimaro Gojo, the father of the child, to have Princess Tsuyuhime return to the capital, but...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p86/thumb001.png" />
 </programme>
 <programme channel="anime-live3" start="20270104190000 +0000" stop="20270105010000 +0000" catchup-id="9rFftAX1Me7Uo9">
   <title>Wise Man&#x27;s Grandchild #1-12 [2 weeks of free videos]</title>
@@ -41480,6 +41141,12 @@ After leaving Kimura&#x27;s parents&#x27; house, Goro arrives at the station. Go
   <desc>Dogi is called to the school rooftop by Seung-tae. After mowing down the men who attack one after another, Dogi kicks Seung-tae off the roof. Meanwhile, Chairman Baek Sun-mi, who is in charge of the prisoners from Sung-cheol, has something planned.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-264_s1_p8/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270104230000 +0000" stop="20270105030000 +0000" catchup-id="9QBhuDARQv6zmD">
+  <title>GTO #8~15 [Free video for 1 week]</title>
+  <desc>Onizuka, Murai, Fujiyoshi, and Kusano end up playing bowling with Juria setting the table. However, in the middle of the game, Juria leaves due to urgent business, and the game continues in a grim mood.
+Meanwhile, Murai&#x27;s prank causes Onizuka&#x27;s fingers to become stuck on the ball. Murai and his friends leave the bowling alley, leaving a panicked Onizuka behind. On the way back, they get tangled up with Yankees and find themselves in a big pinch.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p8/thumb001.png" />
+</programme>
 <programme channel="asia-drama-4" start="20270104230000 +0000" stop="20270105030000 +0000" catchup-id="9FgYdCb7SdL9j5">
   <title>Tokimeki☆Sungkyunkwan Scandal Episodes 11-13</title>
   <desc>The ``Shuntodenko&#x27;&#x27;, which was started to find out the real culprit, develops in an unexpected direction. Yoon Hee expresses her true feelings to Sung Joon with gratitude. Sung Joon then tells Yoon Hee that he wants her to be by his side. Meanwhile, Hyo-eun dreams of a sweet night with Sung-joon, and Yong-ha thinks of something interesting while watching her dream. What is Yong-ha&#x27;s outrageous plan?</desc>
@@ -41548,6 +41215,11 @@ https://www.winticket.jp/keirin/odawara/racecard/2027010436/races?index=2</desc>
   <title>K-1 WGP 2015 ~-70kg first championship tournament~ 7.4 Second half</title>
   <desc>A special edition of only the second half of the &quot;~-70kg First Championship Tournament~&quot; held on July 4, 2015 at the Second Gymnasium of Yoyogi National Stadium in Tokyo.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/154-50_s0_p4/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270104233000 +0000" stop="20270105040000 +0000" catchup-id="9QBibEFKzVsDaf">
+  <title>Oishinbo #113-121 [Free video for 1 week]</title>
+  <desc>Photographer Chikagi has no passion for food photography. This is because the swordfish sashimi that was a treat during his poor childhood, and the fact that his mother, who fed him the food, were once mocked by his gourmet masters. Together with Kinjo, Shirou approaches its true value! !</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p113/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20270104234000 +0000" stop="20270105010000 +0000" catchup-id="8g5XcKKxgNHPm1">
   <title>Japan Unification 36 [Free 1 week]</title>
@@ -41940,6 +41612,11 @@ On the other hand, when Jae-min tells him that he won&#x27;t marry her, Yeon-joo
   <desc>Unfortunately it&#x27;s raining, and Ham-chan&#x27;s energy is low, but he gets excited talking about hydrangeas. Then Chibimaru-chan started to whisper that he really wanted to see the hydrangeas. So the Hamchans put on their raincoats and headed for the park together. The group often finds themselves in trouble, with puddles appearing in front of them and cars splashing them with water, but they manage to make their way to the park. Meanwhile, Muffler-chan, Megane-kun, and Maido-kun arrive at the basement house late, and are saddened to learn that everyone has gone out in the rain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-34_s1_p152/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270105030000 +0000" stop="20270105070000 +0000" catchup-id="9QBhEi4D9UjtvK">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #9-16 [1 week of free video]</title>
+  <desc>Having lost their master, Pop and Dai begin preparing to leave Delmurin Island. The time to say goodbye to the monsters you lived with is approaching. Meanwhile, Hadler, who has returned to his base injured, recognizes Dai as a threat and is determined to take him down with the power of the Demon King&#x27;s army given to him by Great Demon King Burn.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p9/thumb001.png" />
+</programme>
 <programme channel="drama-5" start="20270105030000 +0000" stop="20270105070000 +0000" catchup-id="8g5Xb6rbhHrkZD">
   <title>CSI: Forensic Investigation Team Season 3 Episodes 11-14</title>
   <desc>Caused by rituals and troubles at a five-star restaurant?! Find out about complicated human relationships!
@@ -42022,6 +41699,11 @@ Provided by: Mitsubishi UFJ Bank</desc>
   <title>Katekyo Hitman REBORN! #55-60 [Free video for 1 week]</title>
   <desc>Tsuna cuts Gora Mosca in half with a single blow. At first glance, the situation seemed to be coming to an end. However, at that moment, Xanxus&#x27; plan was revealed, and both Tsuna and Reborn were stunned and speechless. A cruel truth and a trap. Just as the warmth that had certainly existed seemed to disappear, Tsuna spoke to Xanxus with determination in his eyes. &quot;I won&#x27;t let you succeed the 9th generation!&quot; Tsuna&#x27;s determination and Xanxus&#x27;s anger... The place of conflict was decided to be the final battle for the Vongola Ring, the Battle of the Sky Ring, supervised by the Cervello Organization.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/171-8_s2_p55/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270105040000 +0000" stop="20270105071500 +0000" catchup-id="EoYHMVA3ss2RPV">
+  <title>Oishinbo TV Special #1-2 [1 week of free video]</title>
+  <desc>The next theme of the ultimate and supreme menu showdown has been decided to be longevity cuisine. Shiro, Yuuko, and the others visit Okinawa, the longevity prefecture, to get cooking tips. However, wherever he goes, he encounters Yuzan, who creates the best menus. As they eat traditional Okinawan cuisine, both the Ultimate and the Supreme factions come to see firsthand the climate of Okinawa, the temperament of its people, and the problems it faces. Will Shiro and his friends be able to discern the essence of Okinawa&#x27;s longevity and achieve victory?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-33_s0_p1/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20270105040000 +0000" stop="20270105080000 +0000" catchup-id="9xmejmJicFnNeb">
   <title>[Rebroadcast] Freestyle Teacher: #154~#162</title>
@@ -42307,6 +41989,12 @@ The original shooting day had to be canceled due to stormy weather, and for some
   <desc>Deimon Devil Bats has finally decided to advance to the quarterfinals! Mizumachi, the next opponent, Kyoshin Poseidon, is very comfortable. He is confident of victory because of the overwhelming height difference between him and Deimon Devil Bats. Sena, Monta, Komusubi and the &quot;Deimon Chibies&quot; are shocked by Mizumachi&#x27;s words, but Komusubi, who is in a position to directly confront Mizumachi, becomes anxious about the overwhelming physical difference and storms out of practice...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-24_s1_p55/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270105070000 +0000" stop="20270105110000 +0000" catchup-id="9QBhuWkGNkiKzP">
+  <title>GTO #8~15 [Free video for 1 week]</title>
+  <desc>Onizuka, Murai, Fujiyoshi, and Kusano end up playing bowling with Juria setting the table. However, in the middle of the game, Juria leaves due to urgent business, and the game continues in a grim mood.
+Meanwhile, Murai&#x27;s prank causes Onizuka&#x27;s fingers to become stuck on the ball. Murai and his friends leave the bowling alley, leaving a panicked Onizuka behind. On the way back, they get tangled up with Yankees and find themselves in a big pinch.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p8/thumb001.png" />
+</programme>
 <programme channel="drama-3" start="20270105070000 +0000" stop="20270105110000 +0000" catchup-id="AkdckTpvXnbZgB">
   <title>Good Trouble Season 2 Episodes 4-7</title>
   <desc>Davia&#x27;s mother comes and brings up old issues. Carrie and Marika make mistakes while trying to help others. Mariana confronts the other women on the complaints committee as she tries to figure out what to do about the app&#x27;s beta test issue.</desc>
@@ -42366,6 +42054,11 @@ Don&#x27;t miss out on this unique moment, &quot;Super Nobishiro Time&quot;!</de
   <title>Japan Unification 2 [Free 1 week]</title>
   <desc>Himuro (Yasufu Motomiya) joins the Kyowa-kai and steadily rises through the ranks with his calm and clear mind. Tamura (Yoshiyuki Yamaguchi) was also released from prison, and it was thought that the Ryuseikai would become even more powerful. At that moment, an internal division breaks out within the entire Kyowakai due to an unusual personnel change, and Himuro and his friends are also caught up in the vortex. At the end of the conflict, the members, including Ueda gang leader Ueda (Jiro Okazaki), left the Kyowa-kai, created a new organization in Kyoto called the Shinto-kai, and attacked the Kyowa-kai executives! This is where the all-out war between the Kyowa-kai and the Shinto-kai begins!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p2/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270105071500 +0000" stop="20270105114500 +0000" catchup-id="9QBhFvT4VnXgfh">
+  <title>Oishinbo #113-121 [Free video for 1 week]</title>
+  <desc>Photographer Chikagi has no passion for food photography. This is because the swordfish sashimi that was a treat during his poor childhood, and the fact that his mother, who fed him the food, were once mocked by his gourmet masters. Together with Kinjo, Shirou approaches its true value! !</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p113/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20270105072000 +0000" stop="20270105090500 +0000" catchup-id="8g5WvHqHJqwBsu">
   <title>Crayon Shin-chan Movie: The Legendary Buri Buri 3 Minute Pocket Attack [1 Week Free]</title>
@@ -42832,6 +42525,11 @@ Can we get closer to each other little by little?
 On a special night when they thought their love would deepen, a hidden &quot;secret&quot; is revealed and they find themselves at an unexpected crossroads.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/367-17_s2_p5/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270105110000 +0000" stop="20270105150000 +0000" catchup-id="9QBhF1e47KME9V">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #9-16 [1 week of free video]</title>
+  <desc>Having lost their master, Pop and Dai begin preparing to leave Delmurin Island. The time to say goodbye to the monsters you lived with is approaching. Meanwhile, Hadler, who has returned to his base injured, recognizes Dai as a threat and is determined to take him down with the power of the Demon King&#x27;s army given to him by Great Demon King Burn.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p9/thumb001.png" />
+</programme>
 <programme channel="drama-5" start="20270105110000 +0000" stop="20270105150000 +0000" catchup-id="8g5XbQSSf8U5nP">
   <title>CSI: Forensic Investigation Team Season 3 Episodes 11-14</title>
   <desc>Caused by rituals and troubles at a five-star restaurant?! Find out about complicated human relationships!
@@ -42926,6 +42624,11 @@ https://www.winticket.jp/keirin/kurume/racecard/2027010583/races?index=1</desc>
   <title>Baek Dong Soo Episode 1 [Today&#x27;s Recommendation! ]</title>
   <desc>The time is the 18th century. Joseon Dynasty ruled by the 21st king, King Yeongjo. Prince Samu, son of King Yeongjo, refuses to give in to the growing power of the Qing Dynasty and slashes the stone monument of the Qing emperor in an attempt to regain the power of the Joseon Dynasty. The old school condemned the crown prince for treason against the Qing Dynasty, but Baek Sagwen, a loyal retainer of the crown prince, took his place and was executed by beheading. Kim Kwang-taek, a master swordsman with whom he has a brotherly bond, rushes to help, but Sa-gyen entrusts his unborn child to Kwang-taek and is executed. Sagyeon&#x27;s wife, who manages to escape with Gwangtaek, gives birth to a son and names him Baek Dongsu. However, due to overexertion, their son Dong-soo was born with crooked limbs.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-75_s1_p1/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270105114500 +0000" stop="20270105150000 +0000" catchup-id="EoYHNQYS4Eap8w">
+  <title>Oishinbo TV Special #1-2 [1 week of free video]</title>
+  <desc>The next theme of the ultimate and supreme menu showdown has been decided to be longevity cuisine. Shiro, Yuuko, and the others visit Okinawa, the longevity prefecture, to get cooking tips. However, wherever he goes, he encounters Yuzan, who creates the best menus. As they eat traditional Okinawan cuisine, both the Ultimate and the Supreme factions come to see firsthand the climate of Okinawa, the temperament of its people, and the problems it faces. Will Shiro and his friends be able to discern the essence of Okinawa&#x27;s longevity and achieve victory?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-33_s0_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20270105120000 +0000" stop="20270105123000 +0000" catchup-id="9xmemaZC7VC8qm">
   <title>Until the chore granting magician realizes he is the strongest #1 - Missed broadcast</title>
@@ -43310,6 +43013,16 @@ Chidori MC “Time of Chance”! This is a program that takes up the quirky ques
 
 Chidori MC “Time of Chance”! This is a program that takes up the quirky questions that are familiar to people around us, where young comedians we are interested in face off against each other, and where we discover new stars who will be active in the future! It&#x27;s time for Chidori, the people who appear on this program, and the people who watch this program to seize their opportunities!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-979_s1_p379/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270105150000 +0000" stop="20270105190000 +0000" catchup-id="9QBhvj97j4W7jm">
+  <title>Ikkyu-san #87-94 [Free video for 1 week]</title>
+  <desc>While washing the radish, Mr. Shuenen disobeyed the priest&#x27;s orders and handled a single radish leaf roughly. Because of this, everyone was sentenced to fasting. Kikyo-san tries to trouble Ikkyu-san and his friends by throwing a coin into the river and forcing them to pick it up. This time, the priest tries to help him find Ichimonsen by giving him a torch. What does the priest think?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p87/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270105150000 +0000" stop="20270105190000 +0000" catchup-id="9QBhupL7LbKfDZ">
+  <title>This is Katsushika Ward Kameari Koenmae Police Station #9-16 [Free video for 1 week]</title>
+  <desc>Wanting to impress Ohara, who loves sumo, Ryotsu wins an invitation ticket to a box seat in a lottery. Ohara was unable to watch the game at his leisure due to interference from Ryotsu.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s1_p9/thumb001.png" />
 </programme>
 <programme channel="drama-5" start="20270105150000 +0000" stop="20270105190000 +0000" catchup-id="8g5WvuLEPh6ywV">
   <title>CSI: Forensic Investigation Team Season 3 Episodes 11-14</title>
@@ -43747,6 +43460,16 @@ Visiting fishing ponds on the outskirts of the capital, Bangkok, can be enjoyed 
   <desc>-</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-9_s5000_p14/thumb001.png" />
 </programme>
+<programme channel="80s-anime-1" start="20270105190000 +0000" stop="20270105230000 +0000" catchup-id="9QBhGE2uTd91ts">
+  <title>Ikkyu-san #95-102 [Free video for 1 week]</title>
+  <desc>Mr. Ikkyu came to see the Shogun. I was stopped by the shogun and ended up breaking my appointment with the priest. By returning to Ankoku-ji Temple using a knife, he ended up incurring the wrath of the priest. Mr. Ikkyu swore that he would never ask the shogun&#x27;s family again, but on the shogun&#x27;s birthday, he was invited...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p95/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270105190000 +0000" stop="20270105230000 +0000" catchup-id="9QBhFKDu59xZNf">
+  <title>This is Katsushika Ward Kameari Koenmae Police Station #17-24 [Free video for 1 week]</title>
+  <desc>Ryotsu and his friends try their hand at athletics in hopes of winning the prize. There, we become cockroaches and run through a huge kitchen.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s1_p17/thumb001.png" />
+</programme>
 <programme channel="abema-anime" start="20270105190000 +0000" stop="20270105230000 +0000" catchup-id="9HnM92AwHhqoVq">
   <title>Mushoku Tensei ~If you go to another world, you&#x27;ll get serious~ #13~20 [1 week of free videos]</title>
   <desc>Roxy was searching for Rudeus and his friends who were missing. Roxy comes to Wenport with Elinalise and Talhand, acquaintances of Paul&#x27;s father, and while searching for clues, she hears rumors about the infamous Dead End. Meanwhile, Rudeus and his friends make a deal with Gallus, a smuggling organization, and travel to the continent of Milis on the condition that they free the slaves in their hideout, but...</desc>
@@ -44119,6 +43842,12 @@ Goro quickly leaves Takahara and heads to the dining room. Goro searches for a r
   <desc>Although Jang-geum successfully passed the medical exam, she quickly received a rejection from Professor Shin. Although Jang-geum shows outstanding knowledge among the trainees in class, Professor Shin gives a harsh assessment that Jang-geum lacks the basic character as a medical doctor. Meanwhile, Professor Lee tells all the trainees to attend a banquet on the day their training begins.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-17_s1_p33/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270105230000 +0000" stop="20270106030000 +0000" catchup-id="9QBhv7uxJRvzSj">
+  <title>GTO #16-23 [Free video for 1 week]</title>
+  <desc>Onizuka laments that he wants a lover, but a beautiful woman who calls herself ``Kanzaki Urumi&#x27;&#x27; appears in front of him.ずぶぬれになった服を乾かすためコインランドリーに寄るふたりだが、鬼塚はわけがわからないうちに彼女の策略にはまり、痴漢の疑いをかけられてしまう。
+The next day, Reimi appears again in front of Onizuka, who is in a bad mood as he teaches class.麗美は登校こそしていないが3年4組の生徒で、しかもIQ200以上を誇る学苑始まって以来の天才児だった。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p16/thumb001.png" />
+</programme>
 <programme channel="asia-drama-4" start="20270105230000 +0000" stop="20270106030000 +0000" catchup-id="9xmehwvZu6qaoZ">
   <title>Tokimeki☆Sungkyunkwan Scandal Episodes 14-16</title>
   <desc>A troubling incident occurs for Yoon-hee and Jae-shin. After last night&#x27;s events, the two become embroiled in a scandal involving sodomy. Yoon-hee thinks that Sung-joon was the one who spread this rumor. Sung Joon, on the other hand, has a complicated mind and heart. The painful gazes of the Confucian students towards Yoon-hee and Jae-shin push Yoon-hee even further into a corner. In-soo learns of the rumors and says he will hold a meeting...</desc>
@@ -44145,6 +43874,11 @@ A young woman cuts her wrist in her apartment room.</desc>
   <title>SAKAMOTO DAYS #12〜22</title>
   <desc>Sakamoto and his friends hear from Wu-Tang that ✕ (Slar) has broken out the worst death row inmates and is carrying out a new assassination spree. In preparation for a direct confrontation with the death row inmate, he first set out to gather information on the enemy. Meanwhile, orders have been given to ORDER to eliminate all death row inmates, and the main members have begun their mission. Meanwhile, the evil hands of the death row inmates who are competing with each other to kill killers are closing in on Shin and Lu, who are shopping!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/172-61_s1_p12/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270105230000 +0000" stop="20270106070000 +0000" catchup-id="9QBhw2ixgu7Sxw">
+  <title>Oishinbo #1-16 [Free video for 1 week]</title>
+  <desc>Yuko Kurita&#x27;s first job after joining her dream company, Tozai Shimbun, is to create the ``ultimate menu,&#x27;&#x27; a big job that will put the fortunes of the company at stake. The person they are paired with is Shiro Yamaoka, the most lazy senior employee in the company, and they have a difficult future ahead of them.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p1/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20270105230000 +0000" stop="20270106070000 +0000" catchup-id="9xmeh2vecwfWm5">
   <title>Inuyasha #129-144 [1 week of free videos]</title>
@@ -44558,6 +44292,11 @@ Live broadcast every weekday from 12:00 noon at Shibuya UDAGAWA BASE studio! !</
   <desc>&lt;A rival store is thriving!?&gt; Patrick created an interesting slogan for Bait Bucket Inn. No matter how bad Bait Bucket-tei&#x27;s products are, thanks to that slogan, the store is thriving! Plankton, a young man, hires Patrick as an advertising manager, but... &lt;Wedding Anniversary Present&gt; Karen prepares the secret recipe for Carni Burger as a present for Plankton on their wedding anniversary. Plankton gets angry at Plankton for not preparing any presents for him, and says that he won&#x27;t give him the recipe until he gives him something.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s6_p22/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270106030000 +0000" stop="20270106070000 +0000" catchup-id="9QBhFcok2zZtbq">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #17-24 [1 week of free video]</title>
+  <desc>The cowardly Pop gathers up his courage and confronts Crocodine in order to save Dai from his predicament. The trump card&#x27;s spell is blocked and Pop is helplessly trampled by Crocodine, but while he is in tatters, he activates a spell to save Dai and achieve a miraculous reversal.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p17/thumb001.png" />
+</programme>
 <programme channel="drama-5" start="20270106030000 +0000" stop="20270106070000 +0000" catchup-id="8g5Xc1c8aogkEj">
   <title>CSI: Forensic Investigation Team Season 3 Episodes 15-18</title>
   <desc>Love that goes around in the night world - Save the sinking car!
@@ -44915,6 +44654,17 @@ Meanwhile, due to the cooking competition program, the inside of Nidaime Miyabe 
   <title>Eyeshield 21 #61-66 [Free video for 1 week]</title>
   <desc>The Deimon Devil Bats finally succeeded in making a comeback and took the lead for the first time in this match. The momentum of the comeback made it seem like the game was going to be a dead end, but Kyoshin also showed tenacity and the game reached a stalemate. Among the two teams in a tense match, Kyoshin Mizumachi showed the most fighting spirit. He had a past where he was betrayed by his friends while aiming to become a national champion in swimming. That&#x27;s why he had a strong desire to continue winning with his friends who were seriously aiming for the Christmas Bowl...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-24_s1_p61/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270106070000 +0000" stop="20270106110000 +0000" catchup-id="9QBibqR1vB5t31">
+  <title>Ikkyu-san #95-102 [Free video for 1 week]</title>
+  <desc>Mr. Ikkyu came to see the Shogun. I was stopped by the shogun and ended up breaking my appointment with the priest. By returning to Ankoku-ji Temple using a knife, he ended up incurring the wrath of the priest. Mr. Ikkyu swore that he would never ask the shogun&#x27;s family again, but on the shogun&#x27;s birthday, he was invited...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p95/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270106070000 +0000" stop="20270106110000 +0000" catchup-id="9QBhvRVoGGYKfu">
+  <title>GTO #16-23 [Free video for 1 week]</title>
+  <desc>Onizuka laments that he wants a lover, but a beautiful woman who calls herself ``Kanzaki Urumi&#x27;&#x27; appears in front of him.ずぶぬれになった服を乾かすためコインランドリーに寄るふたりだが、鬼塚はわけがわからないうちに彼女の策略にはまり、痴漢の疑いをかけられてしまう。
+The next day, Reimi appears again in front of Onizuka, who is in a bad mood as he teaches class.麗美は登校こそしていないが3年4組の生徒で、しかもIQ200以上を誇る学苑始まって以来の天才児だった。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p16/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20270106070000 +0000" stop="20270106110000 +0000" catchup-id="AkddSUrMcR1Kew">
   <title>Good Trouble Season 2 Episodes 8-11</title>
@@ -45356,6 +45106,11 @@ Visit Thailand&#x27;s most famous fishing pond, a huge pond surrounded by bungal
   <desc>Joon-mo calls Yul and tells her not to get close to Na-ra if she doesn&#x27;t like him. Na-ra decides to take a special lecture from screenwriter Kang Soo-hyun, but is surprised when her mother, actress Doo-shim, strongly opposes it. Meanwhile, Yul comes up with the idea that the timing at which Nala&#x27;s inner voice is heard may be related to water, static electricity, and lightning, and begins various experiments.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-37_s1_p4/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270106110000 +0000" stop="20270106150000 +0000" catchup-id="9QBhFvPazqBDq1">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #17-24 [1 week of free video]</title>
+  <desc>The cowardly Pop gathers up his courage and confronts Crocodine in order to save Dai from his predicament. The trump card&#x27;s spell is blocked and Pop is helplessly trampled by Crocodine, but while he is in tatters, he activates a spell to save Dai and achieve a miraculous reversal.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p17/thumb001.png" />
+</programme>
 <programme channel="drama-5" start="20270106110000 +0000" stop="20270106150000 +0000" catchup-id="8g5WwWVvKNKePq">
   <title>CSI: Forensic Investigation Team Season 3 Episodes 15-18</title>
   <desc>Love that goes around in the night world - Save the sinking car!
@@ -45373,6 +45128,11 @@ Meanwhile, a phone call asking for help...</desc>
   <desc>Toru, who calls herself the ultimate maid, is filled with rivalry and goes to attack a new maid cafe that is about to open. However, when Thor returned, he said, ``I have to work for something.&#x27;&#x27;
 One day, as he was living his unchanging daily life, he learned on the news that the mountain where he and Kobayashi met had been destroyed by someone.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/248-8_s2_p1/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270106110000 +0000" stop="20270106190000 +0000" catchup-id="9QBhGXckRTkM83">
+  <title>Oishinbo #1-16 [Free video for 1 week]</title>
+  <desc>Yuko Kurita&#x27;s first job after joining her dream company, Tozai Shimbun, is to create the ``ultimate menu,&#x27;&#x27; a big job that will put the fortunes of the company at stake. The person they are paired with is Shiro Yamaoka, the most lazy senior employee in the company, and they have a difficult future ahead of them.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p1/thumb001.png" />
 </programme>
 <programme channel="atashinchi" start="20270106110000 +0000" stop="20270106190000 +0000" catchup-id="8g5WzF97VVJUbR">
   <title>Atashinchi #338-389 [Free video for 1 week]</title>
@@ -45893,6 +45653,11 @@ However, on the day of the shoot, the temperature was 18 degrees. The weather wa
 “Preliminary Round 10” Players: Hiroto Tsuchida x Kiyoshi Niitsu x Yudai Maehara x Shigekazu Moriyama</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/726-2_s8_p10/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270106150000 +0000" stop="20270106190000 +0000" catchup-id="9QBhvj5eE79eu5">
+  <title>This is Katsushika Ward Kameari Koenmae Police Station #17-24 [Free video for 1 week]</title>
+  <desc>Ryotsu and his friends try their hand at athletics in hopes of winning the prize. There, we become cockroaches and run through a huge kitchen.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s1_p17/thumb001.png" />
+</programme>
 <programme channel="drama-5" start="20270106150000 +0000" stop="20270106190000 +0000" catchup-id="8g5XcKByYeJ5Tu">
   <title>CSI: Forensic Investigation Team Season 3 Episodes 15-18</title>
   <desc>Love that goes around in the night world - Save the sinking car!
@@ -46293,6 +46058,16 @@ Fishing competition with former jockey friends. You must see his dedication to w
   <title>ABEMA NEWS Check the latest news before going out</title>
   <desc>Delivering the latest news every hour on the hour. Entertainment news full of hot entertainment information and the latest trend information on the internet. Check it easily in the morning when you wake up early, before commuting to work or school!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p367/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270106190000 +0000" stop="20270106230000 +0000" catchup-id="9QBhwLJoejinC7">
+  <title>Ikkyu-san #103-110 [Free video for 1 week]</title>
+  <desc>Nisuke, who was drunk, picked up a wallet containing a large amount of money. Jinsuke has no intention of delivering the item, and says that his wife and son will end up becoming thieves if things continue as they are, so he consults with Tsubono-sama in Iyo. At the request of his mother, Ikkyu decides to use his wisdom. What is the “how to use money from your wallet without getting caught” that I taught Jinsuke? ?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p103/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270106190000 +0000" stop="20270106230000 +0000" catchup-id="9QBhGDyRxfnZ4B">
+  <title>This is Katsushika Ward Kameari Koenmae Police Station #25-32 [Free video for 1 week]</title>
+  <desc>Honda and Ryotsu are suspended due to excessive enforcement.そんな時、二人の偽者が現れ暴れ回っていた。</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s1_p25/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20270106190000 +0000" stop="20270106230000 +0000" catchup-id="AkdcnHKzJpFZ3D">
   <title>Good Trouble Season 2 Episodes 12-15</title>
@@ -46705,6 +46480,12 @@ It is said that once a person turns into an animal, they lose their memories of 
   <desc>After the miscarriage, the queen showed no signs of recovery. The medicine prescribed by Yeo-rui, a doctor who is highly regarded for her talent for pulse diagnosis, is ineffective, and Shin-bi, at a loss, confesses to Shin Ik-pil that Jang-geum&#x27;s pulse diagnosis is different from Yeo-rui&#x27;s judgment. Then, Yeolui and Jang Geum decide to check the queen&#x27;s pulse again...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-17_s1_p36/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270106230000 +0000" stop="20270107030000 +0000" catchup-id="9QBhw2fVBwkz8F">
+  <title>GTO #24-31 [Free video for 1 week]</title>
+  <desc>Hiroshi Uchiyamada, 51 years old. Vice principal of the prestigious Seirin Gakuen School. He works as a middle manager and is under a lot of stress. Iruma&#x27;s home was supposed to be the only place where he could feel at peace...but recently, Onizuka has started coming in and out of that home as a tutor for his daughter Yoshiko.
+One day, Professor Sannomaru happened to bring a photo of Onizuka&#x27;s assisted dating scene in the hotel district of Shibuya. However, who is that person...?!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p24/thumb001.png" />
+</programme>
 <programme channel="asia-drama-4" start="20270106230000 +0000" stop="20270107030000 +0000" catchup-id="9xmfPfNA1te1Z9">
   <title>Tokimeki☆Sungkyunkwan Scandal Episodes 17-19</title>
   <desc>Four people receive a secret mission from Jeongjo. The idea was to create a new Korea. Jae-shin and Yong-ha uncover the secret of the incident that occurred 10 years ago, and Sung-joon and Yoon-hee uncover the mystery of the secret mission. In the process, Sung Joon and Yoon Hee confirm their feelings for each other. Uni says she is happy at this moment. When Sung Joon hears this, what does he say?</desc>
@@ -46721,6 +46502,11 @@ Meanwhile, a phone call asking for help...</desc>
   <title>How to Get Away with Murder Season 3 Episodes 7-12</title>
   <desc>Three children accused of poisoning their mother Edith. The rebellious attitude of her students gave Annalize an important clue as she took on the defense. Meanwhile, Wes is questioned by the New York City Police Department and lies, saying, ``I saw my son Charles at the scene where Wallace Mahoney was murdered.&#x27;&#x27; If Charles had an alibi, he would be in trouble... Two weeks later, Laurel was in the hospital and was trying to convey something to the medical student attending her side.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1166_s3_p7/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270106230000 +0000" stop="20270107070000 +0000" catchup-id="9QBhGqCbPJMgMD">
+  <title>Oishinbo #17-32 [1 week of free videos]</title>
+  <desc>Motomura, who took care of him when he was young, returns to his hometown. When Shiro is asked by Toto about what to cook for the farewell party, he comes up with fresh oysters, but he doesn&#x27;t have time. By chance, he asks a biker gang he met to take him to the Shima Peninsula, but...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p17/thumb001.png" />
 </programme>
 <programme channel="onepiece" start="20270106230000 +0000" stop="20270107070000 +0000" catchup-id="AFJf4wkp3MSNe3">
   <title>One Piece Dressrosa #686-701</title>
@@ -47102,6 +46888,11 @@ Live broadcast every weekday from 12:00 noon at Shibuya UDAGAWA BASE studio! !</
   <desc>Jae-min tells In-wook not to mess with Soo-jung out of pity and gets beaten up. Yeon-joo&#x27;s mother also asks her if she will get married. Then, he sobs alone in the apartment where Soo-jung leaves. Meanwhile, In-wook takes care of Soo-jung, who has fallen ill and is in bed, but Jae-min arrives and they get into an argument. Soo-jung feels miserable when In-wook calls her ``poor woman.&#x27;&#x27;
 The next day, Soo-jung goes to the gallery and asks Yeon-ju if they can get married. And that night, she invites Jaemin...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-160_s1_p16/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270107030000 +0000" stop="20270107070000 +0000" catchup-id="9QBhGXZGvWPtHM">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #25-32 [1 week of free video]</title>
+  <desc>Hyunckel was heavily damaged by Dai and Pop&#x27;s combined technique, but he withstood the power and stood up, blocking Dai&#x27;s movements and unleashing his deadly Bloody Scride. Immediately after that, Maam appears in the arena. With the will left behind by Hyunkel&#x27;s foster father, Bartos...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p25/thumb001.png" />
 </programme>
 <programme channel="drama-5" start="20270107030000 +0000" stop="20270107070000 +0000" catchup-id="8g5Wwp5mHCvyd1">
   <title>CSI: Forensic Investigation Team Season 3 Episodes 19-22</title>
@@ -47489,6 +47280,17 @@ This time&#x27;s target is GT, the pinnacle of game fishing. A dream fish that e
 That&#x27;s right, it was a &quot;plan to transform humans into animals&quot; secretly carried out by the radical eco-organization &quot;Skubbe&quot;...!
 It is said that once a person turns into an animal, they lose their memories of being human. Will Shinnosuke be able to return Hiroshi and Misae to their original forms? And will she be able to crush the lewd ambitions? ? Shinnosuke&#x27;s roar is now reverberating around the world! !</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-55_s0_p17/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270107070000 +0000" stop="20270107110000 +0000" catchup-id="9QBhwdtecaL7RH">
+  <title>Ikkyu-san #103-110 [Free video for 1 week]</title>
+  <desc>Nisuke, who was drunk, picked up a wallet containing a large amount of money. Jinsuke has no intention of delivering the item, and says that his wife and son will end up becoming thieves if things continue as they are, so he consults with Tsubono-sama in Iyo. At the request of his mother, Ikkyu decides to use his wisdom. What is the “how to use money from your wallet without getting caught” that I taught Jinsuke? ?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p103/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270107070000 +0000" stop="20270107110000 +0000" catchup-id="9QBhwLFL9nNKMR">
+  <title>GTO #24-31 [Free video for 1 week]</title>
+  <desc>Hiroshi Uchiyamada, 51 years old. Vice principal of the prestigious Seirin Gakuen School. He works as a middle manager and is under a lot of stress. Iruma&#x27;s home was supposed to be the only place where he could feel at peace...but recently, Onizuka has started coming in and out of that home as a tutor for his daughter Yoshiko.
+One day, Professor Sannomaru happened to bring a photo of Onizuka&#x27;s assisted dating scene in the hotel district of Shibuya. However, who is that person...?!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p24/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20270107070000 +0000" stop="20270107110000 +0000" catchup-id="AkdciLkWg6Qjcb">
   <title>Good Trouble Season 2 Episodes 12-15</title>
@@ -47892,6 +47694,11 @@ Akame is said to be a phantom. I want to approach this from a boat style. It was
   <desc>Joong Ki hears that Yoona&#x27;s name has been mentioned as a successor candidate for the Taejin Pacific Group. Joong-ki, who is Chang-shan&#x27;s confidant but is not satisfied with the current situation, vows to use Yoon-ha to rise to the top. When Ji-yi&#x27;s older brother Yoo Min-soo finds out that he is dating a part-time clerk, he calls Ji-yi to his office and weighs her down. When Chang-soo hears this, he gets furious and goes to his brother, but there he learns for the first time that Jun-ki and Yoon-ah are dating, and is shocked and shaken.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-122_s1_p6/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270107110000 +0000" stop="20270107150000 +0000" catchup-id="9QBic8wPP4LkRV">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #25-32 [1 week of free video]</title>
+  <desc>Hyunckel was heavily damaged by Dai and Pop&#x27;s combined technique, but he withstood the power and stood up, blocking Dai&#x27;s movements and unleashing his deadly Bloody Scride. Immediately after that, Maam appears in the arena. With the will left behind by Hyunkel&#x27;s foster father, Bartos...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p25/thumb001.png" />
+</programme>
 <programme channel="drama-5" start="20270107110000 +0000" stop="20270107150000 +0000" catchup-id="8g5Wx7fcF3YJrB">
   <title>CSI: Forensic Investigation Team Season 3 Episodes 19-22</title>
   <desc>A ringing cell phone, countless gunshot holes and shell casings add an unnatural feel!
@@ -47913,6 +47720,11 @@ Meanwhile, the shot dead body of a young man is discovered in a warehouse...</de
   <title>The magical power of the saint is omnipotent #1-12 [2 weeks of free videos]</title>
   <desc>Sei Takanashi is a 20-something office worker who is a bit of a workaholic. One night, when she returns home after working overtime, she is suddenly enveloped in light and is summoned to a royal palace in another world as a ``saint.&#x27;&#x27; However, the prince who appears is infatuated with another girl who was also summoned, and Sei is left alone with a lot of free time. At that time, Jude, a young man I met on the grounds of the royal palace, guided me to the Medicinal Plant Research Institute. Sei, who has always loved plants and was interested in the research institute, ends up working there as a researcher, but ends up demonstrating unexpected abilities by making potions using medicinal herbs and magic...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-167_s1_p1/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270107110000 +0000" stop="20270107190000 +0000" catchup-id="9QBicSahqrJYVM">
+  <title>Oishinbo #17-32 [1 week of free videos]</title>
+  <desc>Motomura, who took care of him when he was young, returns to his hometown. When Shiro is asked by Toto about what to cook for the farewell party, he comes up with fresh oysters, but he doesn&#x27;t have time. By chance, he asks a biker gang he met to take him to the Shima Peninsula, but...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p17/thumb001.png" />
 </programme>
 <programme channel="atashinchi" start="20270107110000 +0000" stop="20270107190000 +0000" catchup-id="8g5Wvuibb9MsYK">
   <title>Atashinchi #390-441 [Free video for 1 week]</title>

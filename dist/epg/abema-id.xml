@@ -228,10 +228,6 @@
   <display-name>ポーカーチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/poker/logo.png" />
 </channel>
-<channel id="rizin">
-  <display-name>RIZINチャンネル</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/rizin/logo.png" />
-</channel>
 <channel id="shinchan">
   <display-name>クレヨンしんちゃんチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/shinchan/logo.png" />
@@ -405,11 +401,6 @@ Di kota dimana impianmu untuk menjadi seseorang dimanfaatkan oleh seseorang. Unt
   <title>[Jalankan ulang] Pertandingan Eio ke-11, pertandingan ke-5, Takumi Ito vs. Shintaro Saito, Dan ke-8</title>
   <desc>Dalam pertandingan Eio, dua pemain yang berhasil lolos dari babak penyisihan dan turnamen utama untuk semua tingkatan akan bersaing di pertandingan final, dan pemain yang memenangkan tiga pertandingan pertama akan memenangkan gelar &quot;Eio&quot; (mulai babak ke-4 dan seterusnya, pemenang turnamen utama berhak menantang Eio).</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/268-89_s11_p29/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261223135900 +0000" stop="20261223205900 +0000" catchup-id="9QBhFcVFmGoZdy">
-  <title>RIZIN.55</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p69/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261223140000 +0000" stop="20261223151700 +0000" catchup-id="9CHRAFZqspYTL3">
   <title>#8: Episode terakhir! Akhirnya, pasangan &quot;terburuk&quot; ini berakhir!</title>
@@ -1198,11 +1189,6 @@ Para tamu akan melakukan pembicaraan jujur ​​tentang tema perasaan terlarang
 Sebuah variety show bincang-bincang di mana kamu bisa mengungkapkan perasaanmu yang biasanya tidak bisa kamu ungkapkan dan kamu pasti akan merasa bahagia di akhir!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2067_s1_p8/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261223205900 +0000" stop="20261223211500 +0000" catchup-id="9QBhH7yfYEtyoD">
-  <title>Sheidulaev [peserta Super RIZIN.6]</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p118/thumb001.png" />
-</programme>
 <programme channel="late-night-anime" start="20261223210000 +0000" stop="20261223213000 +0000" catchup-id="9QBhGWY3xFz8bh">
   <title>Jardugal di Tenda [Uji Coba #1 Untuk lebih lanjut, lihat video ABEMA]</title>
   <desc>1213, Tous, sebuah kota di Iran timur. Sitara, seorang gadis muda yang kehilangan ibunya dan terpisah dari kampung halamannya, dijemput oleh Fatima, istri yang baik hati dari keluarga ulama. Pada awalnya, Sitara benci belajar dan mencoba melarikan diri untuk kembali ke kampung halamannya, namun putra Fatima, Muhammad, yang bercita-cita menjadi sarjana, mengajarinya pentingnya belajar, dengan mengatakan, ``Jika kamu menjadi bijaksana, kamu akan tahu apa yang terbaik untuk dilakukan tidak peduli betapa sulitnya keadaan itu.&#x27;&#x27;</desc>
@@ -1248,11 +1234,6 @@ Game yang dipilih dengan cermat oleh para profesional top yang telah memainkan b
 `` Tsumo sekali tembak yang cepat&#x27;&#x27;, ``Rute kemenangan yang tak terbayangkan&#x27;&#x27;, ``Perhentian yang pahit&#x27;&#x27;, dll.
 Anda dapat menonton secara tim, sehingga Anda dapat menikmati menonton di sela-sela atau menonton semuanya sekaligus.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s5_p100000/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261223211500 +0000" stop="20261224060000 +0000" catchup-id="9QBhH86QMTgFM9">
-  <title>RIZIN.40</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p8/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20261223212500 +0000" stop="20261223220000 +0000" catchup-id="8xENg9fXA2WUoH">
   <title>Akulah pahlawannya! ~Nemesis Byul Sisters~ Episode 1 [Pilihan Teratas Hari Ini!] ]</title>
@@ -2402,11 +2383,6 @@ Pada saat ini, ikan bass mulai turun ke laut untuk bertelur. Bidik jalur dengan 
   <title>Menyiksa kehidupan sehari-hari pekerja paruh waktu #1-12 [video gratis 2 minggu]</title>
   <desc>Sero, pekerja paruh waktu di kontraktor penyiksaan ``Spiritus&#x27;&#x27;, terus bekerja keras melawan penjahat keras kepala. Waktu yang dihabiskan untuk merokok bersama senior saya yang dapat diandalkan, Siu, adalah hadiah saya. Kemudian, saat perusahaan sedang kekurangan tenaga kerja, dua karyawan baru, Mike dan Hugh, tiba...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-307_s1_p1/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261224060000 +0000" stop="20261224144500 +0000" catchup-id="9QBhJ2X56gWTFM">
-  <title>RIZIN.40</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p8/thumb001.png" />
 </programme>
 <programme channel="special-plus" start="20261224060100 +0000" stop="20261224080300 +0000" catchup-id="AFJf2CpSHqgjdR">
   <title>Fishing Idiot Diary 17 Setelah itu, jadilah ketagihan Noto!</title>
@@ -3665,11 +3641,6 @@ Himuro dan Tamura terkejut. Siapa yang bisa menghentikan kelakuan Kasuga yang ke
   <desc>Panya memutuskan untuk bergabung dengan Suryongae untuk mendapatkan kekuasaan. Berkat Suryeongae, dia bisa mendapatkan kembali perasaannya sebagai raja lagi. Namun, di tengah semua itu, ratu melahirkan seorang bayi yang lahir mati, dan ratu pun menghembuskan nafas terakhirnya, mengikuti jejak bayi tersebut. Sementara itu, Panya yang sedang mengandung anak raja, dengan selamat melahirkan seorang anak laki-laki. Dan Shindong dipercayakan pemerintahan negaranya oleh raja. Seong-gye pun berusaha menerima instruksi dari Mugak-Daishi agar bisa giat belajar. Di sana, seseorang yang tidak berpendidikan bertanya kepada saya, ``Apakah kamu siap menjadi pengkhianat Goryeo?&#x27;&#x27;</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-150_s1_p17/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261224144500 +0000" stop="20261224214300 +0000" catchup-id="EoYHMCK59TsGR5">
-  <title>RIZIN.40</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p9/thumb001.png" />
-</programme>
 <programme channel="asia-loveromance" start="20261224145500 +0000" stop="20261224161500 +0000" catchup-id="9LviCLouyy3j2F">
   <title>Aroma Seorang Wanita Episode 12</title>
   <desc>Young-jae mendorong Ji-wook menjauh karena dia tidak ingin Ji-wook tidak bahagia. Ji-wook memberi tahu Young-jae bahwa dia tidak akan pernah melihatnya lagi dan pergi. Young-jae pergi menemui guru SMA-nya, Dong-myung, yang dipecat karena dia. Young-jae meminta maaf karena berbohong karena ingin memisahkan Dong-myung dan ibunya. Sementara itu, Se-kyung mencoba kembali bersama Ji-wook, tapi...</desc>
@@ -4440,11 +4411,6 @@ Takizawa, Hiraga, Tatsuya, Shiratori</desc>
   <desc>Kang Chae Yoon dan So Yi akhirnya bertemu. Namun, pedang Yoon Byeong menyerangnya, dan Soi mendapatkan kembali suaranya untuk menyelamatkan Kang Chae Yoon. Lee Do membiarkan keduanya kabur, tapi So Yi kembali ke Lee Do untuk menyelesaikan proyek pembuatan surat. Di sisi lain, Jung Ki-joon mendapatkan kembali &quot;Buku Milbong&quot; dari Kang Chae-yoon dan memperkuat kesatuan Buku Milbon. Malam itu, Kang Chae Yoon menuju ke istana kerajaan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-92_s1_p13/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261224214300 +0000" stop="20261224223300 +0000" catchup-id="9xmej9zPC3LAfh">
-  <title>Sheidulaev [peserta Super RIZIN.6]</title>
-  <desc>Untuk lebih menikmati malam tahun baru. 31 Desember (Kamis) Kami akan dengan cermat memilih dan menampilkan pertarungan sengit para kontestan &quot;Cho RIZIN.6 Desember Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p136/thumb001.png" />
-</programme>
 <programme channel="drama" start="20261224215000 +0000" stop="20261224224000 +0000" catchup-id="8fwPvnQfKCUskK">
   <title>Hitoshi Tadano (2005) Episode 8 [Gratis 2 hari]</title>
   <desc>Suatu hari, rekan sutradara Sagawa, Asama, tiba-tiba menghilang. Dia adalah orang yang bertanggung jawab atas proyek penting yang sedang berjalan, dan tanpa dia, segalanya akan menjadi sangat buruk. Mungkinkah dia terlibat dalam suatu insiden? Tadano yang mendapat misi khusus dari Ketua Kurokawa pertama kali mendekati Sakiko, ibu dari klub &quot;Karine&quot; yang sering dikunjungi Asama. Sepertinya dia cukup dekat dengan Asama sebelum dia menghilang.</desc>
@@ -4578,11 +4544,6 @@ Hari ini, Pembunuh Goblin berangkat untuk memusnahkan para goblin bersama pendet
 *Berlaku untuk karya anime TV yang telah diumumkan mulai didistribusikan pada layanan distribusi video domestik mulai 1 Oktober 2023.
 *Penelitian internal</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-10_s2_p1/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261224223300 +0000" stop="20261225021800 +0000" catchup-id="9xmfPxgSRKJbjm">
-  <title>RIZIN.45 [Babak kedua]</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p14/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261224223500 +0000" stop="20261224230000 +0000" catchup-id="9QBhJLorV5P7SF">
   <title>Eksperimen Cintamu ~Fantasi Tiga Warna~ Episode 1 [Rekomendasi Hari Ini!] ]</title>
@@ -5013,11 +4974,6 @@ Kali ini adalah tes memancing sebenarnya di Tokunoshima. Amberjack raksasa menye
   <title>Ketuanya adalah siswa SMA nakal!? Episode 1 [Pilihan teratas hari ini!] ]</title>
   <desc>Na Yi-soo, yang percaya diri dengan kemampuannya, bertengkar dengan putra perusahaan pembiayaan konsumen Pi Deok-jin dan bertengkar dengan keluarga Deok-jin di karaoke. Malam itu, Yi-soo menerima telepon dari ajudan dekat ayahnya, pengacara Hwang, dan keesokan harinya dia berangkat kerja di mana dia mendengar tentang kematian ayahnya dan keinginannya untuk menjadi presiden SMA Pare.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-144_s1_p1/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261225021800 +0000" stop="20261225060300 +0000" catchup-id="9xmg4mNVebH2oq">
-  <title>RIZIN.45 [Babak kedua]</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p14/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261225022300 +0000" stop="20261225024000 +0000" catchup-id="EoYHJmPK9obH5h">
   <title>[1/9, 10] Peringatan siaran GDA! Koleksi pertunjukan artis pemenang penghargaan masa lalu!</title>
@@ -5514,11 +5470,6 @@ Kaji tidak terhibur dengan kenyataan bahwa Nasu adalah orang jujur ​​yang me
   <title>Game baru Haibara-kun yang kuat dan awet muda #1-12 [video gratis 1 minggu]</title>
   <desc>Natsuki Haibara adalah seorang pemuda yang akan mendapatkan pekerjaan. Natsuki, yang menjalani masa muda kelabu sejak dia gagal dalam debut SMA-nya, suatu hari, tepat sebelum memasuki SMA, waktu melonjak. Natsuki, yang memiliki kesempatan untuk memulai kembali di sekolah menengah, memutuskan untuk mengubah masa mudanya yang abu-abu menjadi warna pelangi. Segera setelah masuk sekolah, ia bergabung dengan sekelompok pria dan wanita cantik yang berada di kasta teratas di kelasnya, dan tiba-tiba menjadi dekat dengan Yokari Hoshimiya, seorang gadis cantik yang ia cintai bertepuk sebelah tangan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/173-9_s1_p1/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261225060300 +0000" stop="20261225144200 +0000" catchup-id="9xmejTaE9swVts">
-  <title>RIZIN.45</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p12/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261225062000 +0000" stop="20261225074000 +0000" catchup-id="9HhwYHy7tNuq2w">
   <title>Saya Jang Bo Ri! Episode 43</title>
@@ -6746,11 +6697,6 @@ Sebuah variety show yang memacu adrenalin dan menantang berbagai hal.
   <desc>Shina Kuse adalah seorang gadis pemburu yang bertugas memusnahkan ``spesies invasif&#x27;&#x27; saat bersekolah di sekolah menengah atas di pulau terpencil. Gadis-gadis itu hidup damai bersama adik perempuan mereka Setsuna, tetapi ketika seorang pria misterius menyerang mereka, Shiina terjerat dalam nasib seputar &quot;Majin&quot;.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/115-133_s1_p1/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261225144200 +0000" stop="20261225204700 +0000" catchup-id="9xmfQGGHP9uvxw">
-  <title>RIZIN.45</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p13/thumb001.png" />
-</programme>
 <programme channel="hiphop" start="20261225145000 +0000" stop="20261225152000 +0000" catchup-id="AFJezhFEXwRTAo">
   <title>[Terlewatkan] INI LEX -Episode 1-</title>
   <desc>LEX telah merilis album baru mereka &quot;SPEEDSTAR&quot; dan bersiap untuk menampilkan penampilan arena pertama dalam karir mereka &quot;LEX LIVE AT TOYOTA ARENA&quot; pada tanggal 30 Oktober (Jumat).
@@ -7542,11 +7488,6 @@ Seorang ``pria berpengetahuan&#x27;&#x27; yang menonjolkan sifat asli para tamu 
   <desc>Mangi mendapat telepon bahwa kondisi ayahnya kritis. Ia mencoba menghubungi anak dan cucunya, namun tidak ada yang bisa menghubunginya. Kenyataannya, mereka tidak dapat menjawab telepon karena keadaan mereka yang rumit. Sementara itu, Dana melihat Ganseok menguntit gurunya, Profesor No...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-138_s1_p1/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261225204700 +0000" stop="20261225215300 +0000" catchup-id="9xmg54xLcRtN31">
-  <title>Mirai Asakura / Luis Gustavo</title>
-  <desc>Untuk lebih menikmati malam tahun baru. 31 Desember (Kamis) Kami akan dengan cermat memilih dan menampilkan pertarungan sengit para kontestan &quot;Cho RIZIN.6 Desember Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p124/thumb001.png" />
-</programme>
 <programme channel="noah" start="20261225205300 +0000" stop="20261226024400 +0000" catchup-id="AFJf4dgcFqDis9">
   <title>FINAL KEIJI MUTO 2023.2.21</title>
   <desc>NOAH, sebuah organisasi gulat profesional, didirikan pada tanggal 5 Agustus 2000 dengan tujuan menjadi “bahtera” dunia gulat profesional.
@@ -7621,11 +7562,6 @@ Anda dapat menonton secara tim, sehingga Anda dapat menikmati menonton di sela-s
   <title>Hitoshi Tadano (2005) Episode 9 [Gratis 2 hari]</title>
   <desc>Miki, seorang karyawan sementara, datang ke Divisi Umum 2. Berbeda dengan Tadano, dia berbakat dan cepat beradaptasi dengan tempat kerja dan menjadi populer di kalangan semua orang. Saat itu, Ketua Kurokawa memberinya misi khusus baru. Rencana komersial baru Dennodo disebut-sebut telah bocor ke pihak luar. Sepertinya ini bukan hanya satu kasus saja. Tadano dan Moriwaki segera menyelidiki departemen perencanaan. Dalam perjalanan, Tadano menyaksikan Miki mengadakan pertemuan rahasia dengan Kobayashi dari departemen perencanaan di ruang konferensi. Menurut penelitian Moriwaki, keduanya adalah sepasang kekasih semasa kuliah. Tiga bulan yang lalu kebocoran proyek dimulai, dan juga tiga bulan yang lalu perusahaan staf sementara Miki menandatangani kontrak dengan Den&#x27;odo...Aku ingin tahu apakah ini suatu kebetulan...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-1292t9-kg3za_s0_p9/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261225215300 +0000" stop="20261226015500 +0000" catchup-id="9xmejmA57iYq83">
-  <title>RIZIN.49 [Babak kedua]</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p40/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261225215500 +0000" stop="20261225230000 +0000" catchup-id="AkdcidrRPpS9yR">
   <title>Episode terakhir Cinta itu menyenangkan sekali, karena dia aku berpikir begitu, aku mencintaimu hari ini #5</title>
@@ -8067,11 +8003,6 @@ https://www.winticket.jp/keirin/toride/racecard/2026122523/races?index=2</desc>
   <title>Rumah di atas roda 3 #8</title>
   <desc>Keluarga tersebut menikmati hutan akhir musim gugur dengan Jung Ji Hoon (RAIN) dan Uee sebagai tamu. Setelah menikmati serunya perjalanan kendaraan amfibi melintasi hutan dedaunan musim gugur yang berwarna-warni dan lembah yang jernih, saatnya makan malam yang ditunggu-tunggu. Hadiah Jihoon adalah sepotong besar iga sapi dengan tulang. Sementara semua orang terpesona oleh visualnya, Jihoon menyiapkan dagingnya sendiri dan menikmati daging yang disiapkan dengan berbagai cara. Makan malam mewah apa yang bahkan Gong-myung, seorang pemakan besar, begitu kenyang hingga dia menyerah?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-376_s3_p8/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261226015500 +0000" stop="20261226100000 +0000" catchup-id="9xmfQZr8LzXGC7">
-  <title>RIZIN.49</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p39/thumb001.png" />
 </programme>
 <programme channel="commercial" start="20261226020000 +0000" stop="20261226030000 +0000" catchup-id="DGzxAgHMb9DvJK">
   <title>CM</title>
@@ -8954,42 +8885,6 @@ Yamamoto sebelumnya mengalami kesulitan saat syuting Sungai Kumano. Kali ini say
   <desc>Kami akan mengirimkan Anda video konferensi pers segera setelah tersedia.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47868/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261226100000 +0000" stop="20261226112000 +0000" catchup-id="9xmeirHAy9uaGP">
-  <title>KEMBALI KE PERANG - Pertarungan hebat dengan orang itu sendiri - edisi YA-MAN -</title>
-  <desc>``BACK TO THE FIGHT&#x27;&#x27; adalah tempat para petarung RIZIN melihat kembali pertarungan terkenal mereka sambil menonton cuplikan pertandingan mereka sendiri.
- 
- Kali ini, pemain YA-MAN muncul! Ryo Chonan melihat kembali pertandingannya dengan penyiar RIZIN Suzuki! Kami akan menyampaikan komentar audio tambahan yang hanya dapat dibicarakan oleh orang tersebut, seperti keadaan pikiran dan taktiknya selama pertandingan!
-
-
-=====
-
-Ini akan diadakan di Vantelin Dome Nagoya pada hari Kamis, 31 Desember.
-Tiket streaming untuk “Chou RIZIN.6 Desember Owari Nagoya Gekokujo Festival” kini telah dijual.
-
-Luis Gustavo vs.Mirai Asakura
-Rajabuali Sheidulaev vs.Koshin Akimoto
-Danny Sabatello vs.Ilisbek Tirenov
-Chihiro Suzuki vs.YA-MAN
-Shinya Aoki vs Daiyo Sakuraba
-Tsuyoshi Sudario vs.Ed Polo King
-Saori Oshima vs.Natasha Kujutina
-Kleber Koike vs.Touma Yasui
-Vugal Keramov vs.Toshiki Mitsui
-Jose Torres vs.Yamazato Enzo Masami
-Hiroya vs.Takeshi Hiramoto
-Daichi Tomizawa vs.Donmai Kawabata
-Yutaro Muramoto vs.Arsen Yamamoto
-Phoenix vs Tatsuki Shinozuka
-Genji Umeno vs.Ryotaro Ihara
-
-Akira Matsuo Christian vs.Sora Kaneko
-Masaru Inada vs.Kosuke Kindaichi
-Alan “Hiro” Yamaniha vs.Yuto Yamamoto
-Kanade Hamaguchi vs Daisuke Kobayashi
-
-===</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s320_p550/thumb001.png" />
-</programme>
 <programme channel="drama-2" start="20261226100000 +0000" stop="20261226113000 +0000" catchup-id="8fwPvmtVE37FFm">
   <title>Kisah nyata edisi terakhir Wakagashira [gratis 1 minggu]</title>
   <desc>Yamagami-gumi, sebuah organisasi raksasa yang bangga akan kesatuan monolitiknya, terguncang oleh kematian berturut-turut para pemimpin puncaknya. Masaru Miyake (Koji Matoba) dipromosikan menjadi asisten manajer umum. Meskipun sistem baru telah dibentuk, organisasi tersebut akhirnya mulai terpecah belah karena pertanyaan tentang siapa yang akan menggantikannya. Faksi anti-Yondaime membentuk organisasi baru, Shinwa-kai. Yamagami-gumi tidak membuang waktu untuk mengirimkan ``surat isolasi&#x27;&#x27; ke seluruh negeri. Kelompok Yakuza yang menolak untuk menyerah satu sama lain! Inilah sejarah pergolakan dari organisasi besar yang belum pernah terjadi sebelumnya dalam sejarah Yakuza!</desc>
@@ -9183,11 +9078,6 @@ Brankas toko tembikar dibobol dan seorang pria yang diyakini sebagai salah satu 
   <title>Lagu stand idola #1 [Pilihan teratas hari ini! ]</title>
   <desc>Musim ke-2 &quot;Kioten Kayo&quot; dengan EJ &amp;TEAM sebagai manajer toko. Pelanggan pertama yang berkesan adalah ALPHA DRIVE ONE. Para anggota akan memperkenalkan produk-produk yang paling direkomendasikan di toko, dan menantang diri mereka sendiri untuk berkaraoke dan kuis satu sama lain. Dalam permainan di mana pemenangnya adalah orang yang menggigit kedua ujung permen berbentuk tongkat dan membiarkannya sesingkat mungkin, para anggota bersenang-senang saat mereka mengincar rekor baru! Ikatan antar anggota semakin dalam. Apa hasil pertandingannya?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-74_s1_p1000/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261226112000 +0000" stop="20261226130000 +0000" catchup-id="9xmg5NYBaGVhGB">
-  <title>YA-MAN [Peserta Super RIZIN.6]</title>
-  <desc>Untuk lebih menikmati malam tahun baru. 31 Desember (Kamis) Kami akan dengan cermat memilih dan menampilkan pertarungan sengit para kontestan &quot;Cho RIZIN.6 Desember Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p113/thumb001.png" />
 </programme>
 <programme channel="asia-historical" start="20261226112000 +0000" stop="20261226153500 +0000" catchup-id="9HhvCgA7YEA2nK">
   <title>Kantech ~Cinta yang Takdir~ Episode 25-30</title>
@@ -9478,11 +9368,6 @@ Sementara itu, Yanagida akhirnya mengetahui keberadaan Tsunami dan berangkat unt
   <title>&lt;Monogatari&gt; Seri Musim Kedua #1-16 [1 minggu video gratis]</title>
   <desc>Pada pagi hari hari pertama semester kedua, Tsubasa Hanekawa berbicara dengan gadis hantu, Mayoi Hachikuji, dalam perjalanan ke sekolah. Segera setelah itu, saya menyaksikan monster &quot;harimau&quot; yang sangat besar. Di hari yang sama, rumahnya ludes dilalap api.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p1/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261226130000 +0000" stop="20261226210500 +0000" catchup-id="9xmek4jv5ZAAMD">
-  <title>RIZIN.49</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p39/thumb001.png" />
 </programme>
 <programme channel="anime-special-2" start="20261226130000 +0000" stop="20261227010000 +0000" catchup-id="9HnM7C5SoLBbGK">
   <title>Gifu Dodo!! Kanetsugu dan Keiji #1-25 [1 minggu video gratis]</title>
@@ -10415,11 +10300,6 @@ Beberapa di antaranya adalah obat yang sangat kuat...!?</desc>
   <desc>Koyomi kembali dari selisih waktu dengan Shinobu. Dia pulang dari Kuil Kitahiraja bersama Mayoi Hachikuji dan mengembalikan ranselnya padanya. Namun, segera setelah itu, keduanya diserang oleh “Kurayami” yang tidak diketahui.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-8_s4_p17/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261226210500 +0000" stop="20261226230000 +0000" catchup-id="9xmfQsRyJq8bRH">
-  <title>Mirai Asakura [Peserta Super RIZIN.6]</title>
-  <desc>Untuk lebih menikmati malam tahun baru. 31 Desember (Kamis) Kami akan dengan cermat memilih dan menampilkan pertarungan sengit para kontestan &quot;Cho RIZIN.6 Desember Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p4/thumb001.png" />
-</programme>
 <programme channel="fighting-sports" start="20261226212000 +0000" stop="20261226231000 +0000" catchup-id="AFJf4e79TN21QK">
   <title>Krush.62</title>
   <desc>Krush.62 diadakan di Korakuen Hall pada 17 Januari 2016. Dalam turnamen ini, juara Keita Makihira dan penantang Taiki Watanabe akan bertarung dalam perebutan gelar Krush -67kg. Pada laga yang berlangsung Maret 2015 itu, Makihira nyaris mempertahankan gelarnya karena keputusan seri. Watabe yang berharap bisa meraih gelar juara, memenangkan pertandingan penantang melawan Hitoshi Tsukagoshi dan sekali lagi menantang kubu juara Makihira. (Pengumuman pertandingan di cerita utama adalah pertandingan yang diadakan di masa lalu.)
@@ -10642,11 +10522,6 @@ Targetnya adalah tarpon, ikan monster yang beratnya mencapai 2m dan beratnya leb
   <title>Edisi One Piece Marineford #510-516</title>
   <desc>Luffy membajak kapal perang dan kembali ke Marineford. Chopper bergegas dari Kerajaan Turin ke Kepulauan Sabaody dengan menunggangi seekor burung, dan terkejut melihat artikel tentang insiden yang disebabkan oleh Luffy! Robin tersenyum, dan Sanji terkesiap setelah dikalahkan oleh Ivankov.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-38_s20_p510/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261226230000 +0000" stop="20261227024000 +0000" catchup-id="9xmg5g82Y772VM">
-  <title>RIZIN Desember Festival Super Kuat [Babak Kedua]</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p59/thumb001.png" />
 </programme>
 <programme channel="abema-special" start="20261226230000 +0000" stop="20261227025500 +0000" catchup-id="9QBhFJD5owahEf">
   <title>Akhir dari pasangan terburuk ini #5~8 [Cinta Populer Ria 2026]</title>
@@ -11178,11 +11053,6 @@ Himuro merasakan semacam kekuatan ketiga sedang mempersiapkan perang habis-habis
   <title>AQOP#4: Hasil pertandingan ke-2 babak kualifikasi adalah...!?</title>
   <desc>ABEMA Queen Of Poker (AQOP) adalah turnamen poker asli ABEMA baru di mana delapan pemain poker wanita terkuat bersaing untuk dinobatkan sebagai &quot;Poker Queen&quot;. Bersaing dalam 3 pertandingan di tahap kualifikasi, dan 6 pemain teratas dengan poin akan maju ke tahap final.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s1_p4/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261227024000 +0000" stop="20261227100000 +0000" catchup-id="9xmekNKm3PmVaP">
-  <title>RIZIN Desember Festival Super Kuat</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p58/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20261227024500 +0000" stop="20261227044000 +0000" catchup-id="EoYHJTccebJCdd">
   <title>Film Crayon Shin-chan: Sangat brilian! Penari Kasukabe yang Panas [1 minggu video gratis]</title>
@@ -12163,42 +12033,6 @@ Pendekatan dari berbagai situasi seperti pantai berbatu, selancar, dan Pantai Go
   <desc>Kami akan mengirimkan Anda video konferensi pers segera setelah tersedia.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47892/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261227100000 +0000" stop="20261227110900 +0000" catchup-id="9xmejkUqW6JvJT">
-  <title>KEMBALI KE PERANG - Perkelahian terkenal dibahas dengan orang itu sendiri - edisi Chihiro Suzuki -</title>
-  <desc>``BACK TO THE FIGHT&#x27;&#x27; adalah tempat para petarung RIZIN melihat kembali pertarungan terkenal mereka sambil menonton cuplikan pertandingan mereka sendiri.
- 
- Kali ini Chihiro Suzuki muncul! Ryo Takagi melihat kembali pertandingannya dengan penyiar RIZIN Suzuki! Kami akan menyampaikan komentar audio tambahan yang hanya dapat dibicarakan oleh orang tersebut, seperti keadaan pikiran dan taktiknya selama pertandingan!
-
-
-=====
-
-Ini akan diadakan di Vantelin Dome Nagoya pada hari Kamis, 31 Desember.
-Tiket streaming untuk “Chou RIZIN.6 Desember Owari Nagoya Gekokujo Festival” kini telah dijual.
-
-Luis Gustavo vs.Mirai Asakura
-Rajabuali Sheidulaev vs.Koshin Akimoto
-Danny Sabatello vs.Ilisbek Tirenov
-Chihiro Suzuki vs.YA-MAN
-Shinya Aoki vs Daiyo Sakuraba
-Tsuyoshi Sudario vs.Ed Polo King
-Saori Oshima vs.Natasha Kujutina
-Kleber Koike vs.Touma Yasui
-Vugal Keramov vs.Toshiki Mitsui
-Jose Torres vs.Yamazato Enzo Masami
-Hiroya vs.Takeshi Hiramoto
-Daichi Tomizawa vs.Donmai Kawabata
-Yutaro Muramoto vs.Arsen Yamamoto
-Phoenix vs Tatsuki Shinozuka
-Genji Umeno vs.Ryotaro Ihara
-
-Akira Matsuo Christian vs.Sora Kaneko
-Masaru Inada vs.Kosuke Kindaichi
-Alan “Hiro” Yamaniha vs.Yuto Yamamoto
-Kanade Hamaguchi vs Daisuke Kobayashi
-
-===</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s320_p560/thumb001.png" />
-</programme>
 <programme channel="abema-news" start="20261227100000 +0000" stop="20261227113000 +0000" catchup-id="Ah7rbrNYncVqZH">
   <title>Berita ABEMA 4 setengah tahun dalam pelarian Tersangka tabrak lari Beppu dikejar</title>
   <desc>&quot;Kasus Junior&quot; Sabtu malam kita membahas kasus ini lebih dalam! Sebuah acara berita berbasis kasus di mana Chihara Jr. membahas ``target&#x27;&#x27; inti dari kasus-kasus yang membuat keributan di seluruh dunia. Para spesialis yang tangguh dalam pertempuran berkumpul! Apa realita yang diungkap mantan detektif dan penyidik ​​yang mengetahui seluk beluk TKP? Kami akan menelusuri mekanisme dan misteri kejadian tersebut.</desc>
@@ -12398,11 +12232,6 @@ Seorang pria yang sedang jogging di taman diserang dan dibunuh oleh seekor binat
   <title>Atashinchi #573-624 [Video gratis selama 1 minggu]</title>
   <desc>Mikan berada di tempat yang salah untuk toilet pria dan wanita. Shimi-chan memberitahuku bahwa itu adalah &quot;efek pencetakan&quot;. Ketika saya memberi tahu keluarga saya, secara mengejutkan mereka tampaknya setuju...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-34_s1_p573/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261227110900 +0000" stop="20261227130000 +0000" catchup-id="9xmfRB1pGfjveT">
-  <title>Chihiro Suzuki [peserta Super RIZIN.6]</title>
-  <desc>Untuk lebih menikmati malam tahun baru. 31 Desember (Kamis) Kami akan dengan cermat memilih dan menampilkan pertarungan sengit para kontestan &quot;Cho RIZIN.6 Desember Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p57/thumb001.png" />
 </programme>
 <programme channel="asia-drama-4" start="20261227111000 +0000" stop="20261227120000 +0000" catchup-id="9LvhZLpafs2Fw5">
   <title>Saya tidak bisa berhenti lagi Episode 7 [Pilihan teratas hari ini! ]</title>
@@ -12750,11 +12579,6 @@ Di bawah pemeriksaan ketat oleh panel juri bergengsi, pemenang yang berhasil lol
   <title>Bos terakhir yang liar telah muncul! Periode ke-2 #13-24 [video gratis 2 minggu]</title>
   <desc>Dihadapkan pada kebenaran dunia ini dan keberadaan naga sejati yang diberitahukan Parthenos kepadanya, Ruphas bersumpah untuk menyerang balik sang dewi. Namun, dia menyadari bahwa kesadarannya sedang ditelan oleh Rupha yang asli. Menambahkan ``gadis&#x27;&#x27; baru Virgo ke grup mereka, grup tersebut menuju ibu kota kerajaan seluler Blutgang, target Dua Belas Bintang Dominasi, ``Scorpius&#x27;&#x27; Scorpius.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-76_s2_p13/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261227130000 +0000" stop="20261227202000 +0000" catchup-id="9xmg5yhsVwiMiX">
-  <title>RIZIN Desember Festival Super Kuat</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p58/thumb001.png" />
 </programme>
 <programme channel="shogi" start="20261227131200 +0000" stop="20261227224800 +0000" catchup-id="9xmejkmpu9p8qD">
   <title>[Ulangi] Piala Hulic Kiseisen ke-97 Pertandingan ke-5 Putaran ke-3 Sota Fujii Kisei vs. Shinichiro Hattori Dan ke-7</title>
@@ -13805,11 +13629,6 @@ Cumi besar &quot;Sodeika&quot; disebut juga cumi merah atau tarika. Nama Inggris
   <desc>Deul-ho, yang sedang tidur siang di depan toko serba ada dengan pakaian lusuh, pergi ke kafe internet dan mencuri uang dari rekannya Man-soo, yang asyik bermain game, dan akhirnya melarikan diri dengan membawa dompetnya. Ketika dia pergi ke kantor di mana dia hampir diusir karena tidak membayar sewa dan utilitas, dia menemukan So-mi berjongkok di depan pintu. Ayah So-mi, Jaksa Yoon, hilang, dan dia memohon padanya untuk menemukannya. Berdasarkan buku catatan yang ditinggalkan Detektif Yoon, Deul-ho mulai mencarinya dan mendekati orang tertentu.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/663-41_s2_p1/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261227202000 +0000" stop="20261227210000 +0000" catchup-id="9xmekfuc1ENpoZ">
-  <title>Sheidulaev [peserta Super RIZIN.6]</title>
-  <desc>Untuk lebih menikmati malam tahun baru. 31 Desember (Kamis) Kami akan dengan cermat memilih dan menampilkan pertarungan sengit para kontestan &quot;Cho RIZIN.6 Desember Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p178/thumb001.png" />
-</programme>
 <programme channel="chinese-drama" start="20261227202000 +0000" stop="20261227230000 +0000" catchup-id="9B9ixTKNUjojvf">
   <title>Kekaisaran Qin Besar Episode 4-6</title>
   <desc>Yu Liang, yang menjadi penguasa, mengatakan kepada bawahan seniornya bahwa dia akan ``bersiap berperang dengan tentara Wei, namun membuat rencana untuk memaksa mereka meninggalkan invasi.&#x27;&#x27; Ini karena dia percaya bahwa negara bagian Qin yang miskin dan lemah saat ini, dengan sedikit makanan, besi untuk senjata, pasukan, dan tanah, tidak akan bisa menang. Sementara itu, pelindung dan murid Gongshuza, Wei-ku (kemudian menjadi Shang-ku) mengunjungi negara bagian Qin atas inisiatifnya sendiri. Wei Kui mengeluh kepada Yu Liang tentang perbedaan pendapat antara Pang Ching, panglima tentara Wei, dan Gongshuza, serta penyelamatan Gongshuza dan langkah-langkah untuk menyelamatkan negara Qin. Sementara Ying Jian dan saudara perempuannya, Ji Yu, menentang hal ini, Do Liang memutuskan untuk melepaskan Gongshuza untuk melindungi Qin.</desc>
@@ -13892,11 +13711,6 @@ Meski banyak terdapat ikan air tawar merah di kawasan tersebut, namun hampir tid
   <title>Streaming langsung agar Anda tidak ketinggalan konferensi berita terhangat. Berita terkini juga terus diupdate.</title>
   <desc>Kami akan mengirimkan Anda video konferensi pers segera setelah tersedia.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47903/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261227210000 +0000" stop="20261228000000 +0000" catchup-id="9xmfRUbfEWMFsd">
-  <title>Super RIZIN</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p2/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261227210200 +0000" stop="20261227220300 +0000" catchup-id="AFJf4LMqCz5eHV">
   <title>Kelas Roppongi Episode 1 [Gratis 2 hari]</title>
@@ -14366,11 +14180,6 @@ Pada akhir bulan November, kami menargetkan titik-titik mulai dari bagian tengah
   <desc>Koyomi Araragi yang sedang belajar keras untuk ujian masuk, sedang mandi bersama adik perempuannya, Tsukihi Araragi. Saat itu, Koyomi menyadari adanya perubahan pada tubuhnya yang tidak bisa dia abaikan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-9_s5_p1/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261228000000 +0000" stop="20261228024000 +0000" catchup-id="9xmg6HHiTnKgwh">
-  <title>Super RIZIN.3 [babak kedua]</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p29/thumb001.png" />
-</programme>
 <programme channel="chibimaruko" start="20261228000000 +0000" stop="20261228080000 +0000" catchup-id="8j5kKu5d9EMrF1">
   <title>Chibi Maruko-chan Musim 1 #72-88 [1 minggu video gratis]</title>
   <desc>Sakura Tomozo, 76, akhirnya berpartisipasi dalam Tanya Jawab Kuis Sabuk secara kebetulan. Apa sebenarnya yang menanti lelaki tua yang lolos babak kualifikasi ini? Di depan Maruko, yang membolos sekolah untuk menyemangatinya, Kakek menjawab satu demi satu...</desc>
@@ -14804,11 +14613,6 @@ Pertandingan tunggal pertandingan pertama
 Yasutaka Yano vs Daiji Ozawa</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261228024000 +0000" stop="20261228030000 +0000" catchup-id="9xmekyVSy4zA2j">
-  <title>Fitur khusus Luis Gustavo</title>
-  <desc>Untuk lebih menikmati malam tahun baru. 31 Desember (Kamis) Kami akan dengan cermat memilih dan menampilkan pertarungan sengit para kontestan &quot;Cho RIZIN.6 Desember Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p186/thumb001.png" />
-</programme>
 <programme channel="asia-drama-2" start="20261228025000 +0000" stop="20261228060500 +0000" catchup-id="9B9jf4ve3wpsAw">
   <title>Angka - Bill Forest Watchers - Episode 3-7</title>
   <desc>Tepat sebelum laporan audit People&#x27;s Entertainment, yang dipimpin oleh tim Akuntan Kang, muncul masalah yaitu dokumen penting hilang. Hou, yang mengamati situasi tersebut, dengan sukarela mengumpulkan dokumen dan pergi ke lembaga keuangan. Ketika Hou berhasil mengambil dokumen tersebut, dia ditugaskan ke tim Akuntan Kang...</desc>
@@ -14873,11 +14677,6 @@ Peningkatan akurasi pemanasan mendalam selama trial and error! Selanjutnya, nikm
   <title>Juara Fukujiri Sensei M-1 Takuro #339~340 [Episode yang Dipilih dengan Cermat 2026]</title>
   <desc>``Failure Sensei&#x27;&#x27; adalah variety show di mana ``Failure Sensei&#x27;&#x27;, yang pernah mengalami kegagalan besar di masa lalu, mengajari murid-muridnya tentang kegagalannya di masa lalu! Kali ini juga, kami akan mengadakan kelas penuh semangat yang dibawakan oleh “Tuan Fukujiri”! Ruang kelas diguncang oleh episode mengejutkan yang muncul satu demi satu! Di akhir pelajaran, guru memberikan pesan penuh semangat yang memenuhi kelas dengan kegembiraan!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/88-77_s1_p377/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261228030000 +0000" stop="20261228060000 +0000" catchup-id="9xmfRnBWCLxb6o">
-  <title>Super RIZIN</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p2/thumb001.png" />
 </programme>
 <programme channel="drama-5" start="20261228030000 +0000" stop="20261228070000 +0000" catchup-id="9HnM9KLs2eG1y9">
   <title>CSI: Tim Investigasi Forensik Musim 2 Episode 2-5</title>
@@ -15233,11 +15032,6 @@ Fly fishing berasal dari Inggris. Sugisaka mengambil target yang bisa disebut se
   <title>Streaming langsung agar Anda tidak ketinggalan konferensi berita terhangat. Berita terkini juga terus diupdate.</title>
   <desc>Kami akan mengirimkan Anda video konferensi pers segera setelah tersedia.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47912/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261228060000 +0000" stop="20261228084000 +0000" catchup-id="9xmg6asZRcw2As">
-  <title>Super RIZIN.3 [babak kedua]</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p29/thumb001.png" />
 </programme>
 <programme channel="anime-live2" start="20261228060000 +0000" stop="20261228123000 +0000" catchup-id="8fwQeKeF6MZCPR">
   <title>Aku ingin mencintaimu sampai aku mati #1-13 [video gratis 2 minggu]</title>
@@ -15658,11 +15452,6 @@ Selanjutnya, ``Saimon-gumi&#x27;&#x27; yang dipimpin oleh Dosan Saimon (Shinzo H
 Sementara itu, enam tahun telah berlalu, dan Kumu telah tumbuh menjadi seorang pangeran, memiliki kesadaran dan kebanggaan menjadi seorang pangeran, serta memiliki kemampuan yang luar biasa. Suatu hari, Geum memasuki istana di antara anak-anak rakyat jelata yang diundang ke pesta makan malam...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-18_s0_p45/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261228084000 +0000" stop="20261228090000 +0000" catchup-id="9xmemH5HvubVFu">
-  <title>Mirai Asakura / Shinya Aoki [Peserta Super RIZIN.6]</title>
-  <desc>Untuk lebih menikmati malam tahun baru. 31 Desember (Kamis) Kami akan dengan cermat memilih dan menampilkan pertarungan sengit para kontestan &quot;Cho RIZIN.6 Desember Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p187/thumb001.png" />
-</programme>
 <programme channel="atashinchi" start="20261228085000 +0000" stop="20261228110000 +0000" catchup-id="EoYHNQmzzcNBAw">
   <title>Atashinchi #1-14 [1 minggu video gratis]</title>
   <desc>Mikan ingin memperbaiki kotak bekal makan siang buatan ibunya!
@@ -15721,11 +15510,6 @@ Gim populer yang sederhana namun mendalam di mana Anda mengoperasikan cacing kep
   <title>Kucing di Ruang Atap Episode 4-5</title>
   <desc>Jeong-eun menawarkan untuk mengambil alih pembayaran gaji Kyung-min. Pinjaman sebesar 7 juta won dilunasi selama 10 bulan dengan harga 700.000 won per bulan. Suku bunganya 20%, sama dengan gaji, dan syaratnya Kyung-min mengerjakan semua pekerjaan rumah dan belajar dengan baik.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-97_s1_p4/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261228090000 +0000" stop="20261228120000 +0000" catchup-id="9xmfS5mMABZvKy">
-  <title>Super RIZIN</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p2/thumb001.png" />
 </programme>
 <programme channel="special-plus-2" start="20261228090000 +0000" stop="20261228142800 +0000" catchup-id="9xmeheGi6gaJhM">
   <title>Scandal Eve [Penghargaan Perak Festival NY 2026 &amp; Nominasi W Penghargaan Internasional Asia]</title>
@@ -16206,11 +15990,6 @@ Banyak cover lagu yang jadi hot topik di tahun 2026!</desc>
   <desc>Manajer umum T&amp;T Mobile, Dominique, adalah pekerja yang kuat dan kemungkinan besar merupakan kandidat untuk menjadi direktur perwakilan berikutnya. Sekretaris Min-ik, Jeon Gali, bertahan di bawah manajemen keras Min-ik untuk menghidupi keluarganya, namun Min-ik selalu berganti sekretaris setiap tahun, dan kontrak Gali akan segera berakhir.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-21_s1_p1/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261228120000 +0000" stop="20261228144000 +0000" catchup-id="9xmg6tTQPTYMQ3">
-  <title>Super RIZIN.3 [babak kedua]</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p29/thumb001.png" />
-</programme>
 <programme channel="monogatari" start="20261228120000 +0000" stop="20261228183000 +0000" catchup-id="AFJf1uurHyKMxj">
   <title>Owarimonogatari (Bagian 1/Medium) #1-12 [video gratis 1 minggu]</title>
   <desc>Araragi Koyomi diperkenalkan ke Kanbaru Suruga oleh seorang gadis murid pindahan, Ogi Ogi, yang menyebut dirinya keponakan Meme Oshino. Ogi, yang membuat gambar gedung sekolah setiap kali dia pindah ke sekolah lain, menemukan titik misterius dalam gambar SMA Naoetsu dan mengundang Koyomi ke ruang tersembunyi, tapi...</desc>
@@ -16611,11 +16390,6 @@ Tadano, yang mendapat perintah khusus dari Ketua Kurokawa (Tatsuo Umemiya), mend
   <title>Hantu ~Cinta Abadi~ Episode 13</title>
   <desc>Serangkaian pembunuhan yang tidak diketahui penyebabnya menimbulkan kegemparan di dunia, namun itu adalah ulah orang-orang yang mengakses situs Sundong. Ketua Tim Jeon juga dimanipulasi oleh Seung-dong untuk mencoba membunuh Dae-hyeob, namun akhirnya membunuh Ketua Choi karena kesalahan. Selain itu, memanfaatkan kesedihan karena tidak diterima oleh Dae-hyeob, hati Jae-young dikendalikan oleh Seung-dong, dan dia mencoba menjerat Dae-hyeob.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-154_s1_p13/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261228144000 +0000" stop="20261228182000 +0000" catchup-id="9xmemaf8tkCpV5">
-  <title>RIZIN Desember Festival Super Kuat [Babak Kedua]</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p59/thumb001.png" />
 </programme>
 <programme channel="noah" start="20261228144000 +0000" stop="20261228200000 +0000" catchup-id="9QBhFKDswieFwu">
   <title>NUH “TAHUN BARU” 2023.1.1</title>
@@ -17086,11 +16860,6 @@ Pemain &quot;Babak Penyisihan 6&quot;: Masayoshi Ara x Masato Iida x Masaki Kane
   <desc>Min Chae-rin adalah direktur pelaksana berbakat di Make Pacific, sebuah perusahaan kosmetik besar. Namun, Chaerin punya rahasia. Ketika dia masih kecil, dia dibawa ke sini oleh Na Hae-geum, pendiri Pacific Corporation, untuk ritual mengusir roh jahat cucu Hae-geum, Soo-ah. Ketika Soo-ah hilang 20 tahun lalu, dia dibesarkan sebagai anak kandung keluarga Min meski dijauhi oleh Hae-geum. Sementara itu, Ha Young-joo, seorang salesman door-to-door di Pacific, sedang menghitung mundur untuk menikah dengan pacarnya, Cha Eun-hyuk.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-141_s1_p1/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261228182000 +0000" stop="20261228204500 +0000" catchup-id="9xmfSPMC82BFZ9">
-  <title>Sheidulaev / Kyoma Akimoto [Peserta Super RIZIN.6]</title>
-  <desc>Untuk lebih menikmati malam tahun baru. 31 Desember (Kamis) Kami akan dengan cermat memilih dan menampilkan pertarungan sengit para kontestan &quot;Cho RIZIN.6 Desember Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p120/thumb001.png" />
-</programme>
 <programme channel="abema-anime" start="20261228183000 +0000" stop="20261229003000 +0000" catchup-id="8fwQbHtWqER5r7">
   <title>Shangri-La Frontier #13-25 [1 minggu video gratis]</title>
   <desc>Sanraku dan teman-temannya bertemu dengan NPC unik ``Setuna of the Far Days&#x27;&#x27; di area tersembunyi ``Gua Senshimanku Jukai&#x27;&#x27;. Sanraku dan Oikatso terkejut melihat Pencilgon berupaya mewujudkan keinginan Setsuna. Dalam persiapan untuk pertempuran dengan penjaga makam Weatheremon, Sanrak sekali lagi memainkan game pertarungan yang penuh bug ``Sembelit&#x27;&#x27;.</desc>
@@ -17371,11 +17140,6 @@ Dan berbagai percikan pun lahir, berpusat pada Owari. Kelompok Iwasaki di Kiyosu
   <title>Jatuh cinta padamu #1-12 [Video gratis hingga 31/12]</title>
   <desc>Mari, seorang siswa SMA di SMA Yonha, berangkat ke sekolah tepat pada waktunya untuk terlambat ketika dia melihat seorang siswa laki-laki berdiri di depan gerbang sekolah yang tertutup. Saat aku memanggilnya untuk membantunya melewati tembok jalan memutar, murid laki-laki itu ternyata adalah seorang beastman dari jenis anjing. Hari itu, Tsuna memasuki kelas Mari sebagai siswa khusus beastman.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/750-3_s1_p1/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261228204500 +0000" stop="20261229010500 +0000" catchup-id="9xmg7C3FMJ9gdD">
-  <title>Festival putra RIZIN [babak kedua]</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p46/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20261228205000 +0000" stop="20261228213000 +0000" catchup-id="9xmeirVCE9Yet7">
   <title>Crayon Shin-chan #1204-1207 [Video gratis selama 1 minggu]</title>
@@ -18054,11 +17818,6 @@ Saat dia menghabiskan hari-harinya dengan pengawalnya, iblis Nyanko-sensei, meng
   <title>Wakako Sake S7 Episode 1-2 [Gratis 1 minggu]</title>
   <desc>Dalam perjalanan pulang kerja, Wakako melihat toko khusus kerang di sebuah gedung yang dijadwalkan akan dibongkar dan segera masuk ke dalam. Setelah menikmati kerang shabu-shabu dan sake, Wakako melihat kerang membuka mulutnya di dalam panci dan ingin berbicara dengan seseorang...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/134-78_s7_p1/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261229010500 +0000" stop="20261229054000 +0000" catchup-id="9xmeh2uyLM9Lc7">
-  <title>Festival Pertarungan Pertengahan Musim Panas Super RIZIN.4 [Babak Kedua]</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p57/thumb001.png" />
 </programme>
 <programme channel="asia-drama" start="20261229012000 +0000" stop="20261229025000 +0000" catchup-id="9B9iH2xXQJYJwR">
   <title>Putra bungsu dari keluarga chaebol ~Reborn Rich~ Episode 7</title>
@@ -18770,11 +18529,6 @@ Turnamen ini merupakan langkah awal dalam memperkuat persaingan sebenarnya untuk
 Siaran langsung gratis di Abema TV Asahi!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/38-438_s10_p2/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261229054000 +0000" stop="20261229100000 +0000" catchup-id="9xmfMqc2Zd7mgB">
-  <title>Festival putra RIZIN [babak kedua]</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p46/thumb001.png" />
-</programme>
 <programme channel="k-world" start="20261229055500 +0000" stop="20261229082000 +0000" catchup-id="9xmejmK7CSbgFR">
   <title>[Distribusi eksklusif domestik] BOYS ll PLANET [C] #1</title>
   <desc>“BOYS II PLANET C” akhirnya dimulai!
@@ -19440,11 +19194,6 @@ Di sisi lain, mahasiswa Suga (Yutaro Furudate) mengetahui bahwa Yasunaga bermain
   <title>Awal [Awal]D Tahap Pertama #13-18 [1 minggu video gratis]</title>
   <desc>Shingo terlibat dalam ``pertandingan kematian lakban&#x27;&#x27; di mana dia menantang menuruni bukit dengan tangan kanannya terikat pada kemudi. Tantangannya sangat berbahaya hingga Ikeya dan rekan-rekan Speedsternya berusaha mengabaikannya. Namun, setelah kejadian tertentu, situasi mulai berubah secara tiba-tiba. Hachigo Itsuki yang bersemangat pada kencan pertama mereka, terprovokasi oleh EG-6 dan menyebabkan kecelakaan, mengakibatkan Itsuki terluka. Takumi, yang biasanya tenang, menjadi marah dan memutuskan untuk menerima tantangan Shingo.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-49_s1_p13/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261229100000 +0000" stop="20261229143500 +0000" catchup-id="9xmg2eJ5nu6CkF">
-  <title>Festival Pertarungan Pertengahan Musim Panas Super RIZIN.4 [Babak Kedua]</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p57/thumb001.png" />
 </programme>
 <programme channel="doraemon" start="20261229101000 +0000" stop="20261229120000 +0000" catchup-id="AkdciMBXnYCmRR">
   <title>Doraemon #1071～1076</title>
@@ -20197,11 +19946,6 @@ Perwakilan dari kompetisi internasional (Pampashi Swimming &amp; Asian Games tah
 Perenang pelajar terbaik berkumpul!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/38-465_s10_p2/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261229143500 +0000" stop="20261229193500 +0000" catchup-id="9xmehLVpJBkfqH">
-  <title>Super RIZIN.5 Festival Kebangkitan Super Naniwa</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p67/thumb001.png" />
-</programme>
 <programme channel="asia-love-comedy" start="20261229145000 +0000" stop="20261229155000 +0000" catchup-id="9B9jdGPpPwUqUB">
   <title>Perdana Menteri dan I Episode 5</title>
   <desc>Hari makan malam pernikahan kedua keluarga tiba. Ayah Da-jeong mengkhawatirkan putrinya yang tiba-tiba menjadi ibu dari tiga anak, namun dia melihat kepribadian Yul yang tulus dan menerimanya sebagai pasangan nikah. Di sisi lain, Da-jeong sempat meminta untuk membatalkan pernikahannya karena tekanan menjadi istri perdana menteri, namun ketika dia mengetahui bahwa Yul juga berjuang melawan tekanan tersebut, dia bersumpah untuk terus bekerja keras dan tidak melarikan diri, dan hari pernikahan akhirnya tiba.</desc>
@@ -20918,11 +20662,6 @@ permainan pertama
 YAYA Wirasakrek vs KOKOZ</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/464-19_s110_p5/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261229193500 +0000" stop="20261229220000 +0000" catchup-id="9xmfN9BsXTj6uM">
-  <title>Sheidulaev / Kyoma Akimoto [Peserta Super RIZIN.6]</title>
-  <desc>Untuk lebih menikmati malam tahun baru. 31 Desember (Kamis) Kami akan dengan cermat memilih dan menampilkan pertarungan sengit para kontestan &quot;Cho RIZIN.6 Desember Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p118/thumb001.png" />
-</programme>
 <programme channel="mahjong" start="20261229193700 +0000" stop="20261229211700 +0000" catchup-id="EoYJ2J4Za8J2oy">
   <title>Liga Pro Mondo Mahjong 13/12 Pertandingan Meijin ke-7 #3</title>
   <desc>&quot;Meijin-sen&quot; adalah salah satu dari tiga pertandingan perebutan gelar utama Mondo TV Mahjong Pro League. Teknik yang matang dan perang psikologis yang terampil dilakukan oleh 8 profesional veteran terpilih (berusia di atas 50 tahun). Taktik unik setiap pemain menciptakan drama yang melampaui batas kompetisi. 4 pemain teratas dengan total poin dari 14 babak kualifikasi (masing-masing 7 babak) akan melaju ke final! Final akan berupa pertandingan dua pertandingan tanpa sisa skor untuk menentukan pemenang ``Turnamen Meijin ke-7&#x27;&#x27;!!Pemenang akan diberikan hak untuk berpartisipasi dalam turnamen gelar tertinggi Liga Pro Mahjong, ``Turnamen Juara.&#x27;&#x27;
@@ -21245,11 +20984,6 @@ Akankah para anggota dapat menemukan cinta takdir mereka?</desc>
   <title>Pokemon XY #95-106 [Video gratis 1 minggu]</title>
   <desc>Tantangan Trypokaron Serena telah berakhir dengan sukses, dan sekarang saatnya tantangan Satoshi Hyakkoku Gym! Dalam perjalanan ke gym, rombongan melewati jam matahari, simbol Kota Hyakkoku, dan menyaksikan Dr. Platanu dan asistennya diserang oleh seorang wanita misterius. Ketika Satoshi dan teman-temannya datang untuk membantu, wanita misterius itu tiba-tiba memulai pertempuran, mengatakan bahwa dia ada di sana untuk menyelamatkan Kalos!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-26_s1_p95/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261229220000 +0000" stop="20261230052000 +0000" catchup-id="9xmg2wsvkjhXyR">
-  <title>RIZIN Desember Festival Super Kuat</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p58/thumb001.png" />
 </programme>
 <programme channel="family-anime-2" start="20261229220000 +0000" stop="20261230070000 +0000" catchup-id="8g5XcchwLfY1G3">
   <title>Dragon Ball Super #73-90 [Video gratis hingga 31 Desember]</title>
@@ -22273,11 +22007,6 @@ Akibat Perubahan Rank, Siapakah yang Akan Mendapatkan Kejayaan Lagu Signal?</des
   <desc>Kong-gal merawat luka Yeon akibat penikaman Shifu dan mengetahui identitas asli Yeon dari tato di dadanya. Yon bangun dan bersiap untuk menyelinap ke target berikutnya, mansion, dengan lukanya yang masih belum sembuh. Sementara itu, Shi-hoo menebak dari tingkah laku Eun-chae bahwa Ilji-mae telah mencuri daftar Cheonyu-kai, dan menyadari bahwa targetnya adalah rumah anggota. Semua rumah anggota berada di bawah keamanan ketat, dan Ilji-mae dilukai oleh Shi-hoo. Untuk mencapai tujuannya, Yong meminta Kong-gar mengajarinya seni bela diri. Demikian pula, Shifu juga meminta Sacheon untuk mengajarinya seni bela diri.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-10_s1_p12/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261230052000 +0000" stop="20261230063000 +0000" catchup-id="9xmghkZyz1fy3V">
-  <title>Fitur spesial Luis Gustavo / Mirai Asakura</title>
-  <desc>Untuk lebih menikmati malam tahun baru. 31 Desember (Kamis) Kami akan dengan cermat memilih dan menampilkan pertarungan sengit para kontestan &quot;Cho RIZIN.6 Desember Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p4/thumb001.png" />
-</programme>
 <programme channel="poker" start="20261230053000 +0000" stop="20261230063000 +0000" catchup-id="8conMURxgVQ4Ej">
   <title>AQOP Musim 3 #8 Semua orang siap! Penilaian terakhir yang akan menentukan nasib Anda Kualifikasi D</title>
   <desc>Babak kualifikasi akhirnya tiba! Dengan keluarnya satu orang, keseimbangan kekuatan di atas meja benar-benar runtuh.
@@ -22389,41 +22118,6 @@ Ki-woo memikat hati keluarga Park dan kemudian memperkenalkan adik perempuannya 
 Pertandingan repechage bagi yang kalah dimulai dengan kesempatan untuk menaiki tangga. Namun, ceritanya berubah menjadi situasi kacau, dengan orang-orang berbakat yang juga aktif di luar negeri menghilang pada tahap awal. Studio itu menangis ketika dia pergi, begitu indah dan penuh kebanggaan profesional.
 Siapa yang akan memenangkan pertarungan sengit di mana wajah poker hancur dan orang-orang berbenturan dengan emosi mentah mereka?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1998_s3_p9/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261230063000 +0000" stop="20261230083000 +0000" catchup-id="AkdcmfoLieXUX9">
-  <title>Super RIZIN.6 Penimbangan masyarakat sehari sebelumnya</title>
-  <desc>Pada Malam Tahun Baru, tanggal 31 Desember 2026, penimbangan sehari sebelum &quot;Cho RIZIN.6 Desember Owari Nagoya Shikokujo Festival&quot; yang akan diadakan di Bantelin Dome Nagoya akan disiarkan langsung secara gratis di ABEMA!
-
-=====
-
-*Pertandingan &quot;Luis Gustavo vs. Mirai Asakura&quot; dibatalkan karena cedera Gustavo.
-*Silakan periksa halaman turnamen untuk informasi tentang pengembalian dana PPV.
-
-Ini akan diadakan di Vantelin Dome Nagoya pada hari Kamis, 31 Desember.
-Tiket streaming untuk “Chou RIZIN.6 Desember Owari Nagoya Gekokujo Festival” kini telah dijual.
-
-Rajabuali Sheidulaev vs.Koshin Akimoto
-Danny Sabatello vs.Irisbek Tirenov
-Chihiro Suzuki vs.YA-MAN
-Shinya Aoki vs Daiyo Sakuraba
-Tsuyoshi Sudario vs.Ed Polo King
-Saori Oshima vs.Natasha Kujutina
-Kleber Koike vs.Touma Yasui
-Vugal Keramov vs.Toshiki Mitsui
-Jose Torres vs.Yamazato Enzo Masami
-Hiroya vs.Takeshi Hiramoto
-Daichi Tomizawa vs.Donmai Kawabata
-Yutaro Muramoto vs.Arsen Yamamoto
-Phoenix vs Tatsuki Shinozuka
-Genji Umeno vs.Ryotaro Ihara
-
-Akira Matsuo Christian vs.Sora Kaneko
-Masaru Inada vs.Kosuke Kindaichi
-Alan &quot;Hiro&quot; Yamaniha vs.Yuto Yamamoto
-Kanade Hamaguchi vs Daisuke Kobayashi
-
-=====</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s10001_p8/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261230063000 +0000" stop="20261230123000 +0000" catchup-id="8coo3C9BAJzgo1">
   <title>Monolog Apoteker Musim 3 #49-60</title>
@@ -22767,11 +22461,6 @@ Dapatkan pengalaman seperti mimpi dari mantan pemain sepak bola nasional Jepang 
 Higashi Bukuro Alicon punya rencana rahasia untuk mengundang fotografer medan perang Yoichi Watabe ke studio, tapi...!?
 Shinichi Nishida bertujuan untuk meningkatkan penjualan dengan strategi hukum</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2071_s1_p5/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261230083000 +0000" stop="20261230121000 +0000" catchup-id="9xmehe5fG2N14T">
-  <title>RIZIN Desember Festival Super Kuat [Babak Kedua]</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p59/thumb001.png" />
 </programme>
 <programme channel="lovecomedy-anime" start="20261230083000 +0000" stop="20261230210000 +0000" catchup-id="8conN6L1BUCBif">
   <title>Kimi ni Todoke #1-25 [1 minggu video gratis]</title>
@@ -23333,11 +23022,6 @@ Kali ini, kita akan fokus pada dorado besar yang bersembunyi di arus utama dan m
   <desc>Rimuru kembali dari Perjamuan Raja Iblis (Walpurgis) setelah mengalahkan Clayman. Namun, operasi internal di Kerajaan Farmus sedang berlangsung. Diablo, yang bertanggung jawab atas strategi tersebut, mengungkapkan keseluruhan rencana jahatnya kepada Rimuru.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/420-11_s3_p49/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261230121000 +0000" stop="20261230130000 +0000" catchup-id="9xmfNSmiVJLS8X">
-  <title>Orang Terkuat Tim A #2 “Astaga, ayo kita menuju pertandingan perebutan gelar”</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2073_s10_p2/thumb001.png" />
-</programme>
 <programme channel="anime-live" start="20261230123000 +0000" stop="20261230123300 +0000" catchup-id="AFJf4dnZPSLYpw">
   <title>Prakiraan Udara Daikin 30/12</title>
   <desc>Kami ingin menghadirkan suasana yang membuat kehidupan masyarakat lebih baik.
@@ -23460,41 +23144,6 @@ Pemenangnya adalah Kotaro Kawamura, seorang legenda di dunia Okappari, dan Ken I
   <desc>Tersiar kabar bahwa Yukitoshi Urushibara (Toshinori Omi), seorang pengusaha karismatik yang terkenal sebagai ``jutawan&#x27;&#x27;, telah dibunuh di gang belakang di Asakusa. Junichi Oiwa (Takashi Naito), kepala Divisi Investigasi Pertama, tiba di lokasi kejadian dan terkejut melihat mayatnya. Ciri khas Urushihara adalah selalu mengenakan jas tajam, namun ia juga mengenakan pakaian kasual yang terlalu longgar. Senjata pembunuhnya, berupa syal berwarna merah cerah, masih diikatkan di lehernya.
 Oiwa memulai penyelidikan dengan Chiyoko Takai (Yoshiko Miyazaki), yang telah dipromosikan menjadi administrator, dan Keiji Hirano (Kazuki Horie), seorang detektif baru. Sesaat sebelum kejadian, Urushibara masuk ke izakaya, memesan umekyu dan shochu dari pemiliknya, Kayo Miyazawa (Kayoko Okubo), dan sedang minum dengan tenang sendirian, namun rupanya tiba-tiba bangkit dan pergi ke luar.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-155_s1_p12/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261230130000 +0000" stop="20261230153000 +0000" catchup-id="AkdcnaiQYQ7cYF">
-  <title>Program khusus darurat Super RIZIN.6! TV langsung hingga ke atas</title>
-  <desc>Pada Malam Tahun Baru, 31 Desember 2026, program spesial sehari sebelum &quot;Cho RIZIN.6 Desember Owari Nagoya Downhill Festival&quot; yang diadakan di Vantelin Dome Nagoya akan disiarkan langsung gratis di ABEMA!
-
-=====
-
-*Pertandingan &quot;Luis Gustavo vs. Mirai Asakura&quot; dibatalkan karena cedera Gustavo.
-*Silakan periksa halaman turnamen untuk informasi tentang pengembalian dana PPV.
-
-Ini akan diadakan di Vantelin Dome Nagoya pada hari Kamis, 31 Desember.
-Tiket streaming untuk “Chou RIZIN.6 Desember Owari Nagoya Gekokujo Festival” kini telah dijual.
-
-Rajabuali Sheidulaev vs.Koshin Akimoto
-Danny Sabatello vs.Irisbek Tirenov
-Chihiro Suzuki vs.YA-MAN
-Shinya Aoki vs Daiyo Sakuraba
-Tsuyoshi Sudario vs.Ed Polo King
-Saori Oshima vs.Natasha Kujutina
-Kleber Koike vs.Touma Yasui
-Vugal Keramov vs.Toshiki Mitsui
-Jose Torres vs.Yamazato Enzo Masami
-Hiroya vs.Takeshi Hiramoto
-Daichi Tomizawa vs.Donmai Kawabata
-Yutaro Muramoto vs.Arsen Yamamoto
-Phoenix vs Tatsuki Shinozuka
-Genji Umeno vs.Ryotaro Ihara
-
-Akira Matsuo Christian vs.Sora Kaneko
-Masaru Inada vs.Kosuke Kindaichi
-Alan &quot;Hiro&quot; Yamaniha vs.Yuto Yamamoto
-Kanade Hamaguchi vs Daisuke Kobayashi
-
-=====</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s10001_p10/thumb001.png" />
 </programme>
 <programme channel="00s-anime-1" start="20261230130000 +0000" stop="20261230160000 +0000" catchup-id="9HnMAEGnvRHMQT">
   <title>Gintama #37-42 [Video gratis selama 1 minggu]</title>
@@ -23956,11 +23605,6 @@ Ryuta Nakano vs Petr Morali</desc>
   <desc>Anggota &quot;Astral&quot; dan Rei menghadapi Tujuh Orang Bijak yang dihidupkan kembali di berbagai tempat. Sementara Tujuh Orang Bijak dikalahkan satu demi satu oleh upaya Tujuh Penyihir Hebat, kenangan dari Perang Timur Jauh terbangun dalam diri Ray saat dia menghadapi Bianca. Akhirnya, konfrontasi langsung dengan Linus Rosenkreutz, pemimpin Badan Eugenics, dimulai. Pertarungan mengenai &quot;keajaiban&quot; dan &quot;keajaiban&quot; akan segera berakhir. Apa akibat dari berbagai takdir...?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/194-30_s2_p12/thumb001.png" />
 </programme>
-<programme channel="rizin" start="20261230153000 +0000" stop="20261230160000 +0000" catchup-id="9xmehwfWDryLHd">
-  <title>Sheidulaev / Kyoma Akimoto [Peserta Super RIZIN.6]</title>
-  <desc>Untuk lebih menikmati malam tahun baru. 31 Desember (Kamis) Kami akan dengan cermat memilih dan menampilkan pertarungan sengit para kontestan &quot;Cho RIZIN.6 Desember Owari Nagoya Shikokujo Festival&quot;!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p182/thumb001.png" />
-</programme>
 <programme channel="special-plus" start="20261230153000 +0000" stop="20261230173000 +0000" catchup-id="8g5WwpHJnFwxt7">
   <title>Waktu peluang #377#379 [Dipilih dengan cermat pada tahun 2026]</title>
   <desc>[Acara mendesak! Pusat konsultasi yang antreannya panjang]
@@ -24062,11 +23706,6 @@ Sementara itu, Ezaki (Cho Min-wa), yang pernah menderita kekalahan telak di tang
   <title>Tottoko Hamtaro #116-121 [Video gratis selama 1 minggu]</title>
   <desc>Seorang guru membiarkan trio ayam jahat di sekolah melarikan diri dari kandang. Guru mati-matian berusaha membawa ayam itu kembali. Rocco-chan, Kana-chan, dan siswa lain dari sekolah mencoba membantu, tapi tidak berhasil sama sekali. Guru ingin menangkap tiga ekor ayam sendirian sebelum matahari terbenam dan mengatasi rasa takutnya terhadap ayam. Hamchanzu memutuskan untuk bekerja sama dengan guru seperti itu, tapi...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-34_s1_p116/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261230160000 +0000" stop="20261230210000 +0000" catchup-id="9xmfNkMZT8wmMh">
-  <title>Super RIZIN.5 Festival Kebangkitan Super Naniwa</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p67/thumb001.png" />
 </programme>
 <programme channel="chibimaruko" start="20261230160000 +0000" stop="20261231000000 +0000" catchup-id="8j5kM7QzzaoB9h">
   <title>Chibi Maruko-chan Musim 1 #121-136 [1 minggu video gratis]</title>
@@ -24659,11 +24298,6 @@ Rahasia kursi Saturnus yang memberi Anda keberuntungan saat duduk di atasnya</de
   <title>Streaming langsung agar Anda tidak ketinggalan konferensi berita terhangat. Berita terkini juga terus diupdate.</title>
   <desc>Kami akan mengirimkan Anda video konferensi pers segera setelah tersedia.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47975/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261230210000 +0000" stop="20261231020000 +0000" catchup-id="9xmg3Z3cgQvCRm">
-  <title>Super RIZIN.5 Festival Kebangkitan Super Naniwa</title>
-  <desc>Sebelum malam tahun baru, mari kita adakan turnamen itu lagi. Dalam persiapan untuk “Festival Owari Nagoya Gekokujo Super RIZIN.6 Desember” pada tanggal 31 Desember (Kamis), kami akan membawa Anda melewati turnamen RIZIN!</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p67/thumb001.png" />
 </programme>
 <programme channel="anime-live2" start="20261230210000 +0000" stop="20261231030000 +0000" catchup-id="8fwPusxZCCMH7u">
   <title>Chicken Fighter #1-12 [1 minggu video gratis]</title>
@@ -25388,41 +25022,6 @@ Yang mana yang akan mengontrol?</desc>
   <title>Dokkokara ~Keinginan Permaisuri~ Episode 11-13</title>
   <desc>Malam itu, Li Chou curiga dengan hubungan Kara dan Ubunyou, membuat keributan, dan mabuk. Didorong oleh perawat, Banta menyelinap ke tempat tidur Li Cheng. Namun, orang yang tidur di sana adalah ayahnya, Li Hei. Keesokan paginya, Manda berperan sebagai gadis menyedihkan seperti yang diperintahkan pengasuhnya, dan mengeluh bahwa semuanya adalah konspirasi Kara...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-75_s1_p11/thumb001.png" />
-</programme>
-<programme channel="rizin" start="20261231020000 +0000" stop="20261231050000 +0000" catchup-id="EoYHLHtdWgkgHV">
-  <title>Super RIZIN.6 sebelumnya! Soroti komentar menyeluruh SP &amp; 4 game pertama gratis</title>
-  <desc>Pada Malam Tahun Baru, tanggal 31 Desember 2026, program spesial menit-menit terakhir dan pertarungan pembuka &quot;Cho RIZIN.6 Desember Owari Nagoya Gekokujo Festival&quot; yang diadakan di Bantelin Dome Nagoya akan disiarkan langsung secara gratis di ABEMA!
-
-=====
-
-*Pertandingan &quot;Luis Gustavo vs. Mirai Asakura&quot; dibatalkan karena cedera Gustavo.
-*Silakan periksa halaman turnamen untuk informasi tentang pengembalian dana PPV.
-
-Ini akan diadakan di Vantelin Dome Nagoya pada hari Kamis, 31 Desember.
-Tiket streaming untuk “Chou RIZIN.6 Desember Owari Nagoya Gekokujo Festival” kini telah dijual.
-
-Rajabuali Sheidulaev vs.Koshin Akimoto
-Danny Sabatello vs.Irisbek Tirenov
-Chihiro Suzuki vs.YA-MAN
-Shinya Aoki vs Daiyo Sakuraba
-Tsuyoshi Sudario vs.Ed Polo King
-Saori Oshima vs.Natasha Kujutina
-Kleber Koike vs.Touma Yasui
-Vugal Keramov vs.Toshiki Mitsui
-Jose Torres vs.Yamazato Enzo Masami
-Hiroya vs.Takeshi Hiramoto
-Daichi Tomizawa vs.Donmai Kawabata
-Yutaro Muramoto vs.Arsen Yamamoto
-Phoenix vs Tatsuki Shinozuka
-Genji Umeno vs.Ryotaro Ihara
-
-Akira Matsuo Christian vs.Sora Kaneko
-Masaru Inada vs.Kosuke Kindaichi
-Alan &quot;Hiro&quot; Yamaniha vs.Yuto Yamamoto
-Kanade Hamaguchi vs Daisuke Kobayashi
-
-=====</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s10001_p9/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20261231020000 +0000" stop="20261231073000 +0000" catchup-id="8fwPwzu91Zudu9">
   <title>HARI SAKAMOTO #1～11</title>
@@ -38118,6 +37717,16 @@ Presiden Yoda Painting, Yoda, telah meminjam sejumlah besar uang dari kelompok U
   <desc>Pertandingan 1 Pertandingan Kejuaraan TV Bersertifikat DUNIA NJPW Hiroshi Tanahashi vs Ryusuke Taguchi | DASH TAHUN BARU 2024/1/5!! Gimnasium Umum Tokyo/Sumida-ku</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1787242374429055806/thumb001.png" />
 </programme>
+<programme channel="80s-anime-1" start="20270103190000 +0000" stop="20270103230000 +0000" catchup-id="9QBhF1hXcGhgzB">
+  <title>Ikkyu-san #78-85 [Video gratis selama 1 minggu]</title>
+  <desc>退屈のあまりごゴキゲンナ,んは仕方なく露姫さまのゴキゲンをとることに。 Mereka memutuskan untuk pergi berperahu bersama, namun karena permintaan egois Tsuyuhime agar dia mendayung, dayung tersebut hanyut dan perahu terbalik. Ikkyu yang tidak bisa berenang sedang dalam masalah besar!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p78/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270103190000 +0000" stop="20270103230000 +0000" catchup-id="9QBhJM3qpMyP7m">
+  <title>Ini adalah Kantor Polisi Kameari Koenmae Bangsal Katsushika #1-8 [Video gratis selama 1 minggu]</title>
+  <desc>Setelah melunasi utangnya, saldo gaji Ryotsu adalah 150 yen. Takoyaki yang dia pertaruhkan ditabrak mobil dan kemarahannya meledak.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s1_p1/thumb001.png" />
+</programme>
 <programme channel="atashinchi" start="20270103190000 +0000" stop="20270103230000 +0000" catchup-id="AkdcmN2ASkd12P">
   <title>Atashinchi baru #18-26 [1 minggu video gratis]</title>
   <desc>``Ibu-ibu, orang tua siswa yang mengikuti ujian masuk.&#x27;&#x27; Nona Toyama, yang putrinya berada di tengah-tengah pertarungan ujian masuk. Setelah menjadi lebih gugup dan bersemangat dibandingkan putrinya, dia menjadi terobsesi dengan impian untuk mengikuti ujian masuk. Ibunya tertawa terbahak-bahak saat mendengar ini, tapi masa lalunya yang memalukan terungkap...! ?</desc>
@@ -38573,6 +38182,12 @@ Di akhir petualangan besar mereka, keduanya tiba di pulau selatan dan apa yang m
   <desc>Han Supreme Sang Gung dan Jang Geum memutuskan untuk memasak bebek lagi untuk membuktikan keamanannya. Pencicipan diadakan di depan banyak orang. Sementara itu, Oh Gyeong-ho dan teman-temannya mencoba menghubungkan Min Jeong-ho dengan Cho Kwang-jo, yang diasingkan selama pergolakan politik baru-baru ini. Dia kemudian mengusulkan hukuman mati bagi semua pemberontak kepada Raja Jungjong...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-17_s1_p27/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270103230000 +0000" stop="20270104030000 +0000" catchup-id="9QBhy9ju3dwpBq">
+  <title>GTO #1~7 [Video gratis selama 1 minggu]</title>
+  <desc>``Eikichi Onizuka&#x27;&#x27; (22 tahun) adalah anggota geng motor terkenal di kampung halamannya ketika dia masih di sekolah menengah. Onizuka akhirnya melakukan pelatihan mengajar untuk menjadi seorang guru, yang merupakan impiannya.
+Setelah menjadi seorang guru, Onizuka menantikan hubungan cinta terlarang dengan seorang gadis SMA, namun kelas tempat dia ditugaskan dipenuhi dengan anak nakal. Di sana, Onizuka bertemu dengan seorang gadis cantik bernama Nanako Mizuki. Saat itu, Onizuka merasa senang saat akhirnya mengundang Nanako ke kamarnya. Namun, itu sebenarnya adalah jebakan yang dibuat oleh anak nakal Nanoko.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p1/thumb001.png" />
+</programme>
 <programme channel="asia-drama-4" start="20270103230000 +0000" stop="20270104030000 +0000" catchup-id="9FgXwV9XKqXiyV">
   <title>Skandal Tokimeki☆Sungkyunkwan Episode 8-10</title>
   <desc>Hari ini adalah hari kedua aku pulang dalam sebulan. Berbeda dengan suasana ceria, masih terdapat suasana canggung antara Sung-joon dan Yoon-hee. Sung-joon menawarkan obat kepada adik laki-laki Yoon-hee. Ha In-soo datang dan mempermalukan Yoon-hee di depan para siswa Konfusianisme. Yuni pulang ke rumah dengan perasaan tertekan, namun sesosok tubuh diam-diam mengikutinya. Apa sebenarnya itu...</desc>
@@ -38599,6 +38214,11 @@ Sementara itu, organ dalam seorang gadis SMA dirobek secara brutal...</desc>
   <title>Dragon Ball Super Beerus #1-12 [video gratis 1 minggu]</title>
   <desc>Beberapa tahun setelah pertempuran dengan musuh terbesar dalam sejarah, Majin Buu, Son Goku, penyelamat bumi, menjalani kehidupan yang damai. Sementara itu, di planet luar angkasa, Beerus, dewa kehancuran, terbangun dari tidur panjangnya!!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-87_s1_p1/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270103230000 +0000" stop="20270104070000 +0000" catchup-id="9QBhFKHNa7K2DM">
+  <title>Oishinbo #97-112 [1 minggu video gratis]</title>
+  <desc>Pria muda di Shibahama, sebuah restoran kelas atas, berkata, ``Memasak adalah seni yang komprehensif. Saya seorang produser,&#x27;&#x27; dan meremehkan gagasan untuk menjadi anggota dewan. Namun, saat melihat lukisannya di pameran tunggalnya, Shirou mengatakan bahwa dia tidak pandai dalam memilih bahan untuk memasak.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p97/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20270103230000 +0000" stop="20270104070000 +0000" catchup-id="9QBhH8Aaia2Xmy">
   <title>Inuyasha #97-112 [1 minggu video gratis]</title>
@@ -39126,6 +38746,11 @@ TKP terjadi di Odaiba dekat Jembatan Pelangi, dan identitas korban terungkap ada
 Jae-min memperlakukan Soo-jung dengan dingin, bertentangan dengan perasaannya yang sebenarnya, dan menyesalinya setelah dia pergi. Ayah Jae-min menawarkan untuk mempercayakan bisnis distribusi Jae-min yang menjadi andalan perusahaan kepada Jae-min yang hendak menikah dengan Young-joo. Kakak Jaemin terkejut dengan kata-kata itu. Malam itu, Young-joo mengatakan dia akan tinggal di rumah Jae-min...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-160_s1_p10/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270104030000 +0000" stop="20270104070000 +0000" catchup-id="9QBhJedgnCaiLw">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #1-8 [1 minggu video gratis]</title>
+  <desc>Setelah sang pahlawan mengalahkan Raja Iblis, monster yang lolos dari kendali Raja Iblis hidup damai di Pulau Delmurin. Dai, satu-satunya manusia yang tumbuh di sana, masih berlatih untuk menjadi seorang penyihir, namun sekelompok pahlawan palsu muncul di sana dan menculik sahabat Dai, Golden Slime.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p1/thumb001.png" />
+</programme>
 <programme channel="atashinchi" start="20270104030000 +0000" stop="20270104070000 +0000" catchup-id="AkdcmNjzZM8KNX">
   <title>Atashinchi baru #18-26 [1 minggu video gratis]</title>
   <desc>``Ibu-ibu, orang tua siswa yang mengikuti ujian masuk.&#x27;&#x27; Nona Toyama, yang putrinya berada di tengah-tengah pertarungan ujian masuk. Setelah menjadi lebih gugup dan bersemangat dibandingkan putrinya, dia menjadi terobsesi dengan impian untuk mengikuti ujian masuk. Ibunya tertawa terbahak-bahak saat mendengar ini, tapi masa lalunya yang memalukan terungkap...! ?</desc>
@@ -39526,6 +39151,17 @@ Musim semi beberapa tahun lalu. Ikan bass berukuran 45cm yang secara tidak senga
   <title>Eyeshield 21 #49-54 [Video gratis selama 1 minggu]</title>
   <desc>Seorang pria berjas yang ditemui Senna dan teman-temannya dalam perjalanan pulang dari latihan. Nama pria tersebut adalah Onihei Yamamoto, walaupun bertubuh kecil, namun memiliki martabat lebih dari orang biasa. Dia dikatakan sebagai orang nomor satu di sekolah menengah, dan merupakan pria yang dikagumi Kurita sebagai mentornya. Kurita berbicara tentang pertemuan itu dan mengatakan bahwa karena Onihei dia benar-benar jatuh cinta dengan sepak bola Amerika. Kemudian, setelah mengetahui bahwa masih ada rival berat di dunia sepak bola SMA, Sena dan teman-temannya pergi menonton pertandingan antara Hashiratani Dears yang dipimpin oleh Onihei, tapi...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-24_s1_p49/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270104070000 +0000" stop="20270104110000 +0000" catchup-id="9QBhv7yRoPHTHR">
+  <title>Ikkyu-san #78-85 [Video gratis selama 1 minggu]</title>
+  <desc>退屈のあまりごゴキゲンナ,んは仕方なく露姫さまのゴキゲンをとることに。 Mereka memutuskan untuk pergi berperahu bersama, namun karena permintaan egois Tsuyuhime agar dia mendayung, dayung tersebut hanyut dan perahu terbalik. Ikkyu yang tidak bisa berenang sedang dalam masalah besar!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p78/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270104070000 +0000" stop="20270104110000 +0000" catchup-id="9QBhyTKk1UZ9R1">
+  <title>GTO #1~7 [Video gratis selama 1 minggu]</title>
+  <desc>``Eikichi Onizuka&#x27;&#x27; (22 tahun) adalah anggota geng motor terkenal di kampung halamannya ketika dia masih di sekolah menengah. Onizuka akhirnya melakukan pelatihan mengajar untuk menjadi seorang guru, yang merupakan impiannya.
+Setelah menjadi seorang guru, Onizuka menantikan hubungan cinta terlarang dengan seorang gadis SMA, namun kelas tempat dia ditugaskan dipenuhi dengan anak nakal. Di sana, Onizuka bertemu dengan seorang gadis cantik bernama Nanako Mizuki. Saat itu, Onizuka merasa senang saat akhirnya mengundang Nanako ke kamarnya. Namun, itu sebenarnya adalah jebakan yang dibuat oleh anak nakal Nanoko.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p1/thumb001.png" />
 </programme>
 <programme channel="atashinchi" start="20270104070000 +0000" stop="20270104110000 +0000" catchup-id="8g5Wyw8n78Srw9">
   <title>Atashinchi #260-285 [Video gratis selama 1 minggu]</title>
@@ -40089,6 +39725,11 @@ TKP terjadi di Odaiba dekat Jembatan Pelangi, dan identitas korban terungkap ada
   <desc>Park Ha dan Lee Gak mengonfirmasi perasaan mereka satu sama lain, namun Park Ha mencoba menghilangkan perasaan mereka sesegera mungkin, berpikir bahwa Lee Gak akan kembali ke Dinasti Joseon suatu hari nanti. Saat itu, Park Ha mengetahui bahwa amplop yang diterimanya dari Lee Gak berisi tiket pesawat dan menghilang tanpa berkata apa-apa. Lee Gak dan teman-temannya khawatir dengan hilangnya Park Ha, tapi Manbo mengetahui keberadaan Park Ha dari Mimi dan mengirim Lee Gak ke Park Ha.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-166_s1_p13/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270104110000 +0000" stop="20270104150000 +0000" catchup-id="9QBhE6tXDoXETy">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #1-8 [1 minggu video gratis]</title>
+  <desc>Setelah sang pahlawan mengalahkan Raja Iblis, monster yang lolos dari kendali Raja Iblis hidup damai di Pulau Delmurin. Dai, satu-satunya manusia yang tumbuh di sana, masih berlatih untuk menjadi seorang penyihir, namun sekelompok pahlawan palsu muncul di sana dan menculik sahabat Dai, Golden Slime.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p1/thumb001.png" />
+</programme>
 <programme channel="atashinchi" start="20270104110000 +0000" stop="20270104150000 +0000" catchup-id="9xmejStzR6bPef">
   <title>Atashinchi baru #18-26 [1 minggu video gratis]</title>
   <desc>``Ibu-ibu, orang tua siswa yang mengikuti ujian masuk.&#x27;&#x27; Nona Toyama, yang putrinya berada di tengah-tengah pertarungan ujian masuk. Setelah menjadi lebih gugup dan bersemangat dibandingkan putrinya, dia menjadi terobsesi dengan impian untuk mengikuti ujian masuk. Ibunya tertawa terbahak-bahak saat mendengar ini, tapi masa lalunya yang memalukan terungkap...! ?</desc>
@@ -40115,6 +39756,11 @@ Sementara itu, semua perhiasan di toko perhiasan dicuri...</desc>
   <title>Derby Cantik Uma Musume Musim 2 #1~13</title>
   <desc>Teio Tokai, yang mengagumi Symboli Rudolph dan mengincar triple crown tak terkalahkan, menarik perhatian seluruh Jepang menjelang balapan berikutnya, Derby Jepang, yang semakin dekat. Kemudian, acara sebenarnya menjadi sangat menarik sehingga ada pembatasan masuk, dan Tokai Teio mengikuti perlombaan di mana gadis penunggang kuda paling beruntung akan menang!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-66_s2_p1/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270104110000 +0000" stop="20270104190000 +0000" catchup-id="9QBhFcsDXwvMSX">
+  <title>Oishinbo #97-112 [1 minggu video gratis]</title>
+  <desc>Pria muda di Shibahama, sebuah restoran kelas atas, berkata, ``Memasak adalah seni yang komprehensif. Saya seorang produser,&#x27;&#x27; dan meremehkan gagasan untuk menjadi anggota dewan. Namun, saat melihat lukisannya di pameran tunggalnya, Shirou mengatakan bahwa dia tidak pandai dalam memilih bahan untuk memasak.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p97/thumb001.png" />
 </programme>
 <programme channel="asia-drama-2" start="20270104110500 +0000" stop="20270104115000 +0000" catchup-id="9rFfGNmaMqwV4s">
   <title>Oh Ja Ryung Pergi Episode 34</title>
@@ -40616,6 +40262,11 @@ Kemana perginya amarah yang tak kunjung reda? ? SP darurat yang tidak dapat dipr
 Chidori MC “Waktunya Kesempatan”! Ini adalah program yang menjawab pertanyaan-pertanyaan unik yang akrab bagi orang-orang di sekitar kita, di mana para komedian muda yang kita minati saling berhadapan, dan di mana kita menemukan bintang-bintang baru yang akan aktif di masa depan! Sudah waktunya bagi Chidori, orang-orang yang tampil di program ini, dan orang-orang yang menonton program ini untuk memanfaatkan peluang mereka!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-979_s1_p377/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270104150000 +0000" stop="20270104190000 +0000" catchup-id="9QBhtuaaT5VfY3">
+  <title>Ini adalah Kantor Polisi Kameari Koenmae Bangsal Katsushika #1-8 [Video gratis selama 1 minggu]</title>
+  <desc>Setelah melunasi utangnya, saldo gaji Ryotsu adalah 150 yen. Takoyaki yang dia pertaruhkan ditabrak mobil dan kemarahannya meledak.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s1_p1/thumb001.png" />
+</programme>
 <programme channel="atashinchi" start="20270104150000 +0000" stop="20270104190000 +0000" catchup-id="8g5WwokwUu5eY7">
   <title>Atashinchi #260-285 [Video gratis selama 1 minggu]</title>
   <desc>Saat makan malam, semangkuk daging diletakkan di atas meja. Mikan melihat hal ini dan mengeluh tentang penggunaan hidangan daging yang terus berlanjut akhir-akhir ini. Ibuku juga mengerti, tapi mengatakan bahwa ayahku adalah alasannya. Mikan dan Yuzuhiko memandang ayah mereka seolah-olah mereka menyadarinya. Lalu ayahku berkata, ``Bagaimanapun, ada daging di dalam anggur merah,&#x27;&#x27; dan dia meminum anggur itu. Tiga orang yang melihat ini tercengang. Faktanya, ayah saya menjadi kecanduan wine setelah menerimanya sebagai hadiah.</desc>
@@ -41069,6 +40720,11 @@ Akiho Yoshizawa memikat cinta orang dewasa yang penuh dengan gairah dan kekerasa
   <desc>Sayangnya hujan turun, dan energi Ham-chan lemah, tapi dia bersemangat membicarakan tentang hydrangea. Kemudian Chibimaru-chan mulai berbisik bahwa dia sangat ingin melihat bunga hydrangea. Jadi keluarga Hamchan mengenakan jas hujan mereka dan pergi ke taman bersama. Kelompok tersebut sering kali mendapat masalah, dengan genangan air muncul di depan mereka dan mobil memercikkan air, namun mereka berhasil sampai ke taman. Sementara itu, Muffler-chan, Megane-kun, dan Maido-kun terlambat tiba di ruang bawah tanah, dan sedih saat mengetahui bahwa semua orang keluar di tengah hujan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-34_s1_p152/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270104190000 +0000" stop="20270104230000 +0000" catchup-id="9QBhEQUNBe8Zh9">
+  <title>Ini adalah Kantor Polisi Kameari Koenmae Bangsal Katsushika #9-16 [Video gratis selama 1 minggu]</title>
+  <desc>Ingin mengesankan Ohara, yang menyukai sumo, Ryotsu memenangkan tiket undangan ke kursi boks dalam lotere. Ohara tidak dapat menonton pertandingan di waktu senggangnya karena gangguan dari Ryotsu.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s1_p9/thumb001.png" />
+</programme>
 <programme channel="drama-3" start="20270104190000 +0000" stop="20270104230000 +0000" catchup-id="AkddQ4Bbui8fqZ">
   <title>Masalah Baik Musim 2 Episode 4-7</title>
   <desc>Ibu Davia datang dan mengungkit masalah lama. Carrie dan Marika melakukan kesalahan saat mencoba membantu orang lain. Mariana mengonfrontasi perempuan lain di komite pengaduan saat dia mencoba mencari tahu apa yang harus dilakukan terhadap masalah uji beta aplikasi.</desc>
@@ -41091,6 +40747,11 @@ Sementara itu, semua perhiasan di toko perhiasan dicuri...</desc>
   <title>SpongeBob Musim 6 Episode 6-13</title>
   <desc>&lt;Mari kita hidup di saat ini!&gt; Saat SpongeBob dan Patrick sedang menikmati berenang di laut, seorang pengendara sepeda motor gagah bernama Larry muncul. Terkesan dengan betapa kerennya dia, Patrick memutuskan untuk ``hidup seperti Larry&#x27;&#x27; dan terus menghadapi tantangan nekat. &lt;Hati-hati terhadap sengatan matahari&gt; SpongeBob dan Patrick datang ke pantai lagi. Seorang selebriti bernama Craig, yang terkenal memiliki kulit cokelat terbaik di dunia, juga hadir di sana. Craig mengadakan pesta di akhir pekan, tapi hanya mereka yang berkulit sawo matang yang bisa hadir.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s6_p6/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270104190000 +0000" stop="20270104233000 +0000" catchup-id="9QBhvRZGmDtnWb">
+  <title>Ikkyu-san #86-94 [Video gratis selama 1 minggu]</title>
+  <desc>Tsuyuhime-sama, seorang putri nakal, membenci pengunjung dari Suma dan melarikan diri. Tamunya adalah seorang anak laki-laki dengan nama bagus, Gojo Shinamaro, juga dikenal sebagai Shirakemaro. Ungkapan favorit Shirakemaro adalah semuanya membosankan. Prihatin dengan Nyonya Tsuyuhime yang dikirim ke Suma untuk didisiplinkan, Ikkyu menemui Suma dan langsung menemui Yumimaro Gojo, ayah dari anak tersebut, agar Putri Tsuyuhime kembali ke ibu kota, tapi...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p86/thumb001.png" />
 </programme>
 <programme channel="anime-live3" start="20270104190000 +0000" stop="20270105010000 +0000" catchup-id="9rFftAX1Me7Uo9">
   <title>Cucu Orang Bijaksana #1-12 [video gratis 2 minggu]</title>
@@ -41480,6 +41141,12 @@ Setelah meninggalkan rumah orang tua Kimura, Goro tiba di stasiun. Goro menolak 
   <desc>Dogi dipanggil ke atap sekolah oleh Seung-tae. Setelah menumbangkan orang-orang yang menyerang satu demi satu, Dogi menendang Seung-tae dari atap. Sementara itu, Ketua Baek Sun-mi, yang bertanggung jawab atas para tahanan dari Sung-cheol, punya rencana.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-264_s1_p8/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270104230000 +0000" stop="20270105030000 +0000" catchup-id="9QBhuDARQv6zmD">
+  <title>GTO #8~15 [Video gratis selama 1 minggu]</title>
+  <desc>Onizuka, Murai, Fujiyoshi, dan Kusano akhirnya bermain bowling dengan Juria menyiapkan meja. Namun, di tengah permainan, Juria pergi karena urusan mendesak, dan permainan berlanjut dengan suasana suram.
+Sementara itu, kejahilan Murai menyebabkan jari Onizuka tersangkut di bola. Murai dan teman-temannya meninggalkan arena bowling, meninggalkan Onizuka yang panik. Dalam perjalanan pulang, mereka terlibat dengan Yankees dan mendapati diri mereka dalam keadaan darurat.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p8/thumb001.png" />
+</programme>
 <programme channel="asia-drama-4" start="20270104230000 +0000" stop="20270105030000 +0000" catchup-id="9FgYdCb7SdL9j5">
   <title>Skandal Tokimeki☆Sungkyunkwan Episode 11-13</title>
   <desc>``Shuntodenko&#x27;&#x27;, yang dimulai untuk mencari tahu pelaku sebenarnya, berkembang ke arah yang tidak terduga. Yoon Hee mengungkapkan perasaannya yang sebenarnya kepada Sung Joon dengan rasa terima kasih. Sung Joon kemudian memberitahu Yoon Hee bahwa dia ingin dia berada di sisinya. Sementara itu, Hyo-eun memimpikan malam yang indah bersama Sung-joon, dan Yong-ha memikirkan sesuatu yang menarik sambil menyaksikan mimpinya. Apa rencana keterlaluan Yong-ha?</desc>
@@ -41548,6 +41215,11 @@ https://www.winticket.jp/keirin/odawara/racecard/2027010436/races?index=2</desc>
   <title>K-1 WGP 2015 ~-70kg turnamen kejuaraan pertama~ 7.4 Babak kedua</title>
   <desc>Edisi khusus dari paruh kedua &quot;~-70kg Turnamen Kejuaraan Pertama~&quot; yang diadakan pada tanggal 4 Juli 2015 di Gimnasium Kedua Stadion Nasional Yoyogi di Tokyo.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/154-50_s0_p4/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270104233000 +0000" stop="20270105040000 +0000" catchup-id="9QBibEFKzVsDaf">
+  <title>Oishinbo #113-121 [Video gratis selama 1 minggu]</title>
+  <desc>Fotografer Chikagi tidak tertarik pada fotografi makanan. Ini karena sashimi ikan todak yang merupakan suguhan selama masa kecilnya yang miskin, dan fakta bahwa ibunya, yang memberinya makan, pernah diejek oleh ahli kulinernya. Bersama Kinjo, Shirou mendekati nilai sebenarnya! !</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p113/thumb001.png" />
 </programme>
 <programme channel="drama-2" start="20270104234000 +0000" stop="20270105010000 +0000" catchup-id="8g5XcKKxgNHPm1">
   <title>Unifikasi Jepang 36 [Gratis 1 minggu]</title>
@@ -41940,6 +41612,11 @@ Di sisi lain, ketika Jae-min mengatakan kepadanya bahwa dia tidak akan menikahin
   <desc>Sayangnya hujan turun, dan energi Ham-chan lemah, tapi dia bersemangat membicarakan tentang hydrangea. Kemudian Chibimaru-chan mulai berbisik bahwa dia sangat ingin melihat bunga hydrangea. Jadi keluarga Hamchan mengenakan jas hujan mereka dan pergi ke taman bersama. Kelompok tersebut sering kali mendapat masalah, dengan genangan air muncul di depan mereka dan mobil memercikkan air, namun mereka berhasil sampai ke taman. Sementara itu, Muffler-chan, Megane-kun, dan Maido-kun terlambat tiba di ruang bawah tanah, dan sedih saat mengetahui bahwa semua orang keluar di tengah hujan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/2-34_s1_p152/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270105030000 +0000" stop="20270105070000 +0000" catchup-id="9QBhEi4D9UjtvK">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #9-16 [1 minggu video gratis]</title>
+  <desc>Setelah kehilangan tuan mereka, Pop dan Dai mulai bersiap meninggalkan Pulau Delmurin. Waktu untuk mengucapkan selamat tinggal pada monster yang tinggal bersamamu semakin dekat. Sementara itu, Hadler, yang telah kembali ke markasnya dalam keadaan terluka, menyadari Dai sebagai ancaman dan bertekad untuk menjatuhkannya dengan kekuatan pasukan Raja Iblis yang diberikan kepadanya oleh Raja Iblis Agung Burn.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p9/thumb001.png" />
+</programme>
 <programme channel="drama-5" start="20270105030000 +0000" stop="20270105070000 +0000" catchup-id="8g5Xb6rbhHrkZD">
   <title>CSI: Tim Investigasi Forensik Musim 3 Episode 11-14</title>
   <desc>Disebabkan oleh ritual dan masalah di restoran bintang lima?! Cari tahu tentang hubungan manusia yang rumit!
@@ -42022,6 +41699,11 @@ Disediakan oleh: Mitsubishi UFJ Bank</desc>
   <title>Katekyo Hitman LAHIR KEMBALI! #55-60 [Video gratis selama 1 minggu]</title>
   <desc>Tsuna memotong Gora Mosca menjadi dua dengan satu pukulan. Sekilas, situasinya sepertinya akan segera berakhir. Namun, pada saat itu, rencana Xanxus terungkap, dan Tsuna dan Reborn tercengang dan tidak bisa berkata-kata. Kebenaran yang kejam dan jebakan. Saat kehangatan yang tadinya ada sepertinya menghilang, Tsuna berbicara kepada Xanxus dengan tekad di matanya. &quot;Aku tidak akan membiarkanmu menggantikan generasi ke-9!&quot; Tekad Tsuna dan kemarahan Xanxus... Tempat konflik diputuskan menjadi pertempuran terakhir Cincin Vongola, Pertempuran Cincin Langit, yang diawasi oleh Organisasi Cervello.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/171-8_s2_p55/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270105040000 +0000" stop="20270105071500 +0000" catchup-id="EoYHMVA3ss2RPV">
+  <title>Oishinbo TV Spesial #1-2 [video gratis 1 minggu]</title>
+  <desc>Tema berikutnya dari pertikaian menu utama dan tertinggi telah diputuskan adalah masakan umur panjang. Shiro, Yuuko, dan yang lainnya mengunjungi Okinawa, prefektur umur panjang, untuk mendapatkan tips memasak. Namun, kemanapun dia pergi, dia bertemu dengan Yuzan yang menciptakan menu terbaik. Saat mereka menyantap masakan tradisional Okinawa, faksi Ultimate dan Supreme datang untuk melihat secara langsung iklim Okinawa, temperamen masyarakatnya, dan masalah yang dihadapinya. Akankah Shiro dan teman-temannya dapat memahami inti dari umur panjang Okinawa dan meraih kemenangan?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-33_s0_p1/thumb001.png" />
 </programme>
 <programme channel="hiphop" start="20270105040000 +0000" stop="20270105080000 +0000" catchup-id="9xmejmJicFnNeb">
   <title>[Siaran Ulang] Guru Gaya Bebas: #154~#162</title>
@@ -42307,6 +41989,12 @@ Hari pengambilan gambar asli harus dibatalkan karena cuaca badai, dan untuk bebe
   <desc>Deimon Devil Bats akhirnya memutuskan untuk melaju ke perempat final! Mizumachi, lawan selanjutnya, Kyoshin Poseidon, sangat nyaman. Dia yakin akan kemenangan karena perbedaan tinggi badan yang sangat jauh antara dia dan Deimon Devil Bats. Sena, Monta, Komusubi dan &quot;Deimon Chibies&quot; terkejut dengan kata-kata Mizumachi, tapi Komusubi, yang berada dalam posisi untuk menghadapi Mizumachi secara langsung, menjadi cemas dengan perbedaan fisik yang luar biasa dan keluar dari latihan...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-24_s1_p55/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270105070000 +0000" stop="20270105110000 +0000" catchup-id="9QBhuWkGNkiKzP">
+  <title>GTO #8~15 [Video gratis selama 1 minggu]</title>
+  <desc>Onizuka, Murai, Fujiyoshi, dan Kusano akhirnya bermain bowling dengan Juria menyiapkan meja. Namun, di tengah permainan, Juria pergi karena urusan mendesak, dan permainan berlanjut dengan suasana suram.
+Sementara itu, kejahilan Murai menyebabkan jari Onizuka tersangkut di bola. Murai dan teman-temannya meninggalkan arena bowling, meninggalkan Onizuka yang panik. Dalam perjalanan pulang, mereka terlibat dengan Yankees dan mendapati diri mereka dalam keadaan darurat.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p8/thumb001.png" />
+</programme>
 <programme channel="drama-3" start="20270105070000 +0000" stop="20270105110000 +0000" catchup-id="AkdckTpvXnbZgB">
   <title>Masalah Baik Musim 2 Episode 4-7</title>
   <desc>Ibu Davia datang dan mengungkit masalah lama. Carrie dan Marika melakukan kesalahan saat mencoba membantu orang lain. Mariana mengonfrontasi perempuan lain di komite pengaduan saat dia mencoba mencari tahu apa yang harus dilakukan terhadap masalah uji beta aplikasi.</desc>
@@ -42366,6 +42054,11 @@ Jangan lewatkan momen unik ini, &quot;Waktu Super Nobishiro&quot;!</desc>
   <title>Unifikasi Jepang 2 [Gratis 1 minggu]</title>
   <desc>Himuro (Yasufu Motomiya) bergabung dengan Kyowa-kai dan terus naik pangkat dengan pikirannya yang tenang dan jernih. Tamura (Yoshiyuki Yamaguchi) juga dibebaskan dari penjara, dan Ryuseikai diperkirakan akan menjadi lebih kuat. Pada saat itu, perpecahan internal terjadi di seluruh Kyowakai karena pergantian personel yang tidak biasa, dan Himuro serta teman-temannya juga terjebak dalam pusaran tersebut. Di akhir konflik, para anggotanya, termasuk pemimpin geng Ueda Ueda (Jiro Okazaki), meninggalkan Kyowa-kai, mendirikan organisasi baru di Kyoto yang disebut Shinto-kai, dan menyerang para eksekutif Kyowa-kai! Di sinilah perang habis-habisan antara Kyowa-kai dan Shinto-kai dimulai!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/542-1_s1_p2/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270105071500 +0000" stop="20270105114500 +0000" catchup-id="9QBhFvT4VnXgfh">
+  <title>Oishinbo #113-121 [Video gratis selama 1 minggu]</title>
+  <desc>Fotografer Chikagi tidak tertarik pada fotografi makanan. Ini karena sashimi ikan todak yang merupakan suguhan selama masa kecilnya yang miskin, dan fakta bahwa ibunya, yang memberinya makan, pernah diejek oleh ahli kulinernya. Bersama Kinjo, Shirou mendekati nilai sebenarnya! !</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p113/thumb001.png" />
 </programme>
 <programme channel="shinchan" start="20270105072000 +0000" stop="20270105090500 +0000" catchup-id="8g5WvHqHJqwBsu">
   <title>Film Crayon Shin-chan: Serangan Saku 3 Menit Buri Buri yang Legendaris [Gratis 1 Minggu]</title>
@@ -42832,6 +42525,11 @@ Bisakah kita menjadi lebih dekat satu sama lain sedikit demi sedikit?
 Pada malam istimewa ketika mereka berpikir cinta mereka akan semakin dalam, sebuah &quot;rahasia&quot; tersembunyi terungkap dan mereka menemukan diri mereka di persimpangan jalan yang tak terduga.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/367-17_s2_p5/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270105110000 +0000" stop="20270105150000 +0000" catchup-id="9QBhF1e47KME9V">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #9-16 [1 minggu video gratis]</title>
+  <desc>Setelah kehilangan tuan mereka, Pop dan Dai mulai bersiap meninggalkan Pulau Delmurin. Waktu untuk mengucapkan selamat tinggal pada monster yang tinggal bersamamu semakin dekat. Sementara itu, Hadler, yang telah kembali ke markasnya dalam keadaan terluka, menyadari Dai sebagai ancaman dan bertekad untuk menjatuhkannya dengan kekuatan pasukan Raja Iblis yang diberikan kepadanya oleh Raja Iblis Agung Burn.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p9/thumb001.png" />
+</programme>
 <programme channel="drama-5" start="20270105110000 +0000" stop="20270105150000 +0000" catchup-id="8g5XbQSSf8U5nP">
   <title>CSI: Tim Investigasi Forensik Musim 3 Episode 11-14</title>
   <desc>Disebabkan oleh ritual dan masalah di restoran bintang lima?! Cari tahu tentang hubungan manusia yang rumit!
@@ -42926,6 +42624,11 @@ https://www.winticket.jp/keirin/kurume/racecard/2027010583/races?index=1</desc>
   <title>Baek Dong Soo Episode 1 [Rekomendasi Hari Ini! ]</title>
   <desc>Waktunya adalah abad ke-18. Dinasti Joseon diperintah oleh raja ke-21, Raja Yeongjo. Pangeran Samu, putra Raja Yeongjo, menolak menyerah pada kekuatan Dinasti Qing yang semakin besar dan menebas monumen batu kaisar Qing dalam upaya untuk mendapatkan kembali kekuasaan Dinasti Joseon. Aliran lama mengutuk putra mahkota karena pengkhianatan terhadap Dinasti Qing, tetapi Baek Sagwen, pengikut setia putra mahkota, menggantikannya dan dieksekusi dengan cara dipenggal. Kim Kwang-taek, seorang ahli pedang yang memiliki ikatan persaudaraan dengannya, bergegas membantu, tapi Sa-gyen mempercayakan anaknya yang belum lahir kepada Kwang-taek dan dieksekusi. Istri Sagyeon, yang berhasil melarikan diri bersama Gwangtaek, melahirkan seorang putra dan menamainya Baek Dongsu. Namun, karena kelelahan, putra mereka Dong-soo lahir dengan anggota badan yang bengkok.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-75_s1_p1/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270105114500 +0000" stop="20270105150000 +0000" catchup-id="EoYHNQYS4Eap8w">
+  <title>Oishinbo TV Spesial #1-2 [video gratis 1 minggu]</title>
+  <desc>Tema berikutnya dari pertikaian menu utama dan tertinggi telah diputuskan adalah masakan umur panjang. Shiro, Yuuko, dan yang lainnya mengunjungi Okinawa, prefektur umur panjang, untuk mendapatkan tips memasak. Namun, kemanapun dia pergi, dia bertemu dengan Yuzan yang menciptakan menu terbaik. Saat mereka menyantap masakan tradisional Okinawa, faksi Ultimate dan Supreme datang untuk melihat secara langsung iklim Okinawa, temperamen masyarakatnya, dan masalah yang dihadapinya. Akankah Shiro dan teman-temannya dapat memahami inti dari umur panjang Okinawa dan meraih kemenangan?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-33_s0_p1/thumb001.png" />
 </programme>
 <programme channel="abema-anime" start="20270105120000 +0000" stop="20270105123000 +0000" catchup-id="9xmemaZC7VC8qm">
   <title>Sampai pesulap pemberi tugas menyadari bahwa dialah yang terkuat #1 - Siaran terlewatkan</title>
@@ -43310,6 +43013,16 @@ Chidori MC “Waktunya Kesempatan”! Ini adalah program yang menjawab pertanyaa
 
 Chidori MC “Waktunya Kesempatan”! Ini adalah program yang menjawab pertanyaan-pertanyaan unik yang akrab bagi orang-orang di sekitar kita, di mana para komedian muda yang kita minati saling berhadapan, dan di mana kita menemukan bintang-bintang baru yang akan aktif di masa depan! Sudah waktunya bagi Chidori, orang-orang yang tampil di program ini, dan orang-orang yang menonton program ini untuk memanfaatkan peluang mereka!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-979_s1_p379/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270105150000 +0000" stop="20270105190000 +0000" catchup-id="9QBhvj97j4W7jm">
+  <title>Ikkyu-san #87-94 [Video gratis selama 1 minggu]</title>
+  <desc>Saat mencuci lobak, Tuan Shuenen tidak mematuhi perintah pendeta dan memegang sehelai daun lobak dengan kasar. Karena itu, semua orang divonis puasa. Kikyo-san mencoba merepotkan Ikkyu-san dan teman-temannya dengan melemparkan koin ke sungai dan memaksa mereka mengambilnya. Kali ini, pendeta mencoba membantunya menemukan Ichimonsen dengan memberinya obor. Apa pendapat pendeta?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p87/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270105150000 +0000" stop="20270105190000 +0000" catchup-id="9QBhupL7LbKfDZ">
+  <title>Ini adalah Kantor Polisi Kameari Koenmae Bangsal Katsushika #9-16 [Video gratis selama 1 minggu]</title>
+  <desc>Ingin mengesankan Ohara, yang menyukai sumo, Ryotsu memenangkan tiket undangan ke kursi boks dalam lotere. Ohara tidak dapat menonton pertandingan di waktu senggangnya karena gangguan dari Ryotsu.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s1_p9/thumb001.png" />
 </programme>
 <programme channel="drama-5" start="20270105150000 +0000" stop="20270105190000 +0000" catchup-id="8g5WvuLEPh6ywV">
   <title>CSI: Tim Investigasi Forensik Musim 3 Episode 11-14</title>
@@ -43747,6 +43460,16 @@ Mengunjungi kolam pemancingan di pinggiran ibu kota, Bangkok, bisa dinikmati dal
   <desc>-</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-9_s5000_p14/thumb001.png" />
 </programme>
+<programme channel="80s-anime-1" start="20270105190000 +0000" stop="20270105230000 +0000" catchup-id="9QBhGE2uTd91ts">
+  <title>Ikkyu-san #95-102 [Video gratis selama 1 minggu]</title>
+  <desc>Tuan Ikkyu datang menemui Shogun. Saya dihentikan oleh shogun dan akhirnya melanggar janji saya dengan pendeta. Dengan kembali ke Kuil Ankoku-ji menggunakan pisau, dia akhirnya menimbulkan kemarahan pendeta. Tuan Ikkyu bersumpah bahwa dia tidak akan pernah menanyakan keluarga shogun lagi, tapi di hari ulang tahun shogun, dia diundang...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p95/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270105190000 +0000" stop="20270105230000 +0000" catchup-id="9QBhFKDu59xZNf">
+  <title>Ini Kantor Polisi Kameari Koenmae Bangsal Katsushika #17-24 [Video gratis selama 1 minggu]</title>
+  <desc>Ryotsu dan teman-temannya mencoba atletik dengan harapan memenangkan hadiah. Di sana, kami menjadi kecoak dan berlari melewati dapur besar.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s1_p17/thumb001.png" />
+</programme>
 <programme channel="abema-anime" start="20270105190000 +0000" stop="20270105230000 +0000" catchup-id="9HnM92AwHhqoVq">
   <title>Mushoku Tensei ~Jika kamu pergi ke dunia lain, kamu akan menjadi serius~ #13~20 [1 minggu video gratis]</title>
   <desc>Roxy sedang mencari Rudeus dan teman-temannya yang hilang. Roxy datang ke Wenport bersama Elinalise dan Talhand, kenalan ayah Paul, dan saat mencari petunjuk, dia mendengar rumor tentang Jalan Buntu yang terkenal itu. Sementara itu, Rudeus dan teman-temannya membuat kesepakatan dengan Gallus, sebuah organisasi penyelundup, dan melakukan perjalanan ke benua Milis dengan syarat mereka membebaskan para budak di tempat persembunyian mereka, tapi...</desc>
@@ -44119,6 +43842,12 @@ Goro dengan cepat meninggalkan Takahara dan menuju ke ruang makan. Goro mencari 
   <desc>Meskipun Jang-geum berhasil lulus pemeriksaan medis, dia dengan cepat menerima penolakan dari Profesor Shin. Meskipun Jang-geum menunjukkan pengetahuan yang luar biasa di antara para peserta pelatihan di kelas, Profesor Shin memberikan penilaian kasar bahwa Jang-geum tidak memiliki karakter dasar sebagai seorang dokter medis. Sementara itu, Profesor Lee menyuruh semua peserta pelatihan untuk menghadiri jamuan makan di hari pelatihan mereka dimulai.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-17_s1_p33/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270105230000 +0000" stop="20270106030000 +0000" catchup-id="9QBhv7uxJRvzSj">
+  <title>GTO #16〜23【無料ビデオ1週間】</title>
+  <desc>Onizuka menyesali bahwa dia menginginkan seorang kekasih, tetapi seorang wanita cantik yang menyebut dirinya ``Kanzaki Urumi&#x27;&#x27; muncul di hadapannya. Keduanya mampir ke binatu untuk mengeringkan pakaian mereka yang basah kuyup, namun Onizuka tertipu tanpa menyadarinya dan dituduh melakukan pelecehan.
+Keesokan harinya, Reimi muncul lagi di depan Onizuka, yang suasana hatinya sedang buruk saat mengajar kelas. Meskipun Reimi tidak bersekolah, dia adalah siswa di kelas 3 dan 4, dan merupakan anak paling berbakat sejak sekolah dimulai, dengan IQ lebih dari 200.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p16/thumb001.png" />
+</programme>
 <programme channel="asia-drama-4" start="20270105230000 +0000" stop="20270106030000 +0000" catchup-id="9xmehwvZu6qaoZ">
   <title>Skandal Tokimeki☆Sungkyunkwan Episode 14-16</title>
   <desc>Sebuah insiden meresahkan terjadi pada Yoon-hee dan Jae-shin. Setelah kejadian tadi malam, keduanya terlibat dalam skandal sodomi. Yoon-hee mengira Sung-joon-lah yang menyebarkan rumor ini. Sung Joon, sebaliknya, memiliki pikiran dan hati yang rumit. Tatapan menyakitkan para siswa Konfusianisme terhadap Yoon-hee dan Jae-shin membuat Yoon-hee semakin terpojok. In-soo mengetahui rumor tersebut dan mengatakan dia akan mengadakan pertemuan...</desc>
@@ -44145,6 +43874,11 @@ Seorang wanita muda memotong pergelangan tangannya di kamar apartemennya.</desc>
   <title>HARI SAKAMOTO #12〜22</title>
   <desc>Sakamoto dan teman-temannya mendengar dari Wu-Tang bahwa ✕ (Slar) telah mengungkap terpidana mati terburuk dan sedang melakukan pembunuhan besar-besaran baru. Dalam persiapan untuk konfrontasi langsung dengan terpidana mati, dia pertama kali mengumpulkan informasi tentang musuh. Sementara itu, perintah telah diberikan kepada ORDER untuk menghilangkan semua terpidana mati, dan anggota utama telah memulai misi mereka. Sementara itu, tangan-tangan jahat para terpidana mati yang saling bersaing membunuh para pembunuh semakin mendekati Shin dan Lu yang sedang berbelanja!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/172-61_s1_p12/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270105230000 +0000" stop="20270106070000 +0000" catchup-id="9QBhw2ixgu7Sxw">
+  <title>Oishinbo #1-16 [Video gratis selama 1 minggu]</title>
+  <desc>Pekerjaan pertama Yuko Kurita setelah bergabung dengan perusahaan impiannya, Tozai Shimbun, adalah menciptakan ``menu utama&#x27;&#x27;, sebuah pekerjaan besar yang akan mempertaruhkan nasib perusahaan. Orang yang berpasangan dengan mereka adalah Shiro Yamaoka, karyawan senior paling malas di perusahaan, dan mereka memiliki masa depan yang sulit di depan mereka.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p1/thumb001.png" />
 </programme>
 <programme channel="family-anime-1" start="20270105230000 +0000" stop="20270106070000 +0000" catchup-id="9xmeh2vecwfWm5">
   <title>Inuyasha #129-144 [1 minggu video gratis]</title>
@@ -44558,6 +44292,11 @@ Siaran langsung setiap hari kerja mulai pukul 12:00 siang di studio Shibuya UDAG
   <desc>&lt;Toko saingan sedang berkembang!?&gt; Patrick menciptakan slogan yang menarik untuk Bait Bucket Inn. Tidak peduli seberapa buruk produk Bait Bucket-tei, berkat slogan itu, tokonya berkembang pesat! Plankton, seorang pemuda, mempekerjakan Patrick sebagai manajer periklanan, tapi... &lt;Hadiah Ulang Tahun Pernikahan&gt; Karen menyiapkan resep rahasia Carni Burger sebagai hadiah untuk Plankton di ulang tahun pernikahan mereka. Plankton marah pada Plankton karena tidak menyiapkan hadiah apa pun untuknya, dan mengatakan bahwa dia tidak akan memberinya resep sampai dia memberinya sesuatu.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s6_p22/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270106030000 +0000" stop="20270106070000 +0000" catchup-id="9QBhFcok2zZtbq">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #17-24 [1 minggu video gratis]</title>
+  <desc>Pop yang pengecut mengumpulkan keberaniannya dan menghadapi Crocodine untuk menyelamatkan Dai dari kesulitannya. Mantra kartu truf diblokir dan Pop tak berdaya diinjak-injak oleh Crocodine, tapi saat dia compang-camping, dia mengaktifkan mantra untuk menyelamatkan Dai dan mencapai pembalikan ajaib.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p17/thumb001.png" />
+</programme>
 <programme channel="drama-5" start="20270106030000 +0000" stop="20270106070000 +0000" catchup-id="8g5Xc1c8aogkEj">
   <title>CSI: Tim Investigasi Forensik Musim 3 Episode 15-18</title>
   <desc>Cinta yang beredar di dunia malam - Selamatkan mobil yang tenggelam!
@@ -44915,6 +44654,17 @@ Susun permainan umpan Anda dengan fokus pada ikan flounder, flatfish, dan bahkan
   <title>Eyeshield 21 #61-66 [Video gratis selama 1 minggu]</title>
   <desc>Deimon Devil Bats akhirnya berhasil melakukan comeback dan memimpin untuk pertama kalinya di pertandingan ini. Momentum comebacknya membuat pertandingan seolah-olah akan menemui jalan buntu, namun Kyoshin juga menunjukkan kegigihannya dan permainan pun menemui jalan buntu. Di antara kedua tim dalam pertandingan yang menegangkan, Kyoshin Mizumachi paling menunjukkan semangat juangnya. Ia memiliki masa lalu di mana ia dikhianati oleh teman-temannya saat bercita-cita menjadi juara renang nasional. Karena itulah ia mempunyai keinginan yang kuat untuk terus meraih kemenangan bersama teman-temannya yang serius mengincar Christmas Bowl...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-24_s1_p61/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270106070000 +0000" stop="20270106110000 +0000" catchup-id="9QBibqR1vB5t31">
+  <title>Ikkyu-san #95-102 [Video gratis selama 1 minggu]</title>
+  <desc>Tuan Ikkyu datang menemui Shogun. Saya dihentikan oleh shogun dan akhirnya melanggar janji saya dengan pendeta. Dengan kembali ke Kuil Ankoku-ji menggunakan pisau, dia akhirnya menimbulkan kemarahan pendeta. Tuan Ikkyu bersumpah bahwa dia tidak akan pernah menanyakan keluarga shogun lagi, tapi di hari ulang tahun shogun, dia diundang...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p95/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270106070000 +0000" stop="20270106110000 +0000" catchup-id="9QBhvRVoGGYKfu">
+  <title>GTO #16〜23【無料ビデオ1週間】</title>
+  <desc>Onizuka menyesali bahwa dia menginginkan seorang kekasih, tetapi seorang wanita cantik yang menyebut dirinya ``Kanzaki Urumi&#x27;&#x27; muncul di hadapannya. Keduanya mampir ke binatu untuk mengeringkan pakaian mereka yang basah kuyup, namun Onizuka tertipu tanpa menyadarinya dan dituduh melakukan pelecehan.
+Keesokan harinya, Reimi muncul lagi di depan Onizuka, yang suasana hatinya sedang buruk saat mengajar kelas. Meskipun Reimi tidak bersekolah, dia adalah siswa di kelas 3 dan 4, dan merupakan anak paling berbakat sejak sekolah dimulai, dengan IQ lebih dari 200.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p16/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20270106070000 +0000" stop="20270106110000 +0000" catchup-id="AkddSUrMcR1Kew">
   <title>Masalah Baik Musim 2 Episode 8-11</title>
@@ -45356,6 +45106,11 @@ Kunjungi kolam pemancingan paling terkenal di Thailand, kolam besar yang dikelil
   <desc>Joon-mo menelepon Yul dan memintanya untuk tidak mendekati Na-ra jika dia tidak menyukainya. Na-ra memutuskan untuk mengambil ceramah khusus dari penulis skenario Kang Soo-hyun, namun terkejut ketika ibunya, aktris Doo-shim, sangat menentangnya. Sementara itu, Yul mendapat gagasan bahwa waktu saat suara hati Nala terdengar mungkin terkait dengan air, listrik statis, dan petir, dan memulai berbagai eksperimen.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/213-37_s1_p4/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270106110000 +0000" stop="20270106150000 +0000" catchup-id="9QBhFvPazqBDq1">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #17-24 [1 minggu video gratis]</title>
+  <desc>Pop yang pengecut mengumpulkan keberaniannya dan menghadapi Crocodine untuk menyelamatkan Dai dari kesulitannya. Mantra kartu truf diblokir dan Pop tak berdaya diinjak-injak oleh Crocodine, tapi saat dia compang-camping, dia mengaktifkan mantra untuk menyelamatkan Dai dan mencapai pembalikan ajaib.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p17/thumb001.png" />
+</programme>
 <programme channel="drama-5" start="20270106110000 +0000" stop="20270106150000 +0000" catchup-id="8g5WwWVvKNKePq">
   <title>CSI: Tim Investigasi Forensik Musim 3 Episode 15-18</title>
   <desc>Cinta yang beredar di dunia malam - Selamatkan mobil yang tenggelam!
@@ -45373,6 +45128,11 @@ Sementara itu, ada panggilan telepon yang meminta bantuan...</desc>
   <desc>Toru, yang menyebut dirinya sebagai pelayan terhebat, dipenuhi dengan persaingan dan menyerang kafe pelayan baru yang akan segera dibuka. Namun, ketika Thor kembali, dia berkata, ``Saya harus bekerja untuk sesuatu.&#x27;&#x27;
 Suatu hari, saat dia menjalani kehidupan sehari-harinya yang tidak berubah, dia mengetahui dari berita bahwa gunung tempat dia dan Kobayashi bertemu telah dihancurkan oleh seseorang.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/248-8_s2_p1/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270106110000 +0000" stop="20270106190000 +0000" catchup-id="9QBhGXckRTkM83">
+  <title>Oishinbo #1-16 [Video gratis selama 1 minggu]</title>
+  <desc>Pekerjaan pertama Yuko Kurita setelah bergabung dengan perusahaan impiannya, Tozai Shimbun, adalah menciptakan ``menu utama&#x27;&#x27;, sebuah pekerjaan besar yang akan mempertaruhkan nasib perusahaan. Orang yang berpasangan dengan mereka adalah Shiro Yamaoka, karyawan senior paling malas di perusahaan, dan mereka memiliki masa depan yang sulit di depan mereka.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p1/thumb001.png" />
 </programme>
 <programme channel="atashinchi" start="20270106110000 +0000" stop="20270106190000 +0000" catchup-id="8g5WzF97VVJUbR">
   <title>Atashinchi #338-389 [Video gratis selama 1 minggu]</title>
@@ -45893,6 +45653,11 @@ Namun, pada hari pengambilan gambar, suhunya mencapai 18 derajat. Cuacanya hanga
 Pemain “Babak Penyisihan 10”: Hiroto Tsuchida x Kiyoshi Niitsu x Yudai Maehara x Shigekazu Moriyama</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/726-2_s8_p10/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270106150000 +0000" stop="20270106190000 +0000" catchup-id="9QBhvj5eE79eu5">
+  <title>Ini Kantor Polisi Kameari Koenmae Bangsal Katsushika #17-24 [Video gratis selama 1 minggu]</title>
+  <desc>Ryotsu dan teman-temannya mencoba atletik dengan harapan memenangkan hadiah. Di sana, kami menjadi kecoak dan berlari melewati dapur besar.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s1_p17/thumb001.png" />
+</programme>
 <programme channel="drama-5" start="20270106150000 +0000" stop="20270106190000 +0000" catchup-id="8g5XcKByYeJ5Tu">
   <title>CSI: Tim Investigasi Forensik Musim 3 Episode 15-18</title>
   <desc>Cinta yang beredar di dunia malam - Selamatkan mobil yang tenggelam!
@@ -46293,6 +46058,16 @@ Lomba memancing bersama mantan teman joki. Anda harus melihat dedikasinya untuk 
   <title>BERITA ABEMA Periksa berita terbaru sebelum keluar</title>
   <desc>Menyampaikan berita terbaru setiap jam. Berita hiburan penuh dengan informasi hiburan hangat dan informasi tren terkini di internet. Periksa dengan mudah di pagi hari saat Anda bangun pagi, sebelum berangkat kerja atau sekolah!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p367/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270106190000 +0000" stop="20270106230000 +0000" catchup-id="9QBhwLJoejinC7">
+  <title>Ikkyu-san #103-110 [Video gratis selama 1 minggu]</title>
+  <desc>Nisuke yang sedang mabuk mengambil dompet berisi uang dalam jumlah besar. Jinsuke tidak berniat mengirimkan barang tersebut, dan mengatakan bahwa istri dan putranya akan menjadi pencuri jika keadaan terus berlanjut, jadi dia berkonsultasi dengan Tsubono-sama di Iyo. Atas permintaan ibunya, Ikkyu memutuskan untuk menggunakan kebijaksanaannya. Apa “cara menggunakan uang dari dompet tanpa ketahuan” yang saya ajarkan pada Jinsuke? ?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p103/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270106190000 +0000" stop="20270106230000 +0000" catchup-id="9QBhGDyRxfnZ4B">
+  <title>Ini adalah Kantor Polisi Kameari Koenmae Bangsal Katsushika #25-32 [Video gratis selama 1 minggu]</title>
+  <desc>Honda dan Ryotsu diskors karena penegakan hukum yang berlebihan. Saat itu, dua penipu muncul dan mengamuk.</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/203-2_s1_p25/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20270106190000 +0000" stop="20270106230000 +0000" catchup-id="AkdcnHKzJpFZ3D">
   <title>Masalah Baik Musim 2 Episode 12-15</title>
@@ -46705,6 +46480,12 @@ Dikatakan bahwa begitu seseorang berubah menjadi binatang, mereka kehilangan ing
   <desc>Setelah keguguran, ratu tidak menunjukkan tanda-tanda kesembuhan. Obat yang diresepkan oleh Yeo-rui, seorang dokter yang sangat dihormati karena bakatnya dalam mendiagnosis denyut nadi, tidak efektif, dan Shin-bi, yang bingung, mengaku kepada Shin Ik-pil bahwa diagnosis denyut nadi Jang-geum berbeda dengan penilaian Yeo-rui. Kemudian, Yeolui dan Jang Geum memutuskan untuk memeriksa denyut nadi ratu lagi...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-17_s1_p36/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270106230000 +0000" stop="20270107030000 +0000" catchup-id="9QBhw2fVBwkz8F">
+  <title>GTO #24〜31【無料ビデオ1週間】</title>
+  <desc>Hiroshi Uchiyamada, 51 tahun. Wakil kepala sekolah Sekolah Seirin Gakuen yang bergengsi. Dia bekerja sebagai manajer menengah dan berada di bawah banyak tekanan. Rumah Iruma seharusnya menjadi satu-satunya tempat di mana dia bisa merasa damai...tapi baru-baru ini, Onizuka mulai keluar masuk rumah itu sebagai guru untuk putrinya Yoshiko.
+Suatu hari, Profesor Sannomaru kebetulan membawa foto adegan kencan yang dibantu Onizuka di kawasan hotel Shibuya. Namun, siapa orang itu...?!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p24/thumb001.png" />
+</programme>
 <programme channel="asia-drama-4" start="20270106230000 +0000" stop="20270107030000 +0000" catchup-id="9xmfPfNA1te1Z9">
   <title>Skandal Tokimeki☆Sungkyunkwan Episode 17-19</title>
   <desc>Empat orang menerima misi rahasia dari Jeongjo. Idenya adalah untuk menciptakan Korea baru. Jae-shin dan Yong-ha mengungkap rahasia insiden yang terjadi 10 tahun lalu, dan Sung-joon dan Yoon-hee mengungkap misteri misi rahasia tersebut. Dalam prosesnya, Sung Joon dan Yoon Hee mengonfirmasi perasaan mereka satu sama lain. Uni bilang dia bahagia saat ini. Saat Sung Joon mendengar ini, apa yang dia katakan?</desc>
@@ -46721,6 +46502,11 @@ Sementara itu, ada panggilan telepon yang meminta bantuan...</desc>
   <title>Cara Menghindari Pembunuhan Musim 3 Episode 7-12</title>
   <desc>Tiga anak dituduh meracuni ibu mereka Edith. Sikap memberontak murid-muridnya memberi Annalise petunjuk penting saat dia melakukan pembelaan. Sementara itu, Wes diinterogasi oleh Departemen Kepolisian Kota New York dan berbohong, dengan mengatakan, ``Saya melihat putra saya Charles di lokasi pembunuhan Wallace Mahoney.&#x27;&#x27; Jika Charles punya alibi, dia akan mendapat masalah... Dua minggu kemudian, Laurel berada di rumah sakit dan mencoba menyampaikan sesuatu kepada mahasiswa kedokteran yang merawatnya.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1166_s3_p7/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270106230000 +0000" stop="20270107070000 +0000" catchup-id="9QBhGqCbPJMgMD">
+  <title>Oishinbo #17-32 [1 minggu video gratis]</title>
+  <desc>Motomura, yang merawatnya saat dia masih muda, kembali ke kampung halamannya. Saat Shiro ditanya oleh Toto tentang apa yang harus dimasak untuk pesta perpisahan, dia memberikan tiram segar, tapi dia tidak punya waktu. Secara kebetulan, dia meminta geng pengendara motor yang dia temui untuk membawanya ke Semenanjung Shima, tapi...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p17/thumb001.png" />
 </programme>
 <programme channel="onepiece" start="20270106230000 +0000" stop="20270107070000 +0000" catchup-id="AFJf4wkp3MSNe3">
   <title>One Piece Dressrosa #686-701</title>
@@ -47102,6 +46888,11 @@ Siaran langsung setiap hari kerja mulai pukul 12:00 siang di studio Shibuya UDAG
   <desc>Jae-min meminta In-wook untuk tidak main-main dengan Soo-jung karena kasihan dan dipukuli. Ibu Yeon-joo juga bertanya padanya apakah dia akan menikah. Kemudian, dia menangis sendirian di apartemen tempat Soo-jung pergi. Sementara itu, In-wook merawat Soo-jung, yang jatuh sakit dan terbaring di tempat tidur, tapi Jae-min datang dan mereka bertengkar. Soo-jung merasa sedih saat In-wook memanggilnya ``wanita malang.&#x27;&#x27;
 Keesokan harinya, Soo-jung pergi ke galeri dan bertanya pada Yeon-ju apakah mereka boleh menikah. Dan malam itu, dia mengundang Jaemin...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-160_s1_p16/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270107030000 +0000" stop="20270107070000 +0000" catchup-id="9QBhGXZGvWPtHM">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #25-32 [1 minggu video gratis]</title>
+  <desc>Hyunckel terluka parah oleh teknik gabungan Dai dan Pop, tapi dia menahan kekuatannya dan berdiri, menghalangi gerakan Dai dan melepaskan Bloody Scride yang mematikan. Segera setelah itu, Bu muncul di arena. Dengan wasiat yang ditinggalkan oleh ayah angkat Hyunkel, Bartos...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p25/thumb001.png" />
 </programme>
 <programme channel="drama-5" start="20270107030000 +0000" stop="20270107070000 +0000" catchup-id="8g5Wwp5mHCvyd1">
   <title>CSI: Tim Investigasi Forensik Musim 3 Episode 19-22</title>
@@ -47489,6 +47280,17 @@ Target kali ini adalah GT, puncak dari permainan memancing. Ikan impian yang ing
 Benar sekali, itu adalah &quot;rencana untuk mengubah manusia menjadi hewan&quot; yang diam-diam dilakukan oleh organisasi lingkungan radikal &quot;Skubbe&quot;...!
 Dikatakan bahwa begitu seseorang berubah menjadi binatang, mereka kehilangan ingatannya sebagai manusia. Akankah Shinnosuke bisa mengembalikan Hiroshi dan Misae ke wujud aslinya? Dan mampukah dia menghancurkan ambisi cabulnya? ? Raungan Shinnosuke kini bergema di seluruh dunia! !</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-55_s0_p17/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270107070000 +0000" stop="20270107110000 +0000" catchup-id="9QBhwdtecaL7RH">
+  <title>Ikkyu-san #103-110 [Video gratis selama 1 minggu]</title>
+  <desc>Nisuke yang sedang mabuk mengambil dompet berisi uang dalam jumlah besar. Jinsuke tidak berniat mengirimkan barang tersebut, dan mengatakan bahwa istri dan putranya akan menjadi pencuri jika keadaan terus berlanjut, jadi dia berkonsultasi dengan Tsubono-sama di Iyo. Atas permintaan ibunya, Ikkyu memutuskan untuk menggunakan kebijaksanaannya. Apa “cara menggunakan uang dari dompet tanpa ketahuan” yang saya ajarkan pada Jinsuke? ?</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-80_s1_p103/thumb001.png" />
+</programme>
+<programme channel="90s-anime-1" start="20270107070000 +0000" stop="20270107110000 +0000" catchup-id="9QBhwLFL9nNKMR">
+  <title>GTO #24〜31【無料ビデオ1週間】</title>
+  <desc>Hiroshi Uchiyamada, 51 tahun. Wakil kepala sekolah Sekolah Seirin Gakuen yang bergengsi. Dia bekerja sebagai manajer menengah dan berada di bawah banyak tekanan. Rumah Iruma seharusnya menjadi satu-satunya tempat di mana dia bisa merasa damai...tapi baru-baru ini, Onizuka mulai keluar masuk rumah itu sebagai guru untuk putrinya Yoshiko.
+Suatu hari, Profesor Sannomaru kebetulan membawa foto adegan kencan yang dibantu Onizuka di kawasan hotel Shibuya. Namun, siapa orang itu...?!</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-186_s1_p24/thumb001.png" />
 </programme>
 <programme channel="drama-3" start="20270107070000 +0000" stop="20270107110000 +0000" catchup-id="AkdciLkWg6Qjcb">
   <title>Masalah Baik Musim 2 Episode 12-15</title>
@@ -47892,6 +47694,11 @@ Akame dikatakan sebagai hantu. Saya ingin melakukan pendekatan ini dari gaya per
   <desc>Joong Ki mendengar nama Yoona disebut-sebut sebagai calon penerus Taejin Pacific Group. Joong-ki, orang kepercayaan Chang-shan namun tidak puas dengan situasi saat ini, bersumpah akan menggunakan Yoon-ha untuk naik ke puncak. Ketika kakak laki-laki Ji-yi, Yoo Min-soo mengetahui bahwa dia berkencan dengan pegawai paruh waktu, dia memanggil Ji-yi ke kantornya dan membebani Ji-yi. Ketika Chang-soo mendengar ini, dia menjadi marah dan pergi menemui saudaranya, tapi di sana dia mengetahui untuk pertama kalinya bahwa Jun-ki dan Yoon-ah berkencan, dan dia terkejut dan terguncang.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-122_s1_p6/thumb001.png" />
 </programme>
+<programme channel="90s-anime-1" start="20270107110000 +0000" stop="20270107150000 +0000" catchup-id="9QBic8wPP4LkRV">
+  <title>Dragon Quest: The Great Adventure of Dai (1991) #25-32 [1 minggu video gratis]</title>
+  <desc>Hyunckel terluka parah oleh teknik gabungan Dai dan Pop, tapi dia menahan kekuatannya dan berdiri, menghalangi gerakan Dai dan melepaskan Bloody Scride yang mematikan. Segera setelah itu, Bu muncul di arena. Dengan wasiat yang ditinggalkan oleh ayah angkat Hyunkel, Bartos...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/5-23_s1_p25/thumb001.png" />
+</programme>
 <programme channel="drama-5" start="20270107110000 +0000" stop="20270107150000 +0000" catchup-id="8g5Wx7fcF3YJrB">
   <title>CSI: Tim Investigasi Forensik Musim 3 Episode 19-22</title>
   <desc>Ponsel yang berdering, lubang tembakan yang tak terhitung jumlahnya, dan selongsong peluru menambah kesan tidak wajar!
@@ -47913,6 +47720,11 @@ Sementara itu, mayat seorang pemuda yang tertembak ditemukan di sebuah gudang...
   <title>Kekuatan magis orang suci itu mahakuasa #1-12 [video gratis 2 minggu]</title>
   <desc>Sei Takanashi adalah pekerja kantoran berusia 20-an yang sedikit gila kerja. Suatu malam, ketika dia kembali ke rumah setelah bekerja lembur, dia tiba-tiba diselimuti cahaya dan dipanggil ke istana kerajaan di dunia lain sebagai ``orang suci.&#x27;&#x27; Namun, pangeran yang muncul tergila-gila dengan gadis lain yang juga dipanggil, dan Sei ditinggalkan sendirian dengan banyak waktu luang. Saat itu, Jude, seorang pemuda yang saya temui di halaman istana kerajaan, membimbing saya ke Balai Penelitian Tanaman Obat. Sei, yang selalu menyukai tanaman dan tertarik pada lembaga penelitian, akhirnya bekerja di sana sebagai peneliti, namun akhirnya menunjukkan kemampuan tak terduga dengan membuat ramuan menggunakan tanaman obat dan sihir...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-167_s1_p1/thumb001.png" />
+</programme>
+<programme channel="80s-anime-1" start="20270107110000 +0000" stop="20270107190000 +0000" catchup-id="9QBicSahqrJYVM">
+  <title>Oishinbo #17-32 [1 minggu video gratis]</title>
+  <desc>Motomura, yang merawatnya saat dia masih muda, kembali ke kampung halamannya. Saat Shiro ditanya oleh Toto tentang apa yang harus dimasak untuk pesta perpisahan, dia memberikan tiram segar, tapi dia tidak punya waktu. Secara kebetulan, dia meminta geng pengendara motor yang dia temui untuk membawanya ke Semenanjung Shima, tapi...</desc>
+  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/35-5_s0_p17/thumb001.png" />
 </programme>
 <programme channel="atashinchi" start="20270107110000 +0000" stop="20270107190000 +0000" catchup-id="8g5Wvuibb9MsYK">
   <title>Atashinchi #390-441 [Video gratis selama 1 minggu]</title>
