@@ -88,10 +88,6 @@
   <display-name>BOATRACEチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/boatrace/logo.png" />
 </channel>
-<channel id="bungosd">
-  <display-name>文豪ストレイドッグスチャンネル</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/bungosd/logo.png" />
-</channel>
 <channel id="chibimaruko">
   <display-name>ちびまる子ちゃんチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/chibimaruko/logo.png" />
@@ -8194,11 +8190,6 @@ Seorang pria yang sedang jogging di taman diserang dan dibunuh oleh seekor binat
   <desc>&lt;Kehidupan Kerinduan&gt; Plankton menukar nyawanya dengan Tuan Krabs menggunakan &quot;perangkat penukaran nyawa&quot; yang dia rancang. Momen ketika dia akhirnya mendapatkan resep rahasia Carniburger! Tapi dia diinterupsi satu demi satu oleh SpongeBob dan Squidward. &lt;Penjaga pantai yang melindungi kehidupan&gt; Larry si lobster penjaga pantai bertemu SpongeBob di pantai dan salah paham bahwa SpongeBob juga penjaga pantai. Dia meminta SpongeBob melakukan beberapa pekerjaan dan keluar bermain.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s3_p1/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261227230000 +0000" stop="20261228050000 +0000" catchup-id="9LvhXXuZ36JexX">
-  <title>Bungo Stray Dogs Musim 3 #26-37 [Ulang Tahun ke-10 Anime TV]</title>
-  <desc>Mori Ogai, bos Mafia Pelabuhan, mendengar rumor bahwa ``orang tertentu&#x27;&#x27; telah muncul di Suribachi-gai dekat Konsesi Yokohama, dan memerintahkan seorang anak laki-laki berusia 15 tahun, Osamu Dazai, untuk mencari tahu kebenarannya. Namun, saat Dazai terus menyelidiki, dia diserang oleh Chuuya Nakahara, pemimpin salah satu organisasi saingannya, Hitsuji. ``Apakah kamu ingin aku memberitahumu tentang ``Arahabaki&#x27;&#x27; yang telah kamu teliti?&#x27;&#x27; kata Chuuya, menggunakan nama yang asing. Namun, keduanya terjebak dalam ledakan mendadak... Pada saat itu, apa yang dilihat Dazai adalah sosok ``bos sebelumnya&#x27;&#x27; yang berdiri di belakang api hitam.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
-</programme>
 <programme channel="conan" start="20261227230000 +0000" stop="20261228050000 +0000" catchup-id="8j5kJgYqpbquAf">
   <title>Detektif Conan season21 #806-817 [Video gratis hingga 31/12]</title>
   <desc>Kogoro, Conan, dan Ran datang ke pertunjukan langsung ahli bicara perut populer Riichi Tengan. Kogoro diminta melakukan suatu pekerjaan oleh Tengan. Pertunjukan langsungnya berkisah tentang seorang ahli bicara perut yang jiwanya diambil alih oleh boneka pasangannya dan membunuh istrinya. Ketika Kogoro dan teman-temannya menuju ke ruang ganti setelah konser, mereka mendengar percakapan antara murid Tengan, Haruomi Togawa, dan istri Tengan, Kazuko Tengan.</desc>
@@ -9037,11 +9028,6 @@ Kali ini kita akan menuju Bendungan Maruyama di Prefektur Yamaguchi. Berbicara t
   <desc>Rumah Sakit Umum Dojo akan segera merayakan hari jadinya yang ke-100. Tamaki Dojo (Yoko Nogiwa), yang sudah lama menjabat sebagai direktur rumah sakit, memutuskan untuk membuka klinik di Bhutan, negeri kebahagiaan, untuk merawat pasien sebagai dokter aktif kembali. Ia digantikan oleh Takashi Moriyama (Masanobu Takashima) yang menjadi sutradara.
 Ketika Kosuke Sagara (Kazuki Sawamura), yang pergi ke Bhutan untuk membantu membuka klinik, kembali ke Jepang, Rumah Sakit Umum Dojo mengalami kekacauan di tangan Direktur ``Arata&#x27;&#x27; Moriyama dan konsultan manajemen licik Keisuke Saruwatari (Toru Tezuka) yang dia bawa. Pada pertemuan Asosiasi Direktur Rumah Sakit Kanto, Moriyama diejek oleh Hidehiko Banzai (Renji Ishibashi) dan direktur rumah sakit lainnya, dan berusaha mati-matian untuk menebus kesalahannya. Dia mengabaikan suara staf dan mencoba lepas kendali ke arah yang aneh...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-116_s1_p30/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261228050000 +0000" stop="20261228110000 +0000" catchup-id="9LvhWcoc5zqKmq">
-  <title>Bungo Stray Dogs Musim 3 #26-37 [Ulang Tahun ke-10 Anime TV]</title>
-  <desc>Mori Ogai, bos Mafia Pelabuhan, mendengar rumor bahwa ``orang tertentu&#x27;&#x27; telah muncul di Suribachi-gai dekat Konsesi Yokohama, dan memerintahkan seorang anak laki-laki berusia 15 tahun, Osamu Dazai, untuk mencari tahu kebenarannya. Namun, saat Dazai terus menyelidiki, dia diserang oleh Chuuya Nakahara, pemimpin salah satu organisasi saingannya, Hitsuji. ``Apakah kamu ingin aku memberitahumu tentang ``Arahabaki&#x27;&#x27; yang telah kamu teliti?&#x27;&#x27; kata Chuuya, menggunakan nama yang asing. Namun, keduanya terjebak dalam ledakan mendadak... Pada saat itu, apa yang dilihat Dazai adalah sosok ``bos sebelumnya&#x27;&#x27; yang berdiri di belakang api hitam.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261228050000 +0000" stop="20261228110000 +0000" catchup-id="9xmej9T3mraFu9">
   <title>Detektif Conan season21 #818-832 [Video gratis hingga 31/12]</title>
@@ -9935,11 +9921,6 @@ Mitsuki Muto, seorang anak laki-laki Jepang, juga merupakan ``orang tersesat&#x2
 Mitsuki dipanggil ke Istana Kerajaan Grizarika dan dinilai ``tidak kompeten&#x27;&#x27;, dan diusir dari istana kerajaan.
 Berkeliaran tanpa tujuan, Mitsuki bertemu Menou, seorang gadis yang merupakan seorang pendeta dan mengatakan dia akan melindunginya.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-25_s1_p1/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261228110000 +0000" stop="20261228173000 +0000" catchup-id="91MzC8bQkSC1AF">
-  <title>Bungo Stray Dogs Musim 4 #38-50 [Peringatan 10 tahun anime TV]</title>
-  <desc>Yukichi Fukuzawa adalah seorang bajingan tunggal yang diinginkan oleh militer dan polisi sebagai pendekar pedang, namun dia tidak bekerja sama dengan siapa pun dan bertugas melindungi orang-orang penting sendirian. Pada hari ini, dia dipenuhi dengan rasa benci pada diri sendiri. Presiden perusahaan klien telah dibunuh. Pelakunya sudah ditangkap di lokasi kejadian, namun Fukuzawa merasakan ada yang aneh dengan situasi tersebut. Saat itu, seorang anak laki-laki bertopi sekolah datang dan dijadwalkan untuk diwawancarai untuk posisi magang administrasi... Nama anak laki-laki tersebut adalah Edogawa Ranpo. Ketika Fukuzawa mendengar ceritanya, ``Saya kehilangan orang tua saya dan tidak punya tempat tujuan,&#x27;&#x27; dia dengan enggan menemaninya dan pergi ke teater tertentu.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261228110400 +0000" stop="20261228130000 +0000" catchup-id="AFJf2WsGK8W9T5">
   <title>Departemen Kepolisian Metropolitan Tokyo / Kepala Divisi Investigasi Pertama S6 Episode 1-2 [Gratis 2 hari]</title>
@@ -11675,11 +11656,6 @@ Sarah memeriksa ruangan itu dan menganalisisnya. Akhirnya, dia mengetahui bahwa 
   <desc>Kogoro diminta menjadi pengawal penyanyi idola populer Lisa, dan Conan serta Ran menonton pertunjukan langsungnya. Segera setelah konser dimulai, terjadi insiden dimana dua orang bertopeng mencoba menculik Lisa. Dalam kebingungan tersebut, Ran yang mengenakan cosplay yang sama dikira Lisa dan diculik. Kogoro dan Conan mengejar pelakunya, tapi kehilangan pandangan mereka di sepanjang jalan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s21_p818/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261228230000 +0000" stop="20261229053000 +0000" catchup-id="9LvhV7PGfyLrYX">
-  <title>Bungo Stray Dogs Musim 4 #38-50 [Peringatan 10 tahun anime TV]</title>
-  <desc>Yukichi Fukuzawa adalah seorang bajingan tunggal yang diinginkan oleh militer dan polisi sebagai pendekar pedang, namun dia tidak bekerja sama dengan siapa pun dan bertugas melindungi orang-orang penting sendirian. Pada hari ini, dia dipenuhi dengan rasa benci pada diri sendiri. Presiden perusahaan klien telah dibunuh. Pelakunya sudah ditangkap di lokasi kejadian, namun Fukuzawa merasakan ada yang aneh dengan situasi tersebut. Saat itu, seorang anak laki-laki bertopi sekolah datang dan dijadwalkan untuk diwawancarai untuk posisi magang administrasi... Nama anak laki-laki tersebut adalah Edogawa Ranpo. Ketika Fukuzawa mendengar ceritanya, ``Saya kehilangan orang tua saya dan tidak punya tempat tujuan,&#x27;&#x27; dia dengan enggan menemaninya dan pergi ke teater tertentu.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
-</programme>
 <programme channel="80s-anime-1" start="20261228230000 +0000" stop="20261229070000 +0000" catchup-id="8coo51ZDLZqS1V">
   <title>Oishinbo #1-16 [Video gratis selama 1 minggu]</title>
   <desc>Pekerjaan pertama Yuko Kurita setelah bergabung dengan perusahaan impiannya, Tozai Shimbun, adalah menciptakan ``menu utama&#x27;&#x27;, sebuah pekerjaan besar yang akan mempertaruhkan nasib perusahaan. Orang yang berpasangan dengan mereka adalah Shiro Yamaoka, karyawan senior paling malas di perusahaan, dan mereka memiliki masa depan yang sulit di depan mereka.</desc>
@@ -12611,11 +12587,6 @@ Itu sebabnya Ora tidak senonoh terhadap kemanusiaan. Musuhnya adalah Unkokusai (
 Dan akhirnya pertarungan habis-habisan antara kelompok Shinsengumi dan kelompok Kishuu pun dimulai.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-953_s1_p1/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261229053000 +0000" stop="20261229110000 +0000" catchup-id="9HhvEBxY9Rnk1m">
-  <title>Bungo Stray Dogs Musim 5 #51-61 [Ulang Tahun ke-10 Anime TV]</title>
-  <desc>Sebuah bom koin yang identik dengan yang ditemukan selama serangan teroris Sky Casino meledak di Kota New York. Kejadian serupa bisa terjadi kapan saja dan dimana saja. Kunikida hanya bisa menyaksikan berita tragis tersebut dari tempat tidurnya di kamar rumah sakit, dan Jono menawarinya kesepakatan yang kejam. Pada saat itu, Atsushi mencoba untuk bangkit dari keputusasaan karena kehilangan Sigma, satu-satunya petunjuk yang dia miliki untuk mengambil halaman ``Buku Kosong&#x27;&#x27; dari ``Lima Pembusukan Tennin,&#x27;&#x27; tetapi dia mengalami koma karena alasan yang tidak diketahui.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
-</programme>
 <programme channel="asia-drama-4" start="20261229053500 +0000" stop="20261229065500 +0000" catchup-id="9B9iKAYXcUkeRM">
   <title>Istri kakakku berumur 19 tahun Episode 11</title>
   <desc>Min-jae dan Seung-jae sangat peduli satu sama lain sehingga mereka ragu untuk mengungkapkan perasaan jujur ​​mereka kepada Yoo-min. Saat masing-masing dari mereka sibuk dengan kekhawatirannya, cinta pertama Min-jae, Min So-young, kembali ke Korea.</desc>
@@ -13396,11 +13367,6 @@ Apakah itu kesalahan pihak hotel, ataukah dia meninggal karena sebab alami akiba
   <title>Detektif Conan season21 #833-844 [Video gratis hingga 31/12]</title>
   <desc>Kogoro mengejar perampok dengan pistol hingga ke atap gedung. Polisi akhirnya menangkap perampok tersebut, namun ternyata perampok tersebut membuang senjatanya saat melarikan diri. Kogoro yang kurang pandai di ketinggian, mengalami syok ringan karena takut tertembak. Dua hari kemudian, Sakaki, perwakilan kelompok perdagangan berjangka yang dicurigai melakukan penipuan, ditembak di bahu dan kaki tak lama setelah dibebaskan dengan jaminan. Pistolnya telah dibuang oleh perampok.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s21_p833/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261229110000 +0000" stop="20261229163000 +0000" catchup-id="9HhvCNB3ND7MNX">
-  <title>Bungo Stray Dogs Musim 5 #51-61 [Ulang Tahun ke-10 Anime TV]</title>
-  <desc>Sebuah bom koin yang identik dengan yang ditemukan selama serangan teroris Sky Casino meledak di Kota New York. Kejadian serupa bisa terjadi kapan saja dan dimana saja. Kunikida hanya bisa menyaksikan berita tragis tersebut dari tempat tidurnya di kamar rumah sakit, dan Jono menawarinya kesepakatan yang kejam. Pada saat itu, Atsushi mencoba untuk bangkit dari keputusasaan karena kehilangan Sigma, satu-satunya petunjuk yang dia miliki untuk mengambil halaman ``Buku Kosong&#x27;&#x27; dari ``Lima Pembusukan Tennin,&#x27;&#x27; tetapi dia mengalami koma karena alasan yang tidak diketahui.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
 </programme>
 <programme channel="isekai-anime-4" start="20261229110000 +0000" stop="20261229170000 +0000" catchup-id="9LvhZ3AxNfRZgj">
   <title>Penderitaan Putri Vampir Hikikomari #1-12 [1 minggu video gratis]</title>
@@ -15124,11 +15090,6 @@ Izanagi menyamar sebagai seorang rapper dan menyusup ke sebuah klub. Dia menyaks
   <desc>Kogoro mengejar perampok dengan pistol hingga ke atap gedung. Polisi akhirnya menangkap perampok tersebut, namun ternyata perampok tersebut membuang senjatanya saat melarikan diri. Kogoro yang kurang pandai di ketinggian, mengalami syok ringan karena takut tertembak. Dua hari kemudian, Sakaki, perwakilan kelompok perdagangan berjangka yang dicurigai melakukan penipuan, ditembak di bahu dan kaki tak lama setelah dibebaskan dengan jaminan. Pistolnya telah dibuang oleh perampok.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s21_p833/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261229230000 +0000" stop="20261230050000 +0000" catchup-id="9HhvDti7hujRX5">
-  <title>Bungo Stray Dogs Musim 3 #26-37 [Ulang Tahun ke-10 Anime TV]</title>
-  <desc>Mori Ogai, bos Mafia Pelabuhan, mendengar rumor bahwa ``orang tertentu&#x27;&#x27; telah muncul di Suribachi-gai dekat Konsesi Yokohama, dan memerintahkan seorang anak laki-laki berusia 15 tahun, Osamu Dazai, untuk mencari tahu kebenarannya. Namun, saat Dazai terus menyelidiki, dia diserang oleh Chuuya Nakahara, pemimpin salah satu organisasi saingannya, Hitsuji. ``Apakah kamu ingin aku memberitahumu tentang ``Arahabaki&#x27;&#x27; yang telah kamu teliti?&#x27;&#x27; kata Chuuya, menggunakan nama yang asing. Namun, keduanya terjebak dalam ledakan mendadak... Pada saat itu, apa yang dilihat Dazai adalah sosok ``bos sebelumnya&#x27;&#x27; yang berdiri di belakang api hitam.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
-</programme>
 <programme channel="80s-anime-1" start="20261229230000 +0000" stop="20261230070000 +0000" catchup-id="8conQp2r2y5fPm">
   <title>Oishinbo #17-32 [1 minggu video gratis]</title>
   <desc>Motomura, yang merawatnya saat dia masih muda, kembali ke kampung halamannya. Saat Shiro ditanya oleh Toto tentang apa yang harus dimasak untuk pesta perpisahan, dia memberikan tiram segar, tapi dia tidak punya waktu. Secara kebetulan, dia meminta geng pengendara motor yang dia temui untuk membawanya ke Semenanjung Shima, tapi...</desc>
@@ -15914,11 +15875,6 @@ Bertempat di perairan Shizuoka, Chiba, dan Ibaraki, game ini menargetkan target 
   <desc>Tersiar kabar bahwa Yukitoshi Urushibara (Toshinori Omi), seorang pengusaha karismatik yang terkenal sebagai ``jutawan&#x27;&#x27;, telah dibunuh di gang belakang di Asakusa. Junichi Oiwa (Takashi Naito), kepala Divisi Investigasi Pertama, tiba di lokasi kejadian dan terkejut melihat mayatnya. Ciri khas Urushihara adalah selalu mengenakan jas tajam, namun ia juga mengenakan pakaian kasual yang terlalu longgar. Senjata pembunuhnya, berupa syal berwarna merah cerah, masih diikatkan di lehernya.
 Oiwa memulai penyelidikan dengan Chiyoko Takai (Yoshiko Miyazaki), yang telah dipromosikan menjadi administrator, dan Keiji Hirano (Kazuki Horie), seorang detektif baru. Sesaat sebelum kejadian, Urushibara masuk ke izakaya, memesan umekyu dan shochu dari pemiliknya, Kayo Miyazawa (Kayoko Okubo), dan sedang minum dengan tenang sendirian, namun rupanya tiba-tiba bangkit dan pergi ke luar.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-155_s1_p12/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261230050000 +0000" stop="20261230110000 +0000" catchup-id="9HhvG1yyrbhZiw">
-  <title>Bungo Stray Dogs Musim 3 #26-37 [Ulang Tahun ke-10 Anime TV]</title>
-  <desc>Mori Ogai, bos Mafia Pelabuhan, mendengar rumor bahwa ``orang tertentu&#x27;&#x27; telah muncul di Suribachi-gai dekat Konsesi Yokohama, dan memerintahkan seorang anak laki-laki berusia 15 tahun, Osamu Dazai, untuk mencari tahu kebenarannya. Namun, saat Dazai terus menyelidiki, dia diserang oleh Chuuya Nakahara, pemimpin salah satu organisasi saingannya, Hitsuji. ``Apakah kamu ingin aku memberitahumu tentang ``Arahabaki&#x27;&#x27; yang telah kamu teliti?&#x27;&#x27; kata Chuuya, menggunakan nama yang asing. Namun, keduanya terjebak dalam ledakan mendadak... Pada saat itu, apa yang dilihat Dazai adalah sosok ``bos sebelumnya&#x27;&#x27; yang berdiri di belakang api hitam.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261230050000 +0000" stop="20261230110000 +0000" catchup-id="8j5kKttDfxHE5M">
   <title>Detektif Conan season22 #851-862 [Video gratis hingga 31/12]</title>
@@ -16709,11 +16665,6 @@ Putri Inspektur Brass yang sudah lama terasing diduga membunuh seorang pria...</
   <title>SpongeBob Musim 4 Episode 6-13</title>
   <desc>SpongeBob dan Patrick pergi ke stadion abad pertengahan untuk menonton pertandingan jousting. Saya cukup beruntung bisa mengalami pertandingan di sana. Namun, selama pertandingan, mereka bertabrakan dengan keras dan keduanya terlempar ke langit. Ketika Anda bangun, Anda menemukan diri Anda berada di Abad Pertengahan yang sebenarnya. Salah satu dari mereka langsung ditangkap oleh seorang ksatria dan dijebloskan ke penjara, namun dia tidak memiliki kecurigaan apapun dan tertarik dengan era abad pertengahan, dan bertemu dengan seseorang yang mirip dengan teman-temannya dari Kota Bikini.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s4_p6/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261230110000 +0000" stop="20261230170000 +0000" catchup-id="9HhvFhepFBtGi3">
-  <title>Bungo Stray Dogs Musim 3 #26-37 [Ulang Tahun ke-10 Anime TV]</title>
-  <desc>Mori Ogai, bos Mafia Pelabuhan, mendengar rumor bahwa ``orang tertentu&#x27;&#x27; telah muncul di Suribachi-gai dekat Konsesi Yokohama, dan memerintahkan seorang anak laki-laki berusia 15 tahun, Osamu Dazai, untuk mencari tahu kebenarannya. Namun, saat Dazai terus menyelidiki, dia diserang oleh Chuuya Nakahara, pemimpin salah satu organisasi saingannya, Hitsuji. ``Apakah kamu ingin aku memberitahumu tentang ``Arahabaki&#x27;&#x27; yang telah kamu teliti?&#x27;&#x27; kata Chuuya, menggunakan nama yang asing. Namun, keduanya terjebak dalam ledakan mendadak... Pada saat itu, apa yang dilihat Dazai adalah sosok ``bos sebelumnya&#x27;&#x27; yang berdiri di belakang api hitam.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261230110000 +0000" stop="20261230170000 +0000" catchup-id="8j5kzhaGuEFf9R">
   <title>Detektif Conan season22 #851-862 [Video gratis hingga 31/12]</title>
@@ -18434,11 +18385,6 @@ Putri Inspektur Brass yang sudah lama terasing diduga membunuh seorang pria...</
   <desc>Kogoro datang ke Beppu Onsen di Oita bersama Conan dan Ran. Tujuan Kogoro sebenarnya bukan untuk bepergian, melainkan untuk menemukan Manami Nakadai, putri presiden Nakadai Electric, yang menghilang. Kemungkinan besar Manami sedang mengunjungi mantan pacarnya, Hiroyuki Hayami, yang berada di Beppu. Pada saat yang sama, Detektif Sato dan timnya sedang mengejar seorang perampok bersenjata di Oita...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s22_p851/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261230230000 +0000" stop="20261231053000 +0000" catchup-id="91MzD322g4jTVZ">
-  <title>Bungo Stray Dogs Musim 4 #38-50 [Peringatan 10 tahun anime TV]</title>
-  <desc>Yukichi Fukuzawa adalah seorang bajingan tunggal yang diinginkan oleh militer dan polisi sebagai pendekar pedang, namun dia tidak bekerja sama dengan siapa pun dan bertugas melindungi orang-orang penting sendirian. Pada hari ini, dia dipenuhi dengan rasa benci pada diri sendiri. Presiden perusahaan klien telah dibunuh. Pelakunya sudah ditangkap di lokasi kejadian, namun Fukuzawa merasakan ada yang aneh dengan situasi tersebut. Saat itu, seorang anak laki-laki bertopi sekolah datang dan dijadwalkan untuk diwawancarai untuk posisi magang administrasi... Nama anak laki-laki tersebut adalah Edogawa Ranpo. Ketika Fukuzawa mendengar ceritanya, ``Saya kehilangan orang tua saya dan tidak punya tempat tujuan,&#x27;&#x27; dia dengan enggan menemaninya dan pergi ke teater tertentu.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
-</programme>
 <programme channel="80s-anime-1" start="20261230230000 +0000" stop="20261231070000 +0000" catchup-id="8conRRCXxeJKr7">
   <title>Oishinbo #33-48 [1 minggu video gratis]</title>
   <desc>Bito, presiden Zentaku Konzern, berencana menghancurkan hutan bambu yang berharga dan mengubahnya menjadi vila. Shirou berkhotbah, ``Sekali alam hancur, ia tidak dapat dipulihkan,&#x27;&#x27; namun ia diabaikan. Akankah “menu utama” menggunakan bambu hijau membangunkan Bito?</desc>
@@ -19262,11 +19208,6 @@ Faktanya, dua tahun lalu, Moriyama mencoba menggali sumber air panas meski menda
   <title>Catatan observasi tunangan saya, yang mengaku sebagai penjahat. #1~12 [Video gratis selama 1 minggu]</title>
   <desc>Ketika Putra Mahkota Cecil berusia 10 tahun, dia mengambil Bertia sebagai tunangannya. Dia mengaku memiliki kenangan dari kehidupan sebelumnya, dan mengatakan bahwa ini adalah dunia permainan otome yang pernah dia mainkan, dan bahwa dia adalah putri seorang penjahat. Ucapan aneh itu menyulut rasa penasaran di benak Cecil yang bosan.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/786-2_s1_p1/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261231053000 +0000" stop="20261231120000 +0000" catchup-id="9HhvDtrapQacdu">
-  <title>Bungo Stray Dogs Musim 4 #38-50 [Peringatan 10 tahun anime TV]</title>
-  <desc>Yukichi Fukuzawa adalah seorang bajingan tunggal yang diinginkan oleh militer dan polisi sebagai pendekar pedang, namun dia tidak bekerja sama dengan siapa pun dan bertugas melindungi orang-orang penting sendirian. Pada hari ini, dia dipenuhi dengan rasa benci pada diri sendiri. Presiden perusahaan klien telah dibunuh. Pelakunya sudah ditangkap di lokasi kejadian, namun Fukuzawa merasakan ada yang aneh dengan situasi tersebut. Saat itu, seorang anak laki-laki bertopi sekolah datang dan dijadwalkan untuk diwawancarai untuk posisi magang administrasi... Nama anak laki-laki tersebut adalah Edogawa Ranpo. Ketika Fukuzawa mendengar ceritanya, ``Saya kehilangan orang tua saya dan tidak punya tempat tujuan,&#x27;&#x27; dia dengan enggan menemaninya dan pergi ke teater tertentu.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
 </programme>
 <programme channel="late-night-anime" start="20261231053000 +0000" stop="20261231170000 +0000" catchup-id="8conR7WZP9nj2P">
   <title>STEINS;GATE #1~24 [video gratis 2 minggu]</title>
@@ -20382,11 +20323,6 @@ Untuk bertahan hidup di pertengahan musim dingin yang keras, Kenta menuju ke sis
   <title>Dongeng Musim Gugur Episode 13-15 [Dibintangi Song Seung Heon]</title>
   <desc>Eun-seo memperhatikan sesuatu yang aneh pada tubuhnya dan mengunjungi rumah sakit, di mana dia mengetahui bahwa dia menderita leukemia. Eun-seo mengunjungi Jun-seo dengan putus asa, namun mengetahui bahwa Jun-seo akan berangkat ke Amerika bersama Yu-mi dua bulan kemudian. Karena tidak bisa menceritakan penyakitnya kepada siapa pun, Eun-seo menderita sendirian.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-32_s1_p13/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261231120000 +0000" stop="20261231183000 +0000" catchup-id="9HhvCfiQ9GPtF9">
-  <title>Bungo Stray Dogs Musim 4 #38-50 [Peringatan 10 tahun anime TV]</title>
-  <desc>Yukichi Fukuzawa adalah seorang bajingan tunggal yang diinginkan oleh militer dan polisi sebagai pendekar pedang, namun dia tidak bekerja sama dengan siapa pun dan bertugas melindungi orang-orang penting sendirian. Pada hari ini, dia dipenuhi dengan rasa benci pada diri sendiri. Presiden perusahaan klien telah dibunuh. Pelakunya sudah ditangkap di lokasi kejadian, namun Fukuzawa merasakan ada yang aneh dengan situasi tersebut. Saat itu, seorang anak laki-laki bertopi sekolah datang dan dijadwalkan untuk diwawancarai untuk posisi magang administrasi... Nama anak laki-laki tersebut adalah Edogawa Ranpo. Ketika Fukuzawa mendengar ceritanya, ``Saya kehilangan orang tua saya dan tidak punya tempat tujuan,&#x27;&#x27; dia dengan enggan menemaninya dan pergi ke teater tertentu.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261231120500 +0000" stop="20261231123000 +0000" catchup-id="9HhvDbHenTe8UX">
   <title>Petualangan Misterius Pikachu [1 minggu video gratis]</title>
@@ -22074,11 +22010,6 @@ Catherine akhirnya mengambil tindakan bersama...</desc>
   <desc>Dari tim produksi ``Grey&#x27;s Anatomy&#x27;&#x27; dan ``Scandal,&#x27;&#x27; sebuah drama menegangkan baru yang luar biasa yang memenangkan Emmy Award dan menjadi hit besar di Amerika Serikat telah hadir! Latarnya adalah Universitas Middleton di Philadelphia. Pada malam ketika ``pesta api unggun&#x27;&#x27; tim sepak bola Amerika diadakan, mahasiswa hukum Wes, Connor, Michaela, dan Laurel menemukan diri mereka di hutan di belakang sekolah, memegang mayat yang terbunuh dan ``trofi misterius berlumuran darah.&#x27;&#x27; Mereka adalah siswa elit yang dipilih sebagai pekerja magang di kantornya tiga bulan lalu oleh profesor Annalize Keating, seorang pengacara aktif. Nasib mengejutkan apa yang akan terjadi dari &quot;kasus pembunuhan&quot; yang telah mereka pelajari melalui kelas praktik di ruang sidang tentang &quot;metode untuk lolos dari pembunuhan&quot; yang belum pernah terjadi sebelumnya?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1166_s1_p1/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261231230000 +0000" stop="20270101043000 +0000" catchup-id="9HhvG1qX5jSs2w">
-  <title>Bungo Stray Dogs Musim 5 #51-61 [Ulang Tahun ke-10 Anime TV]</title>
-  <desc>Sebuah bom koin yang identik dengan yang ditemukan selama serangan teroris Sky Casino meledak di Kota New York. Kejadian serupa bisa terjadi kapan saja dan dimana saja. Kunikida hanya bisa menyaksikan berita tragis tersebut dari tempat tidurnya di kamar rumah sakit, dan Jono menawarinya kesepakatan yang kejam. Pada saat itu, Atsushi mencoba untuk bangkit dari keputusasaan karena kehilangan Sigma, satu-satunya petunjuk yang dia miliki untuk mengambil halaman ``Buku Kosong&#x27;&#x27; dari ``Lima Pembusukan Tennin,&#x27;&#x27; tetapi dia mengalami koma karena alasan yang tidak diketahui.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
-</programme>
 <programme channel="80s-anime-1" start="20261231230000 +0000" stop="20270101070000 +0000" catchup-id="8coo1g9RdXDH3D">
   <title>Oishinbo #49-64 [Video gratis selama 1 minggu]</title>
   <desc>Pembuat tembikar Toyama mencoba menonjolkan warna merah tomat asli dengan lapisan glasir pada tembikarnya, tetapi tidak berhasil. Yuzan mendengarnya dan membawa tomat yang ditanam secara organik di lahan terbuka, namun Toto tidak puas. Apa itu tomat merah?</desc>
@@ -22858,11 +22789,6 @@ Seri balap mobil formula top Jepang.
 Kecepatan maksimumnya adalah 300km/jam!Kecepatan menikung adalah yang kedua setelah F1 dan wajib dilihat!
 Pemain jagoan muda Ayumu Iwasa dan Tomoki Nojiri serta petarung terbaik Jepang lainnya bertabrakan!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/634-4_s10_p1/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20270101043000 +0000" stop="20270101100000 +0000" catchup-id="9HhvEnhqHmLdAo">
-  <title>Bungo Stray Dogs Musim 5 #51-61 [Ulang Tahun ke-10 Anime TV]</title>
-  <desc>Sebuah bom koin yang identik dengan yang ditemukan selama serangan teroris Sky Casino meledak di Kota New York. Kejadian serupa bisa terjadi kapan saja dan dimana saja. Kunikida hanya bisa menyaksikan berita tragis tersebut dari tempat tidurnya di kamar rumah sakit, dan Jono menawarinya kesepakatan yang kejam. Pada saat itu, Atsushi mencoba untuk bangkit dari keputusasaan karena kehilangan Sigma, satu-satunya petunjuk yang dia miliki untuk mengambil halaman ``Buku Kosong&#x27;&#x27; dari ``Lima Pembusukan Tennin,&#x27;&#x27; tetapi dia mengalami koma karena alasan yang tidak diketahui.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
 </programme>
 <programme channel="lovecomedy-anime" start="20270101043000 +0000" stop="20270101103000 +0000" catchup-id="8conPu7H6kVUJj">
   <title>Kaguya-sama: Cinta Diakui - Pertarungan Otak Cinta Para Jenius - #1-12 [video gratis 1 minggu]</title>
@@ -23704,11 +23630,6 @@ Balapan perahu akhir pekan di ABEMA!
   <title>Awal [Awal] D Tahap Kedua #6-13 [1 minggu video gratis]</title>
   <desc>Dilengkapi dengan sistem misfiring, Evo 3 milik Kyoichi menunjukkan kecepatan luar biasa saat keluar tikungan. Dia menyusul Hachiroku dengan serangan balik berbentuk S. Evo 3 mencoba memperlebar keunggulannya lebih jauh di garis lurus berikutnya. Takumi, sebaliknya, menginjak pedal gas dengan putus asa berusaha mengejar ketinggalan. Biasanya, Hachiroku akan merespon gerakan Takumi. Namun, tiba-tiba, suara aneh terdengar dari ruang mesin, dan Hachiroku berhenti bergerak saat asap putih keluar...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-49_s2_p6/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20270101100000 +0000" stop="20270101153000 +0000" catchup-id="9HhvCNM1MKFgMm">
-  <title>Bungo Stray Dogs Musim 5 #51-61 [Ulang Tahun ke-10 Anime TV]</title>
-  <desc>Sebuah bom koin yang identik dengan yang ditemukan selama serangan teroris Sky Casino meledak di Kota New York. Kejadian serupa bisa terjadi kapan saja dan dimana saja. Kunikida hanya bisa menyaksikan berita tragis tersebut dari tempat tidurnya di kamar rumah sakit, dan Jono menawarinya kesepakatan yang kejam. Pada saat itu, Atsushi mencoba untuk bangkit dari keputusasaan karena kehilangan Sigma, satu-satunya petunjuk yang dia miliki untuk mengambil halaman ``Buku Kosong&#x27;&#x27; dari ``Lima Pembusukan Tennin,&#x27;&#x27; tetapi dia mengalami koma karena alasan yang tidak diketahui.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
 </programme>
 <programme channel="family-anime-2" start="20270101100000 +0000" stop="20270101160000 +0000" catchup-id="9xmej9tVwNcNcP">
   <title>bakuman. Seri Pertama #1-12 [1 minggu video gratis]</title>

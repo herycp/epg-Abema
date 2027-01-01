@@ -88,10 +88,6 @@
   <display-name>BOATRACEチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/boatrace/logo.png" />
 </channel>
-<channel id="bungosd">
-  <display-name>文豪ストレイドッグスチャンネル</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/bungosd/logo.png" />
-</channel>
 <channel id="chibimaruko">
   <display-name>ちびまる子ちゃんチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/chibimaruko/logo.png" />
@@ -8194,11 +8190,6 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <desc>&lt;あこがれの生活&gt;プランクトンは自らが発案した&quot;人生入れ替え装置&quot;でカーニさんと自分の人生を入れ替える。そして、ついにカーニバーガーの秘密のレシピを手に入れる瞬間が!だが、スポンジ・ボブとイカルドに次々と邪魔をされる。&lt;いのちを守るライフガード&gt;ライフガードのロブスターのラリーは、ビーチでスポンジ・ボブと会い、スポンジ・ボブもライフガードだとすっかり勘違い。スポンジ・ボブに仕事を頼んで、自分は遊びに行ってしまう。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s3_p1/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261227230000 +0000" stop="20261228050000 +0000" catchup-id="9LvhXXuZ36JexX">
-  <title>文豪ストレイドッグス 第3シーズン #26〜37【TVアニメ10周年記念】</title>
-  <desc>ヨコハマ租界近くの擂鉢街に〝とある人物〟が現れたという噂を耳にしたポートマフィアのボス・森鴎外は、十五歳の少年・太宰治に真相究明を命じる。だが、調べを進める太宰に、敵対する組織の一つである「羊」のリーダー・中原中也が襲い掛かった。「お前が調べている『アラハバキ』について、話してもらおうか」と、聞き慣れぬ名を口にする中也。しかし２人は、突然の爆発に巻き込まれ……。そのとき太宰が見たのは――黒い爆炎を背に立つ「先代ボス」の姿だった。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
-</programme>
 <programme channel="conan" start="20261227230000 +0000" stop="20261228050000 +0000" catchup-id="8j5kJgYqpbquAf">
   <title>名探偵コナンseason21 #806〜817【無料ビデオ12/31まで】</title>
   <desc>小五郎、コナン、蘭は人気腹話術師の天願リイチのライブにやってくる。小五郎は天願から仕事を依頼されたのだ。ライブの演目は相棒の人形に魂を乗っ取られた腹話術師が妻を殺害するという内容だった。ライブ後、小五郎たちが楽屋に向かうと、天願の弟子、登川春臣と天願の妻、天願和子の会話が聞こえてくる。</desc>
@@ -9037,11 +9028,6 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=1</de
   <desc>まもなく創立100周年を迎える堂上総合病院。長きに渡り院長を務めた堂上たまき(野際陽子)は再び現役の医師として患者を診るため、幸せの国・ブータンに診療所の開業を決意。そのあとを継ぎ、森山卓(高嶋政伸)が院長に就任していた。
 診療所開業の手伝いでブータンに行っていた相良浩介(沢村一樹)が帰国すると、堂上総合病院は森山“新”院長と、彼が連れてきたうさん臭い経営コンサルタント・猿渡圭介(手塚とおる)の手により、大混乱に陥っていた。関東病院長会の会合で伴財日出彦(石橋蓮司)ら他病院の院長からバカにされ、なんとか見返してやろうと躍起になる森山は、スタッフたちの声にも耳を貸さず、おかしな方向へと暴走しようとしていた...。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-116_s1_p30/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261228050000 +0000" stop="20261228110000 +0000" catchup-id="9LvhWcoc5zqKmq">
-  <title>文豪ストレイドッグス 第3シーズン #26〜37【TVアニメ10周年記念】</title>
-  <desc>ヨコハマ租界近くの擂鉢街に〝とある人物〟が現れたという噂を耳にしたポートマフィアのボス・森鴎外は、十五歳の少年・太宰治に真相究明を命じる。だが、調べを進める太宰に、敵対する組織の一つである「羊」のリーダー・中原中也が襲い掛かった。「お前が調べている『アラハバキ』について、話してもらおうか」と、聞き慣れぬ名を口にする中也。しかし２人は、突然の爆発に巻き込まれ……。そのとき太宰が見たのは――黒い爆炎を背に立つ「先代ボス」の姿だった。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261228050000 +0000" stop="20261228110000 +0000" catchup-id="9xmej9T3mraFu9">
   <title>名探偵コナンseason21 #818〜832【無料ビデオ12/31まで】</title>
@@ -9935,11 +9921,6 @@ ALD1のリアリティショー「僕たち、ケミになります」が開幕�
 グリザリカ王城に召喚され、「無能力」と判定されたミツキは、王城から追放されてしまう。
 ゆくあてもなく彷徨っていたミツキは、自分を保護してくれるという神官の少女・メノウと出会う。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-25_s1_p1/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261228110000 +0000" stop="20261228173000 +0000" catchup-id="91MzC8bQkSC1AF">
-  <title>文豪ストレイドッグス 第4シーズン #38〜50【TVアニメ10周年記念】</title>
-  <desc>軍警にも望まれる剣客ながら、誰とも組まず一人で要人護衛の任にあたる孤高の無頼人、福沢諭吉。この日、彼は自己嫌悪に陥っていた。依頼人の会社社長が暗殺されてしまったのだ。現場では、すでに犯人が捕らえられていたが、福沢はその状況に違和感を覚える。そこに、事務見習いの面接を受ける予定だったという学生帽の少年がやって来て……。少年の名は、江戸川乱歩。「両親を亡くし、行くあてもない」と身上を聞かされた福沢は、仕方なく彼を同伴し、とある演劇場へ向かう。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261228110400 +0000" stop="20261228130000 +0000" catchup-id="AFJf2WsGK8W9T5">
   <title>警視庁・捜査一課長 S6 第1〜2話【無料2日間】</title>
@@ -11675,11 +11656,6 @@ K-1 WORLD MAX 2026 -70kg世界最強決定トーナメント・開幕戦
   <desc>小五郎が人気アイドル歌手リサのボディガードを頼まれ、コナンと蘭はライブを鑑賞する。そしてライブ開始直後、仮面を被った2人組がリサを誘拐しようとする事件が発生。混乱の中、同じコスプレ姿の蘭がリサに間違われて誘拐される。小五郎とコナンは犯人を追うが途中で見失って…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s21_p818/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261228230000 +0000" stop="20261229053000 +0000" catchup-id="9LvhV7PGfyLrYX">
-  <title>文豪ストレイドッグス 第4シーズン #38〜50【TVアニメ10周年記念】</title>
-  <desc>軍警にも望まれる剣客ながら、誰とも組まず一人で要人護衛の任にあたる孤高の無頼人、福沢諭吉。この日、彼は自己嫌悪に陥っていた。依頼人の会社社長が暗殺されてしまったのだ。現場では、すでに犯人が捕らえられていたが、福沢はその状況に違和感を覚える。そこに、事務見習いの面接を受ける予定だったという学生帽の少年がやって来て……。少年の名は、江戸川乱歩。「両親を亡くし、行くあてもない」と身上を聞かされた福沢は、仕方なく彼を同伴し、とある演劇場へ向かう。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
-</programme>
 <programme channel="80s-anime-1" start="20261228230000 +0000" stop="20261229070000 +0000" catchup-id="8coo51ZDLZqS1V">
   <title>美味しんぼ #1〜16【無料ビデオ1週間】</title>
   <desc>あこがれの東西新聞社に入社した栗田ゆう子の初仕事は社運をかけた大仕事「究極のメニュー」作り。コンビを組んだ相手は社内一のぐうたら先輩社員山岡士郎、いやはや前途多難。</desc>
@@ -12611,11 +12587,6 @@ https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=2</de
 そしてついに、新鮮組と鬼州組の全面対決が始まる―。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-953_s1_p1/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261229053000 +0000" stop="20261229110000 +0000" catchup-id="9HhvEBxY9Rnk1m">
-  <title>文豪ストレイドッグス 第5シーズン #51〜61【TVアニメ10周年記念】</title>
-  <desc>ニューヨークの市街地で、天空カジノのテロ摘発で発見されたものと同一の硬貨爆弾が爆発。いつ、どこで、同様の事件が起きるかもしれない。そんな悲惨なニュースを、病室の寝台から眺めることしかできない国木田に、条野は非情な取り引きを持ちかける。その頃、敦は「天人五衰」から「白紙の本」の頁を奪い返す唯一の手掛かりであったシグマを失った絶望から立ち上がろうとするも、原因不明の昏睡に陥ってしまう。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
-</programme>
 <programme channel="asia-drama-4" start="20261229053500 +0000" stop="20261229065500 +0000" catchup-id="9B9iKAYXcUkeRM">
   <title>兄嫁は19歳 第11話</title>
   <desc>ミンジェとスンジェは互いを大事に思うあまり、ユミンに正直な気持ちを伝えることをためらう。それぞれが悩みながらも忙しい日々を過ごしているところに、ミンジェの初恋の人ミン・ソヨンが韓国に戻ってくる。</desc>
@@ -13396,11 +13367,6 @@ WithUだけを見つめた特別なステージをお楽しみに！</desc>
   <title>名探偵コナンseason21 #833〜844【無料ビデオ12/31まで】</title>
   <desc>小五郎は拳銃を持った強盗犯を追って建物の屋上へ。結局、警察が強盗犯を逮捕するが、強盗犯は逃走中に拳銃を捨てた事が判明する。高い所がダメな小五郎は発砲された恐怖も重なり、軽いショック状態に。2日後、詐欺容疑の先物取引グループ代表の榊が保釈直後に肩と足を撃たれる。この拳銃は強盗犯が捨てたものだった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s21_p833/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261229110000 +0000" stop="20261229163000 +0000" catchup-id="9HhvCNB3ND7MNX">
-  <title>文豪ストレイドッグス 第5シーズン #51〜61【TVアニメ10周年記念】</title>
-  <desc>ニューヨークの市街地で、天空カジノのテロ摘発で発見されたものと同一の硬貨爆弾が爆発。いつ、どこで、同様の事件が起きるかもしれない。そんな悲惨なニュースを、病室の寝台から眺めることしかできない国木田に、条野は非情な取り引きを持ちかける。その頃、敦は「天人五衰」から「白紙の本」の頁を奪い返す唯一の手掛かりであったシグマを失った絶望から立ち上がろうとするも、原因不明の昏睡に陥ってしまう。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
 </programme>
 <programme channel="isekai-anime-4" start="20261229110000 +0000" stop="20261229170000 +0000" catchup-id="9LvhZ3AxNfRZgj">
   <title>ひきこまり吸血姫の悶々 #1〜12【無料ビデオ1週間】</title>
@@ -15124,11 +15090,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>小五郎は拳銃を持った強盗犯を追って建物の屋上へ。結局、警察が強盗犯を逮捕するが、強盗犯は逃走中に拳銃を捨てた事が判明する。高い所がダメな小五郎は発砲された恐怖も重なり、軽いショック状態に。2日後、詐欺容疑の先物取引グループ代表の榊が保釈直後に肩と足を撃たれる。この拳銃は強盗犯が捨てたものだった。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s21_p833/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261229230000 +0000" stop="20261230050000 +0000" catchup-id="9HhvDti7hujRX5">
-  <title>文豪ストレイドッグス 第3シーズン #26〜37【TVアニメ10周年記念】</title>
-  <desc>ヨコハマ租界近くの擂鉢街に〝とある人物〟が現れたという噂を耳にしたポートマフィアのボス・森鴎外は、十五歳の少年・太宰治に真相究明を命じる。だが、調べを進める太宰に、敵対する組織の一つである「羊」のリーダー・中原中也が襲い掛かった。「お前が調べている『アラハバキ』について、話してもらおうか」と、聞き慣れぬ名を口にする中也。しかし２人は、突然の爆発に巻き込まれ……。そのとき太宰が見たのは――黒い爆炎を背に立つ「先代ボス」の姿だった。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
-</programme>
 <programme channel="80s-anime-1" start="20261229230000 +0000" stop="20261230070000 +0000" catchup-id="8conQp2r2y5fPm">
   <title>美味しんぼ #17〜32【無料ビデオ1週間】</title>
   <desc>幼い頃世話になった本村が故郷へ帰る。送別会の料理を陶人に相談された士郎は新鮮なカキを思いつくが時間がない。ふとしたことから知り合った暴走族に頼み、志摩半島までとばしていくが・・・。</desc>
@@ -15914,11 +15875,6 @@ Rd.13 ラリー・イタリア・サルディニア厳選SSを10月3日(土)〜4
   <desc>浅草の裏路地で“大富豪”として有名なカリスマ経営者・漆原幸利(尾美としのり)が食い逃げして殺されたという知らせが入った。臨場した大岩純一捜査一課長(内藤剛志)は遺体を見て驚く。漆原はいつもビシッと決めたスーツ姿がトレードマークだったが、あまりにラフな普段着を身に着けていたのだ。首には凶器の真っ赤なスカーフがまかれたままになっていた。
 管理官に昇進した高井智代子(宮崎美子)と新人刑事・平野啓司(堀家一希)とともに捜査を開始した大岩。漆原は事件直前、1軒の居酒屋にふらりと入ってきて、店主の宮沢佳代(大久保佳代子)にウメキュウと焼酎を注文し、ひとりで静かに飲んでいたが、急に立ち上がって外に出たらしい。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-155_s1_p12/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261230050000 +0000" stop="20261230110000 +0000" catchup-id="9HhvG1yyrbhZiw">
-  <title>文豪ストレイドッグス 第3シーズン #26〜37【TVアニメ10周年記念】</title>
-  <desc>ヨコハマ租界近くの擂鉢街に〝とある人物〟が現れたという噂を耳にしたポートマフィアのボス・森鴎外は、十五歳の少年・太宰治に真相究明を命じる。だが、調べを進める太宰に、敵対する組織の一つである「羊」のリーダー・中原中也が襲い掛かった。「お前が調べている『アラハバキ』について、話してもらおうか」と、聞き慣れぬ名を口にする中也。しかし２人は、突然の爆発に巻き込まれ……。そのとき太宰が見たのは――黒い爆炎を背に立つ「先代ボス」の姿だった。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261230050000 +0000" stop="20261230110000 +0000" catchup-id="8j5kKttDfxHE5M">
   <title>名探偵コナンseason22 #851〜862【無料ビデオ12/31まで】</title>
@@ -16709,11 +16665,6 @@ ABEMAオリジナルドラマ「警視庁麻薬取締課 MOGURA ー黒トクリ�
   <title>スポンジ・ボブ Season4 第6〜13話</title>
   <desc>中世時代を再現したスタジアムに、馬上槍試合を見に行ったスポンジ・ボブとパトリック。そこで運良く試合を体験できることになった。だが試合中に激しくぶつかり合い、2人は空遠くへと飛ばされてしまう。目が覚めるとそこは本当の中世時代。すぐさま騎士に捕まり牢屋に入れられてしまった1人だが、何の疑いも抱かず、よくできた中世時代だと関心し、ビキニタウンの仲間たちによく似た人物に出会う。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s4_p6/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261230110000 +0000" stop="20261230170000 +0000" catchup-id="9HhvFhepFBtGi3">
-  <title>文豪ストレイドッグス 第3シーズン #26〜37【TVアニメ10周年記念】</title>
-  <desc>ヨコハマ租界近くの擂鉢街に〝とある人物〟が現れたという噂を耳にしたポートマフィアのボス・森鴎外は、十五歳の少年・太宰治に真相究明を命じる。だが、調べを進める太宰に、敵対する組織の一つである「羊」のリーダー・中原中也が襲い掛かった。「お前が調べている『アラハバキ』について、話してもらおうか」と、聞き慣れぬ名を口にする中也。しかし２人は、突然の爆発に巻き込まれ……。そのとき太宰が見たのは――黒い爆炎を背に立つ「先代ボス」の姿だった。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261230110000 +0000" stop="20261230170000 +0000" catchup-id="8j5kzhaGuEFf9R">
   <title>名探偵コナンseason22 #851〜862【無料ビデオ12/31まで】</title>
@@ -18434,11 +18385,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <desc>小五郎はコナン、蘭を連れて大分の別府温泉にやってくる。小五郎の本当の目的は旅行ではなく、失踪した仲代電気の社長令嬢、仲代麻奈美を見つけ出す事。麻奈美は別府にいる元恋人の早見裕之に会いに来ている可能性が高かった。同じ頃、佐藤刑事たちは大分で拳銃強盗の犯人を追っていた…。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s22_p851/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261230230000 +0000" stop="20261231053000 +0000" catchup-id="91MzD322g4jTVZ">
-  <title>文豪ストレイドッグス 第4シーズン #38〜50【TVアニメ10周年記念】</title>
-  <desc>軍警にも望まれる剣客ながら、誰とも組まず一人で要人護衛の任にあたる孤高の無頼人、福沢諭吉。この日、彼は自己嫌悪に陥っていた。依頼人の会社社長が暗殺されてしまったのだ。現場では、すでに犯人が捕らえられていたが、福沢はその状況に違和感を覚える。そこに、事務見習いの面接を受ける予定だったという学生帽の少年がやって来て……。少年の名は、江戸川乱歩。「両親を亡くし、行くあてもない」と身上を聞かされた福沢は、仕方なく彼を同伴し、とある演劇場へ向かう。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
-</programme>
 <programme channel="80s-anime-1" start="20261230230000 +0000" stop="20261231070000 +0000" catchup-id="8conRRCXxeJKr7">
   <title>美味しんぼ #33〜48【無料ビデオ1週間】</title>
   <desc>貴重な竹林を潰して別荘にすると言う全拓コンツェルン社長・尾藤。士郎は「一度壊した自然は取り戻せない」と説くが、無視される。青竹を使った”究極のメニュー”が尾藤の目をさませるか。</desc>
@@ -19262,11 +19208,6 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
   <title>自称悪役令嬢な婚約者の観察記録。 #1〜12【無料ビデオ1週間】</title>
   <desc>王太子セシルは10歳の折、バーティアを婚約者に迎えた。前世の記憶を持つという彼女は、ここはかつてプレイした乙女ゲームの世界であり、自分は悪役令嬢であると言う。突飛な発言は、退屈だったセシルの心に好奇心を芽吹かせる。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/786-2_s1_p1/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261231053000 +0000" stop="20261231120000 +0000" catchup-id="9HhvDtrapQacdu">
-  <title>文豪ストレイドッグス 第4シーズン #38〜50【TVアニメ10周年記念】</title>
-  <desc>軍警にも望まれる剣客ながら、誰とも組まず一人で要人護衛の任にあたる孤高の無頼人、福沢諭吉。この日、彼は自己嫌悪に陥っていた。依頼人の会社社長が暗殺されてしまったのだ。現場では、すでに犯人が捕らえられていたが、福沢はその状況に違和感を覚える。そこに、事務見習いの面接を受ける予定だったという学生帽の少年がやって来て……。少年の名は、江戸川乱歩。「両親を亡くし、行くあてもない」と身上を聞かされた福沢は、仕方なく彼を同伴し、とある演劇場へ向かう。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
 </programme>
 <programme channel="late-night-anime" start="20261231053000 +0000" stop="20261231170000 +0000" catchup-id="8conR7WZP9nj2P">
   <title>STEINS;GATE #1〜24【無料ビデオ2週間】</title>
@@ -20382,11 +20323,6 @@ https://www.winticket.jp/keirin/hiratsuka/racecard/2026123035/races?index=2</des
   <title>秋の童話 第13〜15話【ソン・スンホン主演】</title>
   <desc>体の異変に気付き病院を訪れたウンソは、自分が白血病に侵されていることを知る。絶望的な気持ちでジュンソの元を訪れたウンソだったが、二ヵ月後にジュンソがユミとアメリカに発つことを知る。ウンソは、誰にも自分の病気のことを打ち明けられず、独り苦しむ。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-32_s1_p13/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261231120000 +0000" stop="20261231183000 +0000" catchup-id="9HhvCfiQ9GPtF9">
-  <title>文豪ストレイドッグス 第4シーズン #38〜50【TVアニメ10周年記念】</title>
-  <desc>軍警にも望まれる剣客ながら、誰とも組まず一人で要人護衛の任にあたる孤高の無頼人、福沢諭吉。この日、彼は自己嫌悪に陥っていた。依頼人の会社社長が暗殺されてしまったのだ。現場では、すでに犯人が捕らえられていたが、福沢はその状況に違和感を覚える。そこに、事務見習いの面接を受ける予定だったという学生帽の少年がやって来て……。少年の名は、江戸川乱歩。「両親を亡くし、行くあてもない」と身上を聞かされた福沢は、仕方なく彼を同伴し、とある演劇場へ向かう。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261231120500 +0000" stop="20261231123000 +0000" catchup-id="9HhvDbHenTe8UX">
   <title>ピカチュウのふしぎなふしぎな大冒険【無料ビデオ1週間】</title>
@@ -22074,11 +22010,6 @@ supported by 株式会社スヴェンソン</desc>
   <desc>『グレイズ・アナトミー』、『スキャンダル』の製作陣が贈る、エミー賞受賞&amp;全米大ヒットの全く新しい極上サスペンスドラマが登場! 舞台はフィラデルフィアのミドルトン大学。アメフトチームの激励会“かがり火パーティー”が盛大に行われていた夜、法学生のウェス、コナー、ミカエラ、ローレルの4人は学校裏の森の中で、他殺体と“血糊の付いた謎のトロフィー”を抱え怯えていた...。彼らは3カ月前、現役の剛腕弁護士アナリーズ・キーティング教授から、事務所のインターンとして選ばれたエリート学生たち。前代未聞の“殺人を無罪にする方法”を法廷での実践授業を通して学ぶ彼らが起こしてしまった、“殺人事件”の驚愕の行方とは!?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1166_s1_p1/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261231230000 +0000" stop="20270101043000 +0000" catchup-id="9HhvG1qX5jSs2w">
-  <title>文豪ストレイドッグス 第5シーズン #51〜61【TVアニメ10周年記念】</title>
-  <desc>ニューヨークの市街地で、天空カジノのテロ摘発で発見されたものと同一の硬貨爆弾が爆発。いつ、どこで、同様の事件が起きるかもしれない。そんな悲惨なニュースを、病室の寝台から眺めることしかできない国木田に、条野は非情な取り引きを持ちかける。その頃、敦は「天人五衰」から「白紙の本」の頁を奪い返す唯一の手掛かりであったシグマを失った絶望から立ち上がろうとするも、原因不明の昏睡に陥ってしまう。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
-</programme>
 <programme channel="80s-anime-1" start="20261231230000 +0000" stop="20270101070000 +0000" catchup-id="8coo1g9RdXDH3D">
   <title>美味しんぼ #49〜64【無料ビデオ1週間】</title>
   <desc>唐山陶人は陶器に塗るうわぐすりで本物のトマトの赤色を出そうとするがうまくゆかない。雄山が聞き付けて有機農法・露地栽培のトマトを持って来たが陶人は納得しない。トマトの赤とは。</desc>
@@ -22858,11 +22789,6 @@ KING陸斗 vs 大久保祐
 最高時速は300Km!F1に次ぐ速さのコーナリングは必見!
 若きエース・岩佐歩夢と野尻智紀ら日本屈指の猛者たちが激突!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/634-4_s10_p1/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20270101043000 +0000" stop="20270101100000 +0000" catchup-id="9HhvEnhqHmLdAo">
-  <title>文豪ストレイドッグス 第5シーズン #51〜61【TVアニメ10周年記念】</title>
-  <desc>ニューヨークの市街地で、天空カジノのテロ摘発で発見されたものと同一の硬貨爆弾が爆発。いつ、どこで、同様の事件が起きるかもしれない。そんな悲惨なニュースを、病室の寝台から眺めることしかできない国木田に、条野は非情な取り引きを持ちかける。その頃、敦は「天人五衰」から「白紙の本」の頁を奪い返す唯一の手掛かりであったシグマを失った絶望から立ち上がろうとするも、原因不明の昏睡に陥ってしまう。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
 </programme>
 <programme channel="lovecomedy-anime" start="20270101043000 +0000" stop="20270101103000 +0000" catchup-id="8conPu7H6kVUJj">
   <title>かぐや様は告らせたい～天才たちの恋愛頭脳戦～ #1〜12【無料ビデオ1週間】</title>
@@ -23704,11 +23630,6 @@ Den決死の見せ場に
   <title>頭文字[イニシャル]D Second Stage #6〜13【無料ビデオ1週間】</title>
   <desc>ミスファイアリングシステムを搭載した京一のエヴォ3はコーナーからの立ち上がりで目覚ましい速度を披露。S字のカウンターアタックでハチロクを抜き去った。続く直線でさらに差を広げようとするエヴォ3。対する拓海は必死に追いすがるべく、アクセルを踏み込む。いつもなら拓海の動きにハチロクは応えてくれるはずだった。ところが突然、エンジンルームから異音が鳴り響き、白煙を噴き上げたハチロクは動きを止めてしまった……。</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-49_s2_p6/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20270101100000 +0000" stop="20270101153000 +0000" catchup-id="9HhvCNM1MKFgMm">
-  <title>文豪ストレイドッグス 第5シーズン #51〜61【TVアニメ10周年記念】</title>
-  <desc>ニューヨークの市街地で、天空カジノのテロ摘発で発見されたものと同一の硬貨爆弾が爆発。いつ、どこで、同様の事件が起きるかもしれない。そんな悲惨なニュースを、病室の寝台から眺めることしかできない国木田に、条野は非情な取り引きを持ちかける。その頃、敦は「天人五衰」から「白紙の本」の頁を奪い返す唯一の手掛かりであったシグマを失った絶望から立ち上がろうとするも、原因不明の昏睡に陥ってしまう。</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
 </programme>
 <programme channel="family-anime-2" start="20270101100000 +0000" stop="20270101160000 +0000" catchup-id="9xmej9tVwNcNcP">
   <title>バクマン。第1シリーズ #1〜12【無料ビデオ1週間】</title>

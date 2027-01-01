@@ -88,10 +88,6 @@
   <display-name>BOATRACEチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/boatrace/logo.png" />
 </channel>
-<channel id="bungosd">
-  <display-name>文豪ストレイドッグスチャンネル</display-name>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/channels/bungosd/logo.png" />
-</channel>
 <channel id="chibimaruko">
   <display-name>ちびまる子ちゃんチャンネル</display-name>
   <icon src="https://image.p-c2-x.abema-tv.com/image/channels/chibimaruko/logo.png" />
@@ -8194,11 +8190,6 @@ A man jogging in a park was attacked and killed by a large animal. The victim&#x
   <desc>&lt;Life of Longing&gt; Plankton swaps his life with Mr. Krabs using the &quot;life swapping device&quot; he devised. The moment when he finally gets his hands on the secret recipe for the Carniburger! But he is interrupted one after another by SpongeBob and Squidward. &lt;Lifeguard who protects life&gt; Larry the lifeguard lobster meets SpongeBob on the beach and completely misunderstands that SpongeBob is also a lifeguard. He asks SpongeBob to do some work and goes out to play.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s3_p1/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261227230000 +0000" stop="20261228050000 +0000" catchup-id="9LvhXXuZ36JexX">
-  <title>Bungo Stray Dogs Season 3 #26-37 [TV Anime 10th Anniversary]</title>
-  <desc>Mori Ogai, the boss of the Port Mafia, hears a rumor that a ``certain person&#x27;&#x27; has appeared in Suribachi-gai near the Yokohama Concession, and orders a 15-year-old boy, Osamu Dazai, to find out the truth. However, as Dazai continues to investigate, he is attacked by Chuuya Nakahara, the leader of one of the rival organizations, the Hitsuji. ``Would you like me to tell you about the ``Arahabaki&#x27;&#x27; you&#x27;ve been researching?&#x27;&#x27; Chuuya says, using an unfamiliar name. However, the two get caught up in a sudden explosion... At that moment, what Dazai saw was the figure of the ``previous boss&#x27;&#x27; standing behind a black flame.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
-</programme>
 <programme channel="conan" start="20261227230000 +0000" stop="20261228050000 +0000" catchup-id="8j5kJgYqpbquAf">
   <title>Detective Conan season21 #806-817 [Free video until 12/31]</title>
   <desc>Kogoro, Conan, and Ran come to a live performance by popular ventriloquist Riichi Tengan. Kogoro was asked to do a job by Tengan. The live performance was about a ventriloquist whose soul was taken over by his partner&#x27;s doll and who murdered his wife. When Kogoro and his friends head to the dressing room after the concert, they hear a conversation between Tengan&#x27;s disciple, Haruomi Togawa, and Tengan&#x27;s wife, Kazuko Tengan.</desc>
@@ -9037,11 +9028,6 @@ This time we will head to Maruyama Dam in Yamaguchi Prefecture. Speaking of Yama
   <desc>Dojo General Hospital will soon celebrate its 100th anniversary. Tamaki Dojo (Yoko Nogiwa), who served as the hospital director for a long time, decides to open a clinic in Bhutan, the land of happiness, in order to treat patients as an active doctor again. He was succeeded by Takashi Moriyama (Masanobu Takashima) who became the director.
 When Kosuke Sagara (Kazuki Sawamura), who had gone to Bhutan to help open a clinic, returns to Japan, Dojo General Hospital has fallen into chaos at the hands of Director ``Arata&#x27;&#x27; Moriyama and the shady management consultant Keisuke Saruwatari (Toru Tezuka) that he brought with him. At a meeting of the Kanto Hospital Directors&#x27; Association, Moriyama is ridiculed by Hidehiko Banzai (Renji Ishibashi) and other hospital directors, and desperately tries to make amends.He ignores the voices of the staff and tries to go out of control in strange directions...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-116_s1_p30/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261228050000 +0000" stop="20261228110000 +0000" catchup-id="9LvhWcoc5zqKmq">
-  <title>Bungo Stray Dogs Season 3 #26-37 [TV Anime 10th Anniversary]</title>
-  <desc>Mori Ogai, the boss of the Port Mafia, hears a rumor that a ``certain person&#x27;&#x27; has appeared in Suribachi-gai near the Yokohama Concession, and orders a 15-year-old boy, Osamu Dazai, to find out the truth. However, as Dazai continues to investigate, he is attacked by Chuuya Nakahara, the leader of one of the rival organizations, the Hitsuji. ``Would you like me to tell you about the ``Arahabaki&#x27;&#x27; you&#x27;ve been researching?&#x27;&#x27; Chuuya says, using an unfamiliar name. However, the two get caught up in a sudden explosion... At that moment, what Dazai saw was the figure of the ``previous boss&#x27;&#x27; standing behind a black flame.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261228050000 +0000" stop="20261228110000 +0000" catchup-id="9xmej9T3mraFu9">
   <title>Detective Conan season21 #818-832 [Free video until 12/31]</title>
@@ -9935,11 +9921,6 @@ Mitsuki Muto, a Japanese boy, is also a ``lost person&#x27;&#x27; who has been s
 Mitsuki is summoned to Grizarika Royal Castle and is judged to be ``incompetent&#x27;&#x27;, and is expelled from the royal castle.
 Wandering aimlessly, Mitsuki meets Menou, a girl who is a priest and says she will protect him.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/174-25_s1_p1/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261228110000 +0000" stop="20261228173000 +0000" catchup-id="91MzC8bQkSC1AF">
-  <title>Bungo Stray Dogs Season 4 #38-50 [TV anime 10th anniversary]</title>
-  <desc>Yukichi Fukuzawa is a lone scoundrel who is desired by the military and police as a swordsman, but he does not team up with anyone and is tasked with protecting important people alone. On this day, he was filled with self-loathing. The client&#x27;s company president has been assassinated. The culprit had already been captured at the scene, but Fukuzawa felt something strange about the situation. Just then, a boy wearing a school cap arrives who was scheduled to be interviewed for a clerical apprentice position... The boy&#x27;s name is Edogawa Ranpo. When Fukuzawa hears his story, ``I lost my parents and have nowhere to go,&#x27;&#x27; she reluctantly accompanies him and heads to a certain theater.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
 </programme>
 <programme channel="drama-4" start="20261228110400 +0000" stop="20261228130000 +0000" catchup-id="AFJf2WsGK8W9T5">
   <title>Tokyo Metropolitan Police Department / First Investigation Division Chief S6 Episodes 1-2 [Free 2 days]</title>
@@ -11675,11 +11656,6 @@ Sarah examines the room and analyzes it. Eventually, she finds out that she was 
   <desc>Kogoro is asked to be the bodyguard of popular idol singer Lisa, and Conan and Ran watch her live performance. Immediately after the concert started, an incident occurred where two masked people tried to kidnap Lisa. In the confusion, Ran, who is wearing the same cosplay, is mistaken for Lisa and kidnapped. Kogoro and Conan chase after the culprit, but lose sight of them along the way.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s21_p818/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261228230000 +0000" stop="20261229053000 +0000" catchup-id="9LvhV7PGfyLrYX">
-  <title>Bungo Stray Dogs Season 4 #38-50 [TV anime 10th anniversary]</title>
-  <desc>Yukichi Fukuzawa is a lone scoundrel who is desired by the military and police as a swordsman, but he does not team up with anyone and is tasked with protecting important people alone. On this day, he was filled with self-loathing. The client&#x27;s company president has been assassinated. The culprit had already been captured at the scene, but Fukuzawa felt something strange about the situation. Just then, a boy wearing a school cap arrives who was scheduled to be interviewed for a clerical apprentice position... The boy&#x27;s name is Edogawa Ranpo. When Fukuzawa hears his story, ``I lost my parents and have nowhere to go,&#x27;&#x27; she reluctantly accompanies him and heads to a certain theater.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
-</programme>
 <programme channel="80s-anime-1" start="20261228230000 +0000" stop="20261229070000 +0000" catchup-id="8coo51ZDLZqS1V">
   <title>Oishinbo #1-16 [Free video for 1 week]</title>
   <desc>Yuko Kurita&#x27;s first job after joining her dream company, Tozai Shimbun, is to create the ``ultimate menu,&#x27;&#x27; a big job that will put the fortunes of the company at stake. The person they are paired with is Shiro Yamaoka, the most lazy senior employee in the company, and they have a difficult future ahead of them.</desc>
@@ -12611,11 +12587,6 @@ That&#x27;s why Ora is obscene about humanity. The enemy is Unkokusai (Unkokusai
 And finally, the all-out showdown between the Shinsengumi and the Kishuu group begins.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-953_s1_p1/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261229053000 +0000" stop="20261229110000 +0000" catchup-id="9HhvEBxY9Rnk1m">
-  <title>Bungo Stray Dogs Season 5 #51-61 [TV Anime 10th Anniversary]</title>
-  <desc>A coin bomb identical to the one discovered during the Sky Casino terrorist raid explodes in New York City. Similar incidents may occur anytime and anywhere. Kunikida can only watch the tragic news from his bed in the hospital room, and Jono offers him a ruthless deal. At that time, Atsushi tries to stand up from the despair of losing Sigma, the only clue he had to retrieve the pages of the ``Blank Book&#x27;&#x27; from ``The Five Decays of Tennin,&#x27;&#x27; but he falls into a coma for unknown reasons.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
-</programme>
 <programme channel="asia-drama-4" start="20261229053500 +0000" stop="20261229065500 +0000" catchup-id="9B9iKAYXcUkeRM">
   <title>My brother&#x27;s wife is 19 years old Episode 11</title>
   <desc>Min-jae and Seung-jae care so much about each other that they hesitate to tell Yoo-min their honest feelings. While each of them is busy with their worries, Min-jae&#x27;s first love, Min So-young, returns to Korea.</desc>
@@ -13396,11 +13367,6 @@ Was it the hotel&#x27;s fault, or did he die of natural causes due to the heat?<
   <title>Detective Conan season21 #833-844 [Free video until 12/31]</title>
   <desc>Kogoro chases the robber with a gun to the roof of the building. In the end, the police arrest the robber, but it turns out that the robber had thrown away his gun while fleeing. Kogoro, who is not good at heights, is in a mild state of shock due to the fear of being shot. Two days later, Sakaki, the representative of a futures trading group suspected of fraud, is shot in the shoulder and leg shortly after being released on bail. The gun had been thrown away by the robber.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s21_p833/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261229110000 +0000" stop="20261229163000 +0000" catchup-id="9HhvCNB3ND7MNX">
-  <title>Bungo Stray Dogs Season 5 #51-61 [TV Anime 10th Anniversary]</title>
-  <desc>A coin bomb identical to the one discovered during the Sky Casino terrorist raid explodes in New York City. Similar incidents may occur anytime and anywhere. Kunikida can only watch the tragic news from his bed in the hospital room, and Jono offers him a ruthless deal. At that time, Atsushi tries to stand up from the despair of losing Sigma, the only clue he had to retrieve the pages of the ``Blank Book&#x27;&#x27; from ``The Five Decays of Tennin,&#x27;&#x27; but he falls into a coma for unknown reasons.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
 </programme>
 <programme channel="isekai-anime-4" start="20261229110000 +0000" stop="20261229170000 +0000" catchup-id="9LvhZ3AxNfRZgj">
   <title>Hikikomari Vampire Princess&#x27;s Agony #1-12 [1 week of free videos]</title>
@@ -15124,11 +15090,6 @@ Izanagi disguises himself as a rapper and infiltrates a club. He witnesses drug 
   <desc>Kogoro chases the robber with a gun to the roof of the building. In the end, the police arrest the robber, but it turns out that the robber had thrown away his gun while fleeing. Kogoro, who is not good at heights, is in a mild state of shock due to the fear of being shot. Two days later, Sakaki, the representative of a futures trading group suspected of fraud, is shot in the shoulder and leg shortly after being released on bail. The gun had been thrown away by the robber.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s21_p833/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261229230000 +0000" stop="20261230050000 +0000" catchup-id="9HhvDti7hujRX5">
-  <title>Bungo Stray Dogs Season 3 #26-37 [TV Anime 10th Anniversary]</title>
-  <desc>Mori Ogai, the boss of the Port Mafia, hears a rumor that a ``certain person&#x27;&#x27; has appeared in Suribachi-gai near the Yokohama Concession, and orders a 15-year-old boy, Osamu Dazai, to find out the truth. However, as Dazai continues to investigate, he is attacked by Chuuya Nakahara, the leader of one of the rival organizations, the Hitsuji. ``Would you like me to tell you about the ``Arahabaki&#x27;&#x27; you&#x27;ve been researching?&#x27;&#x27; Chuuya says, using an unfamiliar name. However, the two get caught up in a sudden explosion... At that moment, what Dazai saw was the figure of the ``previous boss&#x27;&#x27; standing behind a black flame.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
-</programme>
 <programme channel="80s-anime-1" start="20261229230000 +0000" stop="20261230070000 +0000" catchup-id="8conQp2r2y5fPm">
   <title>Oishinbo #17-32 [1 week of free videos]</title>
   <desc>Motomura, who took care of him when he was young, returns to his hometown. When Shiro is asked by Toto about what to cook for the farewell party, he comes up with fresh oysters, but he doesn&#x27;t have time. By chance, he asks a biker gang he met to take him to the Shima Peninsula, but...</desc>
@@ -15914,11 +15875,6 @@ Set in the surf of Shizuoka, Chiba, and Ibaraki, the game targets popular target
   <desc>News has arrived that Yukitoshi Urushibara (Toshinori Omi), a charismatic businessman famous as a ``millionaire&#x27;&#x27;, has been murdered in a back alley in Asakusa. Junichi Oiwa (Takashi Naito), head of the First Investigative Division, arrives at the scene and is shocked to see the body. Urushihara&#x27;s trademark was always wearing sharp suits, but he also wore casual clothes that were too loose. The murder weapon, a bright red scarf, was still tied around her neck.
 Oiwa begins an investigation with Chiyoko Takai (Yoshiko Miyazaki), who has been promoted to administrator, and Keiji Hirano (Kazuki Horie), a new detective. Immediately before the incident, Urushibara wandered into an izakaya, ordered umekyu and shochu from the owner, Kayo Miyazawa (Kayoko Okubo), and was drinking quietly by herself, but apparently suddenly got up and went outside.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/50-155_s1_p12/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261230050000 +0000" stop="20261230110000 +0000" catchup-id="9HhvG1yyrbhZiw">
-  <title>Bungo Stray Dogs Season 3 #26-37 [TV Anime 10th Anniversary]</title>
-  <desc>Mori Ogai, the boss of the Port Mafia, hears a rumor that a ``certain person&#x27;&#x27; has appeared in Suribachi-gai near the Yokohama Concession, and orders a 15-year-old boy, Osamu Dazai, to find out the truth. However, as Dazai continues to investigate, he is attacked by Chuuya Nakahara, the leader of one of the rival organizations, the Hitsuji. ``Would you like me to tell you about the ``Arahabaki&#x27;&#x27; you&#x27;ve been researching?&#x27;&#x27; Chuuya says, using an unfamiliar name. However, the two get caught up in a sudden explosion... At that moment, what Dazai saw was the figure of the ``previous boss&#x27;&#x27; standing behind a black flame.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261230050000 +0000" stop="20261230110000 +0000" catchup-id="8j5kKttDfxHE5M">
   <title>Detective Conan season22 #851-862 [Free video until 12/31]</title>
@@ -16709,11 +16665,6 @@ Inspector Brass&#x27;s long-estranged daughter is suspected of killing a man...<
   <title>SpongeBob Season 4 Episodes 6-13</title>
   <desc>SpongeBob and Patrick go to a medieval stadium to watch a jousting match. I was lucky enough to experience the match there. However, during the match, they collide violently and the two are sent flying into the sky. When you wake up, you find yourself in the real Middle Ages. One of them is immediately captured by a knight and thrown into prison, but he does not have any suspicions and is intrigued by the medieval era, and meets someone who looks like his friends from Bikini Town.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/615-20_s4_p6/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261230110000 +0000" stop="20261230170000 +0000" catchup-id="9HhvFhepFBtGi3">
-  <title>Bungo Stray Dogs Season 3 #26-37 [TV Anime 10th Anniversary]</title>
-  <desc>Mori Ogai, the boss of the Port Mafia, hears a rumor that a ``certain person&#x27;&#x27; has appeared in Suribachi-gai near the Yokohama Concession, and orders a 15-year-old boy, Osamu Dazai, to find out the truth. However, as Dazai continues to investigate, he is attacked by Chuuya Nakahara, the leader of one of the rival organizations, the Hitsuji. ``Would you like me to tell you about the ``Arahabaki&#x27;&#x27; you&#x27;ve been researching?&#x27;&#x27; Chuuya says, using an unfamiliar name. However, the two get caught up in a sudden explosion... At that moment, what Dazai saw was the figure of the ``previous boss&#x27;&#x27; standing behind a black flame.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s3_p26/thumb001.png" />
 </programme>
 <programme channel="conan" start="20261230110000 +0000" stop="20261230170000 +0000" catchup-id="8j5kzhaGuEFf9R">
   <title>Detective Conan season22 #851-862 [Free video until 12/31]</title>
@@ -18434,11 +18385,6 @@ Inspector Brass&#x27;s long-estranged daughter is suspected of killing a man...<
   <desc>Kogoro comes to Beppu Onsen in Oita with Conan and Ran. Kogoro&#x27;s real purpose is not to travel, but to find Manami Nakadai, the daughter of the president of Nakadai Electric, who has disappeared. It was highly likely that Manami was visiting her ex-girlfriend, Hiroyuki Hayami, who was in Beppu. At the same time, Detective Sato and his team were chasing a gunman robber in Oita...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/415-5_s22_p851/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261230230000 +0000" stop="20261231053000 +0000" catchup-id="91MzD322g4jTVZ">
-  <title>Bungo Stray Dogs Season 4 #38-50 [TV anime 10th anniversary]</title>
-  <desc>Yukichi Fukuzawa is a lone scoundrel who is desired by the military and police as a swordsman, but he does not team up with anyone and is tasked with protecting important people alone. On this day, he was filled with self-loathing. The client&#x27;s company president has been assassinated. The culprit had already been captured at the scene, but Fukuzawa felt something strange about the situation. Just then, a boy wearing a school cap arrives who was scheduled to be interviewed for a clerical apprentice position... The boy&#x27;s name is Edogawa Ranpo. When Fukuzawa hears his story, ``I lost my parents and have nowhere to go,&#x27;&#x27; she reluctantly accompanies him and heads to a certain theater.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
-</programme>
 <programme channel="80s-anime-1" start="20261230230000 +0000" stop="20261231070000 +0000" catchup-id="8conRRCXxeJKr7">
   <title>Oishinbo #33-48 [1 week of free videos]</title>
   <desc>Bito, the president of Zentaku Konzern, plans to destroy a valuable bamboo forest and turn it into a villa. Shirou preaches, ``Once nature is destroyed, it cannot be restored,&#x27;&#x27; but he is ignored. Will the “ultimate menu” using green bamboo wake up Bito?</desc>
@@ -19262,11 +19208,6 @@ In fact, two years ago, Moriyama tried to dig a hot spring despite the oppositio
   <title>Observation record of my fiancée, who is a self-proclaimed villainess. #1~12 [Free video for 1 week]</title>
   <desc>When Crown Prince Cecil was 10 years old, he took Bertia as his fiancée. She claims to have memories from her previous life, and says that this is the world of an otome game she once played, and that she is the daughter of a villain. The outlandish remark sparks curiosity in Cecil&#x27;s bored mind.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/786-2_s1_p1/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261231053000 +0000" stop="20261231120000 +0000" catchup-id="9HhvDtrapQacdu">
-  <title>Bungo Stray Dogs Season 4 #38-50 [TV anime 10th anniversary]</title>
-  <desc>Yukichi Fukuzawa is a lone scoundrel who is desired by the military and police as a swordsman, but he does not team up with anyone and is tasked with protecting important people alone. On this day, he was filled with self-loathing. The client&#x27;s company president has been assassinated. The culprit had already been captured at the scene, but Fukuzawa felt something strange about the situation. Just then, a boy wearing a school cap arrives who was scheduled to be interviewed for a clerical apprentice position... The boy&#x27;s name is Edogawa Ranpo. When Fukuzawa hears his story, ``I lost my parents and have nowhere to go,&#x27;&#x27; she reluctantly accompanies him and heads to a certain theater.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
 </programme>
 <programme channel="late-night-anime" start="20261231053000 +0000" stop="20261231170000 +0000" catchup-id="8conR7WZP9nj2P">
   <title>STEINS;GATE #1~24 [2 weeks of free videos]</title>
@@ -20382,11 +20323,6 @@ In order to survive the harsh mid-winter season, Kenta headed to the Onga River 
   <title>Autumn Fairy Tales Episodes 13-15 [Starring Song Seung Heon]</title>
   <desc>Eun-seo notices something strange about her body and visits the hospital, where she learns that she is suffering from leukemia. Eun-seo visits Jun-seo in despair, but learns that Jun-seo will be leaving for America with Yu-mi two months later. Unable to confide in anyone about her illness, Eun-seo suffers alone.</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-32_s1_p13/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20261231120000 +0000" stop="20261231183000 +0000" catchup-id="9HhvCfiQ9GPtF9">
-  <title>Bungo Stray Dogs Season 4 #38-50 [TV anime 10th anniversary]</title>
-  <desc>Yukichi Fukuzawa is a lone scoundrel who is desired by the military and police as a swordsman, but he does not team up with anyone and is tasked with protecting important people alone. On this day, he was filled with self-loathing. The client&#x27;s company president has been assassinated. The culprit had already been captured at the scene, but Fukuzawa felt something strange about the situation. Just then, a boy wearing a school cap arrives who was scheduled to be interviewed for a clerical apprentice position... The boy&#x27;s name is Edogawa Ranpo. When Fukuzawa hears his story, ``I lost my parents and have nowhere to go,&#x27;&#x27; she reluctantly accompanies him and heads to a certain theater.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s4_p38/thumb001.png" />
 </programme>
 <programme channel="pokemon-1" start="20261231120500 +0000" stop="20261231123000 +0000" catchup-id="9HhvDbHenTe8UX">
   <title>Pikachu&#x27;s Mysterious Adventure [1 week of free videos]</title>
@@ -22074,11 +22010,6 @@ Catherine ends up taking action together...</desc>
   <desc>From the production team of ``Grey&#x27;s Anatomy&#x27;&#x27; and ``Scandal,&#x27;&#x27; an all-new superb suspense drama that won an Emmy Award and became a huge hit in the United States is here! The setting is Middleton University in Philadelphia. On the night when the American football team&#x27;s pep talk ``bonfire party&#x27;&#x27; was being held, law students Wes, Connor, Michaela, and Laurel found themselves in the woods behind the school, holding a murdered body and a ``mysterious trophy covered in blood.&#x27;&#x27; They are elite students who were selected as interns at her office three months ago by professor Annalize Keating, an active lawyer. What will be the surprising fate of the &quot;murder case&quot; that they have learned through a practical class in the courtroom about the unprecedented &quot;method to get away with murder&quot;?</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/182-1166_s1_p1/thumb001.png" />
 </programme>
-<programme channel="bungosd" start="20261231230000 +0000" stop="20270101043000 +0000" catchup-id="9HhvG1qX5jSs2w">
-  <title>Bungo Stray Dogs Season 5 #51-61 [TV Anime 10th Anniversary]</title>
-  <desc>A coin bomb identical to the one discovered during the Sky Casino terrorist raid explodes in New York City. Similar incidents may occur anytime and anywhere. Kunikida can only watch the tragic news from his bed in the hospital room, and Jono offers him a ruthless deal. At that time, Atsushi tries to stand up from the despair of losing Sigma, the only clue he had to retrieve the pages of the ``Blank Book&#x27;&#x27; from ``The Five Decays of Tennin,&#x27;&#x27; but he falls into a coma for unknown reasons.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
-</programme>
 <programme channel="80s-anime-1" start="20261231230000 +0000" stop="20270101070000 +0000" catchup-id="8coo1g9RdXDH3D">
   <title>Oishinbo #49-64 [Free video for 1 week]</title>
   <desc>Toyama potters try to bring out the red color of real tomatoes with glaze applied to their pottery, but it doesn&#x27;t work. Yuzan hears about it and brings organically grown, open-field tomatoes, but Toto is not satisfied. What is red tomato?</desc>
@@ -22858,11 +22789,6 @@ Japan&#x27;s top formula car racing series.
 The maximum speed is 300km/h!The cornering speed is second only to F1 and is a must-see!
 Young ace Ayumu Iwasa and Tomoki Nojiri and other Japan&#x27;s best fighters collide!</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/634-4_s10_p1/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20270101043000 +0000" stop="20270101100000 +0000" catchup-id="9HhvEnhqHmLdAo">
-  <title>Bungo Stray Dogs Season 5 #51-61 [TV Anime 10th Anniversary]</title>
-  <desc>A coin bomb identical to the one discovered during the Sky Casino terrorist raid explodes in New York City. Similar incidents may occur anytime and anywhere. Kunikida can only watch the tragic news from his bed in the hospital room, and Jono offers him a ruthless deal. At that time, Atsushi tries to stand up from the despair of losing Sigma, the only clue he had to retrieve the pages of the ``Blank Book&#x27;&#x27; from ``The Five Decays of Tennin,&#x27;&#x27; but he falls into a coma for unknown reasons.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
 </programme>
 <programme channel="lovecomedy-anime" start="20270101043000 +0000" stop="20270101103000 +0000" catchup-id="8conPu7H6kVUJj">
   <title>Kaguya-sama: Love Is Confessed - Love Brain Battle of Geniuses - #1-12 [1 week of free videos]</title>
@@ -23704,11 +23630,6 @@ Weekend boat race at ABEMA!
   <title>Initial [Initial] D Second Stage #6-13 [1 week of free video]</title>
   <desc>Equipped with a misfiring system, Kyoichi&#x27;s Evo 3 showed remarkable speed when exiting corners. He overtook Hachiroku with an S-shaped counter attack. The Evo 3 tries to widen its lead further on the next straight line. Takumi, on the other hand, steps on the accelerator desperately trying to catch up. Normally, Hachiroku would have responded to Takumi&#x27;s movements. However, suddenly, a strange noise rang out from the engine room, and the Hachiroku stopped moving as white smoke spewed out...</desc>
   <icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-49_s2_p6/thumb001.png" />
-</programme>
-<programme channel="bungosd" start="20270101100000 +0000" stop="20270101153000 +0000" catchup-id="9HhvCNM1MKFgMm">
-  <title>Bungo Stray Dogs Season 5 #51-61 [TV Anime 10th Anniversary]</title>
-  <desc>A coin bomb identical to the one discovered during the Sky Casino terrorist raid explodes in New York City. Similar incidents may occur anytime and anywhere. Kunikida can only watch the tragic news from his bed in the hospital room, and Jono offers him a ruthless deal. At that time, Atsushi tries to stand up from the despair of losing Sigma, the only clue he had to retrieve the pages of the ``Blank Book&#x27;&#x27; from ``The Five Decays of Tennin,&#x27;&#x27; but he falls into a coma for unknown reasons.</desc>
-  <icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-55_s5_p51/thumb001.png" />
 </programme>
 <programme channel="family-anime-2" start="20270101100000 +0000" stop="20270101160000 +0000" catchup-id="9xmej9tVwNcNcP">
   <title>Bakuman. 1st Series #1-12 [1 week of free videos]</title>
